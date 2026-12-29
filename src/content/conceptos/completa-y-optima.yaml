@@ -1,0 +1,9 @@
+nombre: { es: "Completa y óptima", en: "Complete and optimal" }
+tipo: definicion
+definicion:
+  es: "Una búsqueda es completa si encuentra una solución siempre que la hay, y óptima si encuentra la de menor coste."
+  en: "A search is complete if it finds a solution whenever there is one, and optimal if it finds the one with the lowest cost."
+ejemplo:
+  es: "La búsqueda en anchura es completa, pero solo es óptima si todos los pasos cuestan igual."
+  en: "Breadth-first search is complete, but only optimal if all steps cost the same."
+relacionados: [busqueda-en-anchura, busqueda-en-profundidad, coste-uniforme, solucion-y-coste]

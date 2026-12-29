@@ -1,0 +1,228 @@
+---
+title: 'Tema 3. Búsqueda en anchura, en profundidad y de coste uniforme'
+description: 'Los tres recorridos sin pistas: en anchura, en profundidad (con límite e iterativa) y de coste uniforme. Qué encuentra cada uno y cuánto cuesta.'
+sidebar:
+  label: '3. Búsqueda en anchura, en profundidad y de coste uniforme'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+El encargo de Tilo ya está escrito: ir de la entrada (`E`) al jardín (`J`) con estos minutos entre salas. Falta decidir en qué orden se prueban los caminos.
+
+<Diagrama nombre="tema-3/museo" />
+
+Hoy Tilo no sabe nada más: ni si va en buena dirección ni si falta mucho. Aun así, hay tres maneras ordenadas de buscar, y no encuentran lo mismo.
+
+<Explica concepto="busqueda-no-informada">
+
+Una **búsqueda no informada** (o a ciegas) solo usa la descripción del problema: estados, sucesores, costes y meta. No tiene ninguna pista de qué estado está más cerca de la meta.
+
+La diferencia entre unas y otras es **qué nodo se saca de la frontera**.
+
+</Explica>
+
+En todo el tema seguimos las mismas normas, para que cada búsqueda tenga un solo resultado:
+
+- Los sucesores se miran por **orden alfabético**, y los empates se deshacen igual.
+- Se comprueba si un nodo es la meta **al sacarlo** de la frontera.
+- Un estado ya explorado no se vuelve a meter.
+
+## En anchura: por capas
+
+<Explica concepto="busqueda-en-anchura">
+
+La **búsqueda en anchura** saca siempre el nodo que **más tiempo lleva** en la frontera. La frontera es una **cola**: el primero que entra es el primero que sale. Tampoco se mete un estado que ya esté en la cola.
+
+Así se miran primero todos los estados a un paso, después todos los que están a dos, y así por capas. Encuentra siempre una solución con el **menor número de pasos**.
+
+</Explica>
+
+<Recorrido nombre="tema-3/anchura" />
+
+Orden en que salen: `E`, `P`, `T`, `M`, `R`, `J`. El camino es `E-P-M-J`: tres pasos y $3 + 4 + 6 = 13$ minutos. No hay ninguno con menos pasos, pero sí uno más corto en minutos: esta búsqueda no mira los costes.
+
+
+```python
+from collections import deque
+
+minutos = {
+    "E": {"P": 3, "T": 2},
+    "T": {"E": 2, "R": 5},
+    "P": {"E": 3, "M": 4, "R": 2},
+    "R": {"P": 2, "S": 4, "T": 5},
+    "M": {"J": 6, "P": 4},
+    "S": {"J": 1, "R": 4},
+    "J": {"M": 6, "S": 1},
+}
+
+def sucesores(s):
+    return minutos[s].items()
+
+def es_meta(s):
+    return s == "J"
+
+def anchura(inicio):
+    cola = deque([inicio])
+    padre = {inicio: None}
+    while cola:
+        s = cola.popleft()          # sale el primero que entró
+        if es_meta(s):
+            camino = []
+            while s:        # el camino, hacia atrás
+                camino.append(s)
+                s = padre[s]
+            return camino[::-1]
+        for t, coste in sucesores(s):
+            if t not in padre:
+                padre[t] = s
+                cola.append(t)
+
+print(anchura("E"))
+```
+
+```text
+['E', 'P', 'M', 'J']
+```
+
+El diccionario `padre` hace dos cosas: dice por dónde se llegó y, como guarda todo lo descubierto, evita meter un estado dos veces.
+
+## En profundidad: hasta el fondo
+
+<Explica concepto="busqueda-en-profundidad">
+
+La **búsqueda en profundidad** sigue siempre por el **último** nodo descubierto. La frontera es una **pila**: el último que entra es el primero que sale.
+
+Avanza al primer vecino sin explorar. Cuando no queda ninguno, **vuelve atrás** hasta el último sitio en el que había otra opción.
+
+</Explica>
+
+<Recorrido nombre="tema-3/profundidad" />
+
+Ha tenido suerte: ha llegado sin volver atrás. Con otro nombre para las salas podría haber dado un rodeo enorme. La solución que da es la **primera que encuentra**, sin ninguna garantía de que sea buena.
+
+Su ventaja es la **memoria**. No guarda capas enteras: solo el camino en el que está y las opciones que dejó sin probar en él. Su peligro es bajar sin fin por una rama que no lleva a nada, si el espacio de estados es infinito.
+
+## En profundidad, con límite
+
+<Explica concepto="profundidad-iterativa">
+
+- **Profundidad limitada**: búsqueda en profundidad que no baja de un nivel $L$. Nunca se pierde, pero si la solución está más abajo no la encuentra. Aquí solo se evita repetir los estados del **camino actual**.
+- **Profundidad iterativa**: repite la búsqueda limitada con $L = 0$, $L = 1$, $L = 2$… hasta que encuentra la solución.
+
+La iterativa junta lo mejor de las dos: gasta poca memoria, como la profundidad, y encuentra una solución con el menor número de pasos, como la anchura.
+
+</Explica>
+
+
+Para Tilo:
+
+| Límite | Estados que se visitan | |
+|---|---|---|
+| $0$ | `E` | no está |
+| $1$ | `E`, `P`, `T` | no está |
+| $2$ | `E`, `P`, `M`, `R`, `T`, `R` | no está |
+| $3$ | `E`, `P`, `M`, `J` | encontrada |
+
+Parece un derroche repetir desde el principio, pero casi todos los nodos están en el **último** nivel, y ese solo se mira una vez. Con $b = 10$ hijos por nodo y la solución en el nivel $4$, sin contar la raíz:
+
+- en anchura: $10 + 100 + 1000 + 10000 = 11110$ nodos;
+- iterativa: $4 · 10 + 3 · 100 + 2 · 1000 + 1 · 10000 = 12340$ nodos.
+
+Un $11$ % más de trabajo, a cambio de guardar decenas de nodos en lugar de miles.
+
+
+## De coste uniforme: lo más barato primero
+
+<Explica concepto="coste-uniforme">
+
+La **búsqueda de coste uniforme** saca siempre el nodo con el **menor coste desde el inicio**, $g(n)$. La frontera es una **cola con prioridad**.
+
+Si se descubre un camino más barato a un estado que sigue en la frontera, se cambia su coste. Encuentra siempre la solución de **menor coste**, si ningún coste es negativo.
+
+**Ejemplo.** La sala `R` está en la frontera con coste $7$ por la tienda. Al sacar `P`, con coste $3$, se ve que por ahí cuesta $3 + 2 = 5$: `R` baja a $5$.
+
+</Explica>
+
+<Recorrido nombre="tema-3/uniforme" />
+
+El camino es `E-P-R-S-J`: cuatro pasos y $3 + 2 + 4 + 1 = 10$ minutos. Un paso más que en anchura y tres minutos menos.
+
+
+**¿Por qué es seguro que es la mejor?** Cuando un nodo sale, todos los que quedan cuestan lo mismo o más, y al seguir el coste solo puede crecer. Por eso, la primera vez que sale un estado, sale con su coste mínimo.
+
+**¿Por qué hay que esperar a que salga la meta?** En el paso en que sale `M` ya se ha visto la meta, con coste $13$. Si se parara ahí, se daría el camino malo. Al seguir, `J` baja a $10$ desde `S`.
+
+```python
+from heapq import heappop, heappush
+
+def coste_uniforme(inicio):
+    frontera = [(0, inicio, [inicio])]
+    explorados = set()
+    while frontera:
+        g, s, camino = heappop(frontera)   # sale el más barato
+        if es_meta(s):
+            return g, camino
+        if s in explorados:
+            continue            # una copia más cara: se tira
+        explorados.add(s)
+        for t, coste in sucesores(s):
+            if t not in explorados:
+                nuevo = (g + coste, t, camino + [t])
+                heappush(frontera, nuevo)
+
+print(coste_uniforme("E"))
+```
+
+```text
+(10, ['E', 'P', 'R', 'S', 'J'])
+```
+
+El módulo `heapq` no deja cambiar un coste, así que el programa mete otra copia del estado. La barata sale antes, y la cara se tira cuando le toca. El resultado es el mismo.
+
+Es el algoritmo de Dijkstra, que se explica en [Grafos y Complejidad](https://computer-science-practice.github.io/grafos/), parado en cuanto sale la meta.
+
+## Comparar algoritmos
+
+<Explica concepto="completa-y-optima">
+
+Cuatro preguntas para comparar búsquedas:
+
+- ¿Es **completa**? Si hay solución, ¿la encuentra siempre?
+- ¿Es **óptima**? ¿Encuentra la de menor coste?
+- ¿Cuánto **tiempo** tarda? Se mide en nodos que mira.
+- ¿Cuánta **memoria** gasta? Se mide en nodos que guarda.
+
+</Explica>
+
+Con $b$ hijos por nodo, la solución menos profunda en el nivel $d$ y el nivel más bajo del árbol en $m$:
+
+| | Completa | Óptima | Tiempo | Memoria |
+|---|---|---|---|---|
+| **Anchura** | sí | si todos los pasos cuestan igual | $O(b^d)$ | $O(b^d)$ |
+| **Profundidad** | no, si hay ramas infinitas | no | $O(b^m)$ | $O(b\,m)$ |
+| **Limitada** a $L$ | si $L ≥ d$ | no | $O(b^L)$ | $O(b\,L)$ |
+| **Iterativa** | sí | si todos los pasos cuestan igual | $O(b^d)$ | $O(b\,d)$ |
+| **Coste uniforme** | sí, si todo paso cuesta más que una cantidad positiva | sí | según los costes | según los costes |
+
+Es la cuenta clásica: supone que $b$ es finito y que, en anchura, se mira si un nodo es la meta al meterlo. Mirarlo al sacarlo, como hacemos aquí, puede obligar a meter un nivel más. Y en un espacio finito, la profundidad que guarda **todos** los explorados sí es completa, pero entonces pierde su ventaja de memoria.
+
+¿Cuál se elige?
+
+- Todos los pasos cuestan igual y hay pocos estados: **anchura**.
+- Todos cuestan igual y hay muchos: **iterativa**, porque lo primero que se acaba es la memoria.
+- Los pasos cuestan distinto: **coste uniforme**.
+- Hay muchas soluciones, vale cualquiera y ninguna rama es infinita: **profundidad**.
+
+## Tilo llega al jardín
+
+Con coste uniforme, Tilo encuentra el camino de $10$ minutos: entrada, pintura, relojes, esculturas y jardín. Pero ha mirado las **siete** salas, incluida la tienda, que está en la otra punta. Va por capas de coste en todas direcciones, porque no sabe dónde queda el jardín. Con un plano delante, tú no habrías mirado la tienda. En el tema 4 le damos a Tilo esa pista.
+
+## Para practicar
+
+- ¿En qué orden salen las salas en anchura si se empieza en `J` y se busca `E`?
+- ¿Qué encontraría la búsqueda en profundidad si los vecinos se miraran en orden alfabético **inverso**?
+- Inventa un mapa en el que la profundidad encuentre la mejor solución y la anchura no.
+- ¿Qué hace la búsqueda de coste uniforme si todas las acciones cuestan $1$?

@@ -1,0 +1,137 @@
+tipo: recorrido
+descripcion: Búsqueda en profundidad de E a J|Depth-first search from E to J
+columnas:
+- Paso|Step
+- Llega a|Reaches
+- Camino|Path
+pasos:
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    resaltar: ''
+    marcar: E
+  fila:
+  - 1
+  - E
+  - E
+  texto: 'En `E`, sin explorar quedan `P`, `T`: avanza al primero.|At `E`, `P`, `T` are still unexplored:
+    it goes on to the first.'
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    resaltar: E-P
+    marcar: E P
+  fila:
+  - 2
+  - P
+  - E-P
+  texto: 'En `P`, sin explorar quedan `M`, `R`: avanza al primero.|At `P`, `M`, `R` are still unexplored:
+    it goes on to the first.'
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    resaltar: E-P P-M
+    marcar: E P M
+  fila:
+  - 3
+  - M
+  - E-P-M
+  texto: 'En `M`, sin explorar solo queda `J`: avanza.|At `M`, only `J` is still unexplored: it goes on.'
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    resaltar: E-P P-M M-J
+    marcar: E P M J
+  fila:
+  - 4
+  - J
+  - E-P-M-J
+  texto: '`J` es la meta: el camino es `E-P-M-J`.|`J` is the goal: the path is `E-P-M-J`.'

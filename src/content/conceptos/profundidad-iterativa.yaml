@@ -1,0 +1,10 @@
+nombre: { es: "Profundidad limitada e iterativa", en: "Depth-limited search and iterative deepening" }
+tipo: metodo
+definicion:
+  es: "La limitada no baja de un nivel L. La iterativa la repite con L = 0, 1, 2… hasta encontrar la solución: gasta poca memoria y da la de menos pasos."
+  en: "Depth-limited search does not go below a level L. Iterative deepening repeats it with L = 0, 1, 2… until it finds the solution: it uses little memory and gives the one with fewest steps."
+alias: { es: ["profundización iterativa", "profundidad limitada"], en: ["IDS", "depth-limited search"] }
+relacionados: [busqueda-en-profundidad, busqueda-en-anchura]
+errores:
+  - es: "Pensar que repetir la hace mucho más lenta: casi todos los nodos están en el último nivel."
+    en: "Thinking that repeating makes it much slower: almost all the nodes are at the last level."

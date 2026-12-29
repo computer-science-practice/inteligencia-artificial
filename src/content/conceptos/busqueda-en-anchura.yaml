@@ -1,0 +1,13 @@
+nombre: { es: "Búsqueda en anchura", en: "Breadth-first search" }
+tipo: metodo
+definicion:
+  es: "Saca siempre el nodo que lleva más tiempo en la frontera, que es una cola. Encuentra una solución con el menor número de pasos."
+  en: "It always takes out the node that has been longest in the frontier, which is a queue. It finds a solution with the fewest steps."
+ejemplo:
+  es: "Mira todos los estados a un paso, después todos los que están a dos, y así por capas."
+  en: "It looks at all the states one step away, then all those two steps away, and so on in layers."
+alias: { es: ["BFS", "por niveles"], en: ["BFS"] }
+relacionados: [busqueda-en-profundidad, completa-y-optima, frontera]
+errores:
+  - es: "Creer que da la solución más barata: solo si todos los pasos cuestan igual."
+    en: "Believing that it gives the cheapest solution: only if all steps cost the same."

@@ -1,0 +1,228 @@
+tipo: recorrido
+descripcion: Búsqueda de coste uniforme de E a J|Uniform-cost search from E to J
+columnas:
+- Paso|Step
+- Sale|Out
+- Frontera|Frontier
+pasos:
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    marcar: E
+  fila:
+  - 1
+  - E 0
+  - T 2, P 3
+  texto: 'Sale `E`, con coste $0$: entran `P`, `T`.|`E` comes out, with cost $0$: `P`, `T` go in.'
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    marcar: E T
+  fila:
+  - 2
+  - T 2
+  - P 3, R 7
+  texto: 'Sale `T`, con coste $2$: entran `R`.|`T` comes out, with cost $2$: `R` goes in.'
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    marcar: E T P
+  fila:
+  - 3
+  - P 3
+  - R 5, M 7
+  texto: 'Sale `P`, con coste $3$: entran `M`; `R` baja de $7$ a $5$, porque por `P` se llega antes.|`P`
+    comes out, with cost $3$: `M` goes in; `R` drops from $7$ to $5$, because it is cheaper through `P`.'
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    marcar: E T P R
+  fila:
+  - 4
+  - R 5
+  - M 7, S 9
+  texto: 'Sale `R`, con coste $5$: entran `S`.|`R` comes out, with cost $5$: `S` goes in.'
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    marcar: E T P R M
+  fila:
+  - 5
+  - M 7
+  - S 9, J 13
+  texto: 'Sale `M`, con coste $7$: entran `J`.|`M` comes out, with cost $7$: `J` goes in.'
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    marcar: E T P R M S
+  fila:
+  - 6
+  - S 9
+  - J 10
+  texto: 'Sale `S`, con coste $9$: `J` baja de $13$ a $10$, porque por `S` se llega antes.|`S` comes out,
+    with cost $9$: `J` drops from $13$ to $10$, because it is cheaper through `S`.'
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    resaltar: E-P P-R R-S S-J
+    marcar: E T P R M S J
+  fila:
+  - 7
+  - J 10
+  - '-'
+  texto: 'Sale `J`, que es la meta: el camino `E-P-R-S-J` cuesta $10$.|`J` comes out, and it is the goal:
+    the path `E-P-R-S-J` costs $10$.'

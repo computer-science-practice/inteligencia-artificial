@@ -1,0 +1,10 @@
+nombre: { es: "Búsqueda en profundidad", en: "Depth-first search" }
+tipo: metodo
+definicion:
+  es: "Sigue siempre por el último nodo descubierto; cuando no puede avanzar, vuelve atrás. La frontera es una pila."
+  en: "It always carries on from the last node discovered; when it cannot go on, it goes back. The frontier is a stack."
+alias: { es: ["DFS"], en: ["DFS"] }
+relacionados: [profundidad-iterativa, busqueda-en-anchura]
+errores:
+  - es: "Creer que la solución que da es la mejor: es la primera que encuentra."
+    en: "Believing that the solution it gives is the best: it is the first one it finds."

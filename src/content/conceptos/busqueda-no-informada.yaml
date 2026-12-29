@@ -1,0 +1,7 @@
+nombre: { es: "Búsqueda no informada", en: "Uninformed search" }
+tipo: definicion
+definicion:
+  es: "La que solo usa la descripción del problema, sin ninguna pista de qué estado está más cerca de la meta."
+  en: "One that only uses the description of the problem, with no hint of which state is closer to the goal."
+alias: { es: ["búsqueda a ciegas"], en: ["blind search"] }
+relacionados: [busqueda-en-anchura, busqueda-en-profundidad, coste-uniforme]

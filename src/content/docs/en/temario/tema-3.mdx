@@ -1,0 +1,224 @@
+---
+title: 'Topic 3. Breadth-first, depth-first and uniform-cost search'
+description: 'The three searches without hints: breadth-first, depth-first (depth-limited and iterative) and uniform-cost. What each one finds and how much it costs.'
+sidebar:
+  label: '3. Breadth-first, depth-first and uniform-cost search'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+Tilo's task is already written down: going from the entrance (`E`) to the garden (`J`) with these minutes between rooms. What is left is to decide in what order to try the paths.
+
+<Diagrama nombre="tema-3/museo" />
+
+Today Tilo knows nothing else: neither whether it is heading the right way nor whether there is far to go. Even so, there are three orderly ways of searching, and they do not find the same thing.
+
+<Explica concepto="busqueda-no-informada">
+
+An **uninformed search** (or blind search) only uses the description of the problem: states, successors, costs and goal. It has no hint of which state is closer to the goal.
+
+The difference between one and another is **which node is taken out of the frontier**.
+
+</Explica>
+
+Throughout the topic we follow the same rules, so that each search has a single result:
+
+- Successors are looked at in **alphabetical order**, and ties are broken the same way.
+- We check whether a node is the goal **when taking it out** of the frontier.
+- An explored state is not added again.
+
+## Breadth-first: layer by layer
+
+<Explica concepto="busqueda-en-anchura">
+
+**Breadth-first search** always takes out the node that **has been longest** in the frontier. The frontier is a **queue**: the first one in is the first one out. A state that is already in the queue is not added either.
+
+So all the states one step away are looked at first, then all those two steps away, and so on in layers. It always finds a solution with the **fewest steps**.
+
+</Explica>
+
+<Recorrido nombre="tema-3/anchura" />
+
+Order in which they come out: `E`, `P`, `T`, `M`, `R`, `J`. The path is `E-P-M-J`: three steps and $3 + 4 + 6 = 13$ minutes. No path has fewer steps, but there is one that is shorter in minutes: this search does not look at costs.
+
+```python
+from collections import deque
+
+minutes = {
+    "E": {"P": 3, "T": 2},
+    "T": {"E": 2, "R": 5},
+    "P": {"E": 3, "M": 4, "R": 2},
+    "R": {"P": 2, "S": 4, "T": 5},
+    "M": {"J": 6, "P": 4},
+    "S": {"J": 1, "R": 4},
+    "J": {"M": 6, "S": 1},
+}
+
+def successors(s):
+    return minutes[s].items()
+
+def is_goal(s):
+    return s == "J"
+
+def breadth_first(start):
+    queue = deque([start])
+    parent = {start: None}
+    while queue:
+        s = queue.popleft()          # first in, first out
+        if is_goal(s):
+            path = []
+            while s:        # the path, backwards
+                path.append(s)
+                s = parent[s]
+            return path[::-1]
+        for t, cost in successors(s):
+            if t not in parent:
+                parent[t] = s
+                queue.append(t)
+
+print(breadth_first("E"))
+```
+
+```text
+['E', 'P', 'M', 'J']
+```
+
+The dictionary `parent` does two things: it says how each state was reached and, since it stores everything discovered, it avoids adding a state twice.
+
+## Depth-first: down to the bottom
+
+<Explica concepto="busqueda-en-profundidad">
+
+**Depth-first search** always carries on from the **last** node discovered. The frontier is a **stack**: the last one in is the first one out.
+
+It moves on to the first unexplored neighbour. When there is none left, it **goes back** to the last place where there was another option.
+
+</Explica>
+
+<Recorrido nombre="tema-3/profundidad" />
+
+It was lucky: it arrived without going back. With other names for the rooms it might have taken a huge detour. The solution it gives is the **first one it finds**, with no guarantee that it is any good.
+
+Its advantage is **memory**. It does not store whole layers: only the path it is on and the options left untried along it. Its danger is going down forever along a branch that leads nowhere, if the state space is infinite.
+
+## Depth-first, with a limit
+
+<Explica concepto="profundidad-iterativa">
+
+- **Depth-limited search**: depth-first search that does not go below a level $L$. It never gets lost, but if the solution is deeper it does not find it. Here only the states on the **current path** are avoided.
+- **Iterative deepening**: it repeats the limited search with $L = 0$, $L = 1$, $L = 2$… until it finds the solution.
+
+Iterative deepening brings together the best of both: it uses little memory, like depth-first, and finds a solution with the fewest steps, like breadth-first.
+
+</Explica>
+
+For Tilo:
+
+| Limit | States visited | |
+|---|---|---|
+| $0$ | `E` | not there |
+| $1$ | `E`, `P`, `T` | not there |
+| $2$ | `E`, `P`, `M`, `R`, `T`, `R` | not there |
+| $3$ | `E`, `P`, `M`, `J` | found |
+
+Repeating from the beginning looks wasteful, but almost all the nodes are at the **last** level, and that one is only looked at once. With $b = 10$ children per node and the solution at level $4$, not counting the root:
+
+- breadth-first: $10 + 100 + 1000 + 10000 = 11110$ nodes;
+- iterative: $4 · 10 + 3 · 100 + 2 · 1000 + 1 · 10000 = 12340$ nodes.
+
+That is $11$ % more work, in exchange for storing dozens of nodes instead of thousands.
+
+## Uniform-cost: cheapest first
+
+<Explica concepto="coste-uniforme">
+
+**Uniform-cost search** always takes out the node with the **lowest cost from the start**, $g(n)$. The frontier is a **priority queue**.
+
+If a cheaper path is found to a state that is still in the frontier, its cost is changed. It always finds the solution with the **lowest cost**, as long as no cost is negative.
+
+**Example.** Room `R` is in the frontier with cost $7$ through the shop. When `P` comes out, with cost $3$, we see that this way it costs $3 + 2 = 5$: `R` drops to $5$.
+
+</Explica>
+
+<Recorrido nombre="tema-3/uniforme" />
+
+The path is `E-P-R-S-J`: four steps and $3 + 2 + 4 + 1 = 10$ minutes. One step more than breadth-first and three minutes less.
+
+**Why is it certain to be the best one?** When a node comes out, all those left cost the same or more, and from there the cost can only grow. That is why the first time a state comes out, it does so with its minimum cost.
+
+**Why do we have to wait for the goal to come out?** In the step where `M` comes out, the goal has already been seen, with cost $13$. Stopping there would give the bad path. By going on, `J` drops to $10$ from `S`.
+
+```python
+from heapq import heappop, heappush
+
+def uniform_cost(start):
+    frontier = [(0, start, [start])]
+    explored = set()
+    while frontier:
+        g, s, path = heappop(frontier)   # the cheapest comes out
+        if is_goal(s):
+            return g, path
+        if s in explored:
+            continue            # a more expensive copy: drop it
+        explored.add(s)
+        for t, cost in successors(s):
+            if t not in explored:
+                new = (g + cost, t, path + [t])
+                heappush(frontier, new)
+
+print(uniform_cost("E"))
+```
+
+```text
+(10, ['E', 'P', 'R', 'S', 'J'])
+```
+
+The `heapq` module does not let you change a cost, so the program adds another copy of the state. The cheap one comes out first, and the expensive one is dropped when its turn comes. The result is the same.
+
+This is Dijkstra's algorithm, explained in [Graphs and Complexity](https://computer-science-practice.github.io/grafos/en/), stopped as soon as the goal comes out.
+
+## Comparing algorithms
+
+<Explica concepto="completa-y-optima">
+
+Four questions to compare searches:
+
+- Is it **complete**? If there is a solution, does it always find one?
+- Is it **optimal**? Does it find the one with the lowest cost?
+- How much **time** does it take? Measured in nodes it looks at.
+- How much **memory** does it use? Measured in nodes it stores.
+
+</Explica>
+
+With $b$ children per node, the shallowest solution at level $d$ and the lowest level of the tree at $m$:
+
+| | Complete | Optimal | Time | Memory |
+|---|---|---|---|---|
+| **Breadth-first** | yes | if all steps cost the same | $O(b^d)$ | $O(b^d)$ |
+| **Depth-first** | no, if there are infinite branches | no | $O(b^m)$ | $O(b\,m)$ |
+| **Limited** to $L$ | if $L ≥ d$ | no | $O(b^L)$ | $O(b\,L)$ |
+| **Iterative** | yes | if all steps cost the same | $O(b^d)$ | $O(b\,d)$ |
+| **Uniform-cost** | yes, if every step costs more than some positive amount | yes | depends on the costs | depends on the costs |
+
+This is the classic count: it assumes that $b$ is finite and that breadth-first checks whether a node is the goal when adding it. Checking it on the way out, as we do here, may force one more level to be added. And in a finite space, depth-first search that stores **all** the explored states is complete, but then it loses its memory advantage.
+
+Which one do you choose?
+
+- All steps cost the same and there are few states: **breadth-first**.
+- All cost the same and there are many: **iterative deepening**, because the first thing to run out is memory.
+- Steps have different costs: **uniform-cost**.
+- There are many solutions, any will do and no branch is infinite: **depth-first**.
+
+## Tilo reaches the garden
+
+With uniform cost, Tilo finds the $10$-minute path: entrance, paintings, clocks, sculptures and garden. But it has looked at all **seven** rooms, including the shop, which is at the other end. It spreads in layers of cost in every direction, because it does not know where the garden is. With a plan in front of you, you would not have looked at the shop. In topic 4 we give Tilo that hint.
+
+## To practise
+
+- In what order do the rooms come out in breadth-first search if you start at `J` and look for `E`?
+- What would depth-first search find if neighbours were looked at in **reverse** alphabetical order?
+- Make up a map in which depth-first finds the best solution and breadth-first does not.
+- What does uniform-cost search do if all actions cost $1$?

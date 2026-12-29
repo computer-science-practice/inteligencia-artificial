@@ -1,0 +1,203 @@
+tipo: recorrido
+descripcion: Búsqueda en anchura de E a J|Breadth-first search from E to J
+columnas:
+- Paso|Step
+- Sale|Out
+- Cola|Queue
+pasos:
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    marcar: E
+    resaltar: E-P E-T
+  fila:
+  - 1
+  - E
+  - P, T
+  texto: Sale `E`. Entran `P`, `T`, al final de la cola.|`E` comes out. `P`, `T` go in, at the end of
+    the queue.
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    marcar: E P
+    resaltar: E-P E-T P-M P-R
+  fila:
+  - 2
+  - P
+  - T, M, R
+  texto: Sale `P`. Entran `M`, `R`, al final de la cola.|`P` comes out. `M`, `R` go in, at the end of
+    the queue.
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    marcar: E P T
+    resaltar: E-P E-T P-M P-R
+  fila:
+  - 3
+  - T
+  - M, R
+  texto: 'Sale `T`. No entra nadie: sus vecinos ya están explorados o en la cola.|`T` comes out. Nobody
+    goes in: its neighbours are already explored or in the queue.'
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    marcar: E P T M
+    resaltar: E-P E-T P-M P-R M-J
+  fila:
+  - 4
+  - M
+  - R, J
+  texto: Sale `M`. Entran `J`, al final de la cola.|`M` comes out. `J` go in, at the end of the queue.
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    marcar: E P T M R
+    resaltar: E-P E-T P-M P-R M-J R-S
+  fila:
+  - 5
+  - R
+  - J, S
+  texto: Sale `R`. Entran `S`, al final de la cola.|`R` comes out. `S` go in, at the end of the queue.
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    resaltar: E-P P-M M-J
+    marcar: E P T M R J
+  fila:
+  - 6
+  - J
+  - S
+  texto: 'Sale `J`, que es la meta. El camino se lee hacia atrás: `E-P-M-J`.|`J` comes out, and it is
+    the goal. The path is read backwards: `E-P-M-J`.'

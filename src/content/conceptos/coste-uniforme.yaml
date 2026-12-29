@@ -1,0 +1,10 @@
+nombre: { es: "Búsqueda de coste uniforme", en: "Uniform-cost search" }
+tipo: metodo
+definicion:
+  es: "Saca siempre el nodo de menor coste desde el inicio. Con costes que no sean negativos, encuentra la solución óptima."
+  en: "It always takes out the node with the lowest cost from the start. With non-negative costs, it finds the optimal solution."
+alias: { es: ["UCS"], en: ["UCS"] }
+relacionados: [{ id: grafos/dijkstra, nombre: { es: "algoritmo de Dijkstra", en: "Dijkstra's algorithm" } }, completa-y-optima, frontera]
+errores:
+  - es: "Parar cuando se ve la meta: hay que esperar a que salga de la frontera."
+    en: "Stopping when the goal is seen: you have to wait until it comes out of the frontier."
