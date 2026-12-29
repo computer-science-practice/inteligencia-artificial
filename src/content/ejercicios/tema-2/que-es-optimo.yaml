@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- solucion-y-coste
+enunciado:
+  es: ¿Cuándo es óptima una solución?
+  en: When is a solution optimal?
+opciones:
+- texto:
+    es: Cuando pasa por pocos estados
+    en: When it goes through few states
+  porque:
+    es: Cuenta el coste, no los estados.
+    en: What counts is the cost, not the states.
+- texto:
+    es: Cuando ninguna otra cuesta menos
+    en: When no other one costs less
+  correcta: true
+  porque:
+    es: Puede haber otra igual de barata.
+    en: There may be another equally cheap one.
+- texto:
+    es: Cuando es la única que existe
+    en: When it is the only one there is
+  porque:
+    es: La única lo es, pero no hace falta que sea única.
+    en: An only solution is optimal, but it does not have to be the only one.
+- texto:
+    es: Cuando se encuentra la primera
+    en: When it is the first one found
+  porque:
+    es: La primera puede ser cara.
+    en: The first one may be expensive.
+explicacion:
+  es: Se comparan los costes ([[solucion-y-coste|solución óptima]]).
+  en: Costs are compared ([[solucion-y-coste|optimal solution]]).

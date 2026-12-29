@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- espacio-de-estados
+- estado
+enunciado:
+  es: Un aspirador trabaja en $3$ salas en fila. El estado es la sala en la que está y si cada sala está
+    limpia o sucia. ¿Cuántos estados hay?
+  en: A vacuum cleaner works in $3$ rooms in a row. The state is the room it is in and whether each room
+    is clean or dirty. How many states are there?
+casillas:
+- respuesta: 24
+pistas:
+- es: Cuenta por separado la posición y las salas.
+  en: Count the position and the rooms separately.
+explicacion:
+  es: '$3$ posiciones y $2^3$ formas de tener las salas: $3 · 2^3 = 24$ ([[espacio-de-estados|espacio
+    de estados]]).'
+  en: '$3$ positions and $2^3$ ways of having the rooms: $3 · 2^3 = 24$ ([[espacio-de-estados|state space]]).'

@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- solucion-y-coste
+- espacio-de-estados
+enunciado:
+  es: El robot va de `S` a `G` moviéndose una casilla arriba, abajo, a la izquierda o a la derecha. Cada
+    paso cuesta $1$. ¿Cuál es el menor coste posible?
+  en: The robot goes from `S` to `G` moving one square up, down, left or right. Each step costs $1$. What
+    is the lowest possible cost?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - ..#G
+    - S.#.
+    - ..#.
+    - '....'
+    ejes: true
+casillas:
+- respuesta: 8
+pistas:
+- es: 'Numera las casillas: $0$ en `S`, $1$ en las de al lado, $2$ en las siguientes…'
+  en: 'Number the squares: $0$ at `S`, $1$ next to it, $2$ in the next ones…'
+explicacion:
+  es: Numerando desde `S`, a `G` se llega con el $8$ ([[solucion-y-coste|solución óptima]]).
+  en: Numbering from `S`, `G` is reached with $8$ ([[solucion-y-coste|optimal solution]]).

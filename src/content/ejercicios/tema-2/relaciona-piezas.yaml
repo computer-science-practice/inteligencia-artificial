@@ -1,0 +1,37 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- problema-de-busqueda
+enunciado:
+  es: 'Una lavadora de coches tiene que lavar tres. Escribe qué pieza del problema es cada frase: `inicial`,
+    `accion`, `meta` o `coste`.'
+  en: 'A car wash has to wash three cars. Write which part of the problem each sentence is: `initial`,
+    `action`, `goal` or `cost`.'
+columnas:
+- es: Frase
+  en: Sentence
+- es: Pieza
+  en: Part
+filas:
+- - es: los tres están sucios
+    en: all three are dirty
+  - ?inicial|initial|estado inicial|initial state
+- - es: lavar un coche
+    en: washing a car
+  - ?accion|action
+- - es: usar 90 litros por coche
+    en: using 90 litres per car
+  - ?coste|cost
+- - es: no queda ninguno sucio
+    en: none is left dirty
+  - ?meta|goal
+casillas: texto
+titulos: true
+pistas:
+- es: Hay una de cada.
+  en: There is one of each.
+explicacion:
+  es: 'Falta la quinta pieza, el resultado de cada acción: el coche que se lava pasa a estar limpio ([[problema-de-busqueda|problema
+    de búsqueda]]).'
+  en: 'The fifth part is missing, the result of each action: the washed car becomes clean ([[problema-de-busqueda|search
+    problem]]).'

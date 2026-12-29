@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-de-busqueda
+enunciado:
+  es: En algunos problemas la meta no es un estado concreto, sino una condición que cumplen muchos. ¿En
+    cuál de estos pasa?
+  en: In some problems the goal is not one particular state but a condition that many of them meet. In
+    which of these does that happen?
+opciones:
+- texto:
+    es: Colocar 8 reinas que no se ataquen
+    en: Placing 8 queens that do not attack each other
+  correcta: true
+  porque:
+    es: Valen muchas colocaciones.
+    en: Many placements are valid.
+- texto:
+    es: Dejar un cubo de Rubik resuelto, con sus colores
+    en: Solving a Rubik's cube, with its colours
+  porque:
+    es: El cubo resuelto es uno.
+    en: There is one solved cube.
+- texto:
+    es: Ordenar la lista 3, 1, 2 de menor a mayor
+    en: Sorting the list 3, 1, 2 in ascending order
+  porque:
+    es: Solo vale 1, 2, 3.
+    en: Only 1, 2, 3 will do.
+- texto:
+    es: Ir de Soria a Teruel
+    en: Going from Soria to Teruel
+  porque:
+    es: 'La meta es una: estar en Teruel.'
+    en: 'There is one goal: being in Teruel.'
+explicacion:
+  es: 'Por eso la meta se da como una prueba: "¿vale este estado?" ([[problema-de-busqueda|problema de
+    búsqueda]]).'
+  en: 'That is why the goal is given as a test: "will this state do?" ([[problema-de-busqueda|search problem]]).'

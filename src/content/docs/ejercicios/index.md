@@ -13,3 +13,7 @@ tabla, escribes un número o completas un árbol de juego. En los números se ad
 ## Qué es la IA
 
 1. [Historia, enfoques y agentes](tema-1/) · [examen](tema-1/examen/)
+
+## Buscar soluciones
+
+2. [Formular un problema: estados y acciones](tema-2/) · [examen](tema-2/examen/)

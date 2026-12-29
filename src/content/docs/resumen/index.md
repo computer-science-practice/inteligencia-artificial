@@ -14,7 +14,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Buscar soluciones
 
-2. Formular un problema: estados y acciones
+2. [Formular un problema: estados y acciones](tema-2/)
 3. Búsqueda en anchura, en profundidad y de coste uniforme
 4. Heurísticas: búsqueda voraz y A*
 5. Cuándo es buena una heurística

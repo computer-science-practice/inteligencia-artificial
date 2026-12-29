@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- factor-de-ramificacion
+enunciado:
+  es: Un programa mira $65536$ nodos por segundo, y cada nodo tiene $4$ hijos. ¿Cuántos segundos tarda
+    en mirar solo los nodos del nivel $10$?
+  en: A program looks at $65536$ nodes per second, and each node has $4$ children. How many seconds does
+    it take to look at just the nodes at level $10$?
+casillas:
+- respuesta: 16
+pistas:
+- es: Primero, cuántos nodos hay en ese nivel.
+  en: First, how many nodes there are at that level.
+- es: Pon los dos números como potencias de $4$.
+  en: Write both numbers as powers of $4$.
+explicacion:
+  es: Hay $4^{10}$ nodos y $65536 = 4^{8}$, así que son $4^{10 - 8} = 16$ segundos ([[factor-de-ramificacion|factor
+    de ramificación]]).
+  en: There are $4^{10}$ nodes and $65536 = 4^{8}$, so it takes $4^{10 - 8} = 16$ seconds ([[factor-de-ramificacion|branching
+    factor]]).

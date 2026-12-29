@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estado
+enunciado:
+  es: A la casa de Vera se puede llegar por el parque o por el río. El problema es ir después a la estación
+    por el camino más corto. ¿Son dos estados distintos?
+  en: You can reach Vera's house through the park or along the river. The problem is to go on to the station
+    by the shortest route. Are they two different states?
+opciones:
+- texto:
+    es: 'Sí: un camino es más largo que el otro'
+    en: 'Yes: one route is longer than the other'
+  porque:
+    es: El coste va en el nodo, no en el estado.
+    en: The cost belongs to the node, not to the state.
+- texto:
+    es: 'Sí: los caminos son distintos'
+    en: 'Yes: the routes are different'
+  porque:
+    es: Son dos nodos con el mismo estado.
+    en: They are two nodes with the same state.
+- texto:
+    es: No, porque la meta todavía está lejos
+    en: No, because the goal is still far away
+  porque:
+    es: La distancia a la meta no decide eso.
+    en: The distance to the goal does not decide that.
+- texto:
+    es: 'No: desde ahí falta lo mismo'
+    en: 'No: what is left from there is the same'
+  correcta: true
+  porque:
+    es: Cómo se ha llegado no cambia lo que queda.
+    en: How you got there does not change what remains.
+explicacion:
+  es: Un [[estado|estado]] guarda lo justo para seguir, no la historia.
+  en: A [[estado|state]] keeps just enough to carry on, not the history.

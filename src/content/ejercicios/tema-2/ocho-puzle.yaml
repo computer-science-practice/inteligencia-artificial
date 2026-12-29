@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- espacio-de-estados
+enunciado:
+  es: En el puzle de $8$ fichas en un tablero de $3 · 3$, solo se puede llegar a la **mitad** de las colocaciones.
+    ¿Cuántos estados tiene su espacio de estados?
+  en: In the $8$-tile puzzle on a $3 · 3$ board, only **half** of the arrangements can be reached. How
+    many states are in its state space?
+casillas:
+- respuesta: 181440
+pistas:
+- es: 'Hay $9$ cosas que colocar: las $8$ fichas y el hueco.'
+  en: 'There are $9$ things to place: the $8$ tiles and the gap.'
+explicacion:
+  es: $9! = 362880$ colocaciones, y la mitad son $181440$. A la otra mitad no se llega moviendo fichas
+    ([[espacio-de-estados|espacio de estados]]).
+  en: $9! = 362880$ arrangements, and half of them is $181440$. The other half cannot be reached by sliding
+    tiles ([[espacio-de-estados|state space]]).

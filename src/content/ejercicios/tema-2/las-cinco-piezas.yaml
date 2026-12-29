@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-de-busqueda
+enunciado:
+  es: ¿Cuál de estas **no** es una de las piezas de un problema de búsqueda?
+  en: Which of these is **not** one of the parts of a search problem?
+opciones:
+- texto:
+    es: La prueba de meta
+    en: The goal test
+  porque:
+    es: Dice cuándo se ha terminado.
+    en: It says when it is finished.
+- texto:
+    es: El estado inicial
+    en: The initial state
+  porque:
+    es: Dice desde dónde se empieza.
+    en: It says where to start.
+- texto:
+    es: El coste de cada acción
+    en: The cost of each action
+  porque:
+    es: Hace falta para comparar soluciones.
+    en: It is needed to compare solutions.
+- texto:
+    es: La solución
+    en: The solution
+  correcta: true
+  porque:
+    es: Es lo que se busca, no un dato del problema.
+    en: It is what we look for, not part of the problem.
+explicacion:
+  es: 'Las cinco son: estado inicial, acciones, resultado, meta y coste ([[problema-de-busqueda|problema
+    de búsqueda]]).'
+  en: 'The five are: initial state, actions, result, goal and cost ([[problema-de-busqueda|search problem]]).'

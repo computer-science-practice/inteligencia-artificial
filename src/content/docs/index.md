@@ -36,7 +36,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### Buscar soluciones
 
-2. Formular un problema: estados y acciones
+2. [Formular un problema: estados y acciones](temario/tema-2/) · [resumen](resumen/tema-2/) · [ejercicios](ejercicios/tema-2/) · [examen](ejercicios/tema-2/examen/)
 3. Búsqueda en anchura, en profundidad y de coste uniforme
 4. Heurísticas: búsqueda voraz y A*
 5. Cuándo es buena una heurística

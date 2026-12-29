@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- acciones-y-sucesores
+enunciado:
+  es: Dos cubos, de $5$ y $3$ litros, tienen ahora $(5; 1)$ litros. Se pasa agua del primero al segundo
+    hasta que uno se vacíe o el otro se llene. ¿Qué estado queda?
+  en: Two buckets, holding $5$ and $3$ litres, now contain $(5; 1)$ litres. Water is poured from the first
+    to the second until one is empty or the other is full. What state is left?
+casillas:
+- nombre:
+    es: primero
+    en: first
+  respuesta: 3
+- nombre:
+    es: segundo
+    en: second
+  respuesta: 3
+explicacion:
+  es: 'Pasa lo menor entre lo que hay y lo que cabe: $\min(5; 3 - 1) = 2$ litros. Queda $(3; 3)$ ([[acciones-y-sucesores|sucesores]]).'
+  en: 'What is poured is the smaller of what there is and what fits: $\min(5; 3 - 1) = 2$ litres. This
+    leaves $(3; 3)$ ([[acciones-y-sucesores|successors]]).'

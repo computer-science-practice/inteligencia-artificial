@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- abstraccion
+- espacio-de-estados
+enunciado:
+  es: Un robot se mueve por $3$ plantas de $20$ casillas cada una. Un ascensor lo lleva de una planta
+    a otra, y puede estar en cualquiera de ellas aunque el robot no esté dentro. ¿Cuántos estados hay
+    si importa dónde está el ascensor?
+  en: A robot moves around $3$ floors of $20$ squares each. A lift takes it from floor to floor, and may
+    be on any of them even if the robot is not inside. How many states are there if the position of the
+    lift matters?
+casillas:
+- respuesta: 180
+pistas:
+- es: Dónde está el robot y dónde está el ascensor son datos aparte.
+  en: Where the robot is and where the lift is are separate pieces of data.
+explicacion:
+  es: 'El robot tiene $3 · 20 = 60$ posiciones y el ascensor, $3$: $60 · 3 = 180$. Si llamar al ascensor
+    no costara nada, su posición sobraría y bastarían $60$ ([[abstraccion|abstraer]]).'
+  en: 'The robot has $3 · 20 = 60$ positions and the lift, $3$: $60 · 3 = 180$. If calling the lift cost
+    nothing, its position would be unnecessary and $60$ would do ([[abstraccion|abstracting]]).'

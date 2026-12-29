@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- factor-de-ramificacion
+enunciado:
+  es: Un programa mira $1000000$ nodos por segundo, y cada nodo tiene $10$ hijos. ¿Cuántos segundos tarda
+    en mirar solo los nodos del nivel $8$?
+  en: A program looks at $1000000$ nodes per second, and each node has $10$ children. How many seconds
+    does it take to look at just the nodes at level $8$?
+casillas:
+- respuesta: 100
+pistas:
+- es: Primero, cuántos nodos hay en ese nivel.
+  en: First, how many nodes there are at that level.
+- es: Pon los dos números como potencias de $10$.
+  en: Write both numbers as powers of $10$.
+explicacion:
+  es: Hay $10^{8}$ nodos y $1000000 = 10^{6}$, así que son $10^{8 - 6} = 100$ segundos ([[factor-de-ramificacion|factor
+    de ramificación]]).
+  en: There are $10^{8}$ nodes and $1000000 = 10^{6}$, so it takes $10^{8 - 6} = 100$ seconds ([[factor-de-ramificacion|branching
+    factor]]).

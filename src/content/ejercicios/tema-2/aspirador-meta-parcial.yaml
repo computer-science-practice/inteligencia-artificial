@@ -1,0 +1,30 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- espacio-de-estados
+- problema-de-busqueda
+enunciado:
+  es: Un aspirador trabaja en $4$ salas. El estado es dónde está y qué salas están limpias. La meta es
+    que estén **todas** limpias, da igual dónde acabe. ¿Cuántos estados hay y cuántos cumplen la meta?
+  en: A vacuum cleaner works in $4$ rooms. The state is where it is and which rooms are clean. The goal
+    is for **all** of them to be clean, no matter where it ends. How many states are there and how many
+    meet the goal?
+casillas:
+- nombre:
+    es: estados
+    en: states
+  respuesta: 64
+- nombre:
+    es: metas
+    en: goals
+  respuesta: 4
+pistas:
+- es: 'Los estados: posiciones por combinaciones de limpieza.'
+  en: 'States: positions times combinations of cleanliness.'
+- es: En la meta la limpieza está fijada. ¿Y la posición?
+  en: In the goal the cleanliness is fixed. And the position?
+explicacion:
+  es: $4 · 2^4 = 64$ estados. En la meta todo está limpio y el robot puede estar en cualquiera de las
+    $4$ salas ([[espacio-de-estados|espacio de estados]]).
+  en: $4 · 2^4 = 64$ states. In the goal everything is clean and the robot can be in any of the $4$ rooms
+    ([[espacio-de-estados|state space]]).

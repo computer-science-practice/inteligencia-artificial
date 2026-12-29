@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- factor-de-ramificacion
+enunciado:
+  es: En un árbol de búsqueda, cada nodo tiene $3$ hijos. La raíz es el nivel $0$. ¿Cuántos nodos hay
+    en el nivel $4$?
+  en: In a search tree, each node has $3$ children. The root is level $0$. How many nodes are there at
+    level $4$?
+casillas:
+- respuesta: 81
+explicacion:
+  es: 'Cada nivel multiplica por $3$: $3^4 = 81$ ([[factor-de-ramificacion|factor de ramificación]]).'
+  en: 'Each level multiplies by $3$: $3^4 = 81$ ([[factor-de-ramificacion|branching factor]]).'

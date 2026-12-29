@@ -37,7 +37,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Searching for solutions
 
-2. Stating a problem: states and actions
+2. [Stating a problem: states and actions](temario/tema-2/) · [summary](resumen/tema-2/) · [exercises](ejercicios/tema-2/) · [exam](ejercicios/tema-2/examen/)
 3. Breadth-first, depth-first and uniform-cost search
 4. Heuristics: greedy search and A*
 5. When a heuristic is good

@@ -1,0 +1,26 @@
+tipo: test
+dificultad: baja
+conceptos:
+- solucion-y-coste
+enunciado:
+  es: ¿Verdadero o falso? La solución con menos pasos es siempre la de menor coste.
+  en: True or false? The solution with the fewest steps always has the lowest cost.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+explicacion:
+  es: Solo si todas las acciones cuestan lo mismo. En un viaje, dos tramos cortos pueden costar menos
+    que uno largo ([[solucion-y-coste|solución y coste]]).
+  en: Only if all actions cost the same. On a trip, two short legs may cost less than one long leg ([[solucion-y-coste|solution
+    and cost]]).

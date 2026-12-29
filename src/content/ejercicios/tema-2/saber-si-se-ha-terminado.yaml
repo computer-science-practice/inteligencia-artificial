@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-de-busqueda
+enunciado:
+  es: ¿Qué hace la prueba de meta?
+  en: What does the goal test do?
+opciones:
+- texto:
+    es: Dice cuánto falta para terminar
+    en: It says how much is left to finish
+  porque:
+    es: Eso sería una estimación, y no siempre se tiene.
+    en: That would be an estimate, and it is not always available.
+- texto:
+    es: Dice si el camino es el más barato
+    en: It says whether the path is the cheapest
+  porque:
+    es: Solo mira el estado, no el camino.
+    en: It only looks at the state, not the path.
+- texto:
+    es: Dice qué acción hay que hacer
+    en: It says which action to take
+  porque:
+    es: Eso lo decide la búsqueda.
+    en: The search decides that.
+- texto:
+    es: Dice si un estado vale como final
+    en: It says whether a state will do as an ending
+  correcta: true
+  porque:
+    es: Contesta sí o no.
+    en: It answers yes or no.
+explicacion:
+  es: Recibe un estado y responde sí o no ([[problema-de-busqueda|problema de búsqueda]]).
+  en: It takes a state and answers yes or no ([[problema-de-busqueda|search problem]]).

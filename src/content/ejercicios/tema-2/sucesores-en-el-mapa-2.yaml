@@ -1,0 +1,48 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- acciones-y-sucesores
+enunciado:
+  es: Escribe los sucesores de `B`.
+  en: Write the successors of `B`.
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 0.4
+      E:
+      - 2
+      - 1.6
+      G:
+      - 3
+      - 1
+    aristas: S-A:3 S-B:6 S-C:2 A-D:7 B-D:2 B-E:4 C-E:5 D-G:4 E-G:3
+columnas:
+- es: Estado
+  en: State
+- es: Sucesores
+  en: Successors
+filas:
+- - B
+  - ?D, E, S
+casillas:
+- texto
+- conjunto
+titulos: true
+explicacion:
+  es: 'Son los estados a los que se llega con un solo paso: `D`, `E`, `S` ([[acciones-y-sucesores|sucesores]]).'
+  en: 'They are the states reached in a single step: `D`, `E`, `S` ([[acciones-y-sucesores|successors]]).'

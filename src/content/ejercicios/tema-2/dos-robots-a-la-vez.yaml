@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- factor-de-ramificacion
+- acciones-y-sucesores
+enunciado:
+  es: Dos robots se mueven **a la vez**. En cada turno, cada uno elige entre $4$ movimientos o quedarse
+    quieto. Lejos de paredes y del otro, ¿cuántas acciones conjuntas hay en un turno?
+  en: Two robots move **at the same time**. In each turn, each one chooses among $4$ moves or staying
+    still. Far from walls and from each other, how many joint actions are there in one turn?
+casillas:
+- respuesta: 25
+pistas:
+- es: Cada robot tiene $5$ opciones, y se eligen a la vez.
+  en: Each robot has $5$ options, and they are chosen at the same time.
+explicacion:
+  es: '$5 · 5 = 25$. Con tres robots serían $125$: el [[factor-de-ramificacion|factor de ramificación]]
+    se dispara al decidir por varios a la vez.'
+  en: '$5 · 5 = 25$. With three robots there would be $125$: the [[factor-de-ramificacion|branching factor]]
+    shoots up when deciding for several at once.'

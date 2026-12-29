@@ -13,3 +13,7 @@ accepted. When there is a tie, the question says what to choose.
 ## What AI is
 
 1. [History, approaches and agents](tema-1/) · [exam](tema-1/examen/)
+
+## Searching for solutions
+
+2. [Stating a problem: states and actions](tema-2/) · [exam](tema-2/examen/)

@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- factor-de-ramificacion
+enunciado:
+  es: En un árbol de búsqueda, cada nodo tiene $5$ hijos. La raíz es el nivel $0$. ¿Cuántos nodos hay
+    en el nivel $3$?
+  en: In a search tree, each node has $5$ children. The root is level $0$. How many nodes are there at
+    level $3$?
+casillas:
+- respuesta: 125
+explicacion:
+  es: 'Cada nivel multiplica por $5$: $5^3 = 125$ ([[factor-de-ramificacion|factor de ramificación]]).'
+  en: 'Each level multiplies by $5$: $5^3 = 125$ ([[factor-de-ramificacion|branching factor]]).'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- problema-de-busqueda
+enunciado:
+  es: Se quiere que un robot vaya de `P` a `Q` **pasando antes** por `R`. ¿Cómo se consigue que la prueba
+    de meta lo sepa?
+  en: We want a robot to go from `P` to `Q` **passing through** `R` first. How can the goal test know?
+opciones:
+- texto:
+    es: Bajando el coste de ir a `R`
+    en: Lowering the cost of going to `R`
+  porque:
+    es: Lo haría más atractivo, no obligatorio.
+    en: It would make it more attractive, not compulsory.
+- texto:
+    es: Añadiendo al estado si ya ha pasado por `R`
+    en: Adding to the state whether it has been through `R`
+  correcta: true
+  porque:
+    es: 'Meta: está en `Q` y ha pasado.'
+    en: 'Goal: it is in `Q` and has been through.'
+- texto:
+    es: Haciendo que `Q` no sea la meta
+    en: Making `Q` not the goal
+  porque:
+    es: Tiene que acabar en `Q`.
+    en: It has to finish at `Q`.
+- texto:
+    es: Poniendo `R` como estado inicial
+    en: Setting `R` as the initial state
+  porque:
+    es: Empieza en `P`.
+    en: It starts at `P`.
+pistas:
+- es: Estar en `Q` puede valer o no. ¿De qué depende?
+  en: Being in `Q` may or may not count. What does it depend on?
+explicacion:
+  es: Si dos situaciones en `Q` son distintas para la meta, tienen que ser [[estado|estados]] distintos.
+  en: If two situations in `Q` differ for the goal, they must be different [[estado|states]].

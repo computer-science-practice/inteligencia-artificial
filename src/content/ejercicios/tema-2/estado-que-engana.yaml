@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- abstraccion
+- estado
+enunciado:
+  es: Un programa planea viajes en tren guardando como estado solo la **ciudad**. Propone llegar a Zafra
+    a las 10:40 y coger allí el tren de las 10:15. ¿Cuál es el fallo?
+  en: A program plans train journeys storing only the **city** as the state. It suggests arriving in Zafra
+    at 10:40 and taking the 10:15 train there. What is wrong?
+opciones:
+- texto:
+    es: Sobran ciudades en el espacio de estados
+    en: There are too many cities in the state space
+  porque:
+    es: Sobrar solo lo haría más lento.
+    en: Too many would only make it slower.
+- texto:
+    es: Falta la hora en el estado
+    en: The time is missing from the state
+  correcta: true
+  porque:
+    es: De ella depende qué trenes se pueden coger.
+    en: Which trains can be caught depends on it.
+- texto:
+    es: Falta el precio en el coste
+    en: The price is missing from the cost
+  porque:
+    es: Aunque estuviera, el viaje seguiría siendo imposible.
+    en: Even with it, the journey would still be impossible.
+- texto:
+    es: La meta está mal escrita
+    en: The goal is badly written
+  porque:
+    es: El fallo está en un paso intermedio.
+    en: The fault is in an intermediate step.
+pistas:
+- es: ¿Desde "Zafra" se puede hacer siempre lo mismo?
+  en: Can you always do the same from "Zafra"?
+explicacion:
+  es: '"Zafra a las 10:00" y "Zafra a las 10:40" tienen sucesores distintos: son [[estado|estados]] distintos.'
+  en: '"Zafra at 10:00" and "Zafra at 10:40" have different successors: they are different [[estado|states]].'

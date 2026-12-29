@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- arbol-de-busqueda
+- solucion-y-coste
+enunciado:
+  es: La búsqueda llega a la meta. ¿Qué dato de cada nodo permite reconstruir el camino?
+  en: The search reaches the goal. Which piece of data in each node lets you rebuild the path?
+opciones:
+- texto:
+    es: Los sucesores que tiene
+    en: The successors it has
+  porque:
+    es: Llevan hacia delante, no hacia atrás.
+    en: They lead forwards, not backwards.
+- texto:
+    es: La profundidad
+    en: The depth
+  porque:
+    es: Dice cuántos pasos, no cuáles.
+    en: It says how many steps, not which ones.
+- texto:
+    es: El coste del camino
+    en: The cost of the path
+  porque:
+    es: Dice cuánto, no por dónde.
+    en: It says how much, not which way.
+- texto:
+    es: De qué nodo viene
+    en: Which node it comes from
+  correcta: true
+  porque:
+    es: Se sigue hacia atrás hasta la raíz.
+    en: You follow it back to the root.
+pistas:
+- es: Se empieza por el final.
+  en: You start from the end.
+explicacion:
+  es: Cada [[arbol-de-busqueda|nodo]] guarda su padre. Se recorre desde la meta hasta la raíz y se le
+    da la vuelta.
+  en: Each [[arbol-de-busqueda|node]] stores its parent. You go from the goal to the root and reverse
+    it.

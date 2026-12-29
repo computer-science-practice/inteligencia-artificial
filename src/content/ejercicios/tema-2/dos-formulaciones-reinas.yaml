@@ -1,0 +1,32 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- abstraccion
+- espacio-de-estados
+enunciado:
+  es: 'Hay que poner $4$ reinas en un tablero de $4 · 4$ sin que se ataquen. Formulación A: cada reina,
+    en cualquier casilla distinta, de una en una y distinguiéndolas. Formulación B: una por columna, y
+    el estado final es la fila de cada una. ¿Cuántas colocaciones completas tiene **cada** formulación?'
+  en: '$4$ queens must be placed on a $4 · 4$ board so that they do not attack each other. Formulation
+    A: each queen on any different square, one at a time and telling them apart. Formulation B: one per
+    column, and the final state is the row of each. How many complete placements does **each** formulation
+    have?'
+casillas:
+- nombre:
+    es: A
+    en: A
+  respuesta: 43680
+- nombre:
+    es: B
+    en: B
+  respuesta: 256
+pistas:
+- es: En A, la primera tiene $16$ casillas; la segunda, $15$.
+  en: In A, the first has $16$ squares; the second, $15$.
+- es: En B, cada columna elige una de $4$ filas.
+  en: In B, each column picks one of $4$ rows.
+explicacion:
+  es: 'A: $16 · 15 · 14 · 13 = 43680$. B: $4^4 = 256$. Las dos encuentran las mismas soluciones, y B mira
+    $170$ veces menos: una buena [[abstraccion|formulación]] vale más que un ordenador rápido.'
+  en: 'A: $16 · 15 · 14 · 13 = 43680$. B: $4^4 = 256$. Both find the same solutions, and B looks at $170$
+    times fewer: a good [[abstraccion|formulation]] is worth more than a fast computer.'

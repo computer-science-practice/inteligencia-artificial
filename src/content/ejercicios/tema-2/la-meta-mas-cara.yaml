@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- solucion-y-coste
+- arbol-de-busqueda
+enunciado:
+  es: Una búsqueda encuentra la meta con coste $20$, y en la frontera quedan nodos con costes $12$, $19$
+    y $25$. Todas las acciones cuestan más que cero. ¿Qué nodos pueden llevar todavía a una solución mejor?
+  en: A search finds the goal with cost $20$, and nodes with costs $12$, $19$ and $25$ remain in the frontier.
+    All actions cost more than zero. Which nodes could still lead to a better solution?
+opciones:
+- texto:
+    es: Los tres
+    en: All three
+  porque:
+    es: El de $25$ ya cuesta más, y solo puede subir.
+    en: The one with $25$ already costs more, and it can only go up.
+- texto:
+    es: Solo el de $12$
+    en: Only the one with $12$
+  porque:
+    es: El de $19$ puede llegar con $19{,}5$.
+    en: The one with $19$ could arrive with $19{,}5$.
+- texto:
+    es: 'Ninguno: ya se ha llegado'
+    en: 'None: it has already arrived'
+  porque:
+    es: Llegar no es llegar por el mejor camino.
+    en: Arriving is not arriving by the best path.
+- texto:
+    es: Los de $12$ y $19$
+    en: Those with $12$ and $19$
+  correcta: true
+  porque:
+    es: Aún pueden sumar menos de $20$.
+    en: They can still add up to less than $20$.
+pistas:
+- es: El coste de un nodo solo puede crecer al seguir.
+  en: A node's cost can only grow as you go on.
+explicacion:
+  es: Un nodo sirve mientras cueste menos que lo ya encontrado. Esta idea es la base de la búsqueda de
+    coste uniforme, en el tema siguiente ([[solucion-y-coste|solución óptima]]).
+  en: A node is worth keeping while it costs less than what has been found. This idea is the basis of
+    uniform-cost search, in the next topic ([[solucion-y-coste|optimal solution]]).

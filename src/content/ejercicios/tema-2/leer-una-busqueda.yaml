@@ -1,0 +1,30 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- frontera
+- estados-repetidos
+enunciado:
+  es: ¿Qué escribe este programa?
+  en: What does this program print?
+figura:
+  codigo:
+    es: "vecinos = {\"A\": \"BC\", \"B\": \"AD\", \"C\": \"AD\", \"D\": \"BC\"}\nfrontera, explorados\
+      \ = [\"A\"], set()\nmetidos = 0\nwhile frontera:\n    s = frontera.pop(0)\n    explorados.add(s)\n\
+      \    for t in vecinos[s]:\n        if t not in explorados:\n            frontera.append(t)\n   \
+      \         metidos += 1\nprint(metidos)"
+    en: "vecinos = {\"A\": \"BC\", \"B\": \"AD\", \"C\": \"AD\", \"D\": \"BC\"}   # neighbours\nfrontera,\
+      \ explorados = [\"A\"], set()   # frontier, explored\nmetidos = 0                           # number\
+      \ added\nwhile frontera:\n    s = frontera.pop(0)\n    explorados.add(s)\n    for t in vecinos[s]:\n\
+      \        if t not in explorados:\n            frontera.append(t)\n            metidos += 1\nprint(metidos)"
+casillas:
+- respuesta: 4
+pistas:
+- es: 'Sigue la frontera: después de `A` queda `[B, C]`.'
+  en: 'Follow the frontier: after `A` it is `[B, C]`.'
+- es: Solo mira si `t` está explorado, no si ya está en la frontera.
+  en: It only checks whether `t` is explored, not whether it is already in the frontier.
+explicacion:
+  es: '`A` mete `B` y `C`; `B` mete `D`; `C` vuelve a meter `D`, porque aún no está explorado. Son $4$:
+    `D` entra dos veces. Para evitarlo hay que mirar también la [[frontera|frontera]].'
+  en: '`A` adds `B` and `C`; `B` adds `D`; `C` adds `D` again, because it is not explored yet. That is
+    $4$: `D` goes in twice. To avoid it you also have to check the [[frontera|frontier]].'

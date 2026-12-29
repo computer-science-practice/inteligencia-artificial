@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- espacio-de-estados
+enunciado:
+  es: El estado es $6$ interruptores, encendidos o apagados. ¿Cuántos estados hay, si todas las combinaciones
+    son posibles?
+  en: The state is $6$ switches, each on or off. How many states are there, if every combination is possible?
+casillas:
+- respuesta: 64
+explicacion:
+  es: 'Cada una de las $6$ partes toma $2$ valores: $2^6 = 64$ ([[espacio-de-estados|espacio de estados]]).'
+  en: 'Each of the $6$ parts takes $2$ values: $2^6 = 64$ ([[espacio-de-estados|state space]]).'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- problema-de-busqueda
+- abstraccion
+enunciado:
+  es: Hay que pintar 5 coches en una sola cabina. Cambiar de color obliga a limpiar, y limpiar tarda según
+    los dos colores. Se busca el orden que acaba antes. ¿Cuál es un buen **estado**?
+  en: Five cars have to be painted in a single booth. Changing colour means cleaning, and cleaning time
+    depends on the two colours. We want the order that finishes earliest. Which is a good **state**?
+opciones:
+- texto:
+    es: Los coches que faltan
+    en: The cars left
+  porque:
+    es: No dice cuánto cuesta la siguiente limpieza.
+    en: It does not say how much the next cleaning costs.
+- texto:
+    es: El último color usado
+    en: The last colour used
+  porque:
+    es: No dice qué queda por pintar.
+    en: It does not say what is left to paint.
+- texto:
+    es: Los coches que faltan y el último color usado
+    en: The cars left and the last colour used
+  correcta: true
+  porque:
+    es: Con eso se sabe qué queda y cuánto se limpiará.
+    en: That tells you what is left and how much cleaning there will be.
+- texto:
+    es: El orden entero en que se han pintado
+    en: The whole order in which they were painted
+  porque:
+    es: Sirve, pero guarda más de lo que hace falta.
+    en: It works, but it stores more than needed.
+pistas:
+- es: ¿Qué necesitas saber para decidir el siguiente y su coste?
+  en: What do you need to know to decide the next one and its cost?
+explicacion:
+  es: Con menos no se sabe el coste; con más, hay estados de sobra ([[abstraccion|abstraer]]).
+  en: With less, the cost is unknown; with more, there are unnecessary states ([[abstraccion|abstracting]]).

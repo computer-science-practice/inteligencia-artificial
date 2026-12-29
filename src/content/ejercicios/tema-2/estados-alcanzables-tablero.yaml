@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- espacio-de-estados
+enunciado:
+  es: El robot sale de `S` y se mueve arriba, abajo, a la izquierda o a la derecha. ¿Cuántas casillas
+    forman su espacio de estados, contando `S`?
+  en: The robot starts at `S` and moves up, down, left or right. How many squares make up its state space,
+    counting `S`?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - '...'
+    - .S#
+    - .#G
+    ejes: true
+casillas:
+- respuesta: 6
+pistas:
+- es: 'No cuentes las libres: cuenta las que se pueden pisar saliendo de `S`.'
+  en: 'Do not count the free ones: count those that can be reached from `S`.'
+explicacion:
+  es: 'Hay $7$ casillas libres, pero a `G` no se llega: está encerrada. El [[espacio-de-estados|espacio
+    de estados]] son las $6$ alcanzables, y el problema no tiene solución.'
+  en: 'There are $7$ free squares, but `G` cannot be reached: it is closed in. The [[espacio-de-estados|state
+    space]] is the $6$ reachable ones, and the problem has no solution.'

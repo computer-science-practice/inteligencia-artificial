@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- solucion-y-coste
+enunciado:
+  es: 'Hay dos rutas: una tarda $30$ minutos y cuesta $6$ euros; la otra tarda $50$ y es gratis. El coste
+    de un camino es "minutos + $k$ · euros". ¿Desde qué valor de $k$ dan lo mismo las dos?'
+  en: 'There are two routes: one takes $30$ minutes and costs $6$ euros; the other takes $50$ and is free.
+    The cost of a path is "minutes + $k$ · euros". For what value of $k$ do both cost the same?'
+casillas:
+- respuesta: 3.33333333
+pistas:
+- es: 'Iguala los dos costes: $30 + 6k$ y $50$.'
+  en: 'Set both costs equal: $30 + 6k$ and $50$.'
+explicacion:
+  es: '$30 + 6k = 50$ da $k = \dfrac{20}{6} = 3{,}33$. Con $k$ mayor gana la gratuita: qué es óptimo depende
+    de cómo se define el [[solucion-y-coste|coste]].'
+  en: '$30 + 6k = 50$ gives $k = \dfrac{20}{6} = 3{,}33$. With a larger $k$ the free one wins: what is
+    optimal depends on how the [[solucion-y-coste|cost]] is defined.'

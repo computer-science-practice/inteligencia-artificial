@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- factor-de-ramificacion
+enunciado:
+  es: Cada nodo tiene $10$ hijos. ¿Cuántos nodos hay en total desde la raíz (nivel $0$) hasta el nivel
+    $3$, los dos incluidos?
+  en: Each node has $10$ children. How many nodes are there in total from the root (level $0$) to level
+    $3$, both included?
+casillas:
+- respuesta: 1111
+pistas:
+- es: 'Suma los nodos de cada nivel: $1 + 10 + 10^2 + \cdots$'
+  en: 'Add up the nodes at each level: $1 + 10 + 10^2 + \cdots$'
+explicacion:
+  es: $1 + 10 + 100 + 1000 = 1111$. Con la fórmula, $\dfrac{10^{4} - 1}{10 - 1}$ ([[factor-de-ramificacion|factor
+    de ramificación]]).
+  en: $1 + 10 + 100 + 1000 = 1111$. With the formula, $\dfrac{10^{4} - 1}{10 - 1}$ ([[factor-de-ramificacion|branching
+    factor]]).

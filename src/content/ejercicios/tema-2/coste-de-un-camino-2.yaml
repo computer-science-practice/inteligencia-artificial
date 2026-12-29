@@ -1,0 +1,35 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- solucion-y-coste
+enunciado:
+  es: ¿Cuánto cuesta el camino `S-A-C-G`?
+  en: What is the cost of the path `S-A-C-G`?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 0
+      A:
+      - 1.2
+      - 0
+      B:
+      - 0
+      - 1.2
+      C:
+      - 1.2
+      - 1.2
+      D:
+      - 2.4
+      - 0
+      G:
+      - 2.4
+      - 1.2
+    aristas: S-A:2 S-B:5 A-C:4 B-C:1 A-D:8 C-G:6 D-G:1
+casillas:
+- respuesta: 12
+explicacion:
+  es: 'Se suman los costes de sus pasos: $2 + 4 + 6 = 12$ ([[solucion-y-coste|solución y coste]]).'
+  en: 'Add up the costs of its steps: $2 + 4 + 6 = 12$ ([[solucion-y-coste|solution and cost]]).'

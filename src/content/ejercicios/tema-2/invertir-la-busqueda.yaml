@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- problema-de-busqueda
+- factor-de-ramificacion
+enunciado:
+  es: Hacia delante, cada estado tiene $10$ sucesores. Hacia atrás, desde la meta, cada estado tiene solo
+    $2$ posibles anteriores. La solución está a $6$ pasos. ¿Cuántos nodos hay en el nivel $6$ si se busca
+    **hacia atrás**?
+  en: Going forwards, each state has $10$ successors. Going backwards, from the goal, each state has only
+    $2$ possible predecessors. The solution is $6$ steps away. How many nodes are there at level $6$ if
+    we search **backwards**?
+casillas:
+- respuesta: 64
+pistas:
+- es: Usa el factor de ramificación del sentido en que se busca.
+  en: Use the branching factor of the direction you search in.
+explicacion:
+  es: $2^6 = 64$, frente a $10^6 = 1000000$ hacia delante. Si las acciones se pueden deshacer, conviene
+    empezar por el lado que se ramifica menos ([[factor-de-ramificacion|factor de ramificación]]).
+  en: $2^6 = 64$, against $10^6 = 1000000$ forwards. If actions can be undone, it is better to start from
+    the side that branches less ([[factor-de-ramificacion|branching factor]]).

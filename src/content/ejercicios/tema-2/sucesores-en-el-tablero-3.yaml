@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- acciones-y-sucesores
+enunciado:
+  es: Un robot está en la columna 4, fila 2 (marcada). Se mueve una casilla arriba, abajo, a la izquierda
+    o a la derecha, sin salir ni pisar un obstáculo. ¿Cuántos sucesores tiene ese estado?
+  en: A robot is at column 4, row 2 (marked). It moves one square up, down, left or right, without leaving
+    the board or stepping on an obstacle. How many successors does that state have?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - S.#..
+    - ..#.G
+    - '#....'
+    ejes: true
+    marcas:
+    - - 3
+      - 1
+casillas:
+- respuesta: 3
+explicacion:
+  es: 'De las cuatro casillas de al lado, se cuentan las que están dentro y libres: 3 ([[acciones-y-sucesores|sucesores]]).'
+  en: 'Of the four squares next to it, count those that are inside and free: 3 ([[acciones-y-sucesores|successors]]).'

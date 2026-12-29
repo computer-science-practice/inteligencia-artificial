@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- acciones-y-sucesores
+enunciado:
+  es: Con dos cubos de $5$ y $3$ litros se puede llenar uno, vaciar uno o pasar agua de uno a otro hasta
+    que uno se vacíe o el otro se llene. ¿Cuántos sucesores **distintos** tiene el estado $(2; 3)$, sin
+    contar los que lo dejan igual?
+  en: With two buckets of $5$ and $3$ litres you can fill one, empty one or pour water from one to the
+    other until one is empty or the other is full. How many **different** successors does the state $(2;
+    3)$ have, not counting those that leave it the same?
+casillas:
+- respuesta: 4
+pistas:
+- es: Hay seis acciones. Escribe el resultado de cada una y quita los repetidos.
+  en: There are six actions. Write the result of each and remove the repeats.
+explicacion:
+  es: Salen $(5; 3)$, $(0; 3)$, $(2; 0)$, $(5; 0)$. Las demás acciones no cambian nada o repiten uno ([[acciones-y-sucesores|sucesores]]).
+  en: The results are $(5; 3)$, $(0; 3)$, $(2; 0)$, $(5; 0)$. The other actions change nothing or repeat
+    one ([[acciones-y-sucesores|successors]]).

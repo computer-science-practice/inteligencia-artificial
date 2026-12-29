@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- solucion-y-coste
+- acciones-y-sucesores
+enunciado:
+  es: Una barquera cruza con una cabra, una lechuga y un lobo. En la barca solo cabe uno con ella. Si
+    ella no está, el lobo se come a la cabra y la cabra, la lechuga. ¿Cuántos viajes hacen falta, como
+    mínimo, para que pasen todos?
+  en: A ferrywoman crosses with a goat, a lettuce and a wolf. Only one fits in the boat with her. If she
+    is not there, the wolf eats the goat and the goat eats the lettuce. What is the minimum number of
+    trips needed for all of them to cross?
+casillas:
+- respuesta: 7
+pistas:
+- es: 'El primer viaje es obligado: solo la cabra puede irse sin que pase nada.'
+  en: 'The first trip is forced: only the goat can go without trouble.'
+- es: En algún momento hay que traer a la cabra de vuelta.
+  en: At some point the goat has to be brought back.
+explicacion:
+  es: 'Pasa la cabra, vuelve sola, pasa el lobo, **vuelve con la cabra**, pasa la lechuga, vuelve sola
+    y pasa la cabra: $7$. El paso que parece ir hacia atrás es imprescindible ([[solucion-y-coste|solución
+    óptima]]).'
+  en: 'The goat crosses, she returns alone, the wolf crosses, she **returns with the goat**, the lettuce
+    crosses, she returns alone and the goat crosses: $7$. The step that seems to go backwards is essential
+    ([[solucion-y-coste|optimal solution]]).'

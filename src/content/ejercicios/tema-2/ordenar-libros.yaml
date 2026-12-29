@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- espacio-de-estados
+enunciado:
+  es: El estado es el orden de $6$ libros en una estantería. ¿Cuántos estados hay?
+  en: The state is the order of $6$ books on a shelf. How many states are there?
+casillas:
+- respuesta: 720
+pistas:
+- es: Para el primer hueco hay $6$ libros; para el segundo quedan $5$.
+  en: There are $6$ books for the first slot; $5$ are left for the second.
+explicacion:
+  es: $6 · 5 · 4 · 3 · 2 · 1 = 720$ ([[espacio-de-estados|espacio de estados]]).
+  en: $6 · 5 · 4 · 3 · 2 · 1 = 720$ ([[espacio-de-estados|state space]]).

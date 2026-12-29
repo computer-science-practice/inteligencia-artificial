@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estados-repetidos
+enunciado:
+  es: ¿Para qué se guardan los estados explorados?
+  en: Why are explored states stored?
+opciones:
+- texto:
+    es: Para dibujar el árbol en la pantalla
+    en: To draw the tree on the screen
+  porque:
+    es: No hace falta dibujarlo.
+    en: There is no need to draw it.
+- texto:
+    es: Para saber cuál es la meta
+    en: To know which one is the goal
+  porque:
+    es: Eso lo dice la prueba de meta.
+    en: The goal test says that.
+- texto:
+    es: Para poder calcular el coste del camino
+    en: To be able to calculate the path cost
+  porque:
+    es: El coste va en cada nodo.
+    en: The cost is stored in each node.
+- texto:
+    es: Para no volver a meterlos en la frontera
+    en: So as not to put them in the frontier again
+  correcta: true
+  porque:
+    es: Evita dar vueltas sin fin.
+    en: It avoids going round forever.
+explicacion:
+  es: Sin ellos, `A-B-A-B…` no acaba nunca ([[estados-repetidos|estados explorados]]).
+  en: Without them, `A-B-A-B…` never ends ([[estados-repetidos|explored states]]).

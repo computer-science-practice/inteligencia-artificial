@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frontera
+enunciado:
+  es: ¿Qué nodos están en la frontera?
+  en: Which nodes are in the frontier?
+opciones:
+- texto:
+    es: Los descubiertos y aún sin expandir
+    en: Those discovered and not yet expanded
+  correcta: true
+  porque:
+    es: Son por donde se puede seguir.
+    en: They are where you can carry on from.
+- texto:
+    es: Los que cumplen la meta
+    en: Those that meet the goal
+  porque:
+    es: La mayoría no la cumple.
+    en: Most of them do not.
+- texto:
+    es: Los que están en el último nivel
+    en: Those at the last level
+  porque:
+    es: Puede haber nodos de varios niveles.
+    en: There may be nodes from several levels.
+- texto:
+    es: Los que ya se han expandido
+    en: Those already expanded
+  porque:
+    es: Esos son los explorados.
+    en: Those are the explored ones.
+explicacion:
+  es: La [[frontera|frontera]] separa lo ya mirado de lo que falta por mirar.
+  en: The [[frontera|frontier]] separates what has been looked at from what has not.

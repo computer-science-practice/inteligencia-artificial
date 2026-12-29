@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- solucion-y-coste
+enunciado:
+  es: En un problema, volver de `B` a `A` **da** puntos (coste $-3$), e ir de `A` a `B` cuesta $2$. Se
+    puede repetir. ¿Qué pasa con la solución óptima?
+  en: In a problem, going back from `B` to `A` **earns** points (cost $-3$), and going from `A` to `B`
+    costs $2$. It can be repeated. What happens to the optimal solution?
+opciones:
+- texto:
+    es: Es la que tiene menos pasos
+    en: It is the one with fewest steps
+  porque:
+    es: Dar más vueltas cuesta menos.
+    en: More laps cost less.
+- texto:
+    es: Es la que no pasa por `B`
+    en: It is the one that avoids `B`
+  porque:
+    es: Pasar por `B` compensa.
+    en: Going through `B` pays off.
+- texto:
+    es: No existe, por más que se busque
+    en: There is none, however long you search
+  correcta: true
+  porque:
+    es: Cada vuelta baja el coste, sin fin.
+    en: Each lap lowers the cost, forever.
+- texto:
+    es: Tiene coste cero
+    en: It has zero cost
+  porque:
+    es: Con una vuelta más sería negativo.
+    en: With one more lap it would be negative.
+pistas:
+- es: ¿Cuánto cuesta una vuelta entera?
+  en: How much does a full lap cost?
+explicacion:
+  es: Una vuelta cuesta $2 - 3 = -1$, y siempre se puede dar otra. Por eso se pide que los costes no sean
+    negativos ([[solucion-y-coste|solución y coste]]).
+  en: A lap costs $2 - 3 = -1$, and you can always do another. That is why costs are required not to be
+    negative ([[solucion-y-coste|solution and cost]]).

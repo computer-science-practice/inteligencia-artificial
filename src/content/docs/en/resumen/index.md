@@ -14,7 +14,7 @@ A condensed version of each topic, for revision.
 
 ## Searching for solutions
 
-2. Stating a problem: states and actions
+2. [Stating a problem: states and actions](tema-2/)
 3. Breadth-first, depth-first and uniform-cost search
 4. Heuristics: greedy search and A*
 5. When a heuristic is good

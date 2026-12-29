@@ -1,0 +1,44 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- solucion-y-coste
+enunciado:
+  es: ¿Cuánto cuesta la solución óptima de `S` a `G`?
+  en: What is the cost of the optimal solution from `S` to `G`?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 0.4
+      E:
+      - 2
+      - 1.6
+      G:
+      - 3
+      - 1
+    aristas: S-A:3 S-B:6 S-C:2 A-D:7 B-D:2 B-E:4 C-E:5 D-G:4 E-G:3
+casillas:
+- respuesta: 10
+pistas:
+- es: Escribe todos los caminos que no repiten sala y suma cada uno.
+  en: Write all the paths that do not repeat a vertex and add up each one.
+- es: El de menos pasos cuesta $14$.
+  en: The one with fewest steps costs $14$.
+explicacion:
+  es: 'El óptimo es `S-C-E-G`: $2 + 5 + 3 = 10$. Los demás cuestan más ([[solucion-y-coste|solución óptima]]).'
+  en: 'The optimal one is `S-C-E-G`: $2 + 5 + 3 = 10$. The others cost more ([[solucion-y-coste|optimal
+    solution]]).'

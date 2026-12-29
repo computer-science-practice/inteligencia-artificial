@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- factor-de-ramificacion
+enunciado:
+  es: Cada nodo tiene $4$ hijos. ¿Cuántos nodos hay en total desde la raíz (nivel $0$) hasta el nivel
+    $4$, los dos incluidos?
+  en: Each node has $4$ children. How many nodes are there in total from the root (level $0$) to level
+    $4$, both included?
+casillas:
+- respuesta: 341
+pistas:
+- es: 'Suma los nodos de cada nivel: $1 + 4 + 4^2 + \cdots$'
+  en: 'Add up the nodes at each level: $1 + 4 + 4^2 + \cdots$'
+explicacion:
+  es: $1 + 4 + 16 + 64 + 256 = 341$. Con la fórmula, $\dfrac{4^{5} - 1}{4 - 1}$ ([[factor-de-ramificacion|factor
+    de ramificación]]).
+  en: $1 + 4 + 16 + 64 + 256 = 341$. With the formula, $\dfrac{4^{5} - 1}{4 - 1}$ ([[factor-de-ramificacion|branching
+    factor]]).

@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- espacio-de-estados
+enunciado:
+  es: El estado es un candado con $3$ ruedas de $10$ cifras. ¿Cuántos estados hay, si todas las combinaciones
+    son posibles?
+  en: The state is a padlock with $3$ wheels of $10$ digits. How many states are there, if every combination
+    is possible?
+casillas:
+- respuesta: 1000
+explicacion:
+  es: 'Cada una de las $3$ partes toma $10$ valores: $10^3 = 1000$ ([[espacio-de-estados|espacio de estados]]).'
+  en: 'Each of the $3$ parts takes $10$ values: $10^3 = 1000$ ([[espacio-de-estados|state space]]).'

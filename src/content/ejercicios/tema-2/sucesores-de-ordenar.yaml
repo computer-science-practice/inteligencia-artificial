@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- acciones-y-sucesores
+- factor-de-ramificacion
+enunciado:
+  es: Para ordenar $6$ libros en fila, una acción intercambia **dos cualesquiera**. ¿Cuál es el factor
+    de ramificación?
+  en: To sort $6$ books in a row, an action swaps **any two** of them. What is the branching factor?
+casillas:
+- respuesta: 15
+pistas:
+- es: Cada acción es una pareja de libros, y el orden de la pareja da igual.
+  en: Each action is a pair of books, and the order of the pair does not matter.
+explicacion:
+  es: Hay $\dfrac{6 · 5}{2} = 15$ parejas, y cada una da un estado distinto ([[factor-de-ramificacion|factor
+    de ramificación]]).
+  en: There are $\dfrac{6 · 5}{2} = 15$ pairs, and each gives a different state ([[factor-de-ramificacion|branching
+    factor]]).

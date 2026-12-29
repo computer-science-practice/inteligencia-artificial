@@ -1,0 +1,40 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-de-busqueda
+enunciado:
+  es: En este árbol, el coste está en cada rama. ¿Cuántos **estados** distintos y cuántos **nodos** hay?
+  en: In this tree, the cost is on each branch. How many different **states** and how many **nodes** are
+    there?
+figura:
+  diagrama:
+    tipo: arbol
+    raiz:
+      n: A
+      h:
+      - n: B
+        h:
+        - n: A
+        - n: C
+        - n: E
+      - n: D
+        h:
+        - n: A
+        - n: E
+casillas:
+- nombre:
+    es: estados
+    en: states
+  respuesta: 5
+- nombre:
+    es: nodos
+    en: nodes
+  respuesta: 8
+pistas:
+- es: Los nodos son los círculos; los estados, las letras distintas.
+  en: Nodes are the circles; states, the different letters.
+explicacion:
+  es: 'Hay $8$ círculos y $5$ letras distintas: `A`, `B`, `C`, `D` y `E`. `A` sale tres veces y `E`, dos:
+    cada [[arbol-de-busqueda|nodo]] es una forma de llegar a un estado.'
+  en: 'There are $8$ circles and $5$ different letters: `A`, `B`, `C`, `D` and `E`. `A` appears three
+    times and `E`, twice: each [[arbol-de-busqueda|node]] is a way of reaching a state.'

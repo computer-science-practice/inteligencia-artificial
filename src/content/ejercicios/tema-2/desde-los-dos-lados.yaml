@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- factor-de-ramificacion
+enunciado:
+  es: Con $b = 10$, la meta está a $6$ pasos. Una búsqueda sale del inicio y otra de la meta, y se encuentran
+    a mitad de camino. ¿Cuántos nodos hay, sumando los del nivel $3$ de cada una?
+  en: With $b = 10$, the goal is $6$ steps away. One search starts from the beginning and another from
+    the goal, and they meet halfway. How many nodes are there, adding those at level $3$ of each?
+casillas:
+- respuesta: 2000
+pistas:
+- es: Cada una solo baja tres niveles.
+  en: Each one only goes down three levels.
+explicacion:
+  es: '$2 · 10^3 = 2000$, y no $10^6$. Es la búsqueda bidireccional: funciona si la meta se conoce y se
+    puede ir hacia atrás ([[factor-de-ramificacion|factor de ramificación]]).'
+  en: '$2 · 10^3 = 2000$, not $10^6$. This is bidirectional search: it works if the goal is known and
+    you can go backwards ([[factor-de-ramificacion|branching factor]]).'

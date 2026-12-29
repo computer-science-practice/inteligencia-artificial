@@ -1,0 +1,56 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- estados-repetidos
+- frontera
+enunciado:
+  es: Se empieza en `S` y ya se han expandido `S` y `B`, en ese orden. ¿Qué estados hay en la frontera,
+    si no se meten los explorados?
+  en: Starting at `S`, `S` and `B` have been expanded, in that order. Which states are in the frontier,
+    if explored ones are not added?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 0.4
+      E:
+      - 2
+      - 1.6
+      G:
+      - 3
+      - 1
+    aristas: S-A:3 S-B:6 S-C:2 A-D:7 B-D:2 B-E:4 C-E:5 D-G:4 E-G:3
+columnas:
+- es: Explorados
+  en: Explored
+- es: Frontera
+  en: Frontier
+filas:
+- - S, B
+  - ?A, C, D, E
+casillas:
+- texto
+- conjunto
+titulos: true
+pistas:
+- es: Al expandir `S` entran tres. Al expandir `B`, sus vecinos menos `S`.
+  en: Expanding `S` adds three. Expanding `B` adds its neighbours except `S`.
+explicacion:
+  es: '`S` mete `A`, `B` y `C`; al sacar `B` se meten `D` y `E`, y `S` no, porque ya está explorado ([[estados-repetidos|estados
+    explorados]]).'
+  en: '`S` adds `A`, `B` and `C`; when `B` is taken out, `D` and `E` are added, but not `S`, because it
+    is already explored ([[estados-repetidos|explored states]]).'

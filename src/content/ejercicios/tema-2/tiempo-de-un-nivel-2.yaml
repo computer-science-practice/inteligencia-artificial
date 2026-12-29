@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- factor-de-ramificacion
+enunciado:
+  es: Un programa mira $1024$ nodos por segundo, y cada nodo tiene $2$ hijos. ¿Cuántos segundos tarda
+    en mirar solo los nodos del nivel $20$?
+  en: A program looks at $1024$ nodes per second, and each node has $2$ children. How many seconds does
+    it take to look at just the nodes at level $20$?
+casillas:
+- respuesta: 1024
+pistas:
+- es: Primero, cuántos nodos hay en ese nivel.
+  en: First, how many nodes there are at that level.
+- es: Pon los dos números como potencias de $2$.
+  en: Write both numbers as powers of $2$.
+explicacion:
+  es: Hay $2^{20}$ nodos y $1024 = 2^{10}$, así que son $2^{20 - 10} = 1024$ segundos ([[factor-de-ramificacion|factor
+    de ramificación]]).
+  en: There are $2^{20}$ nodes and $1024 = 2^{10}$, so it takes $2^{20 - 10} = 1024$ seconds ([[factor-de-ramificacion|branching
+    factor]]).

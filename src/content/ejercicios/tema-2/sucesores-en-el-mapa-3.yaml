@@ -1,0 +1,43 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- acciones-y-sucesores
+enunciado:
+  es: Escribe los sucesores de `C`, fijándote en el sentido de las flechas.
+  en: Write the successors of `C`, minding the direction of the arrows.
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 1
+      G:
+      - 3
+      - 1
+    aristas: S-A:2 S-B:1 A-C:3 B-A:1 C-B:2 C-G:4
+    dirigido: true
+columnas:
+- es: Estado
+  en: State
+- es: Sucesores
+  en: Successors
+filas:
+- - C
+  - ?B, G
+casillas:
+- texto
+- conjunto
+titulos: true
+explicacion:
+  es: 'Son los estados a los que se llega con un solo paso: `B`, `G` ([[acciones-y-sucesores|sucesores]]).'
+  en: 'They are the states reached in a single step: `B`, `G` ([[acciones-y-sucesores|successors]]).'

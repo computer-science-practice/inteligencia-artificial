@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- frontera
+- arbol-de-busqueda
+enunciado:
+  es: ¿Qué orden sigue cualquier búsqueda en cada vuelta?
+  en: What order does any search follow in each round?
+opciones:
+- texto:
+    es: Expandir un nodo, sacarlo, mirar si es la meta
+    en: Expand a node, take it out, check if it is the goal
+  porque:
+    es: Se expandiría la meta sin necesidad.
+    en: The goal would be expanded needlessly.
+- texto:
+    es: Mirar si es la meta, expandirlo, sacarlo
+    en: Check if it is the goal, expand it, take it out
+  porque:
+    es: Primero hay que elegir cuál se saca.
+    en: First you have to choose which one to take out.
+- texto:
+    es: Sacar todos los nodos, expandirlos, mirar las metas
+    en: Take out all the nodes, expand them, check the goals
+  porque:
+    es: Se saca uno cada vez.
+    en: One is taken out at a time.
+- texto:
+    es: Sacar un nodo, mirar si es la meta, expandirlo
+    en: Take out a node, check if it is the goal, expand it
+  correcta: true
+  porque:
+    es: Y sus sucesores van a la frontera.
+    en: And its successors go into the frontier.
+pistas:
+- es: Si es la meta, no hace falta seguir.
+  en: If it is the goal, there is no need to go on.
+explicacion:
+  es: Lo que distingue un algoritmo de otro es qué nodo se saca de la [[frontera|frontera]].
+  en: What sets one algorithm apart from another is which node is taken out of the [[frontera|frontier]].

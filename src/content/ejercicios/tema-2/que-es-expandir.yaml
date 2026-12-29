@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arbol-de-busqueda
+- acciones-y-sucesores
+enunciado:
+  es: ¿Qué es expandir un nodo?
+  en: What does expanding a node mean?
+opciones:
+- texto:
+    es: Sumar el coste de su camino
+    en: Adding up the cost of its path
+  porque:
+    es: Eso ya lo lleva apuntado.
+    en: It already has that written down.
+- texto:
+    es: Mirar si su estado es la meta
+    en: Checking whether its state is the goal
+  porque:
+    es: Eso se hace justo antes.
+    en: That is done just before.
+- texto:
+    es: Sacar los sucesores de su estado
+    en: Getting the successors of its state
+  correcta: true
+  porque:
+    es: Se convierten en sus hijos.
+    en: They become its children.
+- texto:
+    es: Quitarlo del árbol para siempre
+    en: Removing it from the tree for good
+  porque:
+    es: 'El nodo se queda: hace falta para saber el camino.'
+    en: 'The node stays: it is needed to know the path.'
+explicacion:
+  es: Al expandir un nodo se descubren sus hijos ([[arbol-de-busqueda|árbol de búsqueda]]).
+  en: Expanding a node uncovers its children ([[arbol-de-busqueda|search tree]]).

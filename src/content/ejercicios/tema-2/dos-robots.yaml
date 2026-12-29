@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- factor-de-ramificacion
+- espacio-de-estados
+enunciado:
+  es: Dos robots comparten un tablero sin obstáculos de $5$ por $5$ y no pueden estar en la misma casilla.
+    El estado son las dos posiciones. ¿Cuántos estados hay?
+  en: Two robots share a $5$ by $5$ board with no obstacles and cannot be on the same square. The state
+    is the two positions. How many states are there?
+casillas:
+- respuesta: 600
+pistas:
+- es: El primero puede estar en cualquiera de las $25$. ¿Y el segundo?
+  en: The first can be on any of the $25$. And the second?
+- es: 'Los robots son distintos: cambiar uno por otro es otro estado.'
+  en: 'The robots are different: swapping them is another state.'
+explicacion:
+  es: $25 · 24 = 600$ ([[espacio-de-estados|espacio de estados]]).
+  en: $25 · 24 = 600$ ([[espacio-de-estados|state space]]).

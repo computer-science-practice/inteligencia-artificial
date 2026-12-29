@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- espacio-de-estados
+enunciado:
+  es: El estado es un semáforo en cada uno de $4$ cruces, en rojo, ámbar o verde. ¿Cuántos estados hay,
+    si todas las combinaciones son posibles?
+  en: The state is a traffic light at each of $4$ crossings, red, amber or green. How many states are
+    there, if every combination is possible?
+casillas:
+- respuesta: 81
+explicacion:
+  es: 'Cada una de las $4$ partes toma $3$ valores: $3^4 = 81$ ([[espacio-de-estados|espacio de estados]]).'
+  en: 'Each of the $4$ parts takes $3$ values: $3^4 = 81$ ([[espacio-de-estados|state space]]).'

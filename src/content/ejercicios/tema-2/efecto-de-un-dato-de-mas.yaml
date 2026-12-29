@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- abstraccion
+- espacio-de-estados
+enunciado:
+  es: Un problema tiene $500$ estados. Alguien añade a cada estado un dato inútil con $12$ valores posibles,
+    que cambia con las acciones. ¿Cuántos estados puede haber ahora, como mucho?
+  en: A problem has $500$ states. Someone adds to each state a useless piece of data with $12$ possible
+    values, which changes with the actions. How many states can there be now, at most?
+casillas:
+- respuesta: 6000
+pistas:
+- es: Cada estado de antes se convierte en varios.
+  en: Each old state turns into several.
+explicacion:
+  es: $500 · 12 = 6000$. Lo inútil no estropea la solución, pero multiplica el trabajo ([[abstraccion|abstraer]]).
+  en: $500 · 12 = 6000$. The useless data does not spoil the solution, but it multiplies the work ([[abstraccion|abstracting]]).

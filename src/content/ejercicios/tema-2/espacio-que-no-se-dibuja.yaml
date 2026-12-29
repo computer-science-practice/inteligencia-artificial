@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- espacio-de-estados
+enunciado:
+  es: ¿Verdadero o falso? Para buscar en un espacio de estados enorme hay que guardarlo entero en memoria
+    antes de empezar.
+  en: True or false? To search a huge state space you have to store all of it in memory before starting.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+explicacion:
+  es: 'Basta con el estado inicial y la función de los sucesores: los demás se descubren al buscar ([[espacio-de-estados|espacio
+    de estados]]).'
+  en: 'The initial state and the successor function are enough: the rest are discovered as you search
+    ([[espacio-de-estados|state space]]).'

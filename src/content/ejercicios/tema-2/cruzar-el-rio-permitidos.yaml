@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- espacio-de-estados
+- estado
+enunciado:
+  es: En el problema de la barquera, la cabra, la lechuga y el lobo hay $16$ combinaciones de orillas.
+    Sin la barquera delante, el lobo se come a la cabra y la cabra, la lechuga. ¿Cuántas de las $16$ están
+    **permitidas**?
+  en: In the problem of the ferrywoman, the goat, the lettuce and the wolf there are $16$ combinations
+    of banks. Without the ferrywoman present, the wolf eats the goat and the goat eats the lettuce. How
+    many of the $16$ are **allowed**?
+casillas:
+- respuesta: 10
+pistas:
+- es: Si la barquera está con la cabra, no hay peligro. Cuenta los otros casos.
+  en: If the ferrywoman is with the goat, there is no danger. Count the other cases.
+- es: Sin la barquera, la cabra tiene que estar sola.
+  en: Without the ferrywoman, the goat has to be alone.
+explicacion:
+  es: 'Con la barquera y la cabra juntas valen todas: $2 · 4 = 8$. Separadas, la cabra tiene que estar
+    sola: $2$ más. Son $8 + 2 = 10$ ([[espacio-de-estados|espacio de estados]]).'
+  en: 'With the ferrywoman and the goat together all are allowed: $2 · 4 = 8$. Apart, the goat has to
+    be alone: $2$ more. That is $8 + 2 = 10$ ([[espacio-de-estados|state space]]).'

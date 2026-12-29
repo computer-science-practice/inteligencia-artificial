@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- espacio-de-estados
+- estado
+enunciado:
+  es: Un robot tiene que pasar por las $5$ salas de un edificio, todas comunicadas entre sí, saliendo
+    de la que quiera. El estado es la sala en la que está y qué salas ha visto, que siempre incluyen la
+    suya. ¿Cuántos estados posibles hay?
+  en: A robot has to go through the $5$ rooms of a building, all connected to each other, starting from
+    any one. The state is the room it is in and which rooms it has seen, which always include its own.
+    How many possible states are there?
+casillas:
+- respuesta: 80
+pistas:
+- es: Elige primero la sala en la que está. ¿Cuántas quedan libres para haberlas visto o no?
+  en: First choose the room it is in. How many are left that may or may not have been seen?
+explicacion:
+  es: '$5$ salas y, para cada una, las otras $4$ pueden estar vistas o no: $5 · 2^4 = 80$ ([[espacio-de-estados|espacio
+    de estados]]).'
+  en: '$5$ rooms and, for each of them, the other $4$ may have been seen or not: $5 · 2^4 = 80$ ([[espacio-de-estados|state
+    space]]).'

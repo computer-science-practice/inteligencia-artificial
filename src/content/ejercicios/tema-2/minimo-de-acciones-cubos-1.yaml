@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- solucion-y-coste
+- acciones-y-sucesores
+enunciado:
+  es: Hay un cubo de $5$ litros y otro de $3$, vacíos, y un grifo. Cada acción (llenar uno, vaciar uno
+    o pasar de uno a otro hasta que uno se vacíe o el otro se llene) cuesta $1$. ¿Cuántas acciones hacen
+    falta, como mínimo, para tener $4$ litros en uno?
+  en: There is a $5$-litre bucket and a $3$-litre one, both empty, and a tap. Each action (filling one,
+    emptying one or pouring from one to the other until one is empty or the other is full) costs $1$.
+    What is the minimum number of actions needed to have $4$ litres in one of them?
+casillas:
+- respuesta: 6
+pistas:
+- es: 'Hay dos caminos con sentido: llenar siempre el grande y pasarlo, o llenar siempre el pequeño y
+    pasarlo.'
+  en: 'Two routes make sense: always filling the big one and pouring it, or always filling the small one
+    and pouring it.'
+- es: Sigue los dos y quédate con el más corto.
+  en: Follow both and keep the shorter one.
+explicacion:
+  es: 'Un camino mínimo: $(0; 0) \to (5; 0) \to (2; 3) \to (2; 0) \to (0; 2) \to (5; 2) \to (4; 3)$. Son
+    $6$ acciones ([[solucion-y-coste|solución óptima]]).'
+  en: 'A minimum path: $(0; 0) \to (5; 0) \to (2; 3) \to (2; 0) \to (0; 2) \to (5; 2) \to (4; 3)$. That
+    is $6$ actions ([[solucion-y-coste|optimal solution]]).'

@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- factor-de-ramificacion
+- estados-repetidos
+enunciado:
+  es: En un tablero enorme sin obstáculos hay $4$ movimientos. La única norma es no deshacer el movimiento
+    anterior. ¿Cuántos nodos hay en el nivel $4$ del árbol, lejos de los bordes?
+  en: On a huge board without obstacles there are $4$ moves. The only rule is not to undo the previous
+    move. How many nodes are there at level $4$ of the tree, far from the edges?
+casillas:
+- respuesta: 108
+pistas:
+- es: El primer paso tiene $4$ opciones. ¿Y los demás?
+  en: The first step has $4$ options. And the rest?
+explicacion:
+  es: $4 · 3 · 3 · 3 = 108$, frente a $4^4 = 256$. Una norma sencilla ya quita más de la mitad ([[estados-repetidos|estados
+    repetidos]]).
+  en: $4 · 3 · 3 · 3 = 108$, against $4^4 = 256$. A simple rule already removes more than half ([[estados-repetidos|repeated
+    states]]).

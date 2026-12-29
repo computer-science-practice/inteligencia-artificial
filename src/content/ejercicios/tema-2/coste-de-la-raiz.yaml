@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- arbol-de-busqueda
+enunciado:
+  es: ¿Cuánto cuesta el camino del nodo raíz de un árbol de búsqueda?
+  en: What is the path cost of the root node of a search tree?
+casillas:
+- respuesta: 0
+explicacion:
+  es: 'Aún no se ha hecho ninguna acción: la suma está vacía y vale $0$ ([[arbol-de-busqueda|árbol de
+    búsqueda]]).'
+  en: 'No action has been taken yet: the sum is empty and equals $0$ ([[arbol-de-busqueda|search tree]]).'

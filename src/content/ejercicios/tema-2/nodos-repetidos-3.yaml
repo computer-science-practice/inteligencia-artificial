@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-de-busqueda
+- estados-repetidos
+enunciado:
+  es: 'Se dibuja el árbol de búsqueda desde `S` **sin** evitar los repetidos: cada nodo tiene como hijos
+    a todos los vecinos de su estado, también el que se acaba de dejar. ¿Cuántos nodos hay en el nivel
+    $2$?'
+  en: 'The search tree from `S` is drawn **without** avoiding repeats: each node has as children all the
+    neighbours of its state, including the one just left. How many nodes are there at level $2$?'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 0.4
+      E:
+      - 2
+      - 1.6
+      G:
+      - 3
+      - 1
+    aristas: S-A:3 S-B:6 S-C:2 A-D:7 B-D:2 B-E:4 C-E:5 D-G:4 E-G:3
+casillas:
+- respuesta: 7
+pistas:
+- es: En el nivel $1$ están los vecinos de `S`. Cuenta los vecinos de cada uno.
+  en: At level $1$ are the neighbours of `S`. Count the neighbours of each.
+explicacion:
+  es: 'En el nivel $1$ están `A`, `B`, `C`, y tienen $2 + 3 + 2 = 7$ vecinos. `S` sale en cada rama: por
+    eso se guardan los [[estados-repetidos|explorados]].'
+  en: 'At level $1$ are `A`, `B`, `C`, and they have $2 + 3 + 2 = 7$ neighbours. `S` appears in every
+    branch: that is why the [[estados-repetidos|explored states]] are stored.'

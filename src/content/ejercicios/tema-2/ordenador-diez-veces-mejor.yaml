@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- factor-de-ramificacion
+enunciado:
+  es: Con $b = 10$, un programa llega en un minuto hasta el nivel $6$. ¿Hasta qué nivel llegará, más o
+    menos, en un minuto con un ordenador **diez veces** más rápido?
+  en: With $b = 10$, a program gets to level $6$ in one minute. Roughly what level will it reach in one
+    minute on a computer **ten times** faster?
+casillas:
+- respuesta: 7
+pistas:
+- es: Cada nivel cuesta diez veces más que el anterior.
+  en: Each level costs ten times more than the one before.
+explicacion:
+  es: 'Diez veces más nodos es justo un nivel más: el $7$. Ganar velocidad ayuda muy poco ([[factor-de-ramificacion|factor
+    de ramificación]]).'
+  en: 'Ten times more nodes is exactly one more level: $7$. Gaining speed helps very little ([[factor-de-ramificacion|branching
+    factor]]).'

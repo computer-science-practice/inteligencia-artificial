@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frontera
+- solucion-y-coste
+enunciado:
+  es: La frontera se queda vacía y no se ha encontrado la meta. ¿Qué significa?
+  en: The frontier becomes empty and the goal has not been found. What does it mean?
+opciones:
+- texto:
+    es: Que hay que volver a empezar
+    en: That you have to start again
+  porque:
+    es: Pasaría lo mismo.
+    en: The same would happen.
+- texto:
+    es: Que falta memoria
+    en: That there is not enough memory
+  porque:
+    es: La memoria se llena, no se vacía.
+    en: Memory fills up; it does not empty.
+- texto:
+    es: Que el problema no tiene solución
+    en: That the problem has no solution
+  correcta: true
+  porque:
+    es: No queda ningún estado al que ir.
+    en: There is no state left to go to.
+- texto:
+    es: Que la solución es el último nodo
+    en: That the solution is the last node
+  porque:
+    es: Ese nodo no era la meta.
+    en: That node was not the goal.
+explicacion:
+  es: Se han mirado todos los estados a los que se puede llegar y ninguno es la meta ([[frontera|frontera]]).
+  en: Every reachable state has been looked at and none is the goal ([[frontera|frontier]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- abstraccion
+enunciado:
+  es: Un programa busca el orden en que visitar 10 clientes para andar lo menos posible. Hoy guarda en
+    cada estado dónde está, a quién ha visitado, la hora y el tiempo que hace. Las visitas no tienen horario.
+    ¿Qué se puede quitar?
+  en: A program looks for the order in which to visit 10 customers so as to walk as little as possible.
+    It now stores in each state where it is, whom it has visited, the time and the weather. The visits
+    have no timetable. What can be removed?
+opciones:
+- texto:
+    es: La hora y el tiempo que hace
+    en: The time and the weather
+  correcta: true
+  porque:
+    es: No cambian lo que falta por andar.
+    en: They do not change the distance left to walk.
+- texto:
+    es: La hora y a quién ha visitado
+    en: The time and whom it has visited
+  porque:
+    es: Sin lo segundo no sabe cuándo termina.
+    en: Without the latter it does not know when it is finished.
+- texto:
+    es: 'Nada: cuantos más datos, mejor'
+    en: 'Nothing: the more data, the better'
+  porque:
+    es: Cada dato de más multiplica los estados.
+    en: Each extra piece of data multiplies the states.
+- texto:
+    es: Dónde está y el tiempo que hace
+    en: Where it is and the weather
+  porque:
+    es: Sin saber dónde está no puede calcular distancias.
+    en: Without knowing where it is it cannot calculate distances.
+pistas:
+- es: ¿Qué datos cambiarían la mejor ruta que queda?
+  en: Which data would change the best remaining route?
+explicacion:
+  es: '[[abstraccion|Abstraer]] es quedarse con lo que cambia la solución.'
+  en: '[[abstraccion|Abstracting]] is keeping what changes the solution.'

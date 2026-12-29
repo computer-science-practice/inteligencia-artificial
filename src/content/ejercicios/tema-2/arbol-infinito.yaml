@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- estados-repetidos
+- arbol-de-busqueda
+enunciado:
+  es: Un problema tiene $4$ estados y se puede volver atrás. ¿Cómo puede ser infinito su árbol de búsqueda?
+  en: A problem has $4$ states and you can go back. How can its search tree be infinite?
+opciones:
+- texto:
+    es: 'No puede: con $4$ estados hay $4$ nodos'
+    en: 'It cannot: with $4$ states there are $4$ nodes'
+  porque:
+    es: Nodos y estados no son lo mismo.
+    en: Nodes and states are not the same.
+- texto:
+    es: Porque un estado sale en muchos nodos
+    en: Because a state appears in many nodes
+  correcta: true
+  porque:
+    es: Cada vuelta que se da es un nodo nuevo.
+    en: Every trip round is a new node.
+- texto:
+    es: Porque aparecen estados nuevos sin parar
+    en: Because new states keep appearing
+  porque:
+    es: Siempre son los mismos cuatro.
+    en: They are always the same four.
+- texto:
+    es: Porque el factor de ramificación es infinito
+    en: Because the branching factor is infinite
+  porque:
+    es: Es como mucho $4$.
+    en: It is $4$ at most.
+pistas:
+- es: Piensa en ir de `A` a `B` y volver, sin parar.
+  en: Think of going from `A` to `B` and back, over and over.
+explicacion:
+  es: El [[arbol-de-busqueda|árbol]] tiene un nodo por **camino**, y hay infinitos caminos.
+  en: The [[arbol-de-busqueda|tree]] has one node per **path**, and there are infinitely many paths.

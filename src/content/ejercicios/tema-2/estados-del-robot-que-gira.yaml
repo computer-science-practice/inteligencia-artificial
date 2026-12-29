@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- espacio-de-estados
+- estado
+enunciado:
+  es: Un robot se mueve por un tablero de $6$ filas y $5$ columnas con $4$ obstáculos. Mira al norte,
+    al sur, al este o al oeste, y girar es una acción. ¿Cuántos estados hay?
+  en: A robot moves on a board of $6$ rows and $5$ columns with $4$ obstacles. It faces north, south,
+    east or west, and turning is an action. How many states are there?
+casillas:
+- respuesta: 104
+pistas:
+- es: Si girar cuesta, hacia dónde mira forma parte del estado.
+  en: If turning has a cost, the direction it faces is part of the state.
+explicacion:
+  es: '$6 · 5 - 4 = 26$ casillas libres por $4$ direcciones: $26 · 4 = 104$ ([[estado|estado]]).'
+  en: '$6 · 5 - 4 = 26$ free squares times $4$ directions: $26 · 4 = 104$ ([[estado|state]]).'

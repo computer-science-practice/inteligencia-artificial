@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- espacio-de-estados
+- estado
+enunciado:
+  es: Una barquera cruza un río con una cabra, una lechuga y un lobo. El estado dice en qué orilla está
+    cada uno de los cuatro. Antes de quitar los que están prohibidos, ¿cuántos estados hay?
+  en: A ferrywoman crosses a river with a goat, a lettuce and a wolf. The state says which bank each of
+    the four is on. Before removing the forbidden ones, how many states are there?
+casillas:
+- respuesta: 16
+pistas:
+- es: Cada uno tiene dos orillas posibles.
+  en: Each one has two possible banks.
+explicacion:
+  es: $2^4 = 16$ ([[espacio-de-estados|espacio de estados]]).
+  en: $2^4 = 16$ ([[espacio-de-estados|state space]]).

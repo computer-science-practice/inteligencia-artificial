@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- solucion-y-coste
+enunciado:
+  es: En un problema, poner una pegatina cuesta $0$ y moverse una casilla cuesta $1$. La meta está a $4$
+    casillas y hay que poner $3$ pegatinas. ¿Cuál es el coste óptimo?
+  en: In a problem, putting up a sticker costs $0$ and moving one square costs $1$. The goal is $4$ squares
+    away and $3$ stickers must be put up. What is the optimal cost?
+casillas:
+- respuesta: 4
+pistas:
+- es: Suma el coste de cada acción, aunque sea cero.
+  en: Add up the cost of each action, even if it is zero.
+explicacion:
+  es: $4 · 1 + 3 · 0 = 4$, aunque sean $7$ acciones ([[solucion-y-coste|solución y coste]]).
+  en: $4 · 1 + 3 · 0 = 4$, even though there are $7$ actions ([[solucion-y-coste|solution and cost]]).

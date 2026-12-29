@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- acciones-y-sucesores
+enunciado:
+  es: Dos cubos, de $7$ y $4$ litros, tienen ahora $(3; 3)$ litros. Se pasa agua del primero al segundo
+    hasta que uno se vacíe o el otro se llene. ¿Qué estado queda?
+  en: Two buckets, holding $7$ and $4$ litres, now contain $(3; 3)$ litres. Water is poured from the first
+    to the second until one is empty or the other is full. What state is left?
+casillas:
+- nombre:
+    es: primero
+    en: first
+  respuesta: 2
+- nombre:
+    es: segundo
+    en: second
+  respuesta: 4
+explicacion:
+  es: 'Pasa lo menor entre lo que hay y lo que cabe: $\min(3; 4 - 3) = 1$ litros. Queda $(2; 4)$ ([[acciones-y-sucesores|sucesores]]).'
+  en: 'What is poured is the smaller of what there is and what fits: $\min(3; 4 - 3) = 1$ litres. This
+    leaves $(2; 4)$ ([[acciones-y-sucesores|successors]]).'

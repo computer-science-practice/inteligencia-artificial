@@ -1,0 +1,42 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- problema-de-busqueda
+- solucion-y-coste
+enunciado:
+  es: Se sale de `A` y valen como meta tanto `F` como `G`. ¿Cuál es el coste óptimo?
+  en: Starting at `A`, both `F` and `G` count as goals. What is the optimal cost?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      A:
+      - 0
+      - 1
+      B:
+      - 1
+      - 0
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 1
+      G:
+      - 3
+      - 0
+      F:
+      - 3
+      - 2
+    aristas: A-B:4 A-C:3 B-D:2 C-D:5 B-G:7 D-G:3 D-F:6
+    marcar: F G
+casillas:
+- respuesta: 9
+pistas:
+- es: Busca el mejor camino a cada una y quédate con el menor.
+  en: Find the best path to each and keep the smaller.
+explicacion:
+  es: 'A `G` se llega con $4 + 2 + 3 = 9$ y a `F`, con $4 + 2 + 6 = 12$. Basta con una meta: $9$ ([[problema-de-busqueda|problema
+    de búsqueda]]).'
+  en: '`G` is reached with $4 + 2 + 3 = 9$ and `F`, with $4 + 2 + 6 = 12$. One goal is enough: $9$ ([[problema-de-busqueda|search
+    problem]]).'

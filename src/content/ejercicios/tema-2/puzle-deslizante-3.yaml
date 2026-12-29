@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- acciones-y-sucesores
+enunciado:
+  es: En un puzle de fichas de $4$ filas y $6$ columnas hay un hueco, y se mueve a él una ficha vecina
+    (arriba, abajo, izquierda o derecha). Si el hueco está en un borde, sin ser esquina, ¿cuántos sucesores
+    tiene el estado?
+  en: In a sliding tile puzzle with $4$ rows and $6$ columns there is one gap, and a neighbouring tile
+    (up, down, left or right) slides into it. If the gap is at an edge that is not a corner, how many
+    successors does the state have?
+casillas:
+- respuesta: 3
+pistas:
+- es: Solo cuenta dónde está el hueco.
+  en: Only the position of the gap matters.
+explicacion:
+  es: 'Se puede mover una ficha por cada casilla vecina al hueco: $3$. Da igual el tamaño del puzle ([[acciones-y-sucesores|sucesores]]).'
+  en: 'One tile can move for each square next to the gap: $3$. The size of the puzzle does not matter
+    ([[acciones-y-sucesores|successors]]).'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- abstraccion
+- factor-de-ramificacion
+enunciado:
+  es: Para ir por un edificio de $40$ pasillos rectos de unos $30$ pasos, alguien usa como acción "dar
+    un paso". Otra persona propone "ir hasta el siguiente cruce". ¿Qué se gana?
+  en: To move around a building with $40$ straight corridors of about $30$ steps, someone uses "take one
+    step" as the action. Someone else suggests "go to the next junction". What is gained?
+opciones:
+- texto:
+    es: 'Nada: es el mismo edificio'
+    en: 'Nothing: it is the same building'
+  porque:
+    es: El edificio sí; el trabajo, no.
+    en: The building is; the work is not.
+- texto:
+    es: Muchos menos estados, con las mismas soluciones
+    en: Far fewer states, with the same solutions
+  correcta: true
+  porque:
+    es: En mitad de un pasillo no hay nada que decidir.
+    en: In the middle of a corridor there is nothing to decide.
+- texto:
+    es: Soluciones con menor coste que antes
+    en: Solutions with a lower cost than before
+  porque:
+    es: Los minutos son los mismos.
+    en: The minutes are the same.
+- texto:
+    es: Un factor de ramificación mucho menor en los cruces
+    en: A much smaller branching factor at the junctions
+  porque:
+    es: En un cruce se elige igual que antes.
+    en: At a junction the choice is the same as before.
+pistas:
+- es: Compara cuántos sitios se guardan de cada forma.
+  en: Compare how many places are stored in each case.
+explicacion:
+  es: Se pasa de unos $40 · 30 = 1200$ estados a los cruces. [[abstraccion|Abstraer]] también es agrupar
+    acciones.
+  en: It goes from about $40 · 30 = 1200$ states to just the junctions. [[abstraccion|Abstracting]] also
+    means grouping actions.

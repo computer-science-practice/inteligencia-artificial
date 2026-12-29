@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- estado
+- abstraccion
+enunciado:
+  es: Una furgoneta eléctrica reparte por una ciudad. La batería da para la mitad del recorrido y se puede
+    cargar en dos sitios. Para planear la ruta, ¿qué hay que añadir a "dónde está y qué paquetes quedan"?
+  en: An electric van makes deliveries in a city. The battery lasts half the route and can be charged
+    in two places. To plan the route, what has to be added to "where it is and which parcels are left"?
+opciones:
+- texto:
+    es: Dónde están los dos cargadores
+    en: Where the two chargers are
+  porque:
+    es: 'No cambia nunca: es un dato del problema, no del estado.'
+    en: 'It never changes: it is part of the problem, not of the state.'
+- texto:
+    es: Por qué calles ha pasado ya
+    en: Which streets it has already used
+  porque:
+    es: No cambia lo que puede hacer.
+    en: It does not change what it can do.
+- texto:
+    es: El nombre de cada cliente
+    en: The name of each customer
+  porque:
+    es: No cambia la ruta.
+    en: It does not change the route.
+- texto:
+    es: Cuánta batería le queda
+    en: How much battery it has left
+  correcta: true
+  porque:
+    es: Decide si puede llegar al siguiente sitio.
+    en: It decides whether it can reach the next place.
+pistas:
+- es: Busca algo que cambie con las acciones y que limite las siguientes.
+  en: Look for something that changes with the actions and limits the next ones.
+explicacion:
+  es: Lo que cambia y afecta a lo que se puede hacer va en el [[estado|estado]]; lo fijo, en la descripción
+    del problema.
+  en: What changes and affects what can be done goes in the [[estado|state]]; what is fixed, in the description
+    of the problem.

@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- estado
+- espacio-de-estados
+enunciado:
+  es: Un robot recorre $6$ salas. Una puerta está cerrada y hay **una** llave en una de las salas; una
+    vez cogida, la lleva siempre. La puerta, al abrirse, se queda abierta. El estado es la sala, si tiene
+    la llave y si la puerta está abierta. La puerta solo se abre con la llave. ¿Cuántas combinaciones
+    con sentido hay?
+  en: A robot moves around $6$ rooms. One door is locked and there is **one** key in one of the rooms;
+    once picked up, it always carries it. The door, once opened, stays open. The state is the room, whether
+    it has the key and whether the door is open. The door only opens with the key. How many combinations
+    make sense?
+casillas:
+- respuesta: 18
+pistas:
+- es: De las cuatro combinaciones de llave y puerta, una es imposible.
+  en: Of the four combinations of key and door, one is impossible.
+explicacion:
+  es: 'Puerta abierta sin llave no puede pasar: quedan $3$ combinaciones por sala, $6 · 3 = 18$ ([[estado|estado]]).'
+  en: 'An open door without the key cannot happen: $3$ combinations per room are left, $6 · 3 = 18$ ([[estado|state]]).'

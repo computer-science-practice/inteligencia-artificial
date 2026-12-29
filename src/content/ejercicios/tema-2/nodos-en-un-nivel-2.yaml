@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- factor-de-ramificacion
+enunciado:
+  es: En un árbol de búsqueda, cada nodo tiene $2$ hijos. La raíz es el nivel $0$. ¿Cuántos nodos hay
+    en el nivel $7$?
+  en: In a search tree, each node has $2$ children. The root is level $0$. How many nodes are there at
+    level $7$?
+casillas:
+- respuesta: 128
+explicacion:
+  es: 'Cada nivel multiplica por $2$: $2^7 = 128$ ([[factor-de-ramificacion|factor de ramificación]]).'
+  en: 'Each level multiplies by $2$: $2^7 = 128$ ([[factor-de-ramificacion|branching factor]]).'

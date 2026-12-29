@@ -1,0 +1,23 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- acciones-y-sucesores
+enunciado:
+  es: ¿Cuántos elementos tiene la lista que devuelve `sucesores(9)`?
+  en: How many elements are in the list returned by `sucesores(9)`?
+figura:
+  codigo:
+    es: "def sucesores(n):\n    r = [n + 1, n - 1]\n    if n % 2 == 0:\n        r.append(n // 2)\n   \
+      \ if n % 3 == 0:\n        r.append(n // 3)\n    return [m for m in r if m <= 9]"
+    en: "def sucesores(n):      # successors\n    r = [n + 1, n - 1]\n    if n % 2 == 0:\n        r.append(n\
+      \ // 2)\n    if n % 3 == 0:\n        r.append(n // 3)\n    return [m for m in r if m <= 9]"
+casillas:
+- respuesta: 2
+pistas:
+- es: Con $9$ se cumple uno de los dos `if`.
+  en: With $9$ one of the two `if` conditions holds.
+- es: La última línea quita los mayores que $9$.
+  en: The last line removes those greater than $9$.
+explicacion:
+  es: 'La lista es `[10, 8, 3]` y se quita el $10$: quedan $8$ y $3$ ([[acciones-y-sucesores|sucesores]]).'
+  en: 'The list is `[10, 8, 3]` and $10$ is removed: $8$ and $3$ are left ([[acciones-y-sucesores|successors]]).'

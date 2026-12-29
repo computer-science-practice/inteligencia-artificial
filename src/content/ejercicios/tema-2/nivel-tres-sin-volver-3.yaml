@@ -1,0 +1,45 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- estados-repetidos
+- arbol-de-busqueda
+enunciado:
+  es: 'Se dibuja el árbol desde `A` con una sola regla: ningún nodo repite un estado **de su propio camino**
+    desde la raíz. ¿Cuántos nodos hay en el nivel $3$?'
+  en: 'The tree from `A` is drawn with a single rule: no node repeats a state **of its own path** from
+    the root. How many nodes are there at level $3$?'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      A:
+      - 0
+      - 0
+      B:
+      - 1.2
+      - 0
+      C:
+      - 2.4
+      - 0
+      D:
+      - 0
+      - 1.2
+      E:
+      - 1.2
+      - 1.2
+      F:
+      - 2.4
+      - 1.2
+    aristas: A-B B-C A-D D-E B-E E-F C-F
+casillas:
+- respuesta: 5
+pistas:
+- es: Escribe los caminos de tres pasos sin repetir letra.
+  en: Write the three-step paths without repeating a letter.
+- es: Un mismo estado puede salir en ramas distintas.
+  en: The same state may appear in different branches.
+explicacion:
+  es: 'Son `A-B-C-F`, `A-B-E-D`, `A-B-E-F`, `A-D-E-B`, `A-D-E-F`. Algunos acaban en el mismo estado: esta
+    regla evita los bucles, pero no todas las repeticiones ([[estados-repetidos|estados explorados]]).'
+  en: 'They are `A-B-C-F`, `A-B-E-D`, `A-B-E-F`, `A-D-E-B`, `A-D-E-F`. Some end in the same state: this
+    rule avoids loops, but not all repeats ([[estados-repetidos|explored states]]).'

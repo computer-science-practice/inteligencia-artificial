@@ -1,0 +1,43 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-de-busqueda
+- solucion-y-coste
+enunciado:
+  es: Se dibuja el árbol desde `S` sin repetir estados en un mismo camino. ¿Cuál es el menor coste entre
+    los nodos del nivel $2$?
+  en: The tree from `S` is drawn without repeating states in a path. What is the lowest cost among the
+    nodes at level $2$?
+figura:
+  diagrama:
+    tipo: arbol
+    raiz:
+      n: S
+      h:
+      - n: A
+        e: '3'
+        h:
+        - n: D
+          e: '7'
+      - n: B
+        e: '6'
+        h:
+        - n: D
+          e: '2'
+        - n: E
+          e: '4'
+      - n: C
+        e: '2'
+        h:
+        - n: E
+          e: '5'
+casillas:
+- respuesta: 7
+pistas:
+- es: El coste de un nodo es la suma de las ramas desde la raíz.
+  en: A node's cost is the sum of the branches from the root.
+explicacion:
+  es: Los del nivel $2$ cuestan $3 + 7 = 10$, $6 + 2 = 8$, $6 + 4 = 10$ y $2 + 5 = 7$. El menor es $7$,
+    por `C` ([[arbol-de-busqueda|árbol de búsqueda]]).
+  en: Those at level $2$ cost $3 + 7 = 10$, $6 + 2 = 8$, $6 + 4 = 10$ and $2 + 5 = 7$. The lowest is $7$,
+    through `C` ([[arbol-de-busqueda|search tree]]).
