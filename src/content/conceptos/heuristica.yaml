@@ -1,0 +1,13 @@
+nombre: { es: "Heurística", en: "Heuristic" }
+tipo: definicion
+definicion:
+  es: "Función h(n) que estima el coste que falta desde un estado hasta la meta. Tiene que ser rápida de calcular y valer 0 en la meta."
+  en: "Function h(n) that estimates the cost left from a state to the goal. It has to be quick to compute and be 0 at the goal."
+ejemplo:
+  es: "La distancia en línea recta sobre el mapa para calcular rutas por carretera."
+  en: "The straight-line distance on the map to work out road routes."
+alias: { es: ["búsqueda informada", "h(n)"], en: ["informed search", "h(n)"] }
+relacionados: [funcion-de-evaluacion, busqueda-no-informada, a-estrella, distancia-de-manhattan]
+errores:
+  - es: "Confundirla con g(n): g es lo que ya se ha andado; h, lo que se calcula que falta."
+    en: "Confusing it with g(n): g is what has already been covered; h, what is estimated to be left."

@@ -1,0 +1,9 @@
+nombre: { es: "Búsqueda voraz", en: "Greedy search" }
+tipo: metodo
+definicion:
+  es: "Saca siempre el nodo que parece más cerca de la meta, el de menor h(n). Suele ser rápida, pero no asegura la mejor solución."
+  en: "It always takes out the node that looks closest to the goal, the one with the lowest h(n). It is usually quick, but does not guarantee the best solution."
+relacionados: [heuristica, a-estrella]
+errores:
+  - es: "Sumar el coste ya andado: la voraz solo mira h."
+    en: "Adding the cost already covered: greedy search only looks at h."

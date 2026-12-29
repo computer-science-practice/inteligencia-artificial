@@ -1,0 +1,225 @@
+---
+title: 'Topic 4. Heuristics: greedy search and A*'
+description: 'How to give a search some hints: what a heuristic is, how to come up with one and how greedy search and A* use it.'
+sidebar:
+  label: '4. Heuristics: greedy search and A*'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+With uniform cost, Tilo found the best path to the garden, but it looked at all seven rooms of the museum. In a museum with seven rooms it does not matter. In a building with seven thousand, it does.
+
+Tilo is missing something every visitor has: a floor plan. It does not say how long the corridors take, but it does say in which direction the garden is. Today we give it that information.
+
+## A hint of what is left
+
+<Explica concepto="heuristica">
+
+A **heuristic** is a function $h(n)$ that **estimates** the cost left from state $n$ to the goal. It does not have to be right, but it does have to be **quick** to compute. At the goal it is $0$.
+
+A search that uses a heuristic is an **informed search**.
+
+**Example.** To drive to a city, the straight-line distance on the map. The road winds more, but the straight line already tells you which cities are far away.
+
+</Explica>
+
+For Tilo, $h$ is the minutes it would take **in a straight line**, going through walls. On the map it is the small number under each letter:
+
+<Diagrama nombre="tema-4/museo" />
+
+Do not mix up the two functions:
+
+- $g(n)$ is the cost **from the start** to $n$. It is exact: it has already been covered.
+- $h(n)$ is the estimated cost **from $n$ to the goal**. It is an estimate.
+
+The clock room (`R`) is $g = 5$ minutes from the entrance along the best path, and its hint says that $h = 5$ are left. In fact, $4 + 1 = 5$ are left: there it is right. At the entrance, the hint says $8$ and the real cost is $10$: it falls short.
+
+<Explica concepto="funcion-de-evaluacion">
+
+The **evaluation function** $f(n)$ is the score given to each node in the frontier. **Best-first** searches always take out the node with the **lowest** $f$.
+
+Depending on what is put in $f$, you get one search or another:
+
+- $f(n) = g(n)$: uniform cost;
+- $f(n) = h(n)$: greedy;
+- $f(n) = g(n) + h(n)$: A*.
+
+</Explica>
+
+We keep the rules from topic 3: ties, in alphabetical order; the goal is checked when it comes out, and if a cheaper path to a state in the frontier turns up, its $g$ is changed.
+
+## Greedy search: towards what looks closest
+
+<Explica concepto="busqueda-voraz">
+
+**Greedy search** takes out the node that **looks** closest to the goal: $f(n) = h(n)$.
+
+It usually gets there quickly, but it forgets what it has already covered, so it does **not guarantee** the best solution.
+
+</Explica>
+
+<Recorrido nombre="tema-4/voraz" />
+
+It has only looked at four rooms and has gone straight there. But the path, `E-P-M-J`, costs $3 + 4 + 6 = 13$ minutes. At `P` it chose the machine room (`M`, with $h = 4$) and not the clocks (`R`, with $h = 5$), because on the plan it is closer to the garden. It did not take into account that the corridor leaving `M` is long.
+
+## A*: covered so far plus what is left
+
+<Explica concepto="a-estrella">
+
+**A\*** (read "A star") takes out the node with the lowest sum
+
+$$
+f(n) = g(n) + h(n)
+$$
+
+$f(n)$ estimates the **total** cost of going from the start to the goal **through** $n$. If the heuristic is good, and in topic 5 we will see what that means, it finds the lowest-cost solution while looking at fewer nodes than uniform cost.
+
+</Explica>
+
+<Recorrido nombre="tema-4/aestrella" />
+
+The path is `E-P-R-S-J`, with $10$ minutes: the optimal one. And it has looked at five rooms instead of seven. Neither the shop (`T`) nor the machine room (`M`) has come out: their $f$ is $11$, and no path through them promises to go below that.
+
+Look at the third step. In the frontier are `R`, with $5 + 5 = 10$, and `M`, with $7 + 4 = 11$. Greedy search preferred `M` because it only looked at the $4$. A* adds the $7$ it costs to get there.
+
+| | Score | Rooms it looks at | Path | Cost |
+|---|---|---|---|---|
+| **Uniform cost** | $g$ | $7$ | `E-P-R-S-J` | $10$ |
+| **Greedy** | $h$ | $4$ | `E-P-M-J` | $13$ |
+| **A\*** | $g + h$ | $5$ | `E-P-R-S-J` | $10$ |
+
+## All three, in a single program
+
+Since only the score changes, one program that takes it as an argument is enough:
+
+```python
+from heapq import heappop, heappush
+
+minutes = {
+    "E": {"P": 3, "T": 2},
+    "T": {"E": 2, "R": 5},
+    "P": {"E": 3, "M": 4, "R": 2},
+    "R": {"P": 2, "S": 4, "T": 5},
+    "M": {"J": 6, "P": 4},
+    "S": {"J": 1, "R": 4},
+    "J": {"M": 6, "S": 1},
+}
+h = {"E": 8, "T": 9, "P": 6, "R": 5, "M": 4, "S": 1, "J": 0}
+
+def search(start, goal, score):
+    frontier = [(score(0, start), start, 0, [start])]
+    explored = set()
+    while frontier:
+        # the one with the lowest score comes out
+        _, s, g, path = heappop(frontier)
+        if s in explored:
+            continue
+        explored.add(s)
+        if s == goal:
+            return g, "-".join(path), len(explored)
+        for t, cost in minutes[s].items():
+            if t not in explored:
+                new = g + cost
+                heappush(frontier, (score(new, t), t, new,
+                                    path + [t]))
+
+def uniform(g, s):
+    return g
+
+def greedy(g, s):
+    return h[s]             # only what is left
+
+def a_star(g, s):
+    return g + h[s]         # covered so far plus what is left
+
+for score in (uniform, greedy, a_star):
+    print(search("E", "J", score))
+```
+
+```text
+(10, 'E-P-R-S-J', 7)
+(13, 'E-P-M-J', 4)
+(10, 'E-P-R-S-J', 5)
+```
+
+Each line gives the cost, the path and how many rooms it has looked at.
+
+## Where a heuristic comes from
+
+With a map it is easy: the straight line. In other problems you have to think about **the least** that is left to do.
+
+On a **grid** where you can go up, down, left and right, counting columns and rows works:
+
+<Explica concepto="distancia-de-manhattan">
+
+The **Manhattan distance** between two squares is the sum of the columns and rows that separate them:
+
+$$
+|x_1 - x_2| + |y_1 - y_2|
+$$
+
+It is the number of steps that would be needed if there were no obstacles. The name comes from the streets of Manhattan, which form a grid.
+
+</Explica>
+
+Here each square shows its Manhattan distance to `G`. The wall is not taken into account: that is why it is an estimate.
+
+<Diagrama nombre="tema-4/cuadricula" />
+
+From the bottom left corner, the hint says $3$, but the wall has to be walked around and it takes $7$ steps.
+
+In the **eight-tile puzzle** one tile is moved into the gap at each step. Two classic heuristics:
+
+- **Misplaced tiles**: how many are not in their place. Each one needs at least one move.
+- **Sum of Manhattan distances**: for each tile, how many squares there are to its place. Each move brings a single tile one single square closer.
+
+The gap is not counted in either of them. On this board, the target is to have the tiles in order, with the gap at the end:
+
+<Diagrama nombre="tema-4/puzle" />
+
+Tiles $2$, $5$ and $6$ are misplaced, each one step from its place: both heuristics give $3$. But they do not always match:
+
+```python
+target = "12345678 "
+
+def misplaced(board):
+    # the gap does not count
+    return sum(a != b for a, b in zip(board, target)
+               if a != " ")
+
+def manhattan(board):
+    total = 0
+    for i, tile in enumerate(board):
+        if tile != " ":
+            j = target.index(tile)
+            total += abs(i // 3 - j // 3) + abs(i % 3 - j % 3)
+    return total
+
+for board in ("1 3425786", "81345672 "):
+    print(misplaced(board), manhattan(board))
+```
+
+```text
+3 3
+3 6
+```
+
+On the second board there are three misplaced tiles, but $8$ and $2$ are far from their place: the Manhattan distance notices.
+
+A heuristic is not free: it is computed at **every** node. If it takes too long, what is gained by looking at fewer nodes is lost.
+
+## Tilo, with a floor plan
+
+With the plan, Tilo finds the same $10$-minute path without looking at the shop or the machine room. The hint has changed neither the map nor the costs: only the **order** in which the rooms are tried.
+
+One doubt remains. Tilo's hint nearly always falls short: it says $8$ when $10$ are left. What if it overshot and said $20$ in a room right next to the garden? Tilo would avoid it, and might miss the best path. In topic 5 we see when you can trust a heuristic.
+
+## To practise
+
+- What does A* do if $h$ is $0$ in every state?
+- Carry out the greedy search from `T` to `J`. Does it find the best path?
+- Make up a heuristic for the water jugs problem. Is it quick to compute?
+- If Tilo could move diagonally on a grid, would the Manhattan distance work?

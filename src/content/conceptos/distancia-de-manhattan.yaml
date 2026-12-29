@@ -1,0 +1,7 @@
+nombre: { es: "Distancia de Manhattan", en: "Manhattan distance" }
+tipo: regla
+definicion:
+  es: "Suma de las columnas y las filas que separan dos casillas: los pasos que harían falta sin diagonales ni obstáculos."
+  en: "Sum of the columns and rows that separate two squares: the steps that would be needed without diagonals or obstacles."
+formula: "|x_1 - x_2| + |y_1 - y_2|"
+relacionados: [heuristica]

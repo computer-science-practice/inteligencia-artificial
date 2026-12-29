@@ -1,0 +1,204 @@
+tipo: recorrido
+descripcion: Búsqueda A* de E a J|A* search from E to J
+columnas:
+- Paso|Step
+- Sale|Out
+- Frontera|Frontier
+pasos:
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    heuristica:
+      E: 8
+      T: 9
+      P: 6
+      R: 5
+      M: 4
+      S: 1
+      J: 0
+    marcar: E
+  fila:
+  - 1
+  - E 0+8=8
+  - P 3+6=9, T 2+9=11
+  texto: 'Sale `E`, con coste $0$: entran `P`, `T`.|`E` comes out, with cost $0$: `P`, `T` go in.'
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    heuristica:
+      E: 8
+      T: 9
+      P: 6
+      R: 5
+      M: 4
+      S: 1
+      J: 0
+    marcar: E P
+  fila:
+  - 2
+  - P 3+6=9
+  - R 5+5=10, M 7+4=11, T 2+9=11
+  texto: 'Sale `P`, con coste $3$: entran `M`, `R`.|`P` comes out, with cost $3$: `M`, `R` go in.'
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    heuristica:
+      E: 8
+      T: 9
+      P: 6
+      R: 5
+      M: 4
+      S: 1
+      J: 0
+    marcar: E P R
+  fila:
+  - 3
+  - R 5+5=10
+  - S 9+1=10, M 7+4=11, T 2+9=11
+  texto: 'Sale `R`, con coste $5$: entran `S`.|`R` comes out, with cost $5$: `S` goes in.'
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    heuristica:
+      E: 8
+      T: 9
+      P: 6
+      R: 5
+      M: 4
+      S: 1
+      J: 0
+    marcar: E P R S
+  fila:
+  - 4
+  - S 9+1=10
+  - J 10+0=10, M 7+4=11, T 2+9=11
+  texto: 'Sale `S`, con coste $9$: entran `J`.|`S` comes out, with cost $9$: `J` goes in.'
+- figura:
+    tipo: mapa
+    vertices:
+      E:
+      - 0
+      - 1
+      T:
+      - 1
+      - 2
+      P:
+      - 1
+      - 0
+      R:
+      - 2
+      - 1
+      M:
+      - 2.6
+      - 0
+      S:
+      - 3.2
+      - 2
+      J:
+      - 4.2
+      - 1
+    aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+    heuristica:
+      E: 8
+      T: 9
+      P: 6
+      R: 5
+      M: 4
+      S: 1
+      J: 0
+    resaltar: E-P P-R R-S S-J
+    marcar: E P R S J
+  fila:
+  - 5
+  - J 10+0=10
+  - M 7+4=11, T 2+9=11
+  texto: 'Sale `J`, que es la meta: el camino `E-P-R-S-J` cuesta $10$.|`J` comes out, and it is the goal:
+    the path `E-P-R-S-J` costs $10$.'

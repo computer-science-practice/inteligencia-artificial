@@ -1,0 +1,230 @@
+---
+title: 'Tema 4. Heurísticas: búsqueda voraz y A*'
+description: 'Cómo dar pistas a una búsqueda: qué es una heurística, cómo se inventa y cómo la usan la búsqueda voraz y A*.'
+sidebar:
+  label: '4. Heurísticas: búsqueda voraz y A*'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+Con coste uniforme, Tilo encontró el mejor camino al jardín, pero miró las siete salas del museo. En un museo de siete salas da igual. En un edificio de siete mil, no.
+
+A Tilo le falta algo que cualquier visitante tiene: un plano. No dice cuánto se tarda por los pasillos, pero sí en qué dirección queda el jardín. Hoy le damos ese dato.
+
+## Una pista de lo que falta
+
+<Explica concepto="heuristica">
+
+Una **heurística** es una función $h(n)$ que **estima** el coste que falta desde el estado $n$ hasta la meta. No tiene que acertar, pero sí ser **rápida** de calcular. En la meta vale $0$.
+
+Una búsqueda que usa una heurística es una **búsqueda informada**.
+
+**Ejemplo.** Para ir a una ciudad en coche, la distancia en línea recta sobre el mapa. La carretera da más vueltas, pero la recta ya dice qué ciudades quedan lejos.
+
+</Explica>
+
+Para Tilo, $h$ son los minutos que tardaría **en línea recta**, atravesando paredes. En el mapa es el número pequeño que va debajo de cada letra:
+
+<Diagrama nombre="tema-4/museo" />
+
+No confundas las dos funciones:
+
+- $g(n)$ es el coste **desde el inicio** hasta $n$. Es exacto: ya se ha andado.
+- $h(n)$ es el coste estimado **desde $n$ hasta la meta**. Es una estimación.
+
+La sala de los relojes (`R`) está a $g = 5$ minutos de la entrada por el mejor camino, y su pista dice que faltan $h = 5$. En realidad, faltan $4 + 1 = 5$: ahí acierta. En la entrada, la pista dice $8$ y el coste real es $10$: se queda corta.
+
+
+<Explica concepto="funcion-de-evaluacion">
+
+La **función de evaluación** $f(n)$ es la nota que se pone a cada nodo de la frontera. Las búsquedas **primero el mejor** sacan siempre el nodo con la **menor** $f$.
+
+Según qué se ponga en $f$, sale una búsqueda u otra:
+
+- $f(n) = g(n)$: coste uniforme;
+- $f(n) = h(n)$: voraz;
+- $f(n) = g(n) + h(n)$: A*.
+
+</Explica>
+
+Seguimos con las normas del tema 3: los empates, por orden alfabético; la meta se comprueba al sacarla, y si aparece un camino más barato a un estado de la frontera, se cambia su $g$.
+
+## Búsqueda voraz: hacia donde parece más cerca
+
+<Explica concepto="busqueda-voraz">
+
+La **búsqueda voraz** saca el nodo que **parece** más cerca de la meta: $f(n) = h(n)$.
+
+Suele llegar rápido, pero olvida lo que ya ha andado, así que **no asegura** la mejor solución.
+
+</Explica>
+
+<Recorrido nombre="tema-4/voraz" />
+
+Solo ha mirado cuatro salas y ha ido directa. Pero el camino, `E-P-M-J`, cuesta $3 + 4 + 6 = 13$ minutos. En `P` eligió la sala de máquinas (`M`, con $h = 4$) y no los relojes (`R`, con $h = 5$), porque en el plano está más cerca del jardín. No tuvo en cuenta que el pasillo que sale de `M` es largo.
+
+
+## A*: lo andado más lo que falta
+
+<Explica concepto="a-estrella">
+
+**A\*** (se lee "A estrella") saca el nodo con la menor suma
+
+$$
+f(n) = g(n) + h(n)
+$$
+
+$f(n)$ estima el coste **total** de ir del inicio a la meta **pasando por** $n$. Si la heurística es buena, y en el tema 5 veremos qué significa eso, encuentra la solución de menor coste mirando menos nodos que coste uniforme.
+
+</Explica>
+
+<Recorrido nombre="tema-4/aestrella" />
+
+El camino es `E-P-R-S-J`, con $10$ minutos: el óptimo. Y ha mirado cinco salas en lugar de siete. Ni la tienda (`T`) ni la sala de máquinas (`M`) han salido: su $f$ es $11$, y ningún camino que pase por ellas promete bajar de ahí.
+
+
+Fíjate en el tercer paso. En la frontera están `R`, con $5 + 5 = 10$, y `M`, con $7 + 4 = 11$. La voraz prefirió `M` porque solo miraba el $4$. A* suma los $7$ que cuesta llegar.
+
+| | Nota | Salas que mira | Camino | Coste |
+|---|---|---|---|---|
+| **Coste uniforme** | $g$ | $7$ | `E-P-R-S-J` | $10$ |
+| **Voraz** | $h$ | $4$ | `E-P-M-J` | $13$ |
+| **A\*** | $g + h$ | $5$ | `E-P-R-S-J` | $10$ |
+
+
+## Las tres, en un solo programa
+
+Como solo cambia la nota, basta con un programa que la reciba como dato:
+
+```python
+from heapq import heappop, heappush
+
+minutos = {
+    "E": {"P": 3, "T": 2},
+    "T": {"E": 2, "R": 5},
+    "P": {"E": 3, "M": 4, "R": 2},
+    "R": {"P": 2, "S": 4, "T": 5},
+    "M": {"J": 6, "P": 4},
+    "S": {"J": 1, "R": 4},
+    "J": {"M": 6, "S": 1},
+}
+h = {"E": 8, "T": 9, "P": 6, "R": 5, "M": 4, "S": 1, "J": 0}
+
+def busca(inicio, meta, nota):
+    frontera = [(nota(0, inicio), inicio, 0, [inicio])]
+    explorados = set()
+    while frontera:
+        # sale el de menor nota
+        _, s, g, camino = heappop(frontera)
+        if s in explorados:
+            continue
+        explorados.add(s)
+        if s == meta:
+            return g, "-".join(camino), len(explorados)
+        for t, coste in minutos[s].items():
+            if t not in explorados:
+                nuevo = g + coste
+                heappush(frontera, (nota(nuevo, t), t, nuevo,
+                                    camino + [t]))
+
+def uniforme(g, s):
+    return g
+
+def voraz(g, s):
+    return h[s]             # solo lo que falta
+
+def estrella(g, s):
+    return g + h[s]         # lo andado más lo que falta
+
+for nota in (uniforme, voraz, estrella):
+    print(busca("E", "J", nota))
+```
+
+```text
+(10, 'E-P-R-S-J', 7)
+(13, 'E-P-M-J', 4)
+(10, 'E-P-R-S-J', 5)
+```
+
+Cada línea da el coste, el camino y cuántas salas ha mirado.
+
+## De dónde sale una heurística
+
+Con un mapa es fácil: la línea recta. En otros problemas hay que pensar **qué es lo mínimo** que falta por hacer.
+
+En una **cuadrícula** en la que se puede ir arriba, abajo, a la izquierda y a la derecha, sirve contar columnas y filas:
+
+<Explica concepto="distancia-de-manhattan">
+
+La **distancia de Manhattan** entre dos casillas es la suma de las columnas y las filas que las separan:
+
+$$
+|x_1 - x_2| + |y_1 - y_2|
+$$
+
+Son los pasos que harían falta si no hubiera ningún obstáculo. El nombre viene de las calles de Manhattan, que forman una cuadrícula.
+
+</Explica>
+
+Aquí cada casilla lleva su distancia de Manhattan hasta `G`. El muro no se tiene en cuenta: por eso es una estimación.
+
+<Diagrama nombre="tema-4/cuadricula" />
+
+Desde la esquina de abajo a la izquierda, la pista dice $3$, pero hay que rodear el muro y son $7$ pasos.
+
+
+En el **puzle de ocho piezas** se mueve una pieza al hueco en cada paso. Dos heurísticas clásicas:
+
+- **Piezas descolocadas**: cuántas no están en su sitio. Cada una necesita, como mínimo, un movimiento.
+- **Suma de distancias de Manhattan**: para cada pieza, cuántas casillas hay hasta su sitio. Cada movimiento acerca una sola pieza una sola casilla.
+
+El hueco no se cuenta en ninguna de las dos. En este tablero, el objetivo es tener las piezas en orden, con el hueco al final:
+
+<Diagrama nombre="tema-4/puzle" />
+
+Están descolocadas la $2$, la $5$ y la $6$, cada una a un paso de su sitio: las dos heurísticas dan $3$. Pero no siempre coinciden:
+
+```python
+objetivo = "12345678 "
+
+def descolocadas(tablero):
+    # el hueco no cuenta
+    return sum(a != b for a, b in zip(tablero, objetivo)
+               if a != " ")
+
+def manhattan(tablero):
+    total = 0
+    for i, pieza in enumerate(tablero):
+        if pieza != " ":
+            j = objetivo.index(pieza)
+            total += abs(i // 3 - j // 3) + abs(i % 3 - j % 3)
+    return total
+
+for tablero in ("1 3425786", "81345672 "):
+    print(descolocadas(tablero), manhattan(tablero))
+```
+
+```text
+3 3
+3 6
+```
+
+En el segundo tablero hay tres piezas descolocadas, pero la $8$ y la $2$ están lejos de su sitio: la distancia de Manhattan lo nota.
+
+Una heurística no es gratis: se calcula en **cada** nodo. Si tarda demasiado, se pierde lo que se gana al mirar menos.
+
+## Tilo, con plano
+
+Con el plano, Tilo encuentra el mismo camino de $10$ minutos sin mirar la tienda ni la sala de máquinas. La pista no ha cambiado el mapa ni los costes: solo el **orden** en que se prueban las salas.
+
+Queda una duda. La pista de Tilo se queda corta casi siempre: dice $8$ cuando faltan $10$. ¿Y si se pasara de largo y dijera $20$ en una sala que está al lado del jardín? Tilo la evitaría, y podría perderse el mejor camino. En el tema 5 vemos cuándo te puedes fiar de una heurística.
+
+## Para practicar
+
+- ¿Qué hace A* si $h$ vale $0$ en todos los estados?
+- Haz la búsqueda voraz de `T` a `J`. ¿Encuentra el mejor camino?
+- Inventa una heurística para el problema de los cubos de agua. ¿Es rápida de calcular?
+- Si Tilo pudiera moverse en diagonal por una cuadrícula, ¿serviría la distancia de Manhattan?

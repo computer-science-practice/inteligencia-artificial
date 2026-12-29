@@ -1,0 +1,10 @@
+nombre: { es: "Función de evaluación", en: "Evaluation function" }
+tipo: definicion
+definicion:
+  es: "Nota f(n) que se pone a cada nodo de la frontera. Las búsquedas primero el mejor sacan siempre el de menor nota."
+  en: "Score f(n) given to each node in the frontier. Best-first searches always take out the one with the lowest score."
+ejemplo:
+  es: "f = g en coste uniforme, f = h en voraz y f = g + h en A*."
+  en: "f = g in uniform cost, f = h in greedy and f = g + h in A*."
+alias: { es: ["primero el mejor"], en: ["best-first"] }
+relacionados: [heuristica, busqueda-voraz, a-estrella, coste-uniforme]

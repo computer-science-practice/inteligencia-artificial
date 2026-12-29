@@ -1,0 +1,11 @@
+nombre: { es: "A*", en: "A*" }
+tipo: metodo
+definicion:
+  es: "Saca siempre el nodo con la menor f(n) = g(n) + h(n): el coste ya andado más el que se estima que falta."
+  en: "It always takes out the node with the lowest f(n) = g(n) + h(n): the cost already covered plus the estimated cost left."
+formula: "f(n) = g(n) + h(n)"
+alias: { es: ["A estrella"], en: ["A star"] }
+relacionados: [heuristica, coste-uniforme, busqueda-voraz, funcion-de-evaluacion]
+errores:
+  - es: "Sumar las h de los nodos por los que se ha pasado: solo cuenta la h del último."
+    en: "Adding up the h of the nodes gone through: only the h of the last one counts."
