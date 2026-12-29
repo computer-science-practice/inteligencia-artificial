@@ -1,0 +1,20 @@
+tipo: arbol
+raiz:
+  n: E
+  h:
+  - n: P
+    e: '3'
+    h:
+    - n: E
+      e: '3'
+    - n: M
+      e: '4'
+    - n: R
+      e: '2'
+  - n: T
+    e: '2'
+    h:
+    - n: E
+      e: '2'
+    - n: R
+      e: '5'

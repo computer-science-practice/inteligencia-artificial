@@ -1,0 +1,10 @@
+nombre: { es: "Solución y coste", en: "Solution and cost" }
+tipo: definicion
+definicion:
+  es: "Solución es una secuencia de acciones del estado inicial a la meta; su coste es la suma de los de sus acciones. La óptima es la de menor coste."
+  en: "A solution is a sequence of actions from the initial state to the goal; its cost is the sum of those of its actions. The optimal one has the lowest cost."
+alias: { es: ["solución óptima", "coste del camino"], en: ["optimal solution", "path cost"] }
+relacionados: [problema-de-busqueda]
+errores:
+  - es: "Creer que la de menos pasos es siempre la óptima."
+    en: "Believing that the one with fewest steps is always optimal."

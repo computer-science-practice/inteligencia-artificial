@@ -1,0 +1,223 @@
+---
+title: 'Tema 2. Formular un problema: estados y acciones'
+description: 'Cómo se convierte un problema en estados y acciones: estado inicial, sucesores, meta, coste, espacio de estados, árbol de búsqueda y frontera.'
+sidebar:
+  label: '2. Formular un problema: estados y acciones'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Unos visitantes están en la entrada y le piden a Tilo que los lleve al jardín. En su memoria hay un plano con las salas y los minutos que se tarda en ir de una a otra:
+
+<Diagrama nombre="tema-2/museo" />
+
+| | | | |
+|---|---|---|---|
+| **E** entrada | **T** tienda | **P** pintura | **R** relojes |
+| **M** mapas | **S** esculturas | **J** jardín | |
+
+Tú miras el plano y ves un camino. Un programa no ve nada: solo puede probar. Antes de probar hay que contarle el problema de una forma que pueda manejar.
+
+## Las piezas de un problema
+
+<Explica concepto="problema-de-busqueda">
+
+Un **problema de búsqueda** se describe con cinco piezas:
+
+1. El **estado inicial**: cómo está todo al empezar.
+2. Las **acciones** posibles en cada estado.
+3. El **resultado** de cada acción: a qué estado lleva.
+4. La **meta**: una prueba que dice si un estado sirve como final.
+5. El **coste** de cada acción.
+
+**Ejemplo.** Para Tilo: está en `E`; puede ir a cualquier sala vecina; al ir, pasa a estar en ella; termina si está en `J`; cada paso cuesta los minutos del plano.
+
+</Explica>
+
+<Explica concepto="estado">
+
+Un **estado** es una descripción de la situación con lo **justo** para seguir desde ahí: qué se puede hacer y si se ha terminado. No cuenta cómo se ha llegado.
+
+**Ejemplo.** Para ir al jardín, el estado es la sala en la que está Tilo. Si va por la tienda o por la pintura a la sala de los relojes, el estado es el mismo: `R`.
+
+</Explica>
+
+<Explica concepto="acciones-y-sucesores">
+
+Los **sucesores** de un estado son los estados a los que se llega desde él con **una** acción.
+
+**Ejemplo.** Desde `P` se puede ir a `E`, a `M` y a `R`: sus sucesores son esos tres.
+
+</Explica>
+
+En un programa, un problema son tres cosas: un estado de partida, una función que dice si un estado es la meta y otra que da los sucesores con su coste.
+
+```python
+minutos = {
+    "E": {"P": 3, "T": 2},
+    "T": {"E": 2, "R": 5},
+    "P": {"E": 3, "M": 4, "R": 2},
+    "R": {"P": 2, "S": 4, "T": 5},
+    "M": {"J": 6, "P": 4},
+    "S": {"J": 1, "R": 4},
+    "J": {"M": 6, "S": 1},
+}
+
+inicio = "E"
+
+def es_meta(sala):
+    return sala == "J"
+
+def sucesores(sala):
+    return minutos[sala].items()
+
+print(list(sucesores("P")))
+```
+
+```text
+[('E', 3), ('M', 4), ('R', 2)]
+```
+
+Cambiando esas tres cosas, el mismo programa de búsqueda sirve para un plano, un puzle o un horario. Por eso merece la pena separarlas.
+
+## Soluciones y costes
+
+<Explica concepto="solucion-y-coste">
+
+Una **solución** es una secuencia de acciones que lleva del estado inicial a uno que es meta. Su **coste** es la suma de los costes de sus acciones. La solución **óptima** es la de menor coste.
+
+**Ejemplo.** `E-P-M-J` y `E-P-R-S-J` son soluciones. La primera cuesta $3 + 4 + 6 = 13$ minutos y la segunda, $3 + 2 + 4 + 1 = 10$. La segunda da un paso más y es la óptima.
+
+</Explica>
+
+Menos pasos y menos coste no son lo mismo. Solo coinciden si todas las acciones cuestan igual.
+
+## Todos los estados a la vez
+
+<Explica concepto="espacio-de-estados">
+
+El **espacio de estados** son todos los estados a los que se puede llegar desde el inicial. Se puede dibujar como un **grafo**: un vértice por estado y una flecha por acción.
+
+En el caso de Tilo, ese grafo es el propio plano. En la mayoría de los problemas nadie lo dibuja, porque es enorme: se va descubriendo con la función de los sucesores.
+
+</Explica>
+
+Los grafos se explican en [Grafos y Complejidad](https://computer-science-practice.github.io/grafos/).
+
+Otro ejemplo, sin plano. En el taller hay un cubo de $4$ litros, otro de $3$ y un grifo. Ninguno tiene marcas. ¿Cómo se consiguen justo $2$ litros?
+
+- **Estado**: los litros de cada cubo, $(g; p)$. Se empieza en $(0; 0)$.
+- **Acciones**: llenar uno, vaciar uno o pasar agua de uno a otro hasta que uno se quede vacío o el otro lleno.
+- **Meta**: que en alguno haya $2$ litros.
+- **Coste**: $1$ por acción.
+
+
+```python
+def sucesores(cubos):
+    g, p = cubos
+    x = min(g, 3 - p)       # lo que pasa del grande al pequeño
+    y = min(p, 4 - g)       # lo que pasa del pequeño al grande
+    siguientes = {
+        (4, p), (g, 3),     # llenar
+        (0, p), (g, 0),     # vaciar
+        (g - x, p + x),     # pasar del grande al pequeño
+        (g + y, p - y),     # pasar del pequeño al grande
+    }
+    return siguientes - {cubos}
+
+print(sorted(sucesores((3, 0))))
+```
+
+```text
+[(0, 0), (0, 3), (3, 3), (4, 0)]
+```
+
+Una solución: $(0; 0) \to (0; 3) \to (3; 0) \to (3; 3) \to (4; 2)$. Se llena el pequeño, se pasa al grande, se vuelve a llenar el pequeño y se completa el grande: en el pequeño quedan $2$.
+
+De las $5 · 4 = 20$ parejas posibles, solo se puede llegar a $14$. Por ejemplo, a $(1; 1)$ no se llega nunca, porque después de cada acción siempre hay un cubo lleno o vacío.
+
+## Elegir bien el estado
+
+<Explica concepto="abstraccion">
+
+**Abstraer** es dejar fuera del estado lo que no cambia la solución. Si falta algo, el programa se equivoca; si sobra, hay muchísimos más estados y tarda más.
+
+**Ejemplo.** Para ir al jardín no importa el color de las paredes ni cuánta batería queda, si sobra. Si la batería está baja, sí: habría que añadirla.
+
+</Explica>
+
+El estado depende de **lo que se pide**, no solo del sitio:
+
+| Encargo | Estado | Cuántos |
+|---|---|---|
+| llegar al jardín | la sala | $7$ |
+| pasar por **todas** las salas | la sala y qué salas se han visto | menos de $7 · 2^7 = 896$ |
+| llevar un paquete de `T` a `M` | la sala y si lleva el paquete, no lo ha cogido o ya lo ha dejado | como mucho $7 · 3 = 21$ |
+
+El plano es el mismo. En el segundo encargo, estar en `R` habiendo visto la pintura no es lo mismo que estar en `R` sin haberla visto: falta trabajo distinto.
+
+## El árbol de búsqueda
+
+<Explica concepto="arbol-de-busqueda">
+
+Buscar es ir probando. El **árbol de búsqueda** dibuja esas pruebas: la raíz es el estado inicial, y los hijos de un nodo son sus sucesores. Sacar los sucesores de un nodo se llama **expandirlo**.
+
+Un **nodo** no es un estado: es una **forma de llegar** a un estado. Guarda el estado, el nodo del que viene, el coste del camino y la profundidad. El mismo estado puede salir en muchos nodos.
+
+</Explica>
+
+Los dos primeros niveles para Tilo, con los minutos en cada rama:
+
+<Diagrama nombre="tema-2/arbol" />
+
+`E` sale tres veces: al empezar y volviendo desde la pintura y desde la tienda. `R` sale dos, con costes distintos: $3 + 2 = 5$ por la pintura y $2 + 5 = 7$ por la tienda.
+
+
+<Explica concepto="frontera">
+
+La **frontera** es el conjunto de nodos ya descubiertos y sin expandir: los sitios por los que se puede seguir. Toda búsqueda repite lo mismo:
+
+1. Saca un nodo de la frontera.
+2. Si es la meta, termina.
+3. Si no, lo expande y mete sus sucesores en la frontera.
+
+Lo único que cambia de un algoritmo a otro es **qué nodo se saca**. Si la frontera se queda vacía, no hay solución.
+
+</Explica>
+
+<Explica concepto="estados-repetidos">
+
+Si se puede volver atrás, el árbol es **infinito** aunque haya pocos estados: `E-P-E-P-E…` Para evitarlo se guardan los **explorados**, es decir, los estados ya expandidos, y no se vuelve a meter en la frontera uno de ellos.
+
+**Ejemplo.** En el árbol de arriba, al expandir `P` ya no se mete `E`. Quedan `M` y `R`.
+
+</Explica>
+
+## Por qué crece tanto
+
+<Explica concepto="factor-de-ramificacion">
+
+El **factor de ramificación** $b$ es cuántos sucesores tiene, como mucho, un estado. Si todos los nodos tienen $b$ hijos, en el nivel $d$ hay $b^d$ nodos, y hasta él, contando la raíz,
+
+$$
+1 + b + b^2 + \cdots + b^d = \frac{b^{d+1} - 1}{b - 1} \qquad (b > 1)
+$$
+
+**Ejemplo.** Con $b = 10$ y $d = 5$, hay $\dfrac{10^6 - 1}{9} = 111111$ nodos. Con un nivel más, diez veces más.
+
+</Explica>
+
+Casi todos los nodos están en el último nivel. Por eso no basta con un ordenador más rápido: con $b = 10$, uno diez veces más rápido llega **un** nivel más lejos en el mismo tiempo. Lo que ayuda es buscar mejor.
+
+## Tilo ya tiene un problema
+
+El encargo de los visitantes queda así: empezar en `E`, moverse a una sala vecina, terminar en `J`, contar los minutos. Son $7$ estados y la mejor solución tarda $10$ minutos. Falta el **orden** en que se prueban los nodos para encontrarla sin mirar el plano. De eso trata el tema 3.
+
+## Para practicar
+
+- Formula como problema de búsqueda ordenar una lista intercambiando dos elementos vecinos.
+- ¿Qué habría que añadir al estado si el ascensor del museo solo funcionara a las horas en punto?
+- ¿Puede haber dos nodos con el mismo estado y distinto coste? ¿Y dos estados iguales con sucesores distintos?
+- Con los cubos de $4$ y $3$ litros, ¿cuántas acciones hacen falta para tener $1$ litro?

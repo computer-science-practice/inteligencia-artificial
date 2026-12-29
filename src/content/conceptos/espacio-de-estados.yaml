@@ -1,0 +1,9 @@
+nombre: { es: "Espacio de estados", en: "State space" }
+tipo: definicion
+definicion:
+  es: "Todos los estados a los que se puede llegar desde el inicial. Se ve como un grafo, con un vértice por estado y una flecha por acción."
+  en: "All the states that can be reached from the initial one. It can be seen as a graph, with a vertex per state and an arrow per action."
+ejemplo:
+  es: "Con cubos de 4 y 3 litros son 14 estados, no las 20 parejas posibles."
+  en: "With 4 and 3-litre buckets there are 14 states, not the 20 possible pairs."
+relacionados: [estado, { id: grafos/grafo, nombre: { es: "grafo", en: "graph" } }]

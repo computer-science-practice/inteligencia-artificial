@@ -1,0 +1,12 @@
+nombre: { es: "Estado", en: "State" }
+tipo: definicion
+definicion:
+  es: "Descripción de la situación con lo justo para seguir desde ahí: qué se puede hacer y si se ha terminado."
+  en: "A description of the situation with just enough to carry on from there: what can be done and whether it is finished."
+ejemplo:
+  es: "En el ajedrez, las piezas del tablero, a quién le toca y si se puede enrocar."
+  en: "In chess, the pieces on the board, whose turn it is and whether castling is allowed."
+relacionados: [espacio-de-estados, abstraccion, arbol-de-busqueda]
+errores:
+  - es: "Meter en el estado cómo se ha llegado, si eso no cambia lo que falta."
+    en: "Putting how you got there into the state, when it does not change what is left."

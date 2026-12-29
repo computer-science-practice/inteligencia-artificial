@@ -1,0 +1,7 @@
+nombre: { es: "Estados explorados", en: "Explored states" }
+tipo: metodo
+definicion:
+  es: "Los ya expandidos. Se guardan para no volver a meterlos en la frontera, porque si no el árbol puede ser infinito."
+  en: "Those already expanded. They are stored so as not to put them in the frontier again, because otherwise the tree can be infinite."
+alias: { es: ["nodos cerrados", "estados repetidos"], en: ["closed nodes", "closed list", "repeated states"] }
+relacionados: [frontera, arbol-de-busqueda]

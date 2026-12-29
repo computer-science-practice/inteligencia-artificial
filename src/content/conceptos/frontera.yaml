@@ -1,0 +1,7 @@
+nombre: { es: "Frontera", en: "Frontier" }
+tipo: definicion
+definicion:
+  es: "Nodos ya descubiertos y sin expandir. Cada algoritmo de búsqueda elige de una manera cuál se saca."
+  en: "Nodes already discovered and not yet expanded. Each search algorithm has its own way of choosing which one to take out."
+alias: { es: ["nodos abiertos"], en: ["open nodes", "open list", "fringe"] }
+relacionados: [arbol-de-busqueda, estados-repetidos]

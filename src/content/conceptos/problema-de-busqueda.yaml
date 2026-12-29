@@ -1,0 +1,9 @@
+nombre: { es: "Problema de búsqueda", en: "Search problem" }
+tipo: definicion
+definicion:
+  es: "Un problema descrito con cinco piezas: estado inicial, acciones, resultado de cada acción, prueba de meta y coste."
+  en: "A problem described with five parts: initial state, actions, result of each action, goal test and cost."
+ejemplo:
+  es: "Ir de la entrada al jardín: empezar en E, moverse a una sala vecina, terminar en J y sumar los minutos."
+  en: "Going from the entrance to the garden: start at E, move to a neighbouring room, finish at J and add up the minutes."
+relacionados: [estado, acciones-y-sucesores, solucion-y-coste]

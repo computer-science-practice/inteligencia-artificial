@@ -1,0 +1,10 @@
+nombre: { es: "Factor de ramificación", en: "Branching factor" }
+tipo: definicion
+definicion:
+  es: "Cuántos sucesores tiene, como mucho, un estado. Con b hijos por nodo, en el nivel d hay b elevado a d nodos."
+  en: "The largest number of successors a state has. With b children per node, there are b to the power of d nodes at level d."
+formula: "1 + b + b^2 + \\cdots + b^d = \\frac{b^{d+1} - 1}{b - 1}"
+ejemplo:
+  es: "Con b = 10 y d = 5 hay 111 111 nodos."
+  en: "With b = 10 and d = 5 there are 111,111 nodes."
+relacionados: [arbol-de-busqueda, acciones-y-sucesores]

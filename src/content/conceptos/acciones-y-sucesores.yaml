@@ -1,0 +1,10 @@
+nombre: { es: "Sucesores", en: "Successors" }
+tipo: definicion
+definicion:
+  es: "Estados a los que se llega desde uno con una sola acción."
+  en: "States reached from one with a single action."
+ejemplo:
+  es: "Desde la pintura se llega a la entrada, a los mapas y a los relojes."
+  en: "From the paintings you reach the entrance, the maps and the clocks."
+alias: { es: ["sucesor"], en: ["successor"] }
+relacionados: [estado, factor-de-ramificacion]

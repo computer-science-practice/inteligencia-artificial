@@ -1,0 +1,221 @@
+---
+title: 'Topic 2. Stating a problem: states and actions'
+description: 'How to turn a problem into states and actions: initial state, successors, goal, cost, state space, search tree and frontier.'
+sidebar:
+  label: '2. Stating a problem: states and actions'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Some visitors are at the entrance and ask Tilo to take them to the garden. In its memory there is a plan with the rooms and the minutes it takes to go from one to another:
+
+<Diagrama nombre="tema-2/museo" />
+
+| | | | |
+|---|---|---|---|
+| **E** entrance | **T** shop | **P** paintings | **R** clocks |
+| **M** maps | **S** sculptures | **J** garden | |
+
+You look at the plan and see a route. A program sees nothing: it can only try. Before trying, the problem has to be told in a way it can handle.
+
+## The parts of a problem
+
+<Explica concepto="problema-de-busqueda">
+
+A **search problem** is described with five parts:
+
+1. The **initial state**: how everything is at the start.
+2. The possible **actions** in each state.
+3. The **result** of each action: which state it leads to.
+4. The **goal**: a test that says whether a state will do as an ending.
+5. The **cost** of each action.
+
+**Example.** For Tilo: it is in `E`; it can go to any neighbouring room; by going, it is now there; it finishes if it is in `J`; each step costs the minutes on the plan.
+
+</Explica>
+
+<Explica concepto="estado">
+
+A **state** is a description of the situation with **just enough** to carry on from there: what can be done and whether it is finished. How you got there does not count.
+
+**Example.** To go to the garden, the state is the room Tilo is in. Whether it gets to the clock room through the shop or through the paintings, the state is the same: `R`.
+
+</Explica>
+
+<Explica concepto="acciones-y-sucesores">
+
+The **successors** of a state are the states reached from it with **one** action.
+
+**Example.** From `P` you can go to `E`, to `M` and to `R`: those three are its successors.
+
+</Explica>
+
+In a program, a problem is three things: a starting state, a function that says whether a state is the goal and another that gives the successors with their cost.
+
+```python
+minutes = {
+    "E": {"P": 3, "T": 2},
+    "T": {"E": 2, "R": 5},
+    "P": {"E": 3, "M": 4, "R": 2},
+    "R": {"P": 2, "S": 4, "T": 5},
+    "M": {"J": 6, "P": 4},
+    "S": {"J": 1, "R": 4},
+    "J": {"M": 6, "S": 1},
+}
+
+start = "E"
+
+def is_goal(room):
+    return room == "J"
+
+def successors(room):
+    return minutes[room].items()
+
+print(list(successors("P")))
+```
+
+```text
+[('E', 3), ('M', 4), ('R', 2)]
+```
+
+By changing those three things, the same search program works for a floor plan, a puzzle or a timetable. That is why it is worth keeping them apart.
+
+## Solutions and costs
+
+<Explica concepto="solucion-y-coste">
+
+A **solution** is a sequence of actions that leads from the initial state to one that is a goal. Its **cost** is the sum of the costs of its actions. The **optimal** solution is the one with the lowest cost.
+
+**Example.** `E-P-M-J` and `E-P-R-S-J` are solutions. The first costs $3 + 4 + 6 = 13$ minutes and the second, $3 + 2 + 4 + 1 = 10$. The second takes one more step and is the optimal one.
+
+</Explica>
+
+Fewer steps and lower cost are not the same. They only match if all actions cost the same.
+
+## All the states at once
+
+<Explica concepto="espacio-de-estados">
+
+The **state space** is all the states that can be reached from the initial one. It can be drawn as a **graph**: a vertex for each state and an arrow for each action.
+
+In Tilo's case, that graph is the plan itself. In most problems nobody draws it, because it is huge: it is discovered little by little with the successor function.
+
+</Explica>
+
+Graphs are explained in [Graphs and Complexity](https://computer-science-practice.github.io/grafos/en/).
+
+Another example, without a plan. In the workshop there is a $4$-litre bucket, a $3$-litre one and a tap. Neither has marks. How do you get exactly $2$ litres?
+
+- **State**: the litres in each bucket, $(g; p)$, first the big one and then the small one. It starts at $(0; 0)$.
+- **Actions**: filling one, emptying one or pouring water from one to the other until one is empty or the other is full.
+- **Goal**: having $2$ litres in one of them.
+- **Cost**: $1$ per action.
+
+```python
+def successors(buckets):
+    g, p = buckets
+    x = min(g, 3 - p)       # poured from big to small
+    y = min(p, 4 - g)       # poured from small to big
+    following = {
+        (4, p), (g, 3),     # fill
+        (0, p), (g, 0),     # empty
+        (g - x, p + x),     # pour big into small
+        (g + y, p - y),     # pour small into big
+    }
+    return following - {buckets}
+
+print(sorted(successors((3, 0))))
+```
+
+```text
+[(0, 0), (0, 3), (3, 3), (4, 0)]
+```
+
+One solution: $(0; 0) \to (0; 3) \to (3; 0) \to (3; 3) \to (4; 2)$. Fill the small one, pour it into the big one, fill the small one again and top up the big one: $2$ are left in the small one.
+
+Of the $5 · 4 = 20$ possible pairs, only $14$ can be reached. For example, $(1; 1)$ is never reached, because after each action there is always a full or an empty bucket.
+
+## Choosing the state well
+
+<Explica concepto="abstraccion">
+
+**Abstracting** is leaving out of the state whatever does not change the solution. If something is missing, the program gets it wrong; if there is too much, there are far more states and it takes longer.
+
+**Example.** To go to the garden, the colour of the walls does not matter, nor does the battery left, if there is plenty. If the battery is low, it does: it would have to be added.
+
+</Explica>
+
+The state depends on **what is asked**, not just on the place:
+
+| Task | State | How many |
+|---|---|---|
+| get to the garden | the room | $7$ |
+| go through **all** the rooms | the room and which rooms have been seen | fewer than $7 · 2^7 = 896$ |
+| carry a parcel from `T` to `M` | the room and whether it is carrying the parcel, has not picked it up or has already dropped it | $7 · 3 = 21$ at most |
+
+The plan is the same. In the second task, being in `R` having seen the paintings is not the same as being in `R` without having seen them: the work left is different.
+
+## The search tree
+
+<Explica concepto="arbol-de-busqueda">
+
+Searching is trying things out. The **search tree** draws those attempts: the root is the initial state, and the children of a node are its successors. Getting the successors of a node is called **expanding** it.
+
+A **node** is not a state: it is a **way of reaching** a state. It stores the state, the node it comes from, the cost of the path and the depth. The same state can appear in many nodes.
+
+</Explica>
+
+The first two levels for Tilo, with the minutes on each branch:
+
+<Diagrama nombre="tema-2/arbol" />
+
+`E` appears three times: at the start and coming back from the paintings and from the shop. `R` appears twice, with different costs: $3 + 2 = 5$ through the paintings and $2 + 5 = 7$ through the shop.
+
+<Explica concepto="frontera">
+
+The **frontier** is the set of nodes already discovered and not yet expanded: the places you can carry on from. Every search repeats the same thing:
+
+1. Take a node out of the frontier.
+2. If it is the goal, stop.
+3. If not, expand it and put its successors in the frontier.
+
+The only thing that changes from one algorithm to another is **which node is taken out**. If the frontier becomes empty, there is no solution.
+
+</Explica>
+
+<Explica concepto="estados-repetidos">
+
+If you can go back, the tree is **infinite** even with few states: `E-P-E-P-E…` To avoid it, the **explored** states, that is, those already expanded, are stored, and none of them is put in the frontier again.
+
+**Example.** In the tree above, when `P` is expanded, `E` is no longer added. `M` and `R` are left.
+
+</Explica>
+
+## Why it grows so much
+
+<Explica concepto="factor-de-ramificacion">
+
+The **branching factor** $b$ is the largest number of successors a state has. If every node has $b$ children, there are $b^d$ nodes at level $d$, and down to it, counting the root,
+
+$$
+1 + b + b^2 + \cdots + b^d = \frac{b^{d+1} - 1}{b - 1} \qquad (b > 1)
+$$
+
+**Example.** With $b = 10$ and $d = 5$, there are $\dfrac{10^6 - 1}{9} = 111111$ nodes. With one more level, ten times as many.
+
+</Explica>
+
+Almost all the nodes are at the last level. That is why a faster computer is not enough: with $b = 10$, one that is ten times faster gets **one** level further in the same time. What helps is searching better.
+
+## Tilo now has a problem
+
+The visitors' request becomes: start at `E`, move to a neighbouring room, finish at `J`, count the minutes. There are $7$ states and the best solution takes $10$ minutes. What is missing is the **order** in which nodes are tried so as to find it without looking at the plan. That is what topic 3 is about.
+
+## To practise
+
+- State as a search problem: sorting a list by swapping two neighbouring elements.
+- What would you have to add to the state if the museum's lift only worked on the hour?
+- Can two nodes have the same state and different costs? And can two equal states have different successors?
+- With the $4$ and $3$-litre buckets, how many actions does it take to have $1$ litre?

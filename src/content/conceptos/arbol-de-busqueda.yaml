@@ -1,0 +1,10 @@
+nombre: { es: "Árbol de búsqueda", en: "Search tree" }
+tipo: definicion
+definicion:
+  es: "Árbol de las pruebas de una búsqueda: la raíz es el estado inicial y los hijos de un nodo, sus sucesores. Cada nodo es una forma de llegar a un estado."
+  en: "The tree of a search's attempts: the root is the initial state and the children of a node, its successors. Each node is a way of reaching a state."
+alias: { es: ["nodo", "expandir"], en: ["node", "expand"] }
+relacionados: [frontera, estados-repetidos, factor-de-ramificacion]
+errores:
+  - es: "Confundir nodo y estado: un estado puede salir en muchos nodos."
+    en: "Confusing node and state: a state can appear in many nodes."

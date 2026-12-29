@@ -1,0 +1,12 @@
+nombre: { es: "Abstraer", en: "Abstracting" }
+tipo: metodo
+definicion:
+  es: "Dejar fuera del estado lo que no cambia la solución."
+  en: "Leaving out of the state whatever does not change the solution."
+ejemplo:
+  es: "Para elegir un camino no hace falta guardar el color de las paredes."
+  en: "To choose a route there is no need to store the colour of the walls."
+relacionados: [estado, espacio-de-estados]
+errores:
+  - es: "Quitar algo que sí importa, como la batería cuando queda poca."
+    en: "Removing something that does matter, such as the battery when it is low."
