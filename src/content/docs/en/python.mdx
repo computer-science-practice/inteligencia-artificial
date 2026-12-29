@@ -1,0 +1,196 @@
+---
+title: Python if you can already program
+description: Just enough Python to read the Artificial Intelligence examples, if you can already program in another language.
+---
+
+The examples in this subject are in Python, the most widely used language in AI. If you already program in another one, such as Java, C or
+JavaScript, this page gives you just enough to read them. There is nothing to install: the exercises on the site do not ask you to write code. You
+only need Python for the projects.
+
+## The first surprises
+
+- Blocks have no braces: they are marked by **indentation** (four spaces), after a colon.
+- There is no semicolon at the end of the line.
+- You do not declare a variable's type: you give it a value and that is it.
+- Comments start with `#`.
+
+```python
+rooms = 12
+open_rooms = 9
+if open_rooms < rooms:
+    print("There are closed rooms:", rooms - open_rooms)
+else:
+    print("All open")
+```
+
+```text
+There are closed rooms: 3
+```
+
+| In Java or C | In Python |
+|---|---|
+| `&&`, `\|\|`, `!` | `and`, `or`, `not` |
+| `true`, `false`, `null` | `True`, `False`, `None` |
+| `else if` | `elif` |
+| `a / b` between integers | `a // b` (`/` always gives decimals) |
+| `Math.pow(a, b)` | `a ** b` |
+| `i++` | `i += 1` |
+
+## Lists and tuples
+
+A **list** grows and can be changed; a **tuple** goes in parentheses and cannot be changed. Counting starts at 0, and negative indexes count from the end.
+
+```python
+queue = ["entrance", "shop", "painting"]
+queue.append("clocks")       # at the end
+first = queue.pop(0)        # removes and returns the first
+print(first, queue, len(queue))
+print(queue[-1], queue[0:2])   # the last one; 0 and 1, not 2
+
+square = (3, 4)             # a tuple
+x, y = square               # split into two variables
+print(x + y)
+```
+
+```text
+entrance ['shop', 'painting', 'clocks'] 3
+clocks ['shop', 'painting']
+7
+```
+
+## Dictionaries and sets
+
+A **dictionary** stores key and value pairs. A **set** stores elements without repeats and tells you very quickly whether one is there.
+
+```python
+minutes = {"painting": 20, "clocks": 10}
+minutes["shop"] = 5
+print(minutes["painting"])
+print(minutes.get("garden", 0))   # get: if it is missing, 0
+
+seen = {"entrance", "shop"}
+seen.add("entrance")        # already there: no change
+print("shop" in seen, len(seen))
+```
+
+```text
+20
+0
+True 2
+```
+
+## Loops
+
+`for` goes straight through the elements. To count, `range(n)` goes from `0` to `n - 1`.
+
+```python
+for room, m in minutes.items():
+    print(room, m)
+
+total = 0
+for i in range(4):           # 0, 1, 2, 3
+    total += i
+print(total)
+
+while queue:                  # while the queue is not empty
+    print("visiting", queue.pop(0))
+```
+
+```text
+painting 20
+clocks 10
+shop 5
+6
+visiting shop
+visiting painting
+visiting clocks
+```
+
+An empty list, dictionary or text counts as false: that is why `while queue` works.
+
+## Functions
+
+```python
+def price(age, base=12):   # base has a default value
+    if age < 12:
+        return 0
+    return base
+
+print(price(8), price(30), price(30, base=15))
+
+double = lambda n: 2 * n      # a one-line function
+print(double(21))
+```
+
+```text
+0 12 15
+42
+```
+
+## Lists in one line
+
+This is the most Pythonic part, and it appears a lot: read it as "this, for each element, if that holds".
+
+```python
+long_ones = [s for s in minutes if minutes[s] >= 10]
+print(long_ones)
+print(sum(m for m in minutes.values()))
+
+# the key with the smallest value
+best = min(minutes, key=lambda s: minutes[s])
+print(best, sorted(minutes.values()))
+```
+
+```text
+['painting', 'clocks']
+35
+shop [5, 10, 20]
+```
+
+`key` says what is compared. `min(minutes, key=…)` returns the room, not the minutes.
+
+## A priority queue
+
+Searching a map always takes out the cheapest item. The `heapq` module, which comes with Python, does that:
+
+```python
+import heapq
+
+pending = []
+heapq.heappush(pending, (7, "painting"))
+heapq.heappush(pending, (3, "shop"))
+heapq.heappush(pending, (5, "clocks"))
+print(heapq.heappop(pending))   # the smallest number comes out
+```
+
+```text
+(3, 'shop')
+```
+
+Tuples are compared by their first value and, if tied, by the second.
+
+## Classes
+
+```python
+class Robot:
+    def __init__(self, name):      # the constructor
+        self.name = name         # self is this
+        self.room = "entrance"
+
+    def move(self, target):
+        self.room = target
+        return f"{self.name} goes to {target}"
+
+tilo = Robot("Tilo")
+print(tilo.move("garden"))
+```
+
+```text
+Tilo goes to garden
+```
+
+The text with an `f` in front places values between braces. `self` is always written as the first parameter, and it is left out when calling.
+
+## To go further
+
+The [official Python tutorial](https://docs.python.org/3/tutorial/) is free. The first five chapters are more than enough for this subject.

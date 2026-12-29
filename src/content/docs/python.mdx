@@ -1,0 +1,196 @@
+---
+title: Python si ya sabes programar
+description: Lo justo de Python para leer los ejemplos de Inteligencia Artificial, si ya sabes programar en otro lenguaje.
+---
+
+Los ejemplos de esta asignatura están en Python, que es el lenguaje más usado en IA. Si ya programas en otro, como Java, C o
+JavaScript, esta página te da lo justo para leerlos. No hay que instalar nada: los ejercicios de la web no piden escribir código. Solo hace falta
+Python para los proyectos.
+
+## Lo primero que choca
+
+- Los bloques no llevan llaves: los marca el **sangrado** (cuatro espacios), detrás de unos dos puntos.
+- No hay punto y coma al final de la línea.
+- No se declara el tipo de una variable: se le da un valor y ya está.
+- Los comentarios empiezan por `#`.
+
+```python
+salas = 12
+abiertas = 9
+if abiertas < salas:
+    print("Hay salas cerradas:", salas - abiertas)
+else:
+    print("Todo abierto")
+```
+
+```text
+Hay salas cerradas: 3
+```
+
+| En Java o C | En Python |
+|---|---|
+| `&&`, `\|\|`, `!` | `and`, `or`, `not` |
+| `true`, `false`, `null` | `True`, `False`, `None` |
+| `else if` | `elif` |
+| `a / b` entre enteros | `a // b` (con `/` sale siempre con decimales) |
+| `Math.pow(a, b)` | `a ** b` |
+| `i++` | `i += 1` |
+
+## Listas y tuplas
+
+Una **lista** crece y se cambia; una **tupla** va entre paréntesis y no se puede cambiar. Se empieza a contar en 0, y los índices negativos cuentan desde el final.
+
+```python
+cola = ["entrada", "tienda", "pintura"]
+cola.append("relojes")       # al final
+primera = cola.pop(0)        # quita y devuelve la primera
+print(primera, cola, len(cola))
+print(cola[-1], cola[0:2])   # la última; 0 y 1, sin la 2
+
+casilla = (3, 4)             # una tupla
+x, y = casilla               # se reparte en dos variables
+print(x + y)
+```
+
+```text
+entrada ['tienda', 'pintura', 'relojes'] 3
+relojes ['tienda', 'pintura']
+7
+```
+
+## Diccionarios y conjuntos
+
+Un **diccionario** guarda parejas de clave y valor. Un **conjunto** guarda elementos sin repetir y dice muy deprisa si uno está.
+
+```python
+minutos = {"pintura": 20, "relojes": 10}
+minutos["tienda"] = 5
+print(minutos["pintura"])
+print(minutos.get("jardín", 0))   # get: si no está, 0
+
+vistas = {"entrada", "tienda"}
+vistas.add("entrada")        # ya estaba: no cambia
+print("tienda" in vistas, len(vistas))
+```
+
+```text
+20
+0
+True 2
+```
+
+## Bucles
+
+`for` recorre directamente los elementos. Para contar, `range(n)` va de `0` a `n - 1`.
+
+```python
+for sala, m in minutos.items():
+    print(sala, m)
+
+total = 0
+for i in range(4):           # 0, 1, 2, 3
+    total += i
+print(total)
+
+while cola:                  # mientras la cola no esté vacía
+    print("visito", cola.pop(0))
+```
+
+```text
+pintura 20
+relojes 10
+tienda 5
+6
+visito tienda
+visito pintura
+visito relojes
+```
+
+Una lista, un diccionario o un texto vacíos cuentan como falso: por eso vale `while cola`.
+
+## Funciones
+
+```python
+def precio(edad, base=12):   # base tiene un valor por defecto
+    if edad < 12:
+        return 0
+    return base
+
+print(precio(8), precio(30), precio(30, base=15))
+
+doble = lambda n: 2 * n      # una función de una línea
+print(doble(21))
+```
+
+```text
+0 12 15
+42
+```
+
+## Listas en una línea
+
+Es lo más propio de Python, y sale mucho: se lee "esto, para cada elemento, si se cumple aquello".
+
+```python
+largas = [s for s in minutos if minutos[s] >= 10]
+print(largas)
+print(sum(m for m in minutos.values()))
+
+# la clave de menor valor
+mejor = min(minutos, key=lambda s: minutos[s])
+print(mejor, sorted(minutos.values()))
+```
+
+```text
+['pintura', 'relojes']
+35
+tienda [5, 10, 20]
+```
+
+`key` dice qué se compara. `min(minutos, key=…)` devuelve la sala, no los minutos.
+
+## Una cola con prioridad
+
+La búsqueda en un mapa saca siempre lo más barato. Eso lo hace el módulo `heapq`, que ya viene con Python:
+
+```python
+import heapq
+
+pendientes = []
+heapq.heappush(pendientes, (7, "pintura"))
+heapq.heappush(pendientes, (3, "tienda"))
+heapq.heappush(pendientes, (5, "relojes"))
+print(heapq.heappop(pendientes))   # sale la de menor número
+```
+
+```text
+(3, 'tienda')
+```
+
+Las tuplas se comparan por su primer valor y, si empatan, por el segundo.
+
+## Clases
+
+```python
+class Robot:
+    def __init__(self, nombre):      # el constructor
+        self.nombre = nombre         # self es this
+        self.sala = "entrada"
+
+    def mueve(self, destino):
+        self.sala = destino
+        return f"{self.nombre} va a {destino}"
+
+tilo = Robot("Tilo")
+print(tilo.mueve("jardín"))
+```
+
+```text
+Tilo va a jardín
+```
+
+El texto con una `f` delante mete valores entre llaves. `self` se escribe siempre como primer parámetro, y al llamar no se pone.
+
+## Para seguir
+
+El [tutorial oficial de Python](https://docs.python.org/es/3/tutorial/) está en español y es gratuito. Con los cinco primeros capítulos sobra para esta asignatura.
