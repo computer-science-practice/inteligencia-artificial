@@ -1,0 +1,10 @@
+nombre: { es: "Test de Turing", en: "Turing test" }
+tipo: definicion
+definicion:
+  es: "Prueba en la que una persona conversa por escrito sin saber si contesta una persona o una máquina. La máquina la pasa si no se la distingue."
+  en: "A test in which a person converses in writing without knowing whether a person or a machine answers. The machine passes if it cannot be told apart."
+alias: { es: ["prueba de Turing"], en: ["imitation game"] }
+relacionados: [ia-debil-y-fuerte]
+errores:
+  - es: "Creer que demuestra que la máquina entiende: solo mide cómo se comporta."
+    en: "Believing that it proves the machine understands: it only measures how it behaves."

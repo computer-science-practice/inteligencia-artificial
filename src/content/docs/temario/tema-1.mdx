@@ -1,0 +1,237 @@
+---
+title: 'Tema 1. Historia, enfoques y agentes'
+description: 'Qué es la inteligencia artificial, su historia, los dos grandes enfoques, el test de Turing, los agentes y los entornos en los que actúan.'
+sidebar:
+  label: '1. Historia, enfoques y agentes'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+El Museo de la Ribera ha comprado un robot guía. Se llama **Tilo**, lleva ruedas, cámaras y un altavoz, y tiene que acompañar a los visitantes de sala en sala. El primer día se queda parado delante de una vitrina. Sabe moverse, ve la vitrina y tiene batería, pero nadie le ha dicho qué hacer con todo eso.
+
+¿Qué le falta para que digamos que actúa con inteligencia? Esa pregunta es esta asignatura, y Tilo nos acompañará en todos los temas.
+
+## Qué es la inteligencia artificial
+
+<Explica concepto="inteligencia-artificial">
+
+La **inteligencia artificial** (IA) es la parte de la informática que construye sistemas capaces de hacer tareas para las que las personas usamos la inteligencia: planear, razonar, reconocer lo que vemos, entender un texto o aprender de la experiencia.
+
+No hay una definición única. Depende de dos preguntas: ¿importa cómo **piensa** o cómo **actúa**? ¿Se compara con una **persona** o con lo **mejor** que se puede hacer?
+
+| | Como una persona | De forma racional |
+|---|---|---|
+| **Pensar** | imitar cómo razona la mente, con sus errores | razonar con las leyes de la lógica |
+| **Actuar** | hacer lo que haría una persona | hacer lo que da el mejor resultado |
+
+En esta asignatura seguimos la última casilla: **actuar de forma racional**. No hace falta que el programa piense como nosotros, sino que elija bien.
+
+</Explica>
+
+Un avión no mueve las alas como un pájaro y vuela. Con la IA pasa algo parecido: un programa de ajedrez no juega como una persona, y le gana.
+
+¿Y en qué se nota que un programa es de IA? Casi siempre tiene alguno de estos rasgos:
+
+- El problema **no tiene un método directo**, o tardaría demasiado: hay que buscar entre muchas posibilidades.
+- Usa **conocimiento** de la materia, escrito aparte del programa o sacado de datos.
+- Trabaja con información **incompleta o dudosa**, y aun así tiene que decidir.
+- Le basta una respuesta **bastante buena** cuando la mejor cuesta demasiado.
+
+Calcular el IVA de una entrada no tiene ninguno. Decidir por qué salas llevar a un grupo que tiene una hora, sí.
+
+## Una historia con subidas y bajadas
+
+<Explica concepto="inviernos-de-la-ia">
+
+Un **invierno de la IA** es una época en la que se corta el dinero y el interés por la IA, porque no cumplió lo que había prometido. Hubo dos grandes: uno a mediados de los años 70 y otro a finales de los 80.
+
+</Explica>
+
+| Época | Qué pasó |
+|---|---|
+| 1943-1955 | McCulloch y Pitts describen una neurona artificial (1943). Alan Turing se pregunta si las máquinas pueden pensar (1950). |
+| 1956 | Un taller de verano en Dartmouth, organizado por John McCarthy y otros, da nombre al campo: "inteligencia artificial". |
+| 1956-1973 | Entusiasmo: programas que demuestran teoremas, que juegan a las damas y que conversan, como ELIZA (1966). Se prometen máquinas inteligentes en pocos años. |
+| 1974-1980 | **Primer invierno.** Lo que funcionaba en casos pequeños no crece a los grandes. |
+| años 80 | Los **sistemas expertos**, con reglas escritas por especialistas, llegan a las empresas. |
+| 1987-1993 | **Segundo invierno.** Eran caros de mantener y fallaban fuera de su tema. |
+| 1997 | Deep Blue gana al campeón del mundo de ajedrez, Garri Kaspárov. |
+| 2012 | Una red neuronal profunda gana con mucha ventaja un concurso de reconocer imágenes. Empieza la época del **aprendizaje profundo**. |
+| 2016 | AlphaGo gana a Lee Sedol, uno de los mejores jugadores de go. |
+| 2017-hoy | Los modelos de lenguaje, hechos con una red llamada *transformer*, escriben, programan y conversan. ChatGPT sale a finales de 2022. |
+
+¿Por qué ahora sí? Por tres cosas a la vez: muchos más **datos**, ordenadores mucho más **rápidos** y mejores **métodos**. La idea de la red neuronal es de los años 40: faltaba lo demás.
+
+## Dos maneras de llegar
+
+<Explica concepto="ia-simbolica">
+
+La **IA simbólica** representa lo que sabe con símbolos que una persona puede leer (hechos, reglas, estados) y razona con ellos paso a paso.
+
+**Ejemplo.** "Si la sala está llena, lleva al grupo a la siguiente". La regla la ha escrito alguien, y se puede leer, explicar y corregir.
+
+</Explica>
+
+<Explica concepto="ia-subsimbolica">
+
+La **IA subsimbólica** no escribe el conocimiento: lo **aprende de ejemplos** y lo guarda en números que por separado no significan nada. Las redes neuronales son el caso más conocido.
+
+**Ejemplo.** Para que Tilo reconozca una estatua en una foto, se le enseñan miles de fotos de estatuas. Nadie sabría escribir la regla.
+
+</Explica>
+
+| | Simbólica | Subsimbólica |
+|---|---|---|
+| Lo que sabe sale de | personas que lo escriben | datos |
+| ¿Se puede explicar? | sí, regla a regla | con dificultad |
+| Va bien para | planes, normas, trámites | imágenes, sonido, texto |
+| Falla cuando | hay demasiadas excepciones | hay pocos datos, o malos |
+
+No son rivales: muchos sistemas usan las dos. El programa que ganó al go aprende a valorar una posición (subsimbólica) y, con eso, busca entre jugadas (simbólica).
+
+## ¿Cómo sabemos si es inteligente?
+
+<Explica concepto="test-de-turing">
+
+En el **test de Turing**, una persona escribe preguntas y recibe respuestas por una pantalla, sin saber si contesta una persona o una máquina. La máquina lo pasa si quien pregunta **no consigue distinguirlas**.
+
+Mide cómo se **comporta** la máquina, no qué hay dentro. Alan Turing lo propuso en 1950 para cambiar una pregunta imposible ("¿puede pensar?") por una que se puede comprobar.
+
+</Explica>
+
+La crítica más famosa es la de la **habitación china**, de John Searle (1980). Una persona que no sabe chino está encerrada con un libro de instrucciones. Le pasan preguntas en chino, busca los dibujos en el libro y copia la respuesta. Desde fuera parece que sabe chino, pero no entiende nada. Según Searle, contestar bien no demuestra que se entienda.
+
+<Explica concepto="ia-debil-y-fuerte">
+
+- **IA débil**: la máquina **actúa como si** fuera inteligente en una tarea. Es toda la que existe hoy.
+- **IA fuerte**: la máquina tendría una mente de verdad, y **entendería** lo que hace.
+
+No hay que confundirlo con lo amplio que es el sistema. Una IA **estrecha** hace una tarea o unas pocas; una IA **general** podría con cualquier tarea intelectual que haga una persona, y no la tenemos.
+
+</Explica>
+
+## Agentes
+
+<Explica concepto="agente">
+
+Un **agente** es cualquier cosa que **percibe** su entorno con unos **sensores** y **actúa** sobre él con unos **actuadores**.
+
+**Ejemplo.** Tilo percibe con las cámaras, los micrófonos y el medidor de batería, y actúa con las ruedas y el altavoz. Un filtro de correo también es un agente: percibe los mensajes que llegan y actúa poniéndolos en una carpeta.
+
+La **función** del agente dice qué hace ante todo lo que ha percibido hasta ahora. El **programa** es el código que la consigue.
+
+</Explica>
+
+El agente más sencillo mira solo lo que percibe en este momento:
+
+```python
+def agente(percibido):
+    if percibido["bateria"] < 15:
+        return "a cargar"
+    if percibido["obstaculo"]:
+        return "parar"
+    if percibido["visitante"]:
+        return "saludar"
+    return "seguir"
+
+print(agente({"bateria": 80, "obstaculo": False, "visitante": True}))
+print(agente({"bateria": 9, "obstaculo": False, "visitante": True}))
+```
+
+```text
+saludar
+a cargar
+```
+
+Si no conoces Python, tienes lo justo para leer los ejemplos en [Python si ya sabes programar](../../python/).
+
+<Explica concepto="agente-racional">
+
+Un agente es **racional** si, con lo que ha percibido y lo que sabe, elige la acción que **se espera** que dé el mejor resultado, según una **medida de rendimiento** que se fija desde fuera.
+
+Racional no es adivino. Si Tilo elige el pasillo que casi siempre está vacío y hoy hay una excursión, ha elegido bien aunque salga mal.
+
+</Explica>
+
+La medida de rendimiento hay que pensarla con cuidado, porque el agente hará exactamente eso. Si a Tilo le damos un punto por cada sala visitada, pasará corriendo por todas y dejará atrás a la gente.
+
+<Explica concepto="reas">
+
+Antes de construir un agente se describen cuatro cosas, el **REAS**:
+
+- **R**endimiento: cómo se mide que lo hace bien.
+- **E**ntorno: dónde trabaja.
+- **A**ctuadores: con qué actúa.
+- **S**ensores: con qué percibe.
+
+| | Tilo | Un filtro de correo |
+|---|---|---|
+| Rendimiento | visitas completas, sin choques y con grupos contentos | correo basura apartado, sin perder ninguno bueno |
+| Entorno | salas, visitantes, vitrinas | los mensajes que llegan |
+| Actuadores | ruedas, altavoz, pantalla | mover a una carpeta, marcar |
+| Sensores | cámaras, micrófonos, medidor de batería | texto, remitente y fecha del mensaje |
+
+</Explica>
+
+## Cómo es el entorno
+
+<Explica concepto="tipos-de-entorno">
+
+El entorno decide lo difícil que es el problema. Se mira:
+
+| Pregunta | Fácil | Difícil |
+|---|---|---|
+| ¿Los sensores lo ven todo? | **observable** del todo | observable en **parte** |
+| ¿Se sabe qué pasará con cada acción? | **determinista** | **no determinista** (con azar) |
+| ¿Lo que hace ahora cambia lo que podrá hacer después? | no: **episódico** | sí: **secuencial** |
+| ¿Cambia mientras el agente piensa? | **estático** | **dinámico** |
+| ¿Los valores son contados? | **discreto** | **continuo** |
+| ¿Hay otros agentes? | **un** agente | **varios**, que compiten o colaboran |
+
+**Ejemplo.** Un sudoku es observable, determinista, secuencial, estático, discreto y de un agente. El museo, para Tilo, es justo lo contrario en casi todo: no ve lo que hay detrás de una pared, un visitante puede cruzarse, las salas se llenan mientras piensa y su posición es un número con decimales.
+
+</Explica>
+
+El mismo problema se puede mirar con más o menos detalle. Para decidir el orden de las salas, basta con un mapa fijo y discreto; para no chocar, hace falta el entorno de verdad. En los próximos temas empezaremos por el lado fácil.
+
+## Tipos de agente
+
+<Explica concepto="tipos-de-agente">
+
+De más sencillo a más completo:
+
+1. **Reactivo simple**: decide solo con lo que percibe **ahora**, con reglas "si pasa esto, haz aquello".
+2. **Reactivo con modelo**: guarda una idea de cómo está lo que ahora no ve.
+3. **Con objetivos**: sabe adónde quiere llegar y busca qué acciones lo llevan allí.
+4. **Con utilidad**: además, pone nota a cada resultado y elige el mejor, no uno cualquiera que sirva.
+5. **Que aprende**: cambia su forma de decidir según cómo le ha ido. Se puede añadir a cualquiera de los otros.
+
+</Explica>
+
+Tilo con cada uno:
+
+| Tipo | Qué hace Tilo |
+|---|---|
+| Reactivo simple | se para si hay algo delante |
+| Con modelo | recuerda que la sala de los relojes estaba llena hace un minuto |
+| Con objetivos | busca un camino hasta la salida |
+| Con utilidad | entre dos caminos, prefiere el que evita la sala llena aunque sea más largo |
+| Que aprende | nota que los domingos se llena siempre y deja de pasar por ahí |
+
+## Dónde está ya
+
+Rutas en el mapa del móvil, traducción automática, filtros de correo, recomendaciones de películas, detección de fraudes con tarjetas, robots de almacén, ayuda para leer radiografías, asistentes que conversan. Y muchos ejemplos que ya nadie llama IA: en cuanto algo funciona, pasa a parecer un programa normal.
+
+En esta asignatura no se tratan a fondo tres campos que tienen la suya propia: la **visión por computador** (entender imágenes), la **robótica** (mover máquinas en el mundo real) y los **sistemas con varios agentes**.
+
+## Tilo echa a andar
+
+A Tilo no le faltaba potencia. Le faltaba un **objetivo** y una manera de elegir. Su REAS está escrito más arriba. Su entorno, si se mira solo el orden de las salas, es un mapa fijo con pasos contados. Y como tiene que llegar a un sitio, necesita ser, al menos, un agente **con objetivos**: uno que busque qué acciones lo llevan allí. Eso es lo que empieza en el tema 2.
+
+## Para practicar
+
+- Escribe el REAS de un termostato y el de un programa que juega al ajedrez.
+- ¿Qué cambia en el entorno del ajedrez si se juega con reloj?
+- Un traductor da frases perfectas. ¿Demuestra eso que entiende lo que traduce?
+- ¿Por qué un agente puede ser racional y equivocarse?

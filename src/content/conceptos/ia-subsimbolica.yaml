@@ -1,0 +1,10 @@
+nombre: { es: "IA subsimbólica", en: "Subsymbolic AI" }
+tipo: definicion
+definicion:
+  es: "La que aprende de ejemplos y guarda lo aprendido en números que por separado no significan nada, como las redes neuronales."
+  en: "AI that learns from examples and stores what it has learnt in numbers that mean nothing on their own, such as neural networks."
+ejemplo:
+  es: "Un programa que reconoce estatuas después de ver miles de fotos."
+  en: "A program that recognises statues after seeing thousands of photos."
+alias: { es: ["conexionista"], en: ["connectionist"] }
+relacionados: [ia-simbolica, inteligencia-artificial]

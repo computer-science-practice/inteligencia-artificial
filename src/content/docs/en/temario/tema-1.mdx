@@ -1,0 +1,237 @@
+---
+title: 'Topic 1. History, approaches and agents'
+description: 'What artificial intelligence is, its history, the two main approaches, the Turing test, agents and the environments they act in.'
+sidebar:
+  label: '1. History, approaches and agents'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+The Museo de la Ribera, a riverside museum, has bought a guide robot. It is called **Tilo**, it has wheels, cameras and a loudspeaker, and it has to take visitors from room to room. On its first day it stops in front of a display case. It can move, it sees the case and it has battery, but nobody has told it what to do with all that.
+
+What is missing for us to say that it acts intelligently? That question is this subject, and Tilo will be with us in every topic.
+
+## What artificial intelligence is
+
+<Explica concepto="inteligencia-artificial">
+
+**Artificial intelligence** (AI) is the part of computer science that builds systems able to do tasks for which people use intelligence: planning, reasoning, recognising what we see, understanding a text or learning from experience.
+
+There is no single definition. It depends on two questions: does it matter how it **thinks** or how it **acts**? Is it compared with a **person** or with the **best** that can be done?
+
+| | Like a person | Rationally |
+|---|---|---|
+| **Think** | imitate how the mind reasons, mistakes included | reason with the laws of logic |
+| **Act** | do what a person would do | do what gives the best result |
+
+In this subject we follow the last cell: **acting rationally**. The program does not have to think as we do, only to choose well.
+
+</Explica>
+
+An aeroplane does not flap its wings like a bird, and it flies. Something similar happens with AI: a chess program does not play like a person, and it wins.
+
+And how can you tell that a program is AI? It almost always has some of these features:
+
+- The problem **has no direct method**, or it would take too long: you have to search among many possibilities.
+- It uses **knowledge** of the subject, written separately from the program or taken from data.
+- It works with **incomplete or doubtful** information, and still has to decide.
+- A **good enough** answer will do when the best one costs too much.
+
+Working out the VAT on a ticket has none of them. Deciding through which rooms to take a group that has one hour does.
+
+## A history of ups and downs
+
+<Explica concepto="inviernos-de-la-ia">
+
+An **AI winter** is a period in which money and interest in AI are cut off, because it did not deliver what it had promised. There were two major ones: one in the mid-70s and another in the late 80s.
+
+</Explica>
+
+| Period | What happened |
+|---|---|
+| 1943-1955 | McCulloch and Pitts describe an artificial neuron (1943). Alan Turing asks whether machines can think (1950). |
+| 1956 | A summer workshop at Dartmouth, organised by John McCarthy and others, gives the field its name: "artificial intelligence". |
+| 1956-1973 | Enthusiasm: programs that prove theorems, play draughts and hold conversations, such as ELIZA (1966). Intelligent machines are promised within a few years. |
+| 1974-1980 | **First winter.** What worked in small cases does not scale to big ones. |
+| the 80s | **Expert systems**, with rules written by specialists, reach companies. |
+| 1987-1993 | **Second winter.** They were expensive to maintain and failed outside their subject. |
+| 1997 | Deep Blue beats the world chess champion, Garry Kasparov. |
+| 2012 | A deep neural network wins an image recognition contest by a wide margin. The age of **deep learning** begins. |
+| 2016 | AlphaGo beats Lee Sedol, one of the best go players. |
+| 2017-today | Language models, built with a network called a *transformer*, write, program and hold conversations. ChatGPT comes out at the end of 2022. |
+
+Why now? Because of three things at once: many more **data**, much **faster** computers and better **methods**. The idea of the neural network is from the 40s: everything else was missing.
+
+## Two ways to get there
+
+<Explica concepto="ia-simbolica">
+
+**Symbolic AI** represents what it knows with symbols that a person can read (facts, rules, states) and reasons with them step by step.
+
+**Example.** "If the room is full, take the group to the next one". Somebody wrote the rule, and it can be read, explained and corrected.
+
+</Explica>
+
+<Explica concepto="ia-subsimbolica">
+
+**Subsymbolic AI** does not write the knowledge down: it **learns it from examples** and stores it in numbers that mean nothing on their own. Neural networks are the best-known case.
+
+**Example.** For Tilo to recognise a statue in a photo, it is shown thousands of photos of statues. Nobody would know how to write the rule.
+
+</Explica>
+
+| | Symbolic | Subsymbolic |
+|---|---|---|
+| What it knows comes from | people who write it | data |
+| Can it be explained? | yes, rule by rule | with difficulty |
+| Good for | plans, regulations, procedures | images, sound, text |
+| Fails when | there are too many exceptions | there are few data, or bad ones |
+
+They are not rivals: many systems use both. The program that won at go learns to assess a position (subsymbolic) and, with that, searches among moves (symbolic).
+
+## How do we know if it is intelligent?
+
+<Explica concepto="test-de-turing">
+
+In the **Turing test**, a person writes questions and gets answers on a screen, without knowing whether a person or a machine is answering. The machine passes if the questioner **cannot tell them apart**.
+
+It measures how the machine **behaves**, not what is inside. Alan Turing proposed it in 1950 to replace an impossible question ("can it think?") with one that can be checked.
+
+</Explica>
+
+The most famous objection is the **Chinese room**, by John Searle (1980). A person who knows no Chinese is locked in with a book of instructions. They are handed questions in Chinese, look the drawings up in the book and copy the answer. From outside it looks as if they knew Chinese, but they understand nothing. According to Searle, answering correctly does not prove understanding.
+
+<Explica concepto="ia-debil-y-fuerte">
+
+- **Weak AI**: the machine **acts as if** it were intelligent at a task. It is all that exists today.
+- **Strong AI**: the machine would have a real mind, and would **understand** what it does.
+
+This is not to be confused with how broad the system is. A **narrow** AI does one task or a few; a **general** AI could handle any intellectual task a person does, and we do not have one.
+
+</Explica>
+
+## Agents
+
+<Explica concepto="agente">
+
+An **agent** is anything that **perceives** its environment through **sensors** and **acts** on it through **actuators**.
+
+**Example.** Tilo perceives with its cameras, microphones and battery gauge, and acts with its wheels and loudspeaker. A mail filter is an agent too: it perceives the messages that arrive and acts by putting them in a folder.
+
+The agent's **function** says what it does given everything it has perceived so far. The **program** is the code that achieves it.
+
+</Explica>
+
+The simplest agent looks only at what it perceives at this moment:
+
+```python
+def agent(percept):
+    if percept["battery"] < 15:
+        return "charge"
+    if percept["obstacle"]:
+        return "stop"
+    if percept["visitor"]:
+        return "greet"
+    return "move on"
+
+print(agent({"battery": 80, "obstacle": False, "visitor": True}))
+print(agent({"battery": 9, "obstacle": False, "visitor": True}))
+```
+
+```text
+greet
+charge
+```
+
+If you do not know Python, you have just enough to read the examples in [Python if you can already program](../../python/).
+
+<Explica concepto="agente-racional">
+
+An agent is **rational** if, with what it has perceived and what it knows, it chooses the action that **is expected** to give the best result, according to a **performance measure** set from outside.
+
+Rational does not mean fortune-teller. If Tilo picks the corridor that is almost always empty and today there is a school trip, it chose well even if it turns out badly.
+
+</Explica>
+
+The performance measure has to be thought out with care, because the agent will do exactly that. If we give Tilo one point per room visited, it will rush through all of them and leave people behind.
+
+<Explica concepto="reas">
+
+Before building an agent, four things are described, known as **PEAS**:
+
+- **P**erformance: how to measure that it does well.
+- **E**nvironment: where it works.
+- **A**ctuators: what it acts with.
+- **S**ensors: what it perceives with.
+
+| | Tilo | A mail filter |
+|---|---|---|
+| Performance | complete visits, no crashes and happy groups | spam set aside, without losing any good mail |
+| Environment | rooms, visitors, display cases | the messages that arrive |
+| Actuators | wheels, loudspeaker, screen | moving to a folder, flagging |
+| Sensors | cameras, microphones, battery gauge | text, sender and date of the message |
+
+</Explica>
+
+## What the environment is like
+
+<Explica concepto="tipos-de-entorno">
+
+The environment decides how hard the problem is. You look at:
+
+| Question | Easy | Hard |
+|---|---|---|
+| Do the sensors see everything? | fully **observable** | **partially** observable |
+| Is it known what each action will do? | **deterministic** | **nondeterministic** (with chance) |
+| Does what it does now change what it can do later? | no: **episodic** | yes: **sequential** |
+| Does it change while the agent thinks? | **static** | **dynamic** |
+| Can the values be counted? | **discrete** | **continuous** |
+| Are there other agents? | **one** agent | **several**, competing or cooperating |
+
+**Example.** A sudoku is observable, deterministic, sequential, static, discrete and single-agent. The museum, for Tilo, is the opposite in almost everything: it cannot see what is behind a wall, a visitor may cross its path, rooms fill up while it thinks and its position is a number with decimals.
+
+</Explica>
+
+The same problem can be looked at in more or less detail. To decide the order of the rooms, a fixed, discrete map is enough; to avoid crashing, the real environment is needed. In the next topics we will start on the easy side.
+
+## Types of agent
+
+<Explica concepto="tipos-de-agente">
+
+From simplest to most complete:
+
+1. **Simple reflex**: it decides only with what it perceives **now**, with rules such as "if this happens, do that".
+2. **Model-based reflex**: it keeps an idea of how things it cannot see now are.
+3. **Goal-based**: it knows where it wants to get to and searches for the actions that lead there.
+4. **Utility-based**: it also gives each result a mark and chooses the best one, not just any that will do.
+5. **Learning**: it changes how it decides according to how things went. It can be added to any of the others.
+
+</Explica>
+
+Tilo with each of them:
+
+| Type | What Tilo does |
+|---|---|
+| Simple reflex | it stops if there is something ahead |
+| Model-based | it remembers that the clock room was full a minute ago |
+| Goal-based | it looks for a way to the exit |
+| Utility-based | between two routes, it prefers the one that avoids the full room even if it is longer |
+| Learning | it notices that the room is always full on Sundays and stops going through it |
+
+## Where it already is
+
+Routes on your phone's map, machine translation, mail filters, film recommendations, card fraud detection, warehouse robots, help with reading X-rays, assistants that hold conversations. And many examples that nobody calls AI any more: as soon as something works, it starts to look like an ordinary program.
+
+This subject does not cover in depth three fields that have their own: **computer vision** (understanding images), **robotics** (moving machines in the real world) and **multi-agent systems**.
+
+## Tilo sets off
+
+Tilo was not short of power. It was short of a **goal** and a way to choose. Its PEAS description is written above. Its environment, if you only look at the order of the rooms, is a fixed map with countable steps. And since it has to get somewhere, it needs to be, at least, a **goal-based** agent: one that searches for the actions that lead there. That is what starts in topic 2.
+
+## To practise
+
+- Write the PEAS description of a thermostat and that of a chess program.
+- What changes in the chess environment if it is played with a clock?
+- A translator produces perfect sentences. Does that prove that it understands what it translates?
+- Why can an agent be rational and still get it wrong?

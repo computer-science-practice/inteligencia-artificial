@@ -1,0 +1,9 @@
+nombre: { es: "IA simbólica", en: "Symbolic AI" }
+tipo: definicion
+definicion:
+  es: "La que representa lo que sabe con símbolos que una persona puede leer, como hechos y reglas, y razona con ellos paso a paso."
+  en: "AI that represents what it knows with symbols a person can read, such as facts and rules, and reasons with them step by step."
+ejemplo:
+  es: "\"Si la sala está llena, lleva al grupo a la siguiente\"."
+  en: "\"If the room is full, take the group to the next one\"."
+relacionados: [ia-subsimbolica, inteligencia-artificial]

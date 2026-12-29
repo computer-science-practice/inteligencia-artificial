@@ -1,0 +1,9 @@
+nombre: { es: "REAS", en: "PEAS" }
+tipo: definicion
+definicion:
+  es: "Las cuatro cosas que se describen antes de construir un agente: rendimiento, entorno, actuadores y sensores."
+  en: "The four things described before building an agent: performance, environment, actuators and sensors."
+ejemplo:
+  es: "En un coche autónomo: llegar sin accidentes; calles y peatones; volante y frenos; cámaras y radar."
+  en: "In a self-driving car: arriving without accidents; streets and pedestrians; steering wheel and brakes; cameras and radar."
+relacionados: [agente, agente-racional, tipos-de-entorno]

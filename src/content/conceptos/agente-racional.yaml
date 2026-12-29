@@ -1,0 +1,9 @@
+nombre: { es: "Agente racional", en: "Rational agent" }
+tipo: definicion
+definicion:
+  es: "El que, con lo que ha percibido y lo que sabe, elige la acción que se espera que dé el mejor resultado según una medida de rendimiento."
+  en: "One that, with what it has perceived and what it knows, chooses the action expected to give the best result according to a performance measure."
+relacionados: [agente, reas]
+errores:
+  - es: "Pensar que un agente racional no se equivoca: elige lo mejor con lo que sabe, no adivina."
+    en: "Thinking that a rational agent never gets it wrong: it chooses the best with what it knows, it does not foresee the future."

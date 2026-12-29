@@ -1,0 +1,9 @@
+nombre: { es: "Agente", en: "Agent" }
+tipo: definicion
+definicion:
+  es: "Cualquier cosa que percibe su entorno con unos sensores y actúa sobre él con unos actuadores."
+  en: "Anything that perceives its environment through sensors and acts on it through actuators."
+ejemplo:
+  es: "Un termostato: percibe la temperatura y enciende o apaga la calefacción."
+  en: "A thermostat: it perceives the temperature and turns the heating on or off."
+relacionados: [agente-racional, reas, tipos-de-agente]

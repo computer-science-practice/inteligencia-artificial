@@ -1,0 +1,13 @@
+nombre: { es: "Inteligencia artificial", en: "Artificial intelligence" }
+tipo: definicion
+definicion:
+  es: "Parte de la informática que construye sistemas capaces de hacer tareas para las que las personas usan la inteligencia: planear, razonar, reconocer, entender o aprender."
+  en: "The part of computer science that builds systems able to do tasks for which people use intelligence: planning, reasoning, recognising, understanding or learning."
+ejemplo:
+  es: "Un programa que elige por qué salas llevar a un grupo que tiene una hora."
+  en: "A program that chooses through which rooms to take a group that has one hour."
+alias: { es: ["IA"], en: ["AI"] }
+relacionados: [agente, ia-simbolica, ia-subsimbolica]
+errores:
+  - es: "Creer que tiene que pensar como una persona: basta con que elija bien."
+    en: "Believing that it has to think like a person: choosing well is enough."

@@ -1,0 +1,12 @@
+nombre: { es: "IA débil y fuerte", en: "Weak and strong AI" }
+tipo: definicion
+definicion:
+  es: "La débil actúa como si fuera inteligente; la fuerte tendría una mente y entendería lo que hace. Hoy solo existe la débil."
+  en: "Weak AI acts as if it were intelligent; strong AI would have a mind and understand what it does. Only weak AI exists today."
+ejemplo:
+  es: "Un programa que gana al ajedrez es IA débil: no sabe que está jugando."
+  en: "A program that wins at chess is weak AI: it does not know it is playing."
+relacionados: [test-de-turing]
+errores:
+  - es: "Confundir \"fuerte\" con \"general\": general es la que serviría para cualquier tarea."
+    en: "Confusing \"strong\" with \"general\": general is AI that would work for any task."

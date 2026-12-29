@@ -1,0 +1,9 @@
+nombre: { es: "Tipos de entorno", en: "Types of environment" }
+tipo: definicion
+definicion:
+  es: "Un entorno puede ser observable del todo o en parte, determinista o no, episódico o secuencial, estático o dinámico, discreto o continuo, y de uno o de varios agentes."
+  en: "An environment can be fully or partially observable, deterministic or not, episodic or sequential, static or dynamic, discrete or continuous, and single-agent or multi-agent."
+ejemplo:
+  es: "El ajedrez sin reloj es observable, determinista, secuencial, estático, discreto y de dos agentes."
+  en: "Chess without a clock is observable, deterministic, sequential, static, discrete and has two agents."
+relacionados: [agente, reas]

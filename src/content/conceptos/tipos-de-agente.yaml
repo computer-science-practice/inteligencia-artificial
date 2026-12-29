@@ -1,0 +1,9 @@
+nombre: { es: "Tipos de agente", en: "Types of agent" }
+tipo: definicion
+definicion:
+  es: "De más sencillo a más completo: reactivo simple, reactivo con modelo, con objetivos y con utilidad. Cualquiera de ellos puede, además, aprender."
+  en: "From simplest to most complete: simple reflex, model-based reflex, goal-based and utility-based. Any of them can also learn."
+ejemplo:
+  es: "Un aspirador que gira cuando choca es reactivo simple; si guarda un mapa de lo limpio, tiene modelo."
+  en: "A vacuum cleaner that turns when it bumps into something is simple reflex; if it keeps a map of what is clean, it is model-based."
+relacionados: [agente, agente-racional]

@@ -1,0 +1,9 @@
+nombre: { es: "Invierno de la IA", en: "AI winter" }
+tipo: definicion
+definicion:
+  es: "Época en la que se corta el dinero y el interés por la IA, porque no cumplió lo prometido."
+  en: "A period in which money and interest in AI are cut off, because it did not deliver what it promised."
+ejemplo:
+  es: "El primero llegó a mediados de los años 70 y el segundo, a finales de los 80."
+  en: "The first came in the mid-70s and the second, in the late 80s."
+relacionados: [inteligencia-artificial]
