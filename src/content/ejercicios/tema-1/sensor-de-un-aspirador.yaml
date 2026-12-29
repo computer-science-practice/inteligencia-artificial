@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- agente
+- reas
+enunciado:
+  es: En un aspirador que limpia solo, ¿cuál de estas piezas es un sensor?
+  en: In a vacuum cleaner that works on its own, which of these parts is a sensor?
+opciones:
+- texto:
+    es: El motor de succión
+    en: The suction motor
+  porque:
+    es: Actúa sobre el polvo.
+    en: It acts on the dust.
+- texto:
+    es: El cepillo
+    en: The brush
+  porque:
+    es: 'Actúa: recoge la suciedad.'
+    en: 'It acts: it picks up dirt.'
+- texto:
+    es: El detector de choques
+    en: The bump detector
+  correcta: true
+  porque:
+    es: Le dice algo del entorno.
+    en: It tells it something about the environment.
+- texto:
+    es: Las ruedas
+    en: The wheels
+  porque:
+    es: 'Actúan: lo mueven.'
+    en: 'They act: they move it.'
+explicacion:
+  es: Un sensor informa al [[agente|agente]]; un actuador cambia algo fuera.
+  en: A sensor informs the [[agente|agent]]; an actuator changes something outside.

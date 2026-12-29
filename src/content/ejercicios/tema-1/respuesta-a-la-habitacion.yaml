@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- test-de-turing
+enunciado:
+  es: 'Alguien contesta a la habitación china: "La persona no sabe chino, pero **el conjunto** de persona
+    y libro sí lo sabe". ¿Qué intenta defender?'
+  en: 'Someone replies to the Chinese room: "The person does not know Chinese, but **the whole** made
+    of person and book does". What are they trying to defend?'
+opciones:
+- texto:
+    es: Que el test de Turing no sirve para nada
+    en: That the Turing test is useless
+  porque:
+    es: 'Lo contrario: quiere salvarlo.'
+    en: 'The opposite: it aims to save it.'
+- texto:
+    es: Que la persona acabará aprendiendo chino
+    en: That the person will end up learning Chinese
+  porque:
+    es: Habla del conjunto, no de la persona.
+    en: It is about the whole, not the person.
+- texto:
+    es: Que un sistema puede entender aunque sus piezas no entiendan
+    en: That a system can understand even if its parts do not
+  correcta: true
+  porque:
+    es: Como un cerebro y sus neuronas.
+    en: Like a brain and its neurons.
+- texto:
+    es: Que un libro no puede tener todas las respuestas
+    en: That a book cannot hold every answer
+  porque:
+    es: El argumento acepta que el libro funciona.
+    en: The argument accepts that the book works.
+pistas:
+- es: ¿Entiende español cada una de tus neuronas?
+  en: Does each of your neurons understand English?
+explicacion:
+  es: 'Es la respuesta más conocida a Searle. El [[test-de-turing|test de Turing]] sigue sin decidirlo:
+    solo mira desde fuera.'
+  en: 'It is the best-known reply to Searle. The [[test-de-turing|Turing test]] still does not settle
+    it: it only looks from outside.'

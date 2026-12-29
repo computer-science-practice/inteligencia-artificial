@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- inviernos-de-la-ia
+- ia-simbolica
+enunciado:
+  es: ¿Por qué decepcionaron los sistemas expertos a finales de los 80?
+  en: Why did expert systems disappoint in the late 80s?
+opciones:
+- texto:
+    es: Eran caros de mantener y fallaban fuera de su tema
+    en: They were expensive to maintain and failed outside their subject
+  correcta: true
+  porque:
+    es: Cada excepción pedía más reglas.
+    en: Each exception needed more rules.
+- texto:
+    es: Se descubrió que copiaban el test de Turing
+    en: It turned out that they copied the Turing test
+  porque:
+    es: No tiene relación.
+    en: It is unrelated.
+- texto:
+    es: Necesitaban millones de ejemplos para aprender
+    en: They needed millions of examples to learn
+  porque:
+    es: 'No aprendían: las reglas se escribían.'
+    en: 'They did not learn: the rules were written.'
+- texto:
+    es: Nadie podía entender por qué contestaban algo
+    en: Nobody could understand why they answered something
+  porque:
+    es: 'Las reglas se leen: era su punto fuerte.'
+    en: 'Rules can be read: that was their strong point.'
+pistas:
+- es: Piensa en lo que pasa al añadir la regla número diez mil.
+  en: Think of what happens when you add rule number ten thousand.
+explicacion:
+  es: La [[ia-simbolica|IA simbólica]] sufre cuando hay demasiadas excepciones. Vino el segundo [[inviernos-de-la-ia|invierno]].
+  en: '[[ia-simbolica|Symbolic AI]] suffers when there are too many exceptions. The second [[inviernos-de-la-ia|winter]]
+    came.'

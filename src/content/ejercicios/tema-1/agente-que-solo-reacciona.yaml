@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-agente
+enunciado:
+  es: Una puerta se abre si detecta a alguien delante. No recuerda nada. ¿Qué tipo de agente es?
+  en: A door opens if it detects someone in front. It remembers nothing. What type of agent is it?
+opciones:
+- texto:
+    es: Con objetivos
+    en: Goal-based
+  porque:
+    es: No busca cómo llegar a nada.
+    en: It does not search for how to get anywhere.
+- texto:
+    es: Reactivo con modelo
+    en: Model-based reflex
+  porque:
+    es: No guarda ninguna idea del entorno.
+    en: It keeps no idea of the environment.
+- texto:
+    es: Reactivo simple
+    en: Simple reflex
+  correcta: true
+  porque:
+    es: Decide con lo que percibe ahora.
+    en: It decides with what it perceives now.
+- texto:
+    es: Con utilidad
+    en: Utility-based
+  porque:
+    es: No pone nota a los resultados.
+    en: It does not give marks to results.
+explicacion:
+  es: 'Con una regla y lo que ve en este momento le basta: [[tipos-de-agente|reactivo simple]].'
+  en: 'One rule and what it sees at this moment are enough: [[tipos-de-agente|simple reflex]].'

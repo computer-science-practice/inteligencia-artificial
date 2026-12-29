@@ -1,0 +1,26 @@
+tipo: test
+dificultad: baja
+conceptos:
+- agente-racional
+enunciado:
+  es: ¿Verdadero o falso? Un agente racional acierta siempre.
+  en: True or false? A rational agent always gets it right.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+explicacion:
+  es: Elige lo que **se espera** que salga mejor con lo que sabe. Puede tener mala suerte ([[agente-racional|agente
+    racional]]).
+  en: It chooses what **is expected** to turn out best with what it knows. It may have bad luck ([[agente-racional|rational
+    agent]]).

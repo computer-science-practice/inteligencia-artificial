@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- agente-racional
+enunciado:
+  es: 'Un agente cruza una calle **sin mirar** y lo atropellan. Dice: "Con lo que había percibido, no
+    venía nadie. Fui racional". ¿Tiene razón?'
+  en: 'An agent crosses a street **without looking** and gets run over. It says: "Given what I had perceived,
+    nobody was coming. I was rational". Is it right?'
+opciones:
+- texto:
+    es: 'No: un agente racional no puede tener accidentes'
+    en: 'No: a rational agent cannot have accidents'
+  porque:
+    es: Puede tenerlos si hizo todo lo razonable.
+    en: It can, if it did everything reasonable.
+- texto:
+    es: 'No: mirar era una acción posible y daba mejor resultado esperado'
+    en: 'No: looking was a possible action and gave a better expected result'
+  correcta: true
+  porque:
+    es: Buscar información también es actuar.
+    en: Gathering information is also acting.
+- texto:
+    es: 'Sí: nadie puede saber lo que va a pasar'
+    en: 'Yes: nobody can know what is going to happen'
+  porque:
+    es: Mirar le habría dado esa información.
+    en: Looking would have given it that information.
+- texto:
+    es: 'Sí: solo cuenta lo que había percibido hasta entonces'
+    en: 'Yes: only what it had perceived so far counts'
+  porque:
+    es: También cuentan las acciones que tenía a mano.
+    en: The actions available to it count too.
+pistas:
+- es: ¿Qué acciones tenía a mano, además de cruzar?
+  en: What actions were available to it, besides crossing?
+explicacion:
+  es: Ser [[agente-racional|racional]] incluye buscar información cuando compensa.
+  en: Being [[agente-racional|rational]] includes gathering information when it pays off.

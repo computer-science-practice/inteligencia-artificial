@@ -1,0 +1,43 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- tipos-de-entorno
+enunciado:
+  es: Completa con "sí" o "no" cómo es el entorno de quien resuelve un **crucigrama** en papel, sin límite
+    de tiempo.
+  en: Fill in with "yes" or "no" what the environment is like for someone solving a **crossword** on paper,
+    with no time limit.
+columnas:
+- es: Propiedad
+  en: Property
+- es: ¿La tiene?
+  en: Does it have it?
+filas:
+- - es: observable del todo
+    en: fully observable
+  - ?sí|yes|s|y
+- - es: determinista
+    en: deterministic
+  - ?sí|yes|s|y
+- - es: episódico
+    en: episodic
+  - ?no|n
+- - es: estático
+    en: static
+  - ?sí|yes|s|y
+- - es: continuo
+    en: continuous
+  - ?no|n
+casillas: texto
+titulos: true
+pistas:
+- es: Una letra que pones limita las que se cruzan con ella.
+  en: A letter you write limits the ones crossing it.
+- es: El papel no cambia mientras piensas.
+  en: The paper does not change while you think.
+explicacion:
+  es: 'Se ve todo, lo que escribes es lo que queda, el papel no cambia y las letras se cuentan. No es
+    episódico: cada palabra condiciona a las que la cruzan ([[tipos-de-entorno|tipos de entorno]]).'
+  en: 'Everything is visible, what you write is what stays, the paper does not change and letters can
+    be counted. It is not episodic: each word constrains the ones crossing it ([[tipos-de-entorno|types
+    of environment]]).'

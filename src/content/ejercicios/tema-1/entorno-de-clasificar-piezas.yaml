@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-entorno
+enunciado:
+  es: Una cámara mira piezas que pasan por una cinta y aparta las rotas. Lo que decide con una pieza no
+    afecta a las siguientes. ¿Qué propiedad describe esa última frase?
+  en: A camera looks at parts going by on a belt and removes the broken ones. What it decides about one
+    part does not affect the next. Which property does that last sentence describe?
+opciones:
+- texto:
+    es: Que el entorno es estático
+    en: That the environment is static
+  porque:
+    es: La cinta se mueve mientras decide.
+    en: The belt moves while it decides.
+- texto:
+    es: Que el entorno es determinista
+    en: That the environment is deterministic
+  porque:
+    es: Eso habla del resultado de cada acción.
+    en: That is about the result of each action.
+- texto:
+    es: Que el entorno es episódico
+    en: That the environment is episodic
+  correcta: true
+  porque:
+    es: Cada pieza es un caso aparte.
+    en: Each part is a separate case.
+- texto:
+    es: Que el entorno es observable
+    en: That the environment is observable
+  porque:
+    es: Eso habla de lo que ve la cámara.
+    en: That is about what the camera sees.
+pistas:
+- es: La pregunta es si una decisión cambia las que vienen después.
+  en: The question is whether one decision changes the later ones.
+explicacion:
+  es: En un entorno episódico, cada decisión es independiente ([[tipos-de-entorno|tipos de entorno]]).
+  en: In an episodic environment, each decision is independent ([[tipos-de-entorno|types of environment]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- inviernos-de-la-ia
+- test-de-turing
+enunciado:
+  es: ¿Qué orden es el correcto, del más antiguo al más reciente?
+  en: Which order is correct, from oldest to most recent?
+opciones:
+- texto:
+    es: Sistemas expertos, Dartmouth, test de Turing, Deep Blue
+    en: Expert systems, Dartmouth, Turing test, Deep Blue
+  porque:
+    es: Los sistemas expertos llegan a las empresas en los 80.
+    en: Expert systems reached companies in the 80s.
+- texto:
+    es: Dartmouth, test de Turing, Deep Blue, sistemas expertos
+    en: Dartmouth, Turing test, Deep Blue, expert systems
+  porque:
+    es: El artículo de Turing es anterior al taller.
+    en: Turing's paper came before the workshop.
+- texto:
+    es: Test de Turing, sistemas expertos, Dartmouth, Deep Blue
+    en: Turing test, expert systems, Dartmouth, Deep Blue
+  porque:
+    es: Sin Dartmouth, el campo no tenía ni nombre.
+    en: Without Dartmouth the field did not even have a name.
+- texto:
+    es: Test de Turing, Dartmouth, sistemas expertos, Deep Blue
+    en: Turing test, Dartmouth, expert systems, Deep Blue
+  correcta: true
+  porque:
+    es: 1950, 1956, años 80 y 1997.
+    en: 1950, 1956, the 80s and 1997.
+pistas:
+- es: El artículo de Turing es de 1950.
+  en: Turing's paper is from 1950.
+explicacion:
+  es: El [[test-de-turing|test de Turing]] es de 1950; Dartmouth, de 1956; los sistemas expertos triunfan
+    en los 80, y Deep Blue gana en 1997.
+  en: The [[test-de-turing|Turing test]] is from 1950; Dartmouth, from 1956; expert systems succeed in
+    the 80s, and Deep Blue wins in 1997.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- agente-racional
+enunciado:
+  es: Un navegador del coche elige una autovía casi siempre vacía. Ese día hay un accidente que nadie
+    había avisado, y se llega tarde. ¿Fue racional la elección?
+  en: A car's navigation system chooses a motorway that is almost always empty. That day there is an accident
+    nobody had reported, and you arrive late. Was the choice rational?
+opciones:
+- texto:
+    es: 'No: tenía que haber mirado todos los caminos'
+    en: 'No: it should have looked at every route'
+  porque:
+    es: Mirarlos todos no le habría dicho lo del accidente.
+    en: Looking at them all would not have told it about the accident.
+- texto:
+    es: 'No: un agente racional no llega tarde'
+    en: 'No: a rational agent does not arrive late'
+  porque:
+    es: Eso sería adivinar.
+    en: That would be foreseeing the future.
+- texto:
+    es: Sí, pero solo si otras veces llegó a tiempo
+    en: Yes, but only if it arrived on time before
+  porque:
+    es: Se juzga cada decisión con la información que había.
+    en: Each decision is judged with the information available.
+- texto:
+    es: 'Sí: era lo mejor con lo que sabía'
+    en: 'Yes: it was the best with what it knew'
+  correcta: true
+  porque:
+    es: La racionalidad no mira el resultado, sino lo esperado.
+    en: Rationality does not look at the result but at what was expected.
+pistas:
+- es: ¿Podía saber lo del accidente?
+  en: Could it have known about the accident?
+explicacion:
+  es: Un [[agente-racional|agente racional]] maximiza lo que se espera, no lo que acaba pasando.
+  en: A [[agente-racional|rational agent]] maximises what is expected, not what ends up happening.

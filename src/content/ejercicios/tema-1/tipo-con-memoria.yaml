@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-agente
+enunciado:
+  es: Un aspirador guarda en un mapa las zonas por las que ya ha pasado y no las repite, aunque desde
+    donde está no las vea. ¿Qué tipo de agente es, como mínimo?
+  en: A vacuum cleaner keeps a map of the areas it has already covered and does not repeat them, even
+    if it cannot see them from where it is. What type of agent is it, at least?
+opciones:
+- texto:
+    es: Reactivo con modelo
+    en: Model-based reflex
+  correcta: true
+  porque:
+    es: Recuerda lo que ahora no percibe.
+    en: It remembers what it does not perceive now.
+- texto:
+    es: Que aprende
+    en: Learning
+  porque:
+    es: Guardar un mapa no cambia su forma de decidir.
+    en: Keeping a map does not change how it decides.
+- texto:
+    es: Con utilidad
+    en: Utility-based
+  porque:
+    es: No pone nota a distintos resultados.
+    en: It does not give marks to different results.
+- texto:
+    es: Reactivo simple
+    en: Simple reflex
+  porque:
+    es: Ese no recuerda nada.
+    en: That one remembers nothing.
+pistas:
+- es: ¿Decide solo con lo que percibe en este instante?
+  en: Does it decide only with what it perceives at this instant?
+explicacion:
+  es: El mapa es su modelo del entorno ([[tipos-de-agente|tipos de agente]]).
+  en: The map is its model of the environment ([[tipos-de-agente|types of agent]]).

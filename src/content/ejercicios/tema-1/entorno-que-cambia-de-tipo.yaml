@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-entorno
+enunciado:
+  es: 'Un programa pone notas a redacciones, una a una. Le añaden una norma: "el total de sobresalientes
+    no puede pasar del 10 %". ¿Qué propiedad del entorno cambia?'
+  en: 'A program marks essays, one by one. A rule is added: "top marks cannot exceed 10% of the total".
+    Which property of the environment changes?'
+opciones:
+- texto:
+    es: De estático pasa a dinámico
+    en: It goes from static to dynamic
+  porque:
+    es: Las redacciones no cambian mientras se leen.
+    en: The essays do not change while they are read.
+- texto:
+    es: De episódico pasa a secuencial
+    en: It goes from episodic to sequential
+  correcta: true
+  porque:
+    es: Un sobresaliente ahora quita sitio a otros después.
+    en: A top mark now takes away room for others later.
+- texto:
+    es: De determinista pasa a no determinista
+    en: It goes from deterministic to nondeterministic
+  porque:
+    es: La norma no mete azar.
+    en: The rule brings in no chance.
+- texto:
+    es: De discreto pasa a continuo
+    en: It goes from discrete to continuous
+  porque:
+    es: Las notas y las redacciones se cuentan igual.
+    en: The marks and the essays are counted as before.
+pistas:
+- es: Antes, la nota de una redacción no afectaba a las demás.
+  en: Before, the mark of one essay did not affect the others.
+explicacion:
+  es: Cuando una decisión limita las siguientes, el [[tipos-de-entorno|entorno]] es secuencial.
+  en: When one decision limits the next ones, the [[tipos-de-entorno|environment]] is sequential.

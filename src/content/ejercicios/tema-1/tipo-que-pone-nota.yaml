@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-agente
+enunciado:
+  es: Un buscador de vuelos encuentra muchos que llegan a tu destino. Los ordena combinando precio, escalas
+    y horas de espera, y te ofrece el primero. ¿Qué tipo de agente es?
+  en: A flight finder finds many that reach your destination. It ranks them by combining price, stopovers
+    and waiting time, and offers you the first. What type of agent is it?
+opciones:
+- texto:
+    es: Reactivo con modelo
+    en: Model-based reflex
+  porque:
+    es: No es cuestión de recordar lo que no ve.
+    en: It is not about remembering what it cannot see.
+- texto:
+    es: Reactivo simple
+    en: Simple reflex
+  porque:
+    es: Compara resultados futuros, no reacciona.
+    en: It compares future results; it does not just react.
+- texto:
+    es: Con objetivos
+    en: Goal-based
+  porque:
+    es: A ese le valdría cualquier vuelo que llegue.
+    en: Any flight that arrives would do for that one.
+- texto:
+    es: Con utilidad
+    en: Utility-based
+  correcta: true
+  porque:
+    es: Pone nota a cada resultado y elige el mejor.
+    en: It gives each result a mark and chooses the best.
+pistas:
+- es: Muchos vuelos cumplen el objetivo. ¿Con qué elige entre ellos?
+  en: Many flights meet the goal. What does it use to choose among them?
+explicacion:
+  es: Con objetivos distingue "llega" de "no llega"; con utilidad, dice cuál es mejor ([[tipos-de-agente|tipos
+    de agente]]).
+  en: A goal tells "arrives" from "does not arrive"; utility says which one is better ([[tipos-de-agente|types
+    of agent]]).

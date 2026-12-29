@@ -1,0 +1,44 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- tipos-de-entorno
+enunciado:
+  es: Completa con "sí" o "no" cómo es el entorno de un **coche que conduce solo** por una ciudad.
+  en: Fill in with "yes" or "no" what the environment is like for a **self-driving car** in a city.
+columnas:
+- es: Propiedad
+  en: Property
+- es: ¿La tiene?
+  en: Does it have it?
+filas:
+- - es: observable del todo
+    en: fully observable
+  - ?no|n
+- - es: determinista
+    en: deterministic
+  - ?no|n
+- - es: secuencial
+    en: sequential
+  - ?sí|yes|s|y
+- - es: estático
+    en: static
+  - ?no|n
+- - es: continuo
+    en: continuous
+  - ?sí|yes|s|y
+- - es: con varios agentes
+    en: multi-agent
+  - ?sí|yes|s|y
+casillas: texto
+titulos: true
+pistas:
+- es: Piensa en lo que tapa un camión aparcado.
+  en: Think of what a parked lorry hides.
+- es: ¿Se quedan quietos los demás mientras el coche decide?
+  en: Do the others keep still while the car decides?
+explicacion:
+  es: No ve detrás de los obstáculos, no sabe qué harán los demás, todo cambia mientras decide y las posiciones
+    llevan decimales. Es el lado difícil en todo ([[tipos-de-entorno|tipos de entorno]]).
+  en: It cannot see behind obstacles, it does not know what others will do, everything changes while it
+    decides and positions have decimals. It is the hard side in every respect ([[tipos-de-entorno|types
+    of environment]]).

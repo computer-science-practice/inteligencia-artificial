@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- test-de-turing
+enunciado:
+  es: ¿Qué quiere mostrar el ejemplo de la habitación china?
+  en: What does the Chinese room example aim to show?
+opciones:
+- texto:
+    es: Que el chino es más difícil que otros idiomas
+    en: That Chinese is harder than other languages
+  porque:
+    es: Podría ser cualquier idioma desconocido.
+    en: It could be any unknown language.
+- texto:
+    es: Que hace falta un robot con cuerpo
+    en: That a robot with a body is needed
+  porque:
+    es: El ejemplo no habla de eso.
+    en: The example is not about that.
+- texto:
+    es: Que las máquinas no pueden traducir
+    en: That machines cannot translate
+  porque:
+    es: Traducir pueden; se duda de que entiendan.
+    en: They can translate; the doubt is whether they understand.
+- texto:
+    es: Que contestar bien no prueba que se entienda
+    en: That answering well does not prove understanding
+  correcta: true
+  porque:
+    es: La persona copia dibujos sin saber chino.
+    en: The person copies drawings without knowing Chinese.
+explicacion:
+  es: Es una crítica al [[test-de-turing|test de Turing]], que solo mira el comportamiento.
+  en: It is an objection to the [[test-de-turing|Turing test]], which only looks at behaviour.

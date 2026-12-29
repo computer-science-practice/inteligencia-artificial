@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- inviernos-de-la-ia
+enunciado:
+  es: En los años 60, un programa resolvía puzles con 5 bloques en un segundo. Se anunció que pronto movería
+    una fábrica. Cada bloque de más multiplicaba el tiempo por 10. ¿Cuántos segundos tardaría con **11**
+    bloques?
+  en: In the 60s, a program solved puzzles with 5 blocks in one second. It was announced that it would
+    soon run a factory. Each extra block multiplied the time by 10. How many seconds would it take with
+    **11** blocks?
+casillas:
+- respuesta: 1000000
+pistas:
+- es: Son $11 - 5 = 6$ bloques de más.
+  en: That is $11 - 5 = 6$ extra blocks.
+explicacion:
+  es: '$10^6 = 1000000$ segundos, unos once días y medio. Lo que iba bien en pequeño no crecía: una de
+    las causas del primer [[inviernos-de-la-ia|invierno]].'
+  en: '$10^6 = 1000000$ seconds, about eleven and a half days. What worked at a small scale did not grow:
+    one of the causes of the first [[inviernos-de-la-ia|winter]].'

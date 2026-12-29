@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ia-simbolica
+- ia-subsimbolica
+enunciado:
+  es: Un banco usa la regla "si el recibo pasa de 3000 euros, pide una firma", escrita por su personal.
+    ¿Qué enfoque es?
+  en: A bank uses the rule "if the bill is over 3000 euros, ask for a signature", written by its staff.
+    Which approach is it?
+opciones:
+- texto:
+    es: IA subsimbólica
+    en: Subsymbolic AI
+  porque:
+    es: No se ha aprendido de datos.
+    en: It was not learnt from data.
+- texto:
+    es: IA fuerte
+    en: Strong AI
+  porque:
+    es: Nadie dice que tenga una mente.
+    en: Nobody claims it has a mind.
+- texto:
+    es: IA general
+    en: General AI
+  porque:
+    es: Solo sirve para una cosa.
+    en: It only does one thing.
+- texto:
+    es: IA simbólica
+    en: Symbolic AI
+  correcta: true
+  porque:
+    es: El conocimiento está escrito y se lee.
+    en: The knowledge is written down and can be read.
+explicacion:
+  es: Las reglas que escribe una persona son [[ia-simbolica|IA simbólica]].
+  en: Rules written by a person are [[ia-simbolica|symbolic AI]].

@@ -1,0 +1,15 @@
+---
+title: Exercises
+description: Interactive exercises for Artificial Intelligence.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Interactive exercises, each linked to the concepts it practises. Besides multiple choice, in many you follow an algorithm by filling in a
+table, write a number or complete a game tree. A 1% difference is allowed in numbers for rounding, and `0,25`, `0.25`, `1/4` and `25%` are all
+accepted. When there is a tie, the question says what to choose.
+
+## What AI is
+
+1. [History, approaches and agents](tema-1/) · [exam](tema-1/examen/)

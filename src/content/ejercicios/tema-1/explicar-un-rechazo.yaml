@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ia-subsimbolica
+- ia-simbolica
+enunciado:
+  es: Una red neuronal niega un préstamo. El cliente pregunta por qué. ¿Qué dificultad hay?
+  en: A neural network refuses a loan. The customer asks why. What is the difficulty?
+opciones:
+- texto:
+    es: Las reglas de la red son secretas de la empresa
+    en: The network's rules are a company secret
+  porque:
+    es: No hay reglas escritas.
+    en: There are no written rules.
+- texto:
+    es: La red no ha visto nunca un caso como ese
+    en: The network has never seen a case like that
+  porque:
+    es: Puede ser, pero no es lo que impide explicarlo.
+    en: Maybe, but that is not what prevents an explanation.
+- texto:
+    es: La red cambia de respuesta cada vez que se le pregunta
+    en: The network changes its answer each time it is asked
+  porque:
+    es: Con los mismos datos y la red ya entrenada, da lo mismo.
+    en: With the same data and a trained network, it gives the same.
+- texto:
+    es: Lo aprendido está en miles de números que no son una razón
+    en: What it learnt is in thousands of numbers that are not a reason
+  correcta: true
+  porque:
+    es: No hay una regla que señalar.
+    en: There is no rule to point to.
+pistas:
+- es: ¿Qué enseñarías al cliente si abrieras la red?
+  en: What would you show the customer if you opened the network?
+explicacion:
+  es: 'Es el precio de la [[ia-subsimbolica|IA subsimbólica]]: acierta donde no se sabe escribir la regla,
+    pero cuesta justificarla.'
+  en: 'That is the price of [[ia-subsimbolica|subsymbolic AI]]: it succeeds where nobody can write the
+    rule, but it is hard to justify.'

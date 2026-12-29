@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ia-subsimbolica
+enunciado:
+  es: Un programa distingue voces porque ha escuchado miles de grabaciones con el nombre de quien habla.
+    ¿Qué enfoque es?
+  en: A program tells voices apart because it has listened to thousands of recordings labelled with the
+    speaker's name. Which approach is it?
+opciones:
+- texto:
+    es: Un programa sin IA
+    en: A program without AI
+  porque:
+    es: Reconocer voces es una tarea típica de IA.
+    en: Recognising voices is a typical AI task.
+- texto:
+    es: IA fuerte
+    en: Strong AI
+  porque:
+    es: No tiene una mente.
+    en: It has no mind.
+- texto:
+    es: IA simbólica
+    en: Symbolic AI
+  porque:
+    es: Nadie ha escrito cómo es cada voz.
+    en: Nobody wrote down what each voice is like.
+- texto:
+    es: IA subsimbólica
+    en: Subsymbolic AI
+  correcta: true
+  porque:
+    es: Aprende de ejemplos.
+    en: It learns from examples.
+explicacion:
+  es: 'Lo que sabe lo ha sacado de ejemplos: [[ia-subsimbolica|IA subsimbólica]].'
+  en: 'What it knows came from examples: [[ia-subsimbolica|subsymbolic AI]].'

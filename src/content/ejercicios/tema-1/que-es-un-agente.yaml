@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- agente
+enunciado:
+  es: ¿Qué dos cosas hace siempre un agente?
+  en: What two things does an agent always do?
+opciones:
+- texto:
+    es: Conversa con personas y las entiende
+    en: It talks to people and understands them
+  porque:
+    es: Un termostato es un agente y no conversa.
+    en: A thermostat is an agent and does not talk.
+- texto:
+    es: Percibe su entorno y actúa sobre él
+    en: It perceives its environment and acts on it
+  correcta: true
+  porque:
+    es: Con sensores y con actuadores.
+    en: With sensors and with actuators.
+- texto:
+    es: Aprende de los datos y los guarda
+    en: It learns from data and stores them
+  porque:
+    es: Hay agentes que no aprenden nada.
+    en: Some agents learn nothing.
+- texto:
+    es: Se mueve por un sitio y no choca
+    en: It moves around a place and does not crash
+  porque:
+    es: Un agente puede no moverse, como un filtro de correo.
+    en: An agent may not move at all, like a mail filter.
+explicacion:
+  es: Un [[agente|agente]] percibe con sensores y actúa con actuadores. Lo demás es opcional.
+  en: An [[agente|agent]] perceives through sensors and acts through actuators. Everything else is optional.

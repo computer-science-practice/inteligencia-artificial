@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- ia-simbolica
+- ia-subsimbolica
+enunciado:
+  es: Un ayuntamiento quiere un programa que diga si una solicitud cumple una norma de doce condiciones,
+    y tiene que **explicar** cada respuesta. ¿Qué enfoque conviene?
+  en: A town council wants a program that says whether an application meets a regulation with twelve conditions,
+    and it must **explain** each answer. Which approach is best?
+opciones:
+- texto:
+    es: 'Subsimbólico: se aprende de solicitudes viejas'
+    en: 'Subsymbolic: learn from old applications'
+  porque:
+    es: Podría copiar errores y costaría explicarlo.
+    en: It might copy mistakes and would be hard to explain.
+- texto:
+    es: 'Simbólico: las condiciones ya están escritas'
+    en: 'Symbolic: the conditions are already written'
+  correcta: true
+  porque:
+    es: Se pasan a reglas y se explican solas.
+    en: They become rules and explain themselves.
+- texto:
+    es: 'Subsimbólico: hay demasiadas condiciones'
+    en: 'Subsymbolic: there are too many conditions'
+  porque:
+    es: Doce se escriben sin problema.
+    en: Twelve are easy to write down.
+- texto:
+    es: 'Ninguno: la IA no sirve para normas'
+    en: 'Neither: AI is no use for regulations'
+  porque:
+    es: Es uno de sus usos clásicos.
+    en: It is one of its classic uses.
+pistas:
+- es: '¿Quién sabe ya la respuesta: un texto o unos ejemplos?'
+  en: 'Who already knows the answer: a text or some examples?'
+explicacion:
+  es: Si el conocimiento está escrito y hay que justificar, conviene la [[ia-simbolica|IA simbólica]].
+  en: If the knowledge is written down and must be justified, [[ia-simbolica|symbolic AI]] is best.

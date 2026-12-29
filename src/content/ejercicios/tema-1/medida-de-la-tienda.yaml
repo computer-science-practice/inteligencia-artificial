@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- agente-racional
+- reas
+enunciado:
+  es: Una tienda premia a su programa de recomendar por los **clics** que consigue. Las ventas no suben
+    y la gente se queja de titulares engañosos. ¿Qué ha fallado?
+  en: A shop rewards its recommendation program for the **clicks** it gets. Sales do not go up and people
+    complain about misleading headlines. What went wrong?
+opciones:
+- texto:
+    es: 'El entorno: con personas nunca se puede ser racional'
+    en: 'The environment: with people you can never be rational'
+  porque:
+    es: Sí se puede; es más difícil.
+    en: You can; it is harder.
+- texto:
+    es: 'Los sensores: no puede ver si la gente compra'
+    en: 'The sensors: it cannot see whether people buy'
+  porque:
+    es: Aunque lo viera, no se le premia por eso.
+    en: Even if it could, it is not rewarded for it.
+- texto:
+    es: 'El programa: un agente racional no engañaría a la gente'
+    en: 'The program: a rational agent would not mislead people'
+  porque:
+    es: Racional solo es maximizar la medida que tiene.
+    en: Rational only means maximising the measure it has.
+- texto:
+    es: 'La medida de rendimiento: el programa hace bien lo que se le pidió'
+    en: 'The performance measure: the program does well what it was asked'
+  correcta: true
+  porque:
+    es: Se le pidieron clics, no ventas ni clientes contentos.
+    en: It was asked for clicks, not sales or happy customers.
+pistas:
+- es: ¿Ha conseguido el programa lo que mide su nota?
+  en: Did the program achieve what its mark measures?
+explicacion:
+  es: Un [[agente-racional|agente racional]] persigue la medida tal como está escrita. Si está mal elegida,
+    hará muy bien lo que no querías.
+  en: A [[agente-racional|rational agent]] pursues the measure exactly as written. If it is badly chosen,
+    it will do very well what you did not want.

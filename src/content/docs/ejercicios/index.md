@@ -1,0 +1,15 @@
+---
+title: Ejercicios
+description: Ejercicios interactivos de Inteligencia Artificial.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Ejercicios interactivos, cada uno ligado a los conceptos que practica. Además de los de tipo test, en muchos sigues un algoritmo rellenando una
+tabla, escribes un número o completas un árbol de juego. En los números se admite un 1 % de diferencia por el redondeo, y valen `0,25`, `0.25`,
+`1/4` y `25 %`. Cuando hay un empate, el enunciado dice qué se elige.
+
+## Qué es la IA
+
+1. [Historia, enfoques y agentes](tema-1/) · [examen](tema-1/examen/)

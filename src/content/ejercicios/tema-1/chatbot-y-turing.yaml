@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- test-de-turing
+- ia-debil-y-fuerte
+enunciado:
+  es: Un asistente conversa tan bien que nadie nota que es una máquina. ¿Qué se puede afirmar?
+  en: An assistant converses so well that nobody notices it is a machine. What can be claimed?
+opciones:
+- texto:
+    es: Que es una IA general
+    en: That it is a general AI
+  porque:
+    es: Conversar no es poder con cualquier tarea.
+    en: Conversing is not being able to do any task.
+- texto:
+    es: Que es una IA con una mente propia
+    en: That it is an AI with a mind of its own
+  porque:
+    es: El comportamiento no prueba que haya una mente.
+    en: Behaviour does not prove there is a mind.
+- texto:
+    es: Que entiende todo lo que dice
+    en: That it understands everything it says
+  porque:
+    es: Es lo que discute la habitación china.
+    en: That is what the Chinese room disputes.
+- texto:
+    es: Que ha pasado el test de Turing
+    en: That it has passed the Turing test
+  correcta: true
+  porque:
+    es: 'No lo distinguen: es lo que pide.'
+    en: 'They cannot tell it apart: that is what the test asks.'
+pistas:
+- es: El test solo mira una cosa.
+  en: The test only looks at one thing.
+explicacion:
+  es: Pasar el [[test-de-turing|test de Turing]] habla de cómo se comporta, no de lo que hay dentro.
+  en: Passing the [[test-de-turing|Turing test]] is about how it behaves, not about what is inside.

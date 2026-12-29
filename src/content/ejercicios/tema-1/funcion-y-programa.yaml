@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- agente
+enunciado:
+  es: ¿Qué diferencia hay entre la **función** de un agente y su **programa**?
+  en: What is the difference between an agent's **function** and its **program**?
+opciones:
+- texto:
+    es: La función percibe; el programa actúa
+    en: The function perceives; the program acts
+  porque:
+    es: Eso son los sensores y los actuadores.
+    en: Those are the sensors and the actuators.
+- texto:
+    es: La función dice qué hace; el programa, cómo
+    en: The function says what it does; the program, how
+  correcta: true
+  porque:
+    es: Dos programas distintos pueden dar la misma función.
+    en: Two different programs can give the same function.
+- texto:
+    es: Son dos nombres para lo mismo
+    en: They are two names for the same thing
+  porque:
+    es: Uno describe el comportamiento y otro es código.
+    en: One describes behaviour and the other is code.
+- texto:
+    es: La función es rápida; el programa, lento
+    en: The function is fast; the program, slow
+  porque:
+    es: La velocidad no tiene que ver.
+    en: Speed is not the point.
+pistas:
+- es: 'Una se podría escribir como una tabla enorme: "si percibes esto, haz esto".'
+  en: 'One could be written as a huge table: "if you perceive this, do that".'
+explicacion:
+  es: La función relaciona todo lo percibido con una acción; el programa es el código que la consigue
+    ([[agente|agente]]).
+  en: The function relates everything perceived to an action; the program is the code that achieves it
+    ([[agente|agent]]).

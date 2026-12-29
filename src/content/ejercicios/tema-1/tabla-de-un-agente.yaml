@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- agente
+enunciado:
+  es: La función de un agente se podría escribir como una tabla con cada secuencia posible de percepciones.
+    El agente percibe en cada paso una de **10** cosas. ¿Cuántas filas hacen falta para las secuencias
+    de exactamente **6** pasos?
+  en: An agent's function could be written as a table with every possible sequence of percepts. At each
+    step the agent perceives one of **10** things. How many rows are needed for sequences of exactly **6**
+    steps?
+casillas:
+- respuesta: 1000000
+pistas:
+- es: Para dos pasos son $10 · 10 = 100$.
+  en: For two steps there are $10 · 10 = 100$.
+explicacion:
+  es: $10^6 = 1000000$, un millón para solo seis pasos. Por eso se escribe un programa y no una tabla
+    ([[agente|agente]]).
+  en: $10^6 = 1000000$, a million for just six steps. That is why we write a program and not a table ([[agente|agent]]).

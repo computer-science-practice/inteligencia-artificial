@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inteligencia-artificial
+enunciado:
+  es: ¿De dónde sale el nombre "inteligencia artificial"?
+  en: Where does the name "artificial intelligence" come from?
+opciones:
+- texto:
+    es: De un artículo de Alan Turing de 1950
+    en: From a 1950 paper by Alan Turing
+  porque:
+    es: Turing hablaba de máquinas que piensan.
+    en: Turing wrote about machines that think.
+- texto:
+    es: De un taller en Dartmouth en 1956
+    en: From a workshop at Dartmouth in 1956
+  correcta: true
+  porque:
+    es: Lo organizaron John McCarthy y otros.
+    en: It was organised by John McCarthy and others.
+- texto:
+    es: Del programa Deep Blue de 1997
+    en: From the Deep Blue program of 1997
+  porque:
+    es: Es muy posterior.
+    en: It came much later.
+- texto:
+    es: De los sistemas expertos de los 80
+    en: From the expert systems of the 80s
+  porque:
+    es: El nombre ya llevaba décadas.
+    en: The name was already decades old.
+explicacion:
+  es: El taller de Dartmouth dio nombre a la [[inteligencia-artificial|IA]].
+  en: The Dartmouth workshop gave [[inteligencia-artificial|AI]] its name.

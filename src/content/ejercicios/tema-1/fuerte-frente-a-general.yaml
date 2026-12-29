@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ia-debil-y-fuerte
+enunciado:
+  es: 'Imagina un programa que hace cualquier tarea intelectual tan bien como una persona, pero sin entender
+    nada: solo actúa **como si** entendiera. ¿Cómo se clasifica?'
+  en: 'Imagine a program that does any intellectual task as well as a person, but without understanding
+    anything: it only acts **as if** it understood. How is it classified?'
+opciones:
+- texto:
+    es: General y débil
+    en: General and weak
+  correcta: true
+  porque:
+    es: Abarca todo y no tiene mente.
+    en: It covers everything and has no mind.
+- texto:
+    es: Estrecha y fuerte
+    en: Narrow and strong
+  porque:
+    es: Es justo al revés en las dos.
+    en: It is the other way round in both.
+- texto:
+    es: Estrecha y débil
+    en: Narrow and weak
+  porque:
+    es: Hace cualquier tarea, no una.
+    en: It does any task, not one.
+- texto:
+    es: General y fuerte
+    en: General and strong
+  porque:
+    es: Fuerte exigiría que entendiera.
+    en: Strong would require understanding.
+pistas:
+- es: 'Son dos preguntas distintas: cuántas tareas y si entiende.'
+  en: 'They are two different questions: how many tasks, and whether it understands.'
+explicacion:
+  es: General o estrecha mide lo que abarca; fuerte o débil, si hay una mente. Se cruzan ([[ia-debil-y-fuerte|IA
+    débil y fuerte]]).
+  en: General or narrow measures how much it covers; strong or weak, whether there is a mind. They cross
+    over ([[ia-debil-y-fuerte|weak and strong AI]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- inviernos-de-la-ia
+- ia-subsimbolica
+enunciado:
+  es: La idea de la neurona artificial es de 1943. ¿Qué tres cosas hicieron que las redes neuronales triunfaran
+    a partir de 2012?
+  en: The idea of the artificial neuron dates from 1943. Which three things made neural networks take
+    off from 2012?
+opciones:
+- texto:
+    es: Robots, sensores baratos y baterías mejores
+    en: Robots, cheap sensors and better batteries
+  porque:
+    es: No dependen de un cuerpo.
+    en: They do not depend on a body.
+- texto:
+    es: Más datos, ordenadores más rápidos y mejores métodos
+    en: More data, faster computers and better methods
+  correcta: true
+  porque:
+    es: Faltaban las tres.
+    en: All three were missing.
+- texto:
+    es: Internet, los móviles y una ley que lo permitió
+    en: The internet, phones and a law allowing it
+  porque:
+    es: No hizo falta ninguna ley.
+    en: No law was needed.
+- texto:
+    es: Más reglas, más especialistas y más dinero público
+    en: More rules, more specialists and more public money
+  porque:
+    es: Eso describe a los sistemas expertos.
+    en: That describes expert systems.
+pistas:
+- es: Aprenden de ejemplos haciendo muchísimas cuentas.
+  en: They learn from examples by doing a huge number of calculations.
+explicacion:
+  es: La idea estaba; faltaban datos, velocidad y métodos para entrenarlas ([[ia-subsimbolica|IA subsimbólica]]).
+  en: The idea was there; data, speed and methods to train them were missing ([[ia-subsimbolica|subsymbolic
+    AI]]).

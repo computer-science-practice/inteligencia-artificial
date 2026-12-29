@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inviernos-de-la-ia
+enunciado:
+  es: ¿Qué fue un "invierno" de la IA?
+  en: What was an AI "winter"?
+opciones:
+- texto:
+    es: Una época en la que se prohibió la IA
+    en: A period when AI was banned
+  porque:
+    es: Nadie la prohibió.
+    en: Nobody banned it.
+- texto:
+    es: Una época con muchos avances seguidos
+    en: A period with many advances in a row
+  porque:
+    es: Fue lo contrario.
+    en: It was the opposite.
+- texto:
+    es: Una época con poco dinero e interés
+    en: A period with little money or interest
+  correcta: true
+  porque:
+    es: Las promesas no se cumplieron.
+    en: The promises were not kept.
+- texto:
+    es: Un tipo de fallo de los ordenadores
+    en: A type of computer failure
+  porque:
+    es: No es un fallo técnico.
+    en: It is not a technical failure.
+explicacion:
+  es: 'Hubo dos grandes [[inviernos-de-la-ia|inviernos]]: a mediados de los 70 y a finales de los 80.'
+  en: 'There were two major [[inviernos-de-la-ia|winters]]: in the mid-70s and the late 80s.'

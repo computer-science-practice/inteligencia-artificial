@@ -1,0 +1,52 @@
+---
+title: Lessons
+description: Artificial Intelligence lessons, topic by topic.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+A full explanation of each topic in the subject.
+
+## What AI is
+
+1. [History, approaches and agents](tema-1/)
+
+## Searching for solutions
+
+2. Stating a problem: states and actions
+3. Breadth-first, depth-first and uniform-cost search
+4. Heuristics: greedy search and A*
+5. When a heuristic is good
+6. Local search and genetic algorithms
+7. Games: minimax
+8. Alpha-beta pruning and games of chance
+9. Constraint satisfaction problems
+10. Planning
+
+## Representing knowledge
+
+11. Logic, semantic networks and ontologies
+12. Rule-based systems
+13. Frames
+14. Reasoning with cases and with models
+
+## Reasoning under uncertainty
+
+15. Probability and Bayesian networks
+16. Fuzzy sets
+17. Fuzzy systems
+
+## Learning from data
+
+18. Types of learning and how to evaluate them
+19. Nearest neighbours and decision trees
+20. The perceptron and support vector machines
+21. Neural networks and deep learning
+22. Clustering
+23. Reinforcement learning
+
+## AI today
+
+24. Generative AI and language models
+25. Bias, ethics and law

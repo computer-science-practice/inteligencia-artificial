@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inteligencia-artificial
+enunciado:
+  es: ¿Qué punto de vista sobre la IA seguimos en esta asignatura?
+  en: Which view of AI do we follow in this subject?
+opciones:
+- texto:
+    es: Actuar de forma racional
+    en: Acting rationally
+  correcta: true
+  porque:
+    es: Importa elegir bien.
+    en: What matters is choosing well.
+- texto:
+    es: Pensar con las leyes de la lógica
+    en: Thinking with the laws of logic
+  porque:
+    es: Es una parte, pero no todo es deducir.
+    en: It is a part, but not everything is deduction.
+- texto:
+    es: Actuar como una persona
+    en: Acting like a person
+  porque:
+    es: Una persona también se equivoca.
+    en: People make mistakes too.
+- texto:
+    es: Pensar como una persona
+    en: Thinking like a person
+  porque:
+    es: No hace falta copiar la mente.
+    en: There is no need to copy the mind.
+explicacion:
+  es: Se mira lo que hace el programa y se compara con lo mejor posible ([[inteligencia-artificial|IA]]).
+  en: We look at what the program does and compare it with the best possible ([[inteligencia-artificial|AI]]).

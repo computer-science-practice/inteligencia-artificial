@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-entorno
+enunciado:
+  es: En el ajedrez, los dos jugadores ven todo el tablero. ¿Cómo se llama esa propiedad del entorno?
+  en: In chess, both players see the whole board. What is that property of the environment called?
+opciones:
+- texto:
+    es: Observable del todo
+    en: Fully observable
+  correcta: true
+  porque:
+    es: No hay nada escondido.
+    en: Nothing is hidden.
+- texto:
+    es: Episódico
+    en: Episodic
+  porque:
+    es: Las jugadas dependen unas de otras.
+    en: The moves depend on each other.
+- texto:
+    es: Estático
+    en: Static
+  porque:
+    es: Eso es que no cambia mientras se piensa.
+    en: That means that it does not change while you think.
+- texto:
+    es: Determinista
+    en: Deterministic
+  porque:
+    es: Eso es que cada jugada tiene un resultado seguro.
+    en: That means that each move has a certain result.
+explicacion:
+  es: Si los sensores lo ven todo, el [[tipos-de-entorno|entorno]] es observable del todo.
+  en: If the sensors see everything, the [[tipos-de-entorno|environment]] is fully observable.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-entorno
+enunciado:
+  es: Un robot de almacén trata a los otros robots como obstáculos que se mueven. ¿Cuándo le conviene
+    pasar a tratarlos como **agentes**?
+  en: A warehouse robot treats the other robots as moving obstacles. When is it worth treating them as
+    **agents** instead?
+opciones:
+- texto:
+    es: Cuando los ha hecho otra empresa
+    en: When another company made them
+  porque:
+    es: Da igual quién los haya hecho.
+    en: It does not matter who made them.
+- texto:
+    es: Cuando son más rápidos que él
+    en: When they are faster than it is
+  porque:
+    es: Un obstáculo también puede ser rápido.
+    en: An obstacle can be fast too.
+- texto:
+    es: Cuando ellos reaccionan a lo que hace
+    en: When they react to what it does
+  correcta: true
+  porque:
+    es: Entonces puede ceder el paso, turnarse o competir.
+    en: Then it can give way, take turns or compete.
+- texto:
+    es: Cuando son más de uno
+    en: When there is more than one of them
+  porque:
+    es: Puede haber muchos obstáculos.
+    en: There can be many obstacles.
+pistas:
+- es: Un coche que frena porque tú te cruzas no es una pared.
+  en: A car that brakes because you cross is not a wall.
+explicacion:
+  es: Algo es otro agente cuando persigue lo suyo y su conducta depende de la tuya ([[tipos-de-entorno|entorno]]
+    con varios agentes).
+  en: Something is another agent when it pursues its own aims and its behaviour depends on yours (a multi-agent
+    [[tipos-de-entorno|environment]]).

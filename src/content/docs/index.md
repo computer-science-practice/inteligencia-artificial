@@ -1,0 +1,75 @@
+---
+title: Inteligencia Artificial
+description: Material de refuerzo para aprender inteligencia artificial (búsqueda, reglas, incertidumbre y aprendizaje), para el Grado en Ingeniería Informática.
+tableOfContents: false
+---
+
+¿Cómo encuentra un programa el mejor camino? ¿Cómo gana a un juego, razona con reglas, decide con dudas o aprende a distinguir un cuadro de
+otro? Esta asignatura explica los métodos que hay detrás, de los clásicos a los modelos de lenguaje de hoy, y cuándo conviene cada uno.
+
+El hilo es un **museo inventado con un robot guía, Tilo**. Cada tema empieza con un problema del museo (llegar a una sala, organizar los turnos,
+saber si una alarma es falsa) y lo resuelve al final.
+
+Se da por sabido programar, y vienen bien los grafos, la lógica y la probabilidad. Cada vez que hacen falta hay un recordatorio corto. Si te falta soltura, repásalos en
+[Grafos y Complejidad](https://computer-science-practice.github.io/grafos/),
+[Lógica](https://computer-science-practice.github.io/logica/) y
+[Estadística](https://computer-science-practice.github.io/estadistica/).
+
+Según la universidad, esta materia tiene otros nombres, como "Sistemas Inteligentes" o "Fundamentos de Inteligencia Artificial". El contenido
+también puede variar: compáralo con la guía docente de tu asignatura.
+
+## Qué vas a encontrar
+
+- **Temario**: la explicación completa de cada tema. Los algoritmos se siguen paso a paso, con botones, y están también en Python.
+- **Conceptos**: una ficha por idea o método. Los términos enlazados del texto abren
+  una ventanita con la definición, sin salir de la página.
+- **Resumen**: cada tema en una página, para repasar.
+- **[Python si ya sabes programar](python/)**: lo justo para leer los ejemplos.
+
+Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
+
+## Los temas
+
+### Qué es la IA
+
+1. [Historia, enfoques y agentes](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
+
+### Buscar soluciones
+
+2. Formular un problema: estados y acciones
+3. Búsqueda en anchura, en profundidad y de coste uniforme
+4. Heurísticas: búsqueda voraz y A*
+5. Cuándo es buena una heurística
+6. Búsqueda local y algoritmos genéticos
+7. Juegos: minimax
+8. Poda alfa-beta y juegos con azar
+9. Problemas con restricciones
+10. Planificación
+
+### Representar lo que se sabe
+
+11. Lógica, redes semánticas y ontologías
+12. Sistemas de reglas
+13. Marcos
+14. Razonar con casos y con modelos
+
+### Razonar con dudas
+
+15. Probabilidad y redes bayesianas
+16. Conjuntos difusos
+17. Sistemas difusos
+
+### Aprender de los datos
+
+18. Tipos de aprendizaje y cómo se evalúan
+19. Vecinos más cercanos y árboles de decisión
+20. Perceptrón y máquinas de vectores de soporte
+21. Redes neuronales y aprendizaje profundo
+22. Agrupamiento
+23. Aprendizaje por refuerzo
+
+### La IA hoy
+
+24. IA generativa y modelos de lenguaje
+25. Sesgos, ética y leyes
+

@@ -1,0 +1,76 @@
+---
+title: Artificial Intelligence
+description: Study material for learning artificial intelligence (search, rules, uncertainty and learning), for Computer Science degree students.
+tableOfContents: false
+---
+
+How does a program find the best route? How does it win a game, reason with rules, decide when in doubt or learn to tell one painting from
+another? This subject explains the methods behind all that, from the classic ones to today's language models, and when each one is worth using.
+
+The common thread is an **invented museum with a guide robot, Tilo**. Each topic starts with a problem at the museum (getting to a room, organising the
+shifts, knowing whether an alarm is false) and solves it at the end.
+
+You are expected to know how to program, and graphs, logic and probability come in handy. Whenever they are needed there is a short reminder. If you
+are not comfortable with them, review them in
+[Graphs and Complexity](https://computer-science-practice.github.io/grafos/en/),
+[Logic](https://computer-science-practice.github.io/logica/en/) and
+[Statistics](https://computer-science-practice.github.io/estadistica/en/).
+
+Depending on the university, this subject has other names, such as "Sistemas Inteligentes" or "Fundamentos de Inteligencia Artificial" in
+Spanish. The content may also vary: compare it with the syllabus of your own course.
+
+## What you will find
+
+- **Lessons**: the full explanation of each topic. Algorithms can be followed step by step, with buttons, and are also given in Python.
+- **Concepts**: one card per idea or method. Linked terms in the text open a small window
+  with the definition, without leaving the page.
+- **Summary**: each topic on one page, for revision.
+- **[Python if you can already program](python/)**: just enough to read the examples.
+
+Each topic builds on the previous ones, so it is best to follow the order.
+
+## The topics
+
+### What AI is
+
+1. [History, approaches and agents](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
+
+### Searching for solutions
+
+2. Stating a problem: states and actions
+3. Breadth-first, depth-first and uniform-cost search
+4. Heuristics: greedy search and A*
+5. When a heuristic is good
+6. Local search and genetic algorithms
+7. Games: minimax
+8. Alpha-beta pruning and games of chance
+9. Constraint satisfaction problems
+10. Planning
+
+### Representing knowledge
+
+11. Logic, semantic networks and ontologies
+12. Rule-based systems
+13. Frames
+14. Reasoning with cases and with models
+
+### Reasoning under uncertainty
+
+15. Probability and Bayesian networks
+16. Fuzzy sets
+17. Fuzzy systems
+
+### Learning from data
+
+18. Types of learning and how to evaluate them
+19. Nearest neighbours and decision trees
+20. The perceptron and support vector machines
+21. Neural networks and deep learning
+22. Clustering
+23. Reinforcement learning
+
+### AI today
+
+24. Generative AI and language models
+25. Bias, ethics and law
+

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-entorno
+enunciado:
+  es: Una máquina hace siempre lo mismo ante la misma orden, pero depende de una temperatura interior
+    que el agente **no puede medir**. ¿Cómo ve el entorno el agente?
+  en: A machine always does the same given the same order, but it depends on an internal temperature that
+    the agent **cannot measure**. How does the agent see the environment?
+opciones:
+- texto:
+    es: Como episódico, porque cada orden va por su lado
+    en: As episodic, because each order is separate
+  porque:
+    es: La temperatura puede arrastrarse de una orden a otra.
+    en: The temperature may carry over from one order to the next.
+- texto:
+    es: Como determinista, porque la máquina no usa el azar
+    en: As deterministic, because the machine does not use chance
+  porque:
+    es: Desde su punto de vista, la misma orden da resultados distintos.
+    en: From its point of view, the same order gives different results.
+- texto:
+    es: Como observable del todo, porque ve los resultados
+    en: As fully observable, because it sees the results
+  porque:
+    es: Ver el resultado no es ver la temperatura.
+    en: Seeing the result is not seeing the temperature.
+- texto:
+    es: Como si hubiera azar, porque le falta un dato
+    en: As if there were chance, because a piece of data is missing
+  correcta: true
+  porque:
+    es: Lo que no se observa parece azar.
+    en: What is not observed looks like chance.
+pistas:
+- es: Para el agente, la misma orden unas veces da una cosa y otras, otra.
+  en: For the agent, the same order sometimes gives one thing and sometimes another.
+explicacion:
+  es: Un [[tipos-de-entorno|entorno]] observable en parte puede parecer no determinista aunque no lo sea.
+  en: A partially observable [[tipos-de-entorno|environment]] can look nondeterministic even if it is
+    not.

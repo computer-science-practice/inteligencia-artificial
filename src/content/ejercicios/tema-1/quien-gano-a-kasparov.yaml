@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inviernos-de-la-ia
+- inteligencia-artificial
+enunciado:
+  es: ¿Qué consiguió Deep Blue en 1997?
+  en: What did Deep Blue achieve in 1997?
+opciones:
+- texto:
+    es: Ganar al campeón del mundo de ajedrez
+    en: Beating the world chess champion
+  correcta: true
+  porque:
+    es: A Garri Kaspárov.
+    en: Garry Kasparov.
+- texto:
+    es: Ganar a uno de los mejores jugadores de go
+    en: Beating one of the best go players
+  porque:
+    es: Eso fue AlphaGo, en 2016.
+    en: That was AlphaGo, in 2016.
+- texto:
+    es: Pasar el test de Turing ante un jurado
+    en: Passing the Turing test before a jury
+  porque:
+    es: Solo jugaba al ajedrez.
+    en: It only played chess.
+- texto:
+    es: Reconocer imágenes mejor que nadie
+    en: Recognising images better than anyone
+  porque:
+    es: Eso llegó con el aprendizaje profundo.
+    en: That came with deep learning.
+explicacion:
+  es: Deep Blue fue uno de los grandes éxitos de la [[inteligencia-artificial|IA]] después del segundo
+    invierno.
+  en: Deep Blue was one of the great successes of [[inteligencia-artificial|AI]] after the second winter.

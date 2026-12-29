@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- tipos-de-agente
+- agente
+enunciado:
+  es: ¿Qué escribe este programa?
+  en: What does this program print?
+figura:
+  codigo:
+    es: "vistas = set()\n\ndef agente(sala):\n    if sala in vistas:\n        return \"gira\"\n    vistas.add(sala)\n\
+      \    return \"sigue\"\n\nr = [agente(s) for s in \"ABAC\"]\nprint(r.count(\"gira\"))"
+    en: "vistas = set()              # rooms seen\n\ndef agente(sala):\n    if sala in vistas:\n     \
+      \   return \"gira\"       # turn\n    vistas.add(sala)\n    return \"sigue\"          # move on\n\
+      \nr = [agente(s) for s in \"ABAC\"]\nprint(r.count(\"gira\"))"
+casillas:
+- respuesta: 1
+pistas:
+- es: 'Se llama cuatro veces: con A, con B, con A y con C.'
+  en: 'It is called four times: with A, with B, with A and with C.'
+- es: Solo gira si la sala ya estaba en el conjunto.
+  en: It only turns if the room was already in the set.
+explicacion:
+  es: 'Solo la segunda A estaba vista: gira una vez. El conjunto `vistas` es su modelo, así que es un
+    agente reactivo **con modelo** ([[tipos-de-agente|tipos de agente]]).'
+  en: 'Only the second A had been seen: it turns once. The set `vistas` is its model, so it is a **model-based**
+    reflex agent ([[tipos-de-agente|types of agent]]).'

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-agente
+- tipos-de-entorno
+enunciado:
+  es: Un ascensor de un edificio de oficinas tiene que decidir a qué planta ir cuando nadie llama. Se
+    quiere que la espera media sea la menor posible, y las costumbres del edificio cambian con los meses.
+    ¿Qué agente es el más adecuado?
+  en: A lift in an office building has to decide which floor to go to when nobody is calling. The average
+    wait should be as short as possible, and the building's habits change over the months. Which agent
+    is the most suitable?
+opciones:
+- texto:
+    es: Reactivo con modelo y sin aprender
+    en: Model-based reflex and not learning
+  porque:
+    es: Sabría dónde está todo, pero no qué planta conviene ni si cambia.
+    en: It would know where everything is, but not which floor is best or whether that changes.
+- texto:
+    es: Reactivo simple
+    en: Simple reflex
+  porque:
+    es: Cuando nadie llama, no hay nada a lo que reaccionar.
+    en: When nobody calls, there is nothing to react to.
+- texto:
+    es: Con utilidad y que aprende
+    en: Utility-based and learning
+  correcta: true
+  porque:
+    es: Compara plantas y se adapta a las costumbres.
+    en: It compares floors and adapts to the habits.
+- texto:
+    es: Con objetivos y sin aprender
+    en: Goal-based and not learning
+  porque:
+    es: No hay una planta que sea "la meta".
+    en: There is no floor that is "the goal".
+pistas:
+- es: 'Hay dos pistas: "la menor posible" y "cambian con los meses".'
+  en: 'There are two clues: "as short as possible" and "change over the months".'
+explicacion:
+  es: '"La menor posible" pide poner nota a cada opción; que las costumbres cambien pide aprender ([[tipos-de-agente|tipos
+    de agente]]).'
+  en: '"As short as possible" calls for marking each option; changing habits call for learning ([[tipos-de-agente|types
+    of agent]]).'

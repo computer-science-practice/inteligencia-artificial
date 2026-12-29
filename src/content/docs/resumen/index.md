@@ -1,0 +1,52 @@
+---
+title: Resumen
+description: Resúmenes de Inteligencia Artificial para repasar.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Versión condensada de cada tema, pensada para repasar.
+
+## Qué es la IA
+
+1. [Historia, enfoques y agentes](tema-1/)
+
+## Buscar soluciones
+
+2. Formular un problema: estados y acciones
+3. Búsqueda en anchura, en profundidad y de coste uniforme
+4. Heurísticas: búsqueda voraz y A*
+5. Cuándo es buena una heurística
+6. Búsqueda local y algoritmos genéticos
+7. Juegos: minimax
+8. Poda alfa-beta y juegos con azar
+9. Problemas con restricciones
+10. Planificación
+
+## Representar lo que se sabe
+
+11. Lógica, redes semánticas y ontologías
+12. Sistemas de reglas
+13. Marcos
+14. Razonar con casos y con modelos
+
+## Razonar con dudas
+
+15. Probabilidad y redes bayesianas
+16. Conjuntos difusos
+17. Sistemas difusos
+
+## Aprender de los datos
+
+18. Tipos de aprendizaje y cómo se evalúan
+19. Vecinos más cercanos y árboles de decisión
+20. Perceptrón y máquinas de vectores de soporte
+21. Redes neuronales y aprendizaje profundo
+22. Agrupamiento
+23. Aprendizaje por refuerzo
+
+## La IA hoy
+
+24. IA generativa y modelos de lenguaje
+25. Sesgos, ética y leyes

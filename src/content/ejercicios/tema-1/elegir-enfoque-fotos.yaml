@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- ia-subsimbolica
+- ia-simbolica
+enunciado:
+  es: Una aplicación tiene que decir la especie de un pájaro a partir de una foto. Hay 200 000 fotos con
+    su especie. ¿Qué enfoque conviene?
+  en: An app has to name the species of a bird from a photo. There are 200 000 photos with their species.
+    Which approach is best?
+opciones:
+- texto:
+    es: 'Simbólico: hay que explicar cada respuesta'
+    en: 'Symbolic: each answer must be explained'
+  porque:
+    es: El enunciado no lo pide.
+    en: The question does not require it.
+- texto:
+    es: 'Cualquiera: darán el mismo resultado'
+    en: 'Either: they will give the same result'
+  porque:
+    es: Con imágenes, la diferencia es enorme.
+    en: With images, the difference is huge.
+- texto:
+    es: 'Simbólico: se escribe cómo es cada pájaro'
+    en: 'Symbolic: write what each bird is like'
+  porque:
+    es: Pasar de los puntos de la foto a "pico curvo" es lo difícil.
+    en: Going from the pixels to "curved beak" is the hard part.
+- texto:
+    es: 'Subsimbólico: aprende de las fotos'
+    en: 'Subsymbolic: it learns from the photos'
+  correcta: true
+  porque:
+    es: Hay ejemplos y nadie sabe escribir la regla.
+    en: There are examples and nobody can write the rule.
+pistas:
+- es: ¿Sabrías escribir una regla que mire los puntos de color de la foto?
+  en: Could you write a rule that looks at the coloured dots of the photo?
+explicacion:
+  es: Con imágenes y muchos ejemplos conviene la [[ia-subsimbolica|IA subsimbólica]].
+  en: With images and many examples, [[ia-subsimbolica|subsymbolic AI]] is best.

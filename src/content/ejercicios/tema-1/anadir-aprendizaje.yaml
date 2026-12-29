@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-agente
+enunciado:
+  es: Un agente con utilidad elige rutas de reparto. Después de cada día compara lo que tardó con lo que
+    esperaba y corrige sus cálculos. ¿Qué se le ha añadido?
+  en: A utility-based agent chooses delivery routes. After each day it compares how long it took with
+    what it expected and corrects its calculations. What has been added to it?
+opciones:
+- texto:
+    es: Un modelo del entorno
+    en: A model of the environment
+  porque:
+    es: Para calcular rutas ya tenía uno.
+    en: It already had one to calculate routes.
+- texto:
+    es: Un sensor más
+    en: One more sensor
+  porque:
+    es: Usa datos que ya tenía.
+    en: It uses data it already had.
+- texto:
+    es: Un objetivo nuevo
+    en: A new goal
+  porque:
+    es: Sigue queriendo lo mismo.
+    en: It still wants the same.
+- texto:
+    es: La capacidad de aprender
+    en: The ability to learn
+  correcta: true
+  porque:
+    es: Cambia su forma de decidir con la experiencia.
+    en: It changes how it decides with experience.
+pistas:
+- es: ¿Decidirá mañana igual que hoy ante lo mismo?
+  en: Will it decide tomorrow as it does today in the same situation?
+explicacion:
+  es: Aprender se puede añadir a cualquier [[tipos-de-agente|tipo de agente]].
+  en: Learning can be added to any [[tipos-de-agente|type of agent]].

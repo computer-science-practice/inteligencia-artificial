@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ia-debil-y-fuerte
+enunciado:
+  es: Un programa detecta grietas en puentes y no sabe hacer nada más. Es una IA…
+  en: A program detects cracks in bridges and can do nothing else. It is a … AI.
+opciones:
+- texto:
+    es: simbólica, seguro
+    en: symbolic, for sure
+  porque:
+    es: Lo más normal es que haya aprendido de fotos.
+    en: Most likely it learnt from photos.
+- texto:
+    es: fuerte
+    en: strong
+  porque:
+    es: No tiene una mente.
+    en: It has no mind.
+- texto:
+    es: estrecha
+    en: narrow
+  correcta: true
+  porque:
+    es: Hace una sola tarea.
+    en: It does a single task.
+- texto:
+    es: general
+    en: general
+  porque:
+    es: Una general podría con cualquier tarea.
+    en: A general one could handle any task.
+explicacion:
+  es: Estrecha o general dice cuántas tareas abarca ([[ia-debil-y-fuerte|IA débil y fuerte]]).
+  en: Narrow or general says how many tasks it covers ([[ia-debil-y-fuerte|weak and strong AI]]).

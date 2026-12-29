@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-entorno
+enunciado:
+  es: Un juego en el que se avanza según lo que sale en un dado es un entorno…
+  en: A game in which you move according to the roll of a die is an environment that is…
+opciones:
+- texto:
+    es: continuo
+    en: continuous
+  porque:
+    es: Las casillas y las caras del dado se cuentan.
+    en: The squares and the faces of the die can be counted.
+- texto:
+    es: no determinista
+    en: nondeterministic
+  correcta: true
+  porque:
+    es: No se sabe qué saldrá.
+    en: You do not know what will come up.
+- texto:
+    es: episódico
+    en: episodic
+  porque:
+    es: Dónde estás depende de las tiradas anteriores.
+    en: Where you are depends on earlier rolls.
+- texto:
+    es: determinista
+    en: deterministic
+  porque:
+    es: El dado mete azar.
+    en: The die brings in chance.
+explicacion:
+  es: El azar hace que el [[tipos-de-entorno|entorno]] sea no determinista.
+  en: Chance makes the [[tipos-de-entorno|environment]] nondeterministic.

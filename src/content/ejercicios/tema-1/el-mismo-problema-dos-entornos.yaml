@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-entorno
+- reas
+enunciado:
+  es: Un dron reparte paquetes. Un programa decide el orden de las entregas con un mapa, y otro mantiene
+    el dron en el aire. ¿Qué afirmación es correcta?
+  en: A drone delivers parcels. One program decides the order of deliveries with a map, and another keeps
+    the drone in the air. Which statement is correct?
+opciones:
+- texto:
+    es: Los dos tienen el mismo entorno, porque es el mismo dron
+    en: Both have the same environment, because it is the same drone
+  porque:
+    es: Cuenta lo que cada programa percibe y decide.
+    en: What matters is what each program perceives and decides.
+- texto:
+    es: El segundo tiene el entorno más fácil, porque no planea
+    en: The second has the easier environment, because it does not plan
+  porque:
+    es: Su entorno es continuo y cambia sin parar.
+    en: Its environment is continuous and constantly changing.
+- texto:
+    es: El primero puede tratar su entorno como discreto y el segundo, no
+    en: The first can treat its environment as discrete and the second cannot
+  correcta: true
+  porque:
+    es: Uno ordena paradas; el otro corrige ángulos sin parar.
+    en: One orders stops; the other constantly corrects angles.
+- texto:
+    es: El primero necesita un entorno continuo para saber las distancias
+    en: The first needs a continuous environment to know the distances
+  porque:
+    es: Le basta una tabla de distancias entre paradas.
+    en: A table of distances between stops is enough.
+pistas:
+- es: El mismo sitio se puede mirar con más o menos detalle.
+  en: The same place can be looked at in more or less detail.
+explicacion:
+  es: El entorno se describe para cada decisión, con el detalle que necesita ([[tipos-de-entorno|tipos
+    de entorno]]).
+  en: The environment is described for each decision, with the detail it needs ([[tipos-de-entorno|types
+    of environment]]).

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ia-simbolica
+- ia-subsimbolica
+enunciado:
+  es: Un hospital tiene un programa que mira radiografías y da la probabilidad de una lesión, y después
+    aplica el protocolo escrito del centro para decidir qué prueba pedir. ¿Cómo es el sistema?
+  en: A hospital has a program that looks at X-rays and gives the probability of an injury, and then applies
+    the centre's written protocol to decide which test to order. What is the system like?
+opciones:
+- texto:
+    es: 'Simbólico: al final manda el protocolo'
+    en: 'Symbolic: in the end the protocol rules'
+  porque:
+    es: La probabilidad sale de lo aprendido con ejemplos.
+    en: The probability comes from what was learnt from examples.
+- texto:
+    es: 'Mixto: aprende a mirar y decide con reglas'
+    en: 'Mixed: it learns to look and decides with rules'
+  correcta: true
+  porque:
+    es: Primero subsimbólico y después simbólico.
+    en: First subsymbolic and then symbolic.
+- texto:
+    es: 'Subsimbólico: todo sale de la radiografía'
+    en: 'Subsymbolic: everything comes from the X-ray'
+  porque:
+    es: El protocolo lo escribieron personas.
+    en: The protocol was written by people.
+- texto:
+    es: 'Ninguno de los dos: la decisión es médica'
+    en: 'Neither: the decision is a medical one'
+  porque:
+    es: Que alguien la revise no cambia cómo funciona.
+    en: Someone reviewing it does not change how it works.
+pistas:
+- es: Mira de dónde sale lo que sabe cada parte.
+  en: Look at where what each part knows comes from.
+explicacion:
+  es: 'Muchos sistemas juntan las dos: la [[ia-subsimbolica|subsimbólica]] interpreta y la [[ia-simbolica|simbólica]]
+    decide y explica.'
+  en: 'Many systems combine both: [[ia-subsimbolica|subsymbolic]] AI interprets and [[ia-simbolica|symbolic]]
+    AI decides and explains.'

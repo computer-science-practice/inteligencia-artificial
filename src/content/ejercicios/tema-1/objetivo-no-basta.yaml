@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-agente
+enunciado:
+  es: 'Un agente **con objetivos** tiene tres caminos que llegan a la meta: uno largo, uno caro y uno
+    peligroso. ¿Qué le falta para elegir entre ellos?'
+  en: 'A **goal-based** agent has three routes to its target: a long one, an expensive one and a dangerous
+    one. What does it need to choose among them?'
+opciones:
+- texto:
+    es: Un modelo que le diga dónde está la meta
+    en: A model that tells it where the target is
+  porque:
+    es: Ya ha encontrado los caminos.
+    en: It has already found the routes.
+- texto:
+    es: Una utilidad que ponga nota a cada resultado
+    en: A utility that gives each result a mark
+  correcta: true
+  porque:
+    es: El objetivo solo dice si se llega o no.
+    en: The goal only says whether it arrives or not.
+- texto:
+    es: Más sensores para ver los tres caminos
+    en: More sensors to see the three routes
+  porque:
+    es: Ya sabe cómo es cada uno.
+    en: It already knows what each is like.
+- texto:
+    es: Una regla que elija siempre el primero
+    en: A rule that always chooses the first
+  porque:
+    es: Elegiría, pero no el mejor.
+    en: It would choose, but not the best.
+pistas:
+- es: Los tres cumplen el objetivo.
+  en: All three meet the goal.
+explicacion:
+  es: Cuando hay varios resultados válidos, o hay que repartir entre cosas que chocan, hace falta una
+    utilidad ([[tipos-de-agente|tipos de agente]]).
+  en: When several results are valid, or conflicting things have to be balanced, a utility is needed ([[tipos-de-agente|types
+    of agent]]).

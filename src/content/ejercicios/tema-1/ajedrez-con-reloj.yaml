@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-entorno
+enunciado:
+  es: 'Se juega al ajedrez **con reloj**: el tablero no cambia mientras piensas, pero el tiempo sí corre.
+    ¿Qué se puede decir del entorno?'
+  en: 'Chess is played **with a clock**: the board does not change while you think, but time does run.
+    What can be said about the environment?'
+opciones:
+- texto:
+    es: Pensar demasiado tiene un precio, aunque el tablero sea el mismo
+    en: Thinking too long has a price, although the board is the same
+  correcta: true
+  porque:
+    es: A veces se le llama semidinámico.
+    en: It is sometimes called semidynamic.
+- texto:
+    es: Pasa a ser episódico, porque cada jugada se mide aparte
+    en: It becomes episodic, because each move is timed separately
+  porque:
+    es: El tiempo gastado te falta después.
+    en: Time spent is missing later.
+- texto:
+    es: Es tan estático como sin reloj, porque nadie mueve
+    en: It is as static as without a clock, because nobody moves
+  porque:
+    es: Quedarse sin tiempo hace perder.
+    en: Running out of time makes you lose.
+- texto:
+    es: Pasa a ser no determinista, porque no se sabe cuánto queda
+    en: It becomes nondeterministic, because the time left is unknown
+  porque:
+    es: El reloj se ve, y cada jugada hace lo mismo.
+    en: The clock is visible, and each move does the same.
+pistas:
+- es: ¿Da igual pensar un minuto que una hora?
+  en: Does it make no difference whether you think for a minute or an hour?
+explicacion:
+  es: El tablero espera, pero el resultado empeora si se tarda. Está entre estático y dinámico ([[tipos-de-entorno|tipos
+    de entorno]]).
+  en: The board waits, but the result gets worse if you take long. It lies between static and dynamic
+    ([[tipos-de-entorno|types of environment]]).

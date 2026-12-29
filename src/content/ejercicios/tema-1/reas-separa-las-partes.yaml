@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- reas
+enunciado:
+  es: En el REAS de un robot que recoge fresas, ¿dónde van "las plantas, las hojas y la luz del invernadero"?
+  en: In the PEAS description of a strawberry-picking robot, where do "the plants, the leaves and the
+    greenhouse light" go?
+opciones:
+- texto:
+    es: En los actuadores
+    en: In the actuators
+  porque:
+    es: Esos son el brazo y las ruedas.
+    en: Those are the arm and the wheels.
+- texto:
+    es: En el rendimiento
+    en: In the performance
+  porque:
+    es: Ese sería fresas recogidas sin golpes.
+    en: That would be strawberries picked without bruises.
+- texto:
+    es: En los sensores
+    en: In the sensors
+  porque:
+    es: La cámara es el sensor; esto es lo que ve.
+    en: The camera is the sensor; this is what it sees.
+- texto:
+    es: En el entorno
+    en: In the environment
+  correcta: true
+  porque:
+    es: Es donde trabaja.
+    en: It is where it works.
+pistas:
+- es: ¿Es parte del robot o está fuera de él?
+  en: Is it part of the robot or outside it?
+explicacion:
+  es: Todo lo que rodea al agente y le afecta es su entorno ([[reas|REAS]]).
+  en: Everything around the agent that affects it is its environment ([[reas|PEAS]]).

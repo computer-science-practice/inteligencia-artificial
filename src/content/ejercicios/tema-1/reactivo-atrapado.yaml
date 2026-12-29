@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-agente
+- tipos-de-entorno
+enunciado:
+  es: Un robot reactivo simple va recto y, si choca, gira a la derecha. En una sala con forma de L se
+    queda dando vueltas en una esquina. ¿Qué cambio lo arregla de raíz?
+  en: A simple reflex robot goes straight and, if it bumps, turns right. In an L-shaped room it keeps
+    going round in a corner. Which change fixes it at the root?
+opciones:
+- texto:
+    es: Que tenga un detector de choques mejor
+    en: Giving it a better bump detector
+  porque:
+    es: El que tiene ya funciona.
+    en: The one it has already works.
+- texto:
+    es: Que gire a la izquierda
+    en: Making it turn left
+  porque:
+    es: Se quedaría atrapado en otra esquina.
+    en: It would get trapped in another corner.
+- texto:
+    es: Que vaya más deprisa
+    en: Making it go faster
+  porque:
+    es: Daría las mismas vueltas más rápido.
+    en: It would go round the same way, only faster.
+- texto:
+    es: Que recuerde por dónde ha pasado
+    en: Letting it remember where it has been
+  correcta: true
+  porque:
+    es: Con un modelo nota que se repite.
+    en: With a model it notices that it is repeating itself.
+pistas:
+- es: Para él, cada choque es el primero.
+  en: To it, each bump is the first one.
+explicacion:
+  es: En un entorno que no se ve entero, un agente reactivo simple cae en bucles. Con un modelo, los nota
+    ([[tipos-de-agente|tipos de agente]]).
+  en: In an environment that is not fully visible, a simple reflex agent falls into loops. With a model,
+    it notices them ([[tipos-de-agente|types of agent]]).

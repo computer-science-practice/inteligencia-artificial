@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reas
+enunciado:
+  es: ¿Qué describe la primera parte del REAS?
+  en: What does the first part of PEAS describe?
+opciones:
+- texto:
+    es: Cuántas veces repite el agente su tarea
+    en: How often the agent repeats its task
+  porque:
+    es: No está en el REAS.
+    en: It is not in PEAS.
+- texto:
+    es: Cómo se mide que el agente lo hace bien
+    en: How to measure that the agent does well
+  correcta: true
+  porque:
+    es: Es el rendimiento.
+    en: It is the performance.
+- texto:
+    es: Con qué recursos cuenta el agente
+    en: What resources the agent has
+  porque:
+    es: La R es de rendimiento.
+    en: The P stands for performance.
+- texto:
+    es: Qué reglas usa el agente para decidir
+    en: What rules the agent uses to decide
+  porque:
+    es: Eso es su programa.
+    en: That is its program.
+explicacion:
+  es: '[[reas|REAS]]: rendimiento, entorno, actuadores y sensores.'
+  en: '[[reas|PEAS]]: performance, environment, actuators and sensors.'

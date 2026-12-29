@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- agente-racional
+enunciado:
+  es: ¿Quién fija la medida de rendimiento de un agente?
+  en: Who sets an agent's performance measure?
+opciones:
+- texto:
+    es: El entorno, cuando cambia
+    en: The environment, when it changes
+  porque:
+    es: El entorno no valora nada.
+    en: The environment does not assess anything.
+- texto:
+    es: Quien lo diseña, desde fuera
+    en: Whoever designs it, from outside
+  correcta: true
+  porque:
+    es: Mide lo que se quiere conseguir en el entorno.
+    en: It measures what is wanted in the environment.
+- texto:
+    es: El propio agente, según le va
+    en: The agent itself, depending on how it goes
+  porque:
+    es: Se pondría siempre un diez.
+    en: It would always give itself full marks.
+- texto:
+    es: 'Nadie: no hace falta'
+    en: 'Nobody: it is not needed'
+  porque:
+    es: Sin ella no se sabe qué es elegir bien.
+    en: Without it you cannot tell what choosing well means.
+explicacion:
+  es: 'La medida se fija desde fuera: un [[agente-racional|agente racional]] intenta que sea lo mejor
+    posible.'
+  en: 'The measure is set from outside: a [[agente-racional|rational agent]] tries to make it as good
+    as possible.'

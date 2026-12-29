@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- agente
+- reas
+enunciado:
+  es: En un filtro de correo, ¿cuál es la mejor descripción de su medida de rendimiento?
+  en: In a mail filter, which is the best description of its performance measure?
+opciones:
+- texto:
+    es: Que no pierda nunca un mensaje bueno
+    en: Never losing a good message
+  porque:
+    es: No apartar nada daría la mejor nota.
+    en: Setting nothing aside would get the best mark.
+- texto:
+    es: Cuánto tarda en mirar cada mensaje
+    en: How long it takes to look at each message
+  porque:
+    es: La velocidad ayuda, pero no es el fin.
+    en: Speed helps, but it is not the aim.
+- texto:
+    es: Basura apartada sin perder mensajes buenos
+    en: Spam set aside without losing good messages
+  correcta: true
+  porque:
+    es: Los dos fallos no cuestan lo mismo.
+    en: The two mistakes do not cost the same.
+- texto:
+    es: Cuántos mensajes aparta en total cada día
+    en: How many messages it sets aside in all each day
+  porque:
+    es: Apartarlo todo daría la mejor nota.
+    en: Setting everything aside would get the best mark.
+pistas:
+- es: Piensa en el programa más tonto que sacaría un diez con cada medida.
+  en: Think of the silliest program that would get full marks with each measure.
+explicacion:
+  es: Una buena medida no se puede ganar haciendo una tontería ([[reas|REAS]]).
+  en: A good measure cannot be won by doing something silly ([[reas|PEAS]]).

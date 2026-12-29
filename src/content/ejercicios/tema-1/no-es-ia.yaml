@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- inteligencia-artificial
+enunciado:
+  es: ¿Cuál de estos programas **no** necesita IA?
+  en: Which of these programs does **not** need AI?
+opciones:
+- texto:
+    es: El que propone el turno de treinta guías
+    en: One that suggests shifts for thirty guides
+  porque:
+    es: Hay muchísimas combinaciones.
+    en: There are a huge number of combinations.
+- texto:
+    es: El que suma las entradas vendidas en el mes
+    en: One that adds up the tickets sold in the month
+  correcta: true
+  porque:
+    es: Hay un método directo y exacto.
+    en: There is a direct and exact method.
+- texto:
+    es: El que contesta preguntas de los visitantes
+    en: One that answers visitors' questions
+  porque:
+    es: Tiene que entender un texto.
+    en: It has to understand a text.
+- texto:
+    es: El que nota si una alarma parece falsa
+    en: One that notices whether an alarm looks false
+  porque:
+    es: Decide con información dudosa.
+    en: It decides with doubtful information.
+pistas:
+- es: Busca el que tiene un método directo.
+  en: Look for the one with a direct method.
+explicacion:
+  es: 'Sumar tiene un método directo, sin dudas ni búsqueda: no hace falta [[inteligencia-artificial|IA]].'
+  en: 'Adding up has a direct method, with no doubts and no search: [[inteligencia-artificial|AI]] is
+    not needed.'

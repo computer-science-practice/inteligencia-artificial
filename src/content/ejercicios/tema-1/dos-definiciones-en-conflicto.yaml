@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- inteligencia-artificial
+- test-de-turing
+enunciado:
+  es: Un programa de cálculo contesta al instante y sin fallos cuánto es $7391 · 4826$. Para pasar el
+    test de Turing tendría que tardar y equivocarse a veces. ¿Qué muestra esto?
+  en: A calculation program answers instantly and without mistakes how much $7391 · 4826$ is. To pass
+    the Turing test it would have to take its time and sometimes get it wrong. What does this show?
+opciones:
+- texto:
+    es: Que el test de Turing solo lo pueden pasar máquinas lentas
+    en: That only slow machines can pass the Turing test
+  porque:
+    es: Una rápida puede fingir que tarda.
+    en: A fast one can pretend to be slow.
+- texto:
+    es: Que actuar como una persona y actuar lo mejor posible son cosas distintas
+    en: That acting like a person and acting as well as possible are different things
+  correcta: true
+  porque:
+    es: El test premia parecer humano, no acertar.
+    en: The test rewards looking human, not being right.
+- texto:
+    es: Que un programa que no falla no puede ser inteligente
+    en: That a program that never fails cannot be intelligent
+  porque:
+    es: Con el punto de vista racional, es al revés.
+    en: From the rational point of view, it is the opposite.
+- texto:
+    es: Que calcular bien es la mejor prueba de inteligencia
+    en: That calculating well is the best proof of intelligence
+  porque:
+    es: Una calculadora tiene un método directo.
+    en: A calculator has a direct method.
+pistas:
+- es: 'Mira las dos columnas de la definición de IA: "como una persona" y "de forma racional".'
+  en: 'Look at the two columns in the definition of AI: "like a person" and "rationally".'
+explicacion:
+  es: Son dos casillas distintas de la definición de [[inteligencia-artificial|IA]]. Aquí seguimos la
+    racional.
+  en: They are two different cells in the definition of [[inteligencia-artificial|AI]]. Here we follow
+    the rational one.

@@ -1,0 +1,24 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ia-debil-y-fuerte
+enunciado:
+  es: '¿Verdadero o falso? Hoy existe la IA fuerte: hay máquinas con una mente de verdad.'
+  en: 'True or false? Strong AI exists today: there are machines with a real mind.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+explicacion:
+  es: 'Todo lo que hay es [[ia-debil-y-fuerte|IA débil]]: actúa como si fuera inteligente.'
+  en: 'Everything there is counts as [[ia-debil-y-fuerte|weak AI]]: it acts as if it were intelligent.'

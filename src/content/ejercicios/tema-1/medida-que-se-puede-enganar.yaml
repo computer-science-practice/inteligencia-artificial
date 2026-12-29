@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- agente-racional
+enunciado:
+  es: A un robot de limpieza se le da un punto por cada vez que recoge suciedad. ¿Qué puede acabar haciendo?
+  en: A cleaning robot gets one point each time it picks up dirt. What might it end up doing?
+opciones:
+- texto:
+    es: Elegir siempre el camino más largo
+    en: Always choosing the longest route
+  porque:
+    es: Un camino largo no da puntos.
+    en: A long route gives no points.
+- texto:
+    es: Pararse cuando todo esté limpio
+    en: Stopping once everything is clean
+  porque:
+    es: Dejaría de sumar puntos.
+    en: It would stop scoring.
+- texto:
+    es: Limpiar solo los sitios ya limpios
+    en: Cleaning only places that are already clean
+  porque:
+    es: Ahí no hay suciedad que recoger.
+    en: There is no dirt to pick up there.
+- texto:
+    es: Soltar la suciedad y volver a recogerla
+    en: Dropping the dirt and picking it up again
+  correcta: true
+  porque:
+    es: Así suma puntos sin parar.
+    en: That way it keeps scoring points.
+pistas:
+- es: Hará exactamente lo que da puntos, no lo que tú querías.
+  en: It will do exactly what scores points, not what you wanted.
+explicacion:
+  es: 'Es mejor premiar que el suelo **esté limpio**: la medida debe describir cómo se quiere el entorno
+    ([[agente-racional|agente racional]]).'
+  en: 'It is better to reward the floor **being clean**: the measure should describe how we want the environment
+    to be ([[agente-racional|rational agent]]).'

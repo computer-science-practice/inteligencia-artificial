@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-entorno
+enunciado:
+  es: ¿Qué hace que el póker sea más difícil para un programa que el ajedrez, además del azar al repartir?
+  en: What makes poker harder for a program than chess, besides the chance in the deal?
+opciones:
+- texto:
+    es: No se ven las cartas de los demás
+    en: You cannot see the others' cards
+  correcta: true
+  porque:
+    es: Es observable solo en parte.
+    en: It is only partially observable.
+- texto:
+    es: Solo hay un agente en la mesa
+    en: There is only one agent at the table
+  porque:
+    es: Hay varios, que compiten.
+    en: There are several, competing.
+- texto:
+    es: Las jugadas son episódicas
+    en: The moves are episodic
+  porque:
+    es: Eso lo haría más fácil.
+    en: That would make it easier.
+- texto:
+    es: Las cartas toman valores continuos
+    en: Cards take continuous values
+  porque:
+    es: 'Hay 52 cartas: se cuentan.'
+    en: 'There are 52 cards: they can be counted.'
+pistas:
+- es: En el ajedrez no hay nada escondido.
+  en: In chess nothing is hidden.
+explicacion:
+  es: Con cartas tapadas hay que decidir sin saber en qué situación se está ([[tipos-de-entorno|entorno]]
+    observable en parte).
+  en: With hidden cards you have to decide without knowing which situation you are in (a partially observable
+    [[tipos-de-entorno|environment]]).

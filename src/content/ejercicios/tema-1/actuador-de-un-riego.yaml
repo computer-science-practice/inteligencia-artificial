@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- agente
+- reas
+enunciado:
+  es: Un programa riega un jardín. ¿Cuál es su actuador?
+  en: A program waters a garden. Which is its actuator?
+opciones:
+- texto:
+    es: La válvula del agua
+    en: The water valve
+  correcta: true
+  porque:
+    es: Es con lo que cambia el jardín.
+    en: It is what it changes the garden with.
+- texto:
+    es: La previsión del tiempo
+    en: The weather forecast
+  porque:
+    es: Es información que recibe.
+    en: It is information it receives.
+- texto:
+    es: El consumo de agua del mes
+    en: The monthly water consumption
+  porque:
+    es: Sirve para medir si lo hace bien.
+    en: It is used to measure whether it does well.
+- texto:
+    es: El medidor de humedad
+    en: The humidity gauge
+  porque:
+    es: Es un sensor.
+    en: It is a sensor.
+explicacion:
+  es: El [[agente|agente]] actúa abriendo o cerrando la válvula.
+  en: The [[agente|agent]] acts by opening or closing the valve.

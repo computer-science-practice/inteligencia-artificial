@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- reas
+enunciado:
+  es: ¿Cuál es una buena medida de rendimiento para un termostato de una casa?
+  en: What is a good performance measure for a home thermostat?
+opciones:
+- texto:
+    es: Que la caldera esté siempre encendida
+    en: The boiler being always on
+  porque:
+    es: Gastaría mucho y daría calor de más.
+    en: It would waste energy and overheat the house.
+- texto:
+    es: Que la caldera se encienda muchas veces
+    en: The boiler switching on many times
+  porque:
+    es: Encenderla no es el fin.
+    en: Switching it on is not the aim.
+- texto:
+    es: Que el sensor marque los grados exactos
+    en: The sensor showing the exact degrees
+  porque:
+    es: Eso mide el sensor, no al agente.
+    en: That measures the sensor, not the agent.
+- texto:
+    es: Que la casa esté a gusto gastando poco
+    en: The house being comfortable while using little energy
+  correcta: true
+  porque:
+    es: Mide lo que se quiere conseguir.
+    en: It measures what we want to achieve.
+pistas:
+- es: Se mide el efecto en el entorno, no lo que hace el agente.
+  en: What is measured is the effect on the environment, not what the agent does.
+explicacion:
+  es: Se mide cómo queda el entorno, no cuánto trabaja el agente ([[reas|REAS]]).
+  en: What is measured is how the environment ends up, not how hard the agent works ([[reas|PEAS]]).

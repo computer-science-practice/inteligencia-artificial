@@ -1,0 +1,32 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- agente
+- tipos-de-agente
+enunciado:
+  es: '¿Qué devuelve esta función con `{"humedad": 20, "lluvia": True}`?'
+  en: 'What does this function return with `{"humedad": 20, "lluvia": True}`?'
+figura:
+  codigo:
+    es: "def agente(p):\n    if p[\"lluvia\"]:\n        return \"cerrar\"\n    if p[\"humedad\"] < 30:\n\
+      \        return \"regar\"\n    return \"cerrar\""
+    en: "def agente(p):   # humedad = humidity, lluvia = rain\n    if p[\"lluvia\"]:\n        return \"\
+      cerrar\"     # close\n    if p[\"humedad\"] < 30:\n        return \"regar\"      # water\n    return\
+      \ \"cerrar\""
+respuestas:
+  es:
+  - cerrar
+  - '"cerrar"'
+  en:
+  - cerrar
+  - '"cerrar"'
+  - close
+  - '"close"'
+pistas:
+- es: Los `if` se miran en orden, y el primero que se cumple termina la función.
+  en: The `if` lines are checked in order, and the first one that holds ends the function.
+explicacion:
+  es: Llueve, así que devuelve `"cerrar"` sin llegar a mirar la humedad. Es un agente reactivo simple
+    ([[tipos-de-agente|tipos de agente]]).
+  en: It is raining, so it returns `"cerrar"` without ever checking the humidity. It is a simple reflex
+    agent ([[tipos-de-agente|types of agent]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- agente
+enunciado:
+  es: Dos programas de agente dan siempre la misma acción ante las mismas percepciones. Uno usa una tabla
+    y el otro, tres reglas. ¿Qué es cierto?
+  en: Two agent programs always give the same action for the same percepts. One uses a table and the other,
+    three rules. What is true?
+opciones:
+- texto:
+    es: El de la tabla es más racional que el de reglas
+    en: The one with the table is more rational than the one with rules
+  porque:
+    es: 'Hacen lo mismo: son igual de racionales.'
+    en: 'They do the same: they are equally rational.'
+- texto:
+    es: Tienen el mismo programa y distinta función
+    en: They have the same program and different functions
+  porque:
+    es: Es justo al revés.
+    en: It is the other way round.
+- texto:
+    es: Tienen la misma función y distinto programa
+    en: They have the same function and different programs
+  correcta: true
+  porque:
+    es: Desde fuera no se distinguen.
+    en: From outside they cannot be told apart.
+- texto:
+    es: El de reglas es más racional que el de la tabla
+    en: The one with rules is more rational than the one with the table
+  porque:
+    es: 'Hacen lo mismo: son igual de racionales.'
+    en: 'They do the same: they are equally rational.'
+pistas:
+- es: La función es lo que se ve desde fuera.
+  en: The function is what is seen from outside.
+explicacion:
+  es: La función relaciona percepciones y acciones. El programa es una de las muchas formas de conseguirla
+    ([[agente|agente]]).
+  en: The function relates percepts and actions. The program is one of the many ways to achieve it ([[agente|agent]]).

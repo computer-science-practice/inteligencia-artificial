@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- test-de-turing
+enunciado:
+  es: ¿Cuándo pasa una máquina el test de Turing?
+  en: When does a machine pass the Turing test?
+opciones:
+- texto:
+    es: Si no se la distingue de una persona al conversar
+    en: If it cannot be told apart from a person in conversation
+  correcta: true
+  porque:
+    es: Es justo lo que se prueba.
+    en: That is exactly what is tested.
+- texto:
+    es: Si contesta más deprisa que una persona
+    en: If it answers faster than a person
+  porque:
+    es: Eso la delataría.
+    en: That would give it away.
+- texto:
+    es: Si contesta bien a todas las preguntas
+    en: If it answers every question correctly
+  porque:
+    es: Una persona también falla.
+    en: A person fails some too.
+- texto:
+    es: Si demuestra que entiende lo que dice
+    en: If it proves that it understands what it says
+  porque:
+    es: El test no mira dentro.
+    en: The test does not look inside.
+explicacion:
+  es: El [[test-de-turing|test de Turing]] mide solo el comportamiento.
+  en: The [[test-de-turing|Turing test]] only measures behaviour.
