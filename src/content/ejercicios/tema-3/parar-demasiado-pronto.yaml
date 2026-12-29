@@ -1,0 +1,44 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- coste-uniforme
+- completa-y-optima
+enunciado:
+  es: Alguien programa coste uniforme y termina **en cuanto ve** `G` como vecino. ¿Qué coste da ese programa
+    y cuál es el óptimo?
+  en: Someone programs uniform cost and stops **as soon as it sees** `G` as a neighbour. What cost does
+    that program give and which is the optimal one?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      G:
+      - 2
+      - 1
+    aristas: S-A:2 S-B:3 A-G:9 B-G:4
+casillas:
+- nombre:
+    es: programa
+    en: program
+  respuesta: 11
+- nombre:
+    es: óptimo
+    en: optimal
+  respuesta: 7
+pistas:
+- es: ¿Qué sale antes, `A` o `B`?
+  en: Which comes out first, `A` or `B`?
+explicacion:
+  es: Sale `A` y ve `G` con $2 + 9 = 11$. Si espera, sale `B` y `G` baja a $3 + 4 = 7$ ([[coste-uniforme|coste
+    uniforme]]).
+  en: '`A` comes out and sees `G` at $2 + 9 = 11$. If it waits, `B` comes out and `G` drops to $3 + 4
+    = 7$ ([[coste-uniforme|uniform cost]]).'

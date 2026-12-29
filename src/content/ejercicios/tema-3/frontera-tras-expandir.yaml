@@ -1,0 +1,24 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: En anchura, la cola es `C, D, E` y sale `C`. Sus vecinos sin descubrir son `H` y `K`. ¿Cómo queda
+    la cola?
+  en: In breadth-first search, the queue is `C, D, E` and `C` comes out. Its undiscovered neighbours are
+    `H` and `K`. What does the queue look like now?
+columnas:
+- es: Sale
+  en: Out
+- es: Cola después
+  en: Queue afterwards
+filas:
+- - C
+  - ?D, E, H, K
+casillas:
+- texto
+- lista
+titulos: true
+explicacion:
+  es: 'Los nuevos van al final: `D, E, H, K` ([[busqueda-en-anchura|búsqueda en anchura]]).'
+  en: 'The new ones go at the end: `D, E, H, K` ([[busqueda-en-anchura|breadth-first search]]).'

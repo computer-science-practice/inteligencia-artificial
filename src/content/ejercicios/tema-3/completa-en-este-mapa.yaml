@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-en-profundidad
+- completa-y-optima
+enunciado:
+  es: En un mapa **finito**, una búsqueda en profundidad guarda los explorados y no los repite. Termina
+    sin encontrar la meta. ¿Qué se sabe?
+  en: In a **finite** map, a depth-first search stores the explored states and does not repeat them. It
+    ends without finding the goal. What do we know?
+opciones:
+- texto:
+    es: Que la meta está por debajo del límite
+    en: That the goal is below the limit
+  porque:
+    es: No había ningún límite.
+    en: There was no limit.
+- texto:
+    es: Que no se puede llegar a la meta desde el inicio
+    en: That the goal cannot be reached from the start
+  correcta: true
+  porque:
+    es: Ha pasado por todo lo alcanzable.
+    en: It has been through everything reachable.
+- texto:
+    es: Que hay que probar con la de anchura
+    en: That breadth-first should be tried
+  porque:
+    es: Tampoco la encontraría.
+    en: It would not find it either.
+- texto:
+    es: Que el camino existe, pero es muy caro
+    en: That the path exists but is very expensive
+  porque:
+    es: 'No mira costes: lo habría dado igual.'
+    en: 'It does not look at costs: it would have given it anyway.'
+pistas:
+- es: ¿Qué estados quedan sin mirar cuando acaba?
+  en: Which states are left unseen when it ends?
+explicacion:
+  es: Sin límite, sin repetir y en un espacio finito, es [[completa-y-optima|completa]].
+  en: With no limit, no repeats and a finite space, it is [[completa-y-optima|complete]].

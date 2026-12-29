@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- coste-uniforme
+- solucion-y-coste
+enunciado:
+  es: El camino óptimo de `S` a `G` tiene $5$ pasos y cuesta $10$. Otro tiene $2$ pasos y cuesta $12$.
+    Se suma $1$ al coste de **cada** paso. ¿Cuánto cuesta ahora el mejor de los dos?
+  en: The optimal path from `S` to `G` has $5$ steps and costs $10$. Another has $2$ steps and costs $12$.
+    $1$ is added to the cost of **every** step. What does the better of the two now cost?
+casillas:
+- respuesta: 14
+pistas:
+- es: Cada camino sube tanto como pasos tiene.
+  en: Each path goes up by as many as its steps.
+explicacion:
+  es: '$10 + 5 = 15$ y $12 + 2 = 14$. Gana el otro: sumar lo mismo a cada paso castiga a los caminos largos
+    y puede cambiar el óptimo ([[coste-uniforme|coste uniforme]]).'
+  en: '$10 + 5 = 15$ and $12 + 2 = 14$. The other one wins: adding the same to each step penalises long
+    paths and can change the optimum ([[coste-uniforme|uniform cost]]).'

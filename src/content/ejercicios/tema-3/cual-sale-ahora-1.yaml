@@ -1,0 +1,17 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- coste-uniforme
+enunciado:
+  es: 'En una búsqueda de coste uniforme, la frontera tiene estos estados con su coste: `A` (7), `C` (4),
+    `D` (9), `F` (6). ¿Cuál sale? Los empates, por orden alfabético.'
+  en: 'In a uniform-cost search, the frontier has these states with their costs: `A` (7), `C` (4), `D`
+    (9), `F` (6). Which one comes out? Ties, in alphabetical order.'
+respuestas:
+  es:
+  - C
+  en:
+  - C
+explicacion:
+  es: 'Sale el de menor coste, 4: `C` ([[coste-uniforme|coste uniforme]]).'
+  en: 'The one with the lowest cost comes out, 4: `C` ([[coste-uniforme|uniform cost]]).'

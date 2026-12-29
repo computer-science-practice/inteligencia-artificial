@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-en-profundidad
+- completa-y-optima
+enunciado:
+  es: ¿Cuál es la gran ventaja de la búsqueda en profundidad sobre la de anchura?
+  en: What is the big advantage of depth-first search over breadth-first?
+opciones:
+- texto:
+    es: Tiene en cuenta los costes
+    en: It takes costs into account
+  porque:
+    es: No los mira.
+    en: It does not look at them.
+- texto:
+    es: Encuentra soluciones mejores
+    en: It finds better solutions
+  porque:
+    es: Da la primera que ve.
+    en: It gives the first one it sees.
+- texto:
+    es: Nunca se pierde en una rama
+    en: It never gets lost in a branch
+  porque:
+    es: Es justo su peligro.
+    en: That is precisely its danger.
+- texto:
+    es: Gasta mucha menos memoria
+    en: It uses much less memory
+  correcta: true
+  porque:
+    es: Solo guarda un camino y sus opciones pendientes.
+    en: It only stores one path and its pending options.
+explicacion:
+  es: Con $b$ hijos y profundidad $m$ guarda del orden de $b\,m$ nodos ([[busqueda-en-profundidad|búsqueda
+    en profundidad]]).
+  en: With $b$ children and depth $m$ it stores on the order of $b\,m$ nodes ([[busqueda-en-profundidad|depth-first
+    search]]).

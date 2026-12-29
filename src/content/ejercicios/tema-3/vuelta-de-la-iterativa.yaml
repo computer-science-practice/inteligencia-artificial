@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- profundidad-iterativa
+enunciado:
+  es: La búsqueda en profundidad iterativa encuentra la solución en el nivel $5$. Empezó con límite $0$.
+    ¿Cuántas veces ha empezado desde la raíz?
+  en: Iterative deepening finds the solution at level $5$. It started with limit $0$. How many times has
+    it started from the root?
+casillas:
+- respuesta: 6
+explicacion:
+  es: 'Los límites $0, 1, 2, 3, 4$ y $5$: seis vueltas ([[profundidad-iterativa|profundidad iterativa]]).'
+  en: 'Limits $0, 1, 2, 3, 4$ and $5$: six rounds ([[profundidad-iterativa|iterative deepening]]).'

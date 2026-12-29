@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coste-uniforme
+enunciado:
+  es: Un estado sale de la frontera de coste uniforme con coste $14$. Más tarde se descubre otro camino
+    hasta él. ¿Cuánto puede costar ese camino, si ningún coste es negativo?
+  en: A state comes out of the uniform-cost frontier with cost $14$. Later another path to it is discovered.
+    How much can that path cost, if no cost is negative?
+opciones:
+- texto:
+    es: 'Cualquier cosa: es otro camino'
+    en: 'Anything: it is another path'
+  porque:
+    es: Pasa por un estado que salió después.
+    en: It goes through a state that came out later.
+- texto:
+    es: Justo $14$, por ser el mínimo
+    en: Exactly $14$, being the minimum
+  porque:
+    es: El nuevo puede ser peor.
+    en: The new one may be worse.
+- texto:
+    es: Menos de $14$, y hay que volver a sacarlo
+    en: Less than $14$, and it must be taken out again
+  porque:
+    es: Con costes no negativos no puede pasar.
+    en: It cannot happen with non-negative costs.
+- texto:
+    es: $14$ o más
+    en: $14$ or more
+  correcta: true
+  porque:
+    es: Lo que sale después cuesta lo mismo o más.
+    en: What comes out later costs the same or more.
+pistas:
+- es: El camino nuevo se descubre al sacar otro estado. ¿Con qué coste ha salido ese?
+  en: The new path is discovered when taking out another state. With what cost did that one come out?
+explicacion:
+  es: Por eso los explorados no se tocan más ([[coste-uniforme|coste uniforme]]).
+  en: That is why explored states are never touched again ([[coste-uniforme|uniform cost]]).

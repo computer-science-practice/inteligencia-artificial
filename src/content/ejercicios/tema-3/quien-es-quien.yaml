@@ -1,0 +1,61 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-en-anchura
+- busqueda-en-profundidad
+- coste-uniforme
+enunciado:
+  es: Desde `S`, una búsqueda saca los estados en el orden `S`, `A`, `C`, `B`, `D`. ¿Cuál es?
+  en: From `S`, a search takes out the states in the order `S`, `A`, `C`, `B`, `D`. Which one is it?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 1
+    aristas: S-A:1 S-B:5 S-C:2 A-D:6 B-D:4 C-D:7
+opciones:
+- texto:
+    es: En profundidad
+    en: Depth-first
+  porque:
+    es: Sería `S`, `A`, `D`…
+    en: It would be `S`, `A`, `D`…
+- texto:
+    es: En anchura
+    en: Breadth-first
+  porque:
+    es: Sería `S`, `A`, `B`, `C`, `D`.
+    en: It would be `S`, `A`, `B`, `C`, `D`.
+- texto:
+    es: Ninguna de las tres
+    en: None of the three
+  porque:
+    es: Los costes dan ese orden.
+    en: The costs give that order.
+- texto:
+    es: Coste uniforme
+    en: Uniform cost
+  correcta: true
+  porque:
+    es: Costes $0$, $1$, $2$, $5$ y $7$.
+    en: Costs $0$, $1$, $2$, $5$ and $7$.
+pistas:
+- es: Calcula el orden de cada una hasta que no encaje.
+  en: Work out the order of each until it does not match.
+explicacion:
+  es: '`C` sale antes que `B` porque cuesta $2$ y no $5$ ([[coste-uniforme|coste uniforme]]).'
+  en: '`C` comes out before `B` because it costs $2$ and not $5$ ([[coste-uniforme|uniform cost]]).'

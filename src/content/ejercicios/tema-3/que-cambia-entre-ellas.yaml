@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-no-informada
+enunciado:
+  es: ¿En qué se diferencian las búsquedas en anchura, en profundidad y de coste uniforme?
+  en: How do breadth-first, depth-first and uniform-cost search differ?
+opciones:
+- texto:
+    es: En las acciones que se permiten
+    en: In which actions are allowed
+  porque:
+    es: Las acciones son parte del problema.
+    en: The actions are part of the problem.
+- texto:
+    es: En qué nodo de la frontera sacan
+    en: In which node of the frontier they take out
+  correcta: true
+  porque:
+    es: El resto del método es el mismo.
+    en: The rest of the method is the same.
+- texto:
+    es: En cuál es el estado inicial
+    en: In which state is the initial one
+  porque:
+    es: Es el mismo para todas.
+    en: It is the same for all of them.
+- texto:
+    es: En cómo se describe el problema
+    en: In how the problem is described
+  porque:
+    es: Las tres usan la misma descripción.
+    en: All three use the same description.
+explicacion:
+  es: 'El orden de salida lo cambia todo: el camino, el tiempo y la memoria ([[busqueda-no-informada|búsqueda
+    no informada]]).'
+  en: 'The order in which they come out changes everything: the path, the time and the memory ([[busqueda-no-informada|uninformed
+    search]]).'

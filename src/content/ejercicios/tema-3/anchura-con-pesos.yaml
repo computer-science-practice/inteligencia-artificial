@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- busqueda-en-anchura
+- coste-uniforme
+enunciado:
+  es: Los tramos de un mapa cuestan $1$, $2$ o $3$. Para usar la búsqueda en anchura y no perder el óptimo,
+    cada tramo de coste $k$ se cambia por $k$ tramos de coste $1$, con salas intermedias. El mapa tiene
+    $5$ tramos de coste $1$, $4$ de coste $2$ y $6$ de coste $3$. ¿Cuántas salas nuevas aparecen?
+  en: The legs of a map cost $1$, $2$ or $3$. To use breadth-first search without losing the optimum,
+    each leg of cost $k$ is replaced by $k$ legs of cost $1$, with rooms in between. The map has $5$ legs
+    of cost $1$, $4$ of cost $2$ and $6$ of cost $3$. How many new rooms appear?
+casillas:
+- respuesta: 16
+pistas:
+- es: Un tramo partido en $k$ trozos tiene $k - 1$ salas en medio.
+  en: A leg split into $k$ pieces has $k - 1$ rooms in between.
+explicacion:
+  es: '$5 · 0 + 4 · 1 + 6 · 2 = 16$. Funciona, pero con costes de miles crearía miles de salas: es mejor
+    [[coste-uniforme|coste uniforme]].'
+  en: '$5 · 0 + 4 · 1 + 6 · 2 = 16$. It works, but with costs in the thousands it would create thousands
+    of rooms: [[coste-uniforme|uniform cost]] is better.'

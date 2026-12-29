@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-en-profundidad
+enunciado:
+  es: Hay que rellenar una cuadrícula con $20$ piezas. Todas las soluciones están en el nivel $20$, hay
+    muchas y vale cualquiera. ¿Qué búsqueda conviene?
+  en: A grid has to be filled with $20$ pieces. All the solutions are at level $20$, there are many and
+    any will do. Which search is best?
+opciones:
+- texto:
+    es: En profundidad
+    en: Depth-first
+  correcta: true
+  porque:
+    es: Baja directa y gasta poca memoria.
+    en: It goes straight down and uses little memory.
+- texto:
+    es: En anchura
+    en: Breadth-first
+  porque:
+    es: Guardaría los niveles enteros antes de ver ninguna.
+    en: It would store whole levels before seeing any.
+- texto:
+    es: Coste uniforme
+    en: Uniform cost
+  porque:
+    es: No hay costes que comparar.
+    en: There are no costs to compare.
+- texto:
+    es: Profundidad iterativa
+    en: Iterative deepening
+  porque:
+    es: Las vueltas con menos de $20$ no pueden encontrar nada.
+    en: Rounds below $20$ cannot find anything.
+pistas:
+- es: 'Ninguna rama es infinita: el árbol acaba en el nivel $20$.'
+  en: 'No branch is infinite: the tree ends at level $20$.'
+explicacion:
+  es: Con soluciones abundantes, todas al fondo, la [[busqueda-en-profundidad|profundidad]] es lo más
+    rápido.
+  en: With plenty of solutions, all at the bottom, [[busqueda-en-profundidad|depth-first]] is the quickest.

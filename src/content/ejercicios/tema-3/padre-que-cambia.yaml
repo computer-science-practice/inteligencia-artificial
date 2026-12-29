@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- coste-uniforme
+enunciado:
+  es: En coste uniforme, el coste de un estado de la frontera baja porque se ha encontrado un camino mejor.
+    ¿Qué más hay que cambiar?
+  en: In uniform cost, the cost of a state in the frontier drops because a better path has been found.
+    What else has to be changed?
+opciones:
+- texto:
+    es: De qué estado viene
+    en: Which state it comes from
+  correcta: true
+  porque:
+    es: El camino que se dará al final es el nuevo.
+    en: The path given at the end is the new one.
+- texto:
+    es: Nada más
+    en: Nothing else
+  porque:
+    es: Se daría el camino viejo con el coste nuevo.
+    en: The old path would be given with the new cost.
+- texto:
+    es: Sus sucesores
+    en: Its successors
+  porque:
+    es: No dependen de cómo se llegue.
+    en: They do not depend on how you get there.
+- texto:
+    es: Los costes de los ya explorados
+    en: The costs of those already explored
+  porque:
+    es: Ya son mínimos.
+    en: They are already minimal.
+pistas:
+- es: Al final, el camino se lee hacia atrás.
+  en: At the end, the path is read backwards.
+explicacion:
+  es: Coste y padre cambian a la vez ([[coste-uniforme|coste uniforme]]).
+  en: Cost and parent change together ([[coste-uniforme|uniform cost]]).

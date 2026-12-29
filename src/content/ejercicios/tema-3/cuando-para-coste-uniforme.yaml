@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coste-uniforme
+enunciado:
+  es: ¿Cuándo termina la búsqueda de coste uniforme?
+  en: When does uniform-cost search end?
+opciones:
+- texto:
+    es: Cuando la meta sale de la frontera
+    en: When the goal comes out of the frontier
+  correcta: true
+  porque:
+    es: Entonces ya no puede haber otro más barato.
+    en: Then there can be no cheaper one.
+- texto:
+    es: Cuando la frontera tiene un solo nodo
+    en: When the frontier has a single node
+  porque:
+    es: Eso no dice nada de la meta.
+    en: That says nothing about the goal.
+- texto:
+    es: Cuando la meta entra en la frontera
+    en: When the goal goes into the frontier
+  porque:
+    es: Su coste aún puede bajar.
+    en: Its cost may still drop.
+- texto:
+    es: Cuando se han mirado todos los estados
+    en: When every state has been looked at
+  porque:
+    es: Puede acabar antes.
+    en: It may end earlier.
+explicacion:
+  es: Al salir, todos los demás cuestan lo mismo o más ([[coste-uniforme|coste uniforme]]).
+  en: When it comes out, all the others cost the same or more ([[coste-uniforme|uniform cost]]).

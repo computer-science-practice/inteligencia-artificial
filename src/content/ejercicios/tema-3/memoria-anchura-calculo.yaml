@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-en-anchura
+- completa-y-optima
+enunciado:
+  es: Cada nodo ocupa $100$ bytes y tiene $10$ hijos. ¿Cuántos **megabytes** (de un millón de bytes) ocupa
+    solo el nivel $6$ en una búsqueda en anchura?
+  en: Each node takes $100$ bytes and has $10$ children. How many **megabytes** (of one million bytes)
+    does level $6$ alone take in a breadth-first search?
+casillas:
+- respuesta: 100
+pistas:
+- es: En el nivel $6$ hay $10^6$ nodos.
+  en: At level $6$ there are $10^6$ nodes.
+explicacion:
+  es: $10^6 · 100 = 10^8$ bytes, es decir, $100$ MB. El nivel siguiente ya pide $1000$ ([[completa-y-optima|memoria]]).
+  en: $10^6 · 100 = 10^8$ bytes, that is, $100$ MB. The next level already needs $1000$ ([[completa-y-optima|memory]]).

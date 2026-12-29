@@ -1,0 +1,60 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- busqueda-en-profundidad
+enunciado:
+  es: 'Se busca `G` desde `S` **en profundidad**. Escribe en qué orden se llega a los estados.
+
+
+    Los vecinos se miran por orden alfabético.'
+  en: '`G` is searched for from `S` with **depth-first** search. Write the order in which the states are
+    reached.
+
+
+    Neighbours are looked at in alphabetical order.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 1
+      D:
+      - 3
+      - 0
+      E:
+      - 3
+      - 2
+      G:
+      - 4
+      - 1
+    aristas: A-D:5 B-C:9 B-E:2 C-D:5 D-G:6 E-G:6 S-B:8 S-C:1
+columnas:
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - S
+  - ?B
+  - ?C
+  - ?D
+  - ?A
+  - ?G
+casillas: texto
+explicacion:
+  es: 'Avanza al primer vecino sin explorar y, si no hay, vuelve atrás: `S-B-C-D-A-G`. El camino que da
+    es `S-B-C-D-G` ([[busqueda-en-profundidad|búsqueda en profundidad]]).'
+  en: 'It goes on to the first unexplored neighbour and, if there is none, goes back: `S-B-C-D-A-G`. The
+    path it gives is `S-B-C-D-G` ([[busqueda-en-profundidad|depth-first search]]).'

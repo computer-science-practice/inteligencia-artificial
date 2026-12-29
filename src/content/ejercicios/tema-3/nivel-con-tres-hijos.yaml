@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- busqueda-en-anchura
+- completa-y-optima
+enunciado:
+  es: Cada nodo tiene $3$ hijos. ¿Cuántos nodos tiene el nivel $4$, si la raíz es el nivel $0$?
+  en: Each node has $3$ children. How many nodes does level $4$ have, if the root is level $0$?
+casillas:
+- respuesta: 81
+explicacion:
+  es: $3^4 = 81$. La anchura tiene que guardar niveles enteros ([[completa-y-optima|memoria]]).
+  en: $3^4 = 81$. Breadth-first has to store whole levels ([[completa-y-optima|memory]]).

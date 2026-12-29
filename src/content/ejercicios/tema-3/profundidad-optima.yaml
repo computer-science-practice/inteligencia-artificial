@@ -1,0 +1,26 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-en-profundidad
+- completa-y-optima
+enunciado:
+  es: ¿Verdadero o falso? La búsqueda en profundidad da siempre la solución de menor coste.
+  en: True or false? Depth-first search always gives the lowest-cost solution.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+explicacion:
+  es: Da la primera que encuentra bajando. Puede ser la peor ([[busqueda-en-profundidad|búsqueda en profundidad]]).
+  en: It gives the first one it finds going down. It may be the worst ([[busqueda-en-profundidad|depth-first
+    search]]).

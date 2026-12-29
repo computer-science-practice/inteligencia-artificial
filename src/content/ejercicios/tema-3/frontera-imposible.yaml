@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: En una búsqueda en anchura, la cola tiene, por orden, nodos de los niveles $3, 3, 4, 5$. ¿Es posible?
+  en: In a breadth-first search, the queue has, in order, nodes from levels $3, 3, 4, 5$. Is that possible?
+opciones:
+- texto:
+    es: 'Sí: están ordenados de menor a mayor'
+    en: 'Yes: they are in ascending order'
+  porque:
+    es: No basta con el orden.
+    en: The order is not enough.
+- texto:
+    es: 'No: mientras quede uno del $3$ no puede haber del $5$'
+    en: 'No: while there is one from $3$ there cannot be one from $5$'
+  correcta: true
+  porque:
+    es: Para meter uno del $5$ hay que sacar uno del $4$.
+    en: To add one from $5$, one from $4$ has to come out.
+- texto:
+    es: 'No: todos tienen que ser del mismo nivel'
+    en: 'No: they must all be from the same level'
+  porque:
+    es: Puede haber de dos niveles seguidos.
+    en: There may be nodes from two consecutive levels.
+- texto:
+    es: Sí, si el árbol es muy irregular
+    en: Yes, if the tree is very irregular
+  porque:
+    es: Da igual la forma del árbol.
+    en: The shape of the tree does not matter.
+pistas:
+- es: ¿Quién metió en la cola al del nivel $5$?
+  en: Who added the one from level $5$ to the queue?
+explicacion:
+  es: En la cola solo hay nodos de, como mucho, dos niveles seguidos ([[busqueda-en-anchura|búsqueda en
+    anchura]]).
+  en: The queue only holds nodes from, at most, two consecutive levels ([[busqueda-en-anchura|breadth-first
+    search]]).

@@ -1,0 +1,43 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-en-profundidad
+enunciado:
+  es: La búsqueda en profundidad de `S` a `G` mira esta vez los vecinos en orden alfabético **inverso**.
+    ¿A cuántos estados llega, contando `S` y `G`?
+  en: This time the depth-first search from `S` to `G` looks at neighbours in **reverse** alphabetical
+    order. How many states does it reach, counting `S` and `G`?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 0
+      G:
+      - 2
+      - 2
+    aristas: S-A S-B S-C A-D B-D C-G
+casillas:
+- respuesta: 3
+pistas:
+- es: El primer vecino que mira desde `S` es ahora el último del alfabeto.
+  en: The first neighbour it looks at from `S` is now the last in the alphabet.
+explicacion:
+  es: 'Va a `C` y de ahí a `G`: llega a $3$. En orden normal pasaría antes por `A`, `D` y `B`: el orden
+    de los vecinos cambia mucho lo que tarda la [[busqueda-en-profundidad|profundidad]].'
+  en: 'It goes to `C` and from there to `G`: it reaches $3$. In normal order it would first go through
+    `A`, `D` and `B`: the order of the neighbours greatly changes how long [[busqueda-en-profundidad|depth-first
+    search]] takes.'

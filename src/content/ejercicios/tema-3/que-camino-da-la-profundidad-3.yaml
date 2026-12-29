@@ -1,0 +1,54 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-en-profundidad
+enunciado:
+  es: '¿Cuánto **cuesta** el camino de `S` a `G` que da la búsqueda en profundidad?
+
+
+    Los vecinos se miran por orden alfabético.'
+  en: 'What is the **cost** of the path from `S` to `G` given by depth-first search?
+
+
+    Neighbours are looked at in alphabetical order.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 0
+      E:
+      - 2
+      - 1
+      F:
+      - 2
+      - 2
+      G:
+      - 3
+      - 1
+    aristas: A-D:2 A-E:4 B-C:6 B-E:7 B-F:6 D-E:6 D-G:6 E-F:7 E-G:3 S-A:3 S-B:9 S-C:3
+casillas:
+- respuesta: 14
+pistas:
+- es: Avanza siempre al primer vecino sin explorar.
+  en: Always go on to the first unexplored neighbour.
+- es: Si vuelves atrás, lo recorrido en esa rama no cuenta en el camino.
+  en: If you go back, what was covered in that branch does not count in the path.
+explicacion:
+  es: 'Se llega, por orden, a `S`, `A`, `D`, `E`, `B`, `C`, `F`, `G`. El camino es `S-A-D-E-G`: $3 + 2
+    + 6 + 3 = 14$ ([[busqueda-en-profundidad|búsqueda en profundidad]]).'
+  en: 'The states reached, in order, are `S`, `A`, `D`, `E`, `B`, `C`, `F`, `G`. The path is `S-A-D-E-G`:
+    $3 + 2 + 6 + 3 = 14$ ([[busqueda-en-profundidad|depth-first search]]).'

@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: ¿Qué estructura es la frontera de la búsqueda en anchura?
+  en: What structure is the frontier in breadth-first search?
+opciones:
+- texto:
+    es: Un conjunto sin orden
+    en: An unordered set
+  porque:
+    es: El orden es justo lo que importa.
+    en: The order is exactly what matters.
+- texto:
+    es: Una pila
+    en: A stack
+  porque:
+    es: Esa es la de profundidad.
+    en: That is depth-first.
+- texto:
+    es: Una cola
+    en: A queue
+  correcta: true
+  porque:
+    es: Sale el primero que entró.
+    en: The first one in comes out.
+- texto:
+    es: Una cola con prioridad
+    en: A priority queue
+  porque:
+    es: Esa es la de coste uniforme.
+    en: That is uniform cost.
+explicacion:
+  es: Al salir en el orden en que entraron, se avanza por capas ([[busqueda-en-anchura|búsqueda en anchura]]).
+  en: By coming out in the order they went in, the search advances in layers ([[busqueda-en-anchura|breadth-first
+    search]]).

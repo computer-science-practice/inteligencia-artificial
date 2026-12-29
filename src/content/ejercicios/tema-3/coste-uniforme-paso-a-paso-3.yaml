@@ -1,0 +1,83 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- coste-uniforme
+enunciado:
+  es: 'Se busca `G` desde `S` con **coste uniforme**. Cada fila da la frontera, con el coste de cada estado.
+    Completa cuál sale y con qué coste.
+
+
+    Los empates se deshacen por orden alfabético.'
+  en: '`G` is searched for from `S` with **uniform cost**. Each row gives the frontier, with the cost
+    of each state. Fill in which one comes out and with what cost.
+
+
+    Ties are broken alphabetically.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 0
+      E:
+      - 2
+      - 1
+      F:
+      - 2
+      - 2
+      G:
+      - 3
+      - 1
+    aristas: A-D:2 A-E:4 B-C:6 B-E:7 B-F:6 D-E:6 D-G:6 E-F:7 E-G:3 S-A:3 S-B:9 S-C:3
+columnas:
+- es: Frontera
+  en: Frontier
+- es: Sale
+  en: Out
+- es: Coste
+  en: Cost
+filas:
+- - S 0
+  - ?S
+  - ?0
+- - A 3, C 3, B 9
+  - ?A
+  - ?3
+- - C 3, D 5, E 7, B 9
+  - ?C
+  - ?3
+- - D 5, E 7, B 9
+  - ?D
+  - ?5
+- - E 7, B 9, G 11
+  - ?E
+  - ?7
+- - B 9, G 10, F 14
+  - ?B
+  - ?9
+- - G 10, F 14
+  - ?G
+  - ?10
+casillas:
+- texto
+- texto
+- num
+pistas:
+- es: Sale siempre el de menor coste.
+  en: The one with the lowest cost always comes out.
+explicacion:
+  es: El camino es `S-A-E-G`, con coste $10$ ([[coste-uniforme|coste uniforme]]).
+  en: The path is `S-A-E-G`, with cost $10$ ([[coste-uniforme|uniform cost]]).

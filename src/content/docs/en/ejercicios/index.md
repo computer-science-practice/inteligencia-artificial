@@ -17,3 +17,4 @@ accepted. When there is a tie, the question says what to choose.
 ## Searching for solutions
 
 2. [Stating a problem: states and actions](tema-2/) · [exam](tema-2/examen/)
+3. [Breadth-first, depth-first and uniform-cost search](tema-3/) · [exam](tema-3/examen/)

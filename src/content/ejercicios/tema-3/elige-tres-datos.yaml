@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- completa-y-optima
+- profundidad-iterativa
+enunciado:
+  es: Un robot planea en un laberinto enorme pero finito. Cada paso gasta lo mismo, le quedan $2$ MB de
+    memoria y necesita el camino con menos pasos. Tiempo le sobra. ¿Qué búsqueda es la adecuada?
+  en: A robot plans in a huge but finite maze. Each step uses the same, it has $2$ MB of memory left and
+    it needs the path with fewest steps. It has plenty of time. Which search is suitable?
+opciones:
+- texto:
+    es: Anchura
+    en: Breadth-first
+  porque:
+    es: Da el camino, pero no cabe en la memoria.
+    en: It gives the path, but does not fit in memory.
+- texto:
+    es: Profundidad iterativa
+    en: Iterative deepening
+  correcta: true
+  porque:
+    es: Mínimos pasos y poca memoria; el tiempo no importa.
+    en: Fewest steps and little memory; time does not matter.
+- texto:
+    es: Coste uniforme
+    en: Uniform cost
+  porque:
+    es: Con costes iguales gasta lo mismo que la anchura.
+    en: With equal costs it uses as much as breadth-first.
+- texto:
+    es: Profundidad guardando todos los explorados
+    en: Depth-first storing all the explored states
+  porque:
+    es: Gasta memoria y no da el más corto.
+    en: It uses memory and does not give the shortest.
+pistas:
+- es: Tacha las que no caben y las que no aseguran menos pasos.
+  en: Cross out those that do not fit and those that do not guarantee fewest steps.
+explicacion:
+  es: Cambia tiempo por memoria ([[profundidad-iterativa|profundidad iterativa]]).
+  en: It trades time for memory ([[profundidad-iterativa|iterative deepening]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- completa-y-optima
+- busqueda-no-informada
+enunciado:
+  es: Con $b = 2$ y la única solución en el nivel $10$, que es el último, ¿qué búsqueda guarda más nodos
+    a la vez?
+  en: With $b = 2$ and the only solution at level $10$, which is the last one, which search stores the
+    most nodes at once?
+opciones:
+- texto:
+    es: Las tres guardan lo mismo
+    en: All three store the same
+  porque:
+    es: El orden de salida cambia lo que espera.
+    en: The order of leaving changes what is waiting.
+- texto:
+    es: Profundidad iterativa
+    en: Iterative deepening
+  porque:
+    es: Como la de profundidad.
+    en: Like depth-first.
+- texto:
+    es: En anchura
+    en: Breadth-first
+  correcta: true
+  porque:
+    es: 'La cola llega a tener un nivel entero: hasta $1024$.'
+    en: 'The queue comes to hold a whole level: up to $1024$.'
+- texto:
+    es: En profundidad
+    en: Depth-first
+  porque:
+    es: 'Un camino y sus hermanos: unos $20$.'
+    en: 'One path and its siblings: about $20$.'
+pistas:
+- es: ¿Cuántos nodos esperan a la vez en cada una?
+  en: How many nodes are waiting at once in each one?
+explicacion:
+  es: $2^{10} = 1024$ frente a unos $2 · 10 = 20$ ([[completa-y-optima|memoria]]).
+  en: $2^{10} = 1024$ against about $2 · 10 = 20$ ([[completa-y-optima|memory]]).

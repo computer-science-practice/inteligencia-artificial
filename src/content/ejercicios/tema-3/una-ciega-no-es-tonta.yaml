@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-no-informada
+- coste-uniforme
+enunciado:
+  es: ¿Cuál de estos datos puede usar una búsqueda **no informada**?
+  en: Which of these pieces of data can an **uninformed** search use?
+opciones:
+- texto:
+    es: Cuántas piezas faltan por colocar bien
+    en: How many pieces are still out of place
+  porque:
+    es: También estima lo que falta.
+    en: It also estimates what is left.
+- texto:
+    es: Lo que ha costado llegar hasta cada nodo
+    en: What it has cost to reach each node
+  correcta: true
+  porque:
+    es: Se calcula con las acciones ya hechas.
+    en: It is computed from the actions already taken.
+- texto:
+    es: El piso en el que se sabe que está la meta
+    en: The floor where the goal is known to be
+  porque:
+    es: Orienta la búsqueda hacia ella.
+    en: It steers the search towards it.
+- texto:
+    es: La distancia en línea recta hasta la meta
+    en: The straight-line distance to the goal
+  porque:
+    es: Es una pista sobre lo que falta.
+    en: It is a hint about what is left.
+pistas:
+- es: Separa lo que ya se ha andado de lo que falta.
+  en: Separate what has been covered from what is left.
+explicacion:
+  es: El coste hecho sale del problema; estimar lo que queda es información añadida ([[busqueda-no-informada|búsqueda
+    no informada]]).
+  en: The cost so far comes from the problem; estimating what is left is extra information ([[busqueda-no-informada|uninformed
+    search]]).

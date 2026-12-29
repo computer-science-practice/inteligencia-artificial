@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coste-uniforme
+- busqueda-en-anchura
+enunciado:
+  es: ¿Verdadero o falso? Si todas las acciones cuestan $1$, la búsqueda de coste uniforme también avanza
+    por capas, como la de anchura.
+  en: True or false? If every action costs $1$, uniform-cost search also advances in layers, like breadth-first.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+explicacion:
+  es: 'El coste es entonces el número de pasos: salen antes los que están más cerca ([[coste-uniforme|coste
+    uniforme]]).'
+  en: 'The cost is then the number of steps: the closest ones come out first ([[coste-uniforme|uniform
+    cost]]).'

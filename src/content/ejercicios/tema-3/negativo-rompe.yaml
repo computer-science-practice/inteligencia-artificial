@@ -1,0 +1,49 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- coste-uniforme
+- completa-y-optima
+enunciado:
+  es: En este mapa de flechas hay un coste negativo. ¿Qué coste da la búsqueda de coste uniforme y cuál
+    es el óptimo de verdad?
+  en: In this map with arrows there is a negative cost. What cost does uniform-cost search give and what
+    is the real optimum?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      G:
+      - 2
+      - 1
+    aristas: S-A:2 S-B:5 A-G:3 B-A:-4
+    dirigido: true
+casillas:
+- nombre:
+    es: da
+    en: gives
+  respuesta: 5
+- nombre:
+    es: óptimo
+    en: optimum
+  respuesta: 4
+pistas:
+- es: 'Sigue los pasos: primero sale `A`, con $2$.'
+  en: 'Follow the steps: `A` comes out first, with $2$.'
+- es: Mira el camino que pasa por `B`.
+  en: Look at the path through `B`.
+explicacion:
+  es: Sale `A` con $2$ y después `G` con $5$, empatado con `B`; el empate lo gana `B`, que llega a `A`
+    con $1$, pero `A` ya está explorado. Da $5$, y por `B` y `A` cuesta $5 - 4 + 3 = 4$. Con costes negativos,
+    sacar un estado no asegura su mínimo ([[coste-uniforme|coste uniforme]]).
+  en: '`A` comes out with $2$ and then `G` has $5$, tied with `B`; `B` wins the tie and reaches `A` with
+    $1$, but `A` is already explored. It gives $5$, and through `B` and `A` it costs $5 - 4 + 3 = 4$.
+    With negative costs, taking a state out does not guarantee its minimum ([[coste-uniforme|uniform cost]]).'

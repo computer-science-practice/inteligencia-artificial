@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coste-uniforme
+enunciado:
+  es: ¿Qué mide $g(n)$?
+  en: What does $g(n)$ measure?
+opciones:
+- texto:
+    es: El coste desde el inicio hasta $n$
+    en: The cost from the start to $n$
+  correcta: true
+  porque:
+    es: Lo que ya se ha andado.
+    en: What has already been covered.
+- texto:
+    es: Los hijos que tiene $n$
+    en: The children $n$ has
+  porque:
+    es: Ese es el factor de ramificación.
+    en: That is the branching factor.
+- texto:
+    es: El nivel de $n$ en el árbol
+    en: The level of $n$ in the tree
+  porque:
+    es: Solo coincide si cada paso cuesta $1$.
+    en: It only matches if each step costs $1$.
+- texto:
+    es: El coste desde $n$ hasta la meta
+    en: The cost from $n$ to the goal
+  porque:
+    es: Eso aún no se sabe.
+    en: That is not known yet.
+explicacion:
+  es: '[[coste-uniforme|Coste uniforme]] saca el nodo con menor $g$.'
+  en: '[[coste-uniforme|Uniform cost]] takes out the node with the lowest $g$.'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-en-profundidad
+- completa-y-optima
+enunciado:
+  es: Los estados son los números enteros. Desde $n$ se puede ir a $n + 1$ o a $n - 1$, en ese orden.
+    Se sale de $0$ y se busca el $-2$ en profundidad, sin límite. ¿Qué pasa?
+  en: The states are the integers. From $n$ you can go to $n + 1$ or $n - 1$, in that order. You start
+    at $0$ and look for $-2$ with depth-first search, with no limit. What happens?
+opciones:
+- texto:
+    es: Lo encuentra en dos pasos
+    en: It finds it in two steps
+  porque:
+    es: Eso haría la de anchura.
+    en: Breadth-first would do that.
+- texto:
+    es: Vuelve atrás al llegar a $2$
+    en: It goes back on reaching $2$
+  porque:
+    es: Desde $2$ aún puede ir a $3$.
+    en: From $2$ it can still go to $3$.
+- texto:
+    es: 'No acaba nunca: sigue por $1, 2, 3…$'
+    en: 'It never ends: it goes on through $1, 2, 3…$'
+  correcta: true
+  porque:
+    es: Siempre hay otro sin explorar delante.
+    en: There is always another unexplored one ahead.
+- texto:
+    es: Dice que no hay solución
+    en: It says there is no solution
+  porque:
+    es: La hay, y para decirlo tendría que acabar.
+    en: There is one, and to say so it would have to end.
+pistas:
+- es: ¿Se queda alguna vez sin vecinos nuevos?
+  en: Does it ever run out of new neighbours?
+explicacion:
+  es: En un espacio infinito, la [[busqueda-en-profundidad|profundidad]] no es completa aunque recuerde
+    los explorados.
+  en: In an infinite space, [[busqueda-en-profundidad|depth-first search]] is not complete even if it
+    remembers the explored states.

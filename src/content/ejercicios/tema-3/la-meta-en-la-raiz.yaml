@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-en-anchura
+- coste-uniforme
+enunciado:
+  es: El estado inicial ya cumple la meta. ¿Cuántos nodos se **expanden** en anchura, con nuestras normas?
+  en: The initial state already meets the goal. How many nodes are **expanded** in breadth-first search,
+    with our rules?
+casillas:
+- respuesta: 0
+pistas:
+- es: Se comprueba la meta antes de sacar los sucesores.
+  en: The goal is checked before getting the successors.
+explicacion:
+  es: 'Sale el inicial, se ve que es la meta y se termina: no se expande ninguno, y la solución es no
+    hacer nada, con coste $0$ ([[busqueda-en-anchura|búsqueda en anchura]]).'
+  en: 'The initial one comes out, it turns out to be the goal and the search ends: none is expanded, and
+    the solution is to do nothing, with cost $0$ ([[busqueda-en-anchura|breadth-first search]]).'

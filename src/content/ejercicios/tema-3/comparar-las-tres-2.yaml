@@ -1,0 +1,67 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- busqueda-en-anchura
+- busqueda-en-profundidad
+- coste-uniforme
+enunciado:
+  es: '¿Cuánto cuesta el camino de `S` a `G` que da cada búsqueda?
+
+
+    Los vecinos y los empates, por orden alfabético.'
+  en: 'What is the cost of the path from `S` to `G` given by each search?
+
+
+    Neighbours and ties, in alphabetical order.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 0.65
+      A:
+      - 1.2
+      - 0
+      B:
+      - 2.4
+      - 0
+      C:
+      - 1.2
+      - 1.3
+      D:
+      - 2.4
+      - 1.3
+      E:
+      - 3.6
+      - 1.3
+      F:
+      - 3.6
+      - 0
+      G:
+      - 4.8
+      - 0.65
+    aristas: B-C:6 B-F:7 C-D:4 D-E:4 D-F:7 E-F:6 E-G:7 F-G:9 S-A:8 S-C:7
+casillas:
+- nombre:
+    es: anchura
+    en: breadth-first
+  respuesta: 29
+- nombre:
+    es: profundidad
+    en: depth-first
+  respuesta: 38
+- nombre:
+    es: coste uniforme
+    en: uniform cost
+  respuesta: 22
+pistas:
+- es: En anchura y en profundidad, encuentra el camino sin mirar los costes.
+  en: For breadth-first and depth-first, find the path without looking at the costs.
+- es: Ninguna puede dar menos que coste uniforme.
+  en: None can give less than uniform cost.
+explicacion:
+  es: 'Anchura: `S-C-B-F-G`. Profundidad: `S-C-B-F-D-E-G`. Coste uniforme: `S-C-D-E-G`. Solo la última
+    asegura el mínimo ([[coste-uniforme|coste uniforme]]).'
+  en: 'Breadth-first: `S-C-B-F-G`. Depth-first: `S-C-B-F-D-E-G`. Uniform cost: `S-C-D-E-G`. Only the last
+    guarantees the minimum ([[coste-uniforme|uniform cost]]).'

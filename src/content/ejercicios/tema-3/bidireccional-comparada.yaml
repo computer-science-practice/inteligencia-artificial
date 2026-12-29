@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- busqueda-en-anchura
+- completa-y-optima
+enunciado:
+  es: Con $b = 4$ y la solución en el nivel $8$, se hacen dos búsquedas en anchura, una desde cada extremo,
+    que se encuentran en el nivel $4$. ¿Cuántas **veces** menos nodos hay en los últimos niveles que con
+    una sola búsqueda?
+  en: With $b = 4$ and the solution at level $8$, two breadth-first searches are run, one from each end,
+    meeting at level $4$. How many **times** fewer nodes are there at the last levels than with a single
+    search?
+casillas:
+- respuesta: 128
+pistas:
+- es: Compara $4^8$ con $2 · 4^4$.
+  en: Compare $4^8$ with $2 · 4^4$.
+explicacion:
+  es: $\dfrac{4^8}{2 · 4^4} = \dfrac{65536}{512} = 128$ ([[busqueda-en-anchura|búsqueda en anchura]]).
+  en: $\dfrac{4^8}{2 · 4^4} = \dfrac{65536}{512} = 128$ ([[busqueda-en-anchura|breadth-first search]]).

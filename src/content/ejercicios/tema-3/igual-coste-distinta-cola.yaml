@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- coste-uniforme
+enunciado:
+  es: Salen de la frontera, por orden, nodos con costes $0, 3, 5, 4, 8$. ¿Puede ser una búsqueda de coste
+    uniforme con costes no negativos?
+  en: Nodes come out of the frontier, in order, with costs $0, 3, 5, 4, 8$. Can it be a uniform-cost search
+    with non-negative costs?
+opciones:
+- texto:
+    es: 'Sí: solo importa que el primero sea $0$'
+    en: 'Yes: all that matters is that the first is $0$'
+  porque:
+    es: También importa el orden.
+    en: The order matters too.
+- texto:
+    es: 'No: los costes tienen que subir de uno en uno'
+    en: 'No: costs must go up one by one'
+  porque:
+    es: Pueden dar saltos.
+    en: They can jump.
+- texto:
+    es: 'Sí: el $4$ se descubrió más tarde'
+    en: 'Yes: the $4$ was discovered later'
+  porque:
+    es: Lo descubierto al sacar el $5$ cuesta $5$ o más.
+    en: What is discovered when $5$ comes out costs $5$ or more.
+- texto:
+    es: 'No: el $4$ no puede salir después del $5$'
+    en: 'No: $4$ cannot come out after $5$'
+  correcta: true
+  porque:
+    es: Los costes de salida nunca bajan.
+    en: The costs coming out never go down.
+pistas:
+- es: Si el $4$ hubiera estado en la frontera, ¿cuál habría salido?
+  en: If the $4$ had been in the frontier, which would have come out?
+explicacion:
+  es: 'Los costes de los que salen nunca bajan: por eso la primera vez que sale un estado es la buena
+    ([[coste-uniforme|coste uniforme]]).'
+  en: 'The costs of those coming out never go down: that is why the first time a state comes out is the
+    good one ([[coste-uniforme|uniform cost]]).'

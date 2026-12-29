@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- coste-uniforme
+enunciado:
+  es: 'En una búsqueda de coste uniforme, los costes mínimos desde `S` hasta cada estado son: `A` 4, `B`
+    9, `C` 2, `D` 7, `E` 6, `F` 12 y `G` 8. ¿Cuántos estados salen **antes** que `G`, contando `S`?'
+  en: 'In a uniform-cost search, the minimum costs from `S` to each state are: `A` 4, `B` 9, `C` 2, `D`
+    7, `E` 6, `F` 12 and `G` 8. How many states come out **before** `G`, counting `S`?'
+casillas:
+- respuesta: 5
+pistas:
+- es: 'No hace falta el mapa: basta con los costes.'
+  en: 'The map is not needed: the costs are enough.'
+explicacion:
+  es: 'Salen todos los de coste menor que $8$: `S`, `C`, `A`, `E` y `D`. Coste uniforme mira **todo**
+    lo que está más cerca que la meta, vaya en la dirección que vaya ([[coste-uniforme|coste uniforme]]).'
+  en: 'All those with cost below $8$ come out: `S`, `C`, `A`, `E` and `D`. Uniform cost looks at **everything**
+    closer than the goal, whatever direction it is in ([[coste-uniforme|uniform cost]]).'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- profundidad-iterativa
+enunciado:
+  es: Una búsqueda en profundidad limitada a $L = 3$ no encuentra nada. La única solución está en el nivel
+    $5$. ¿Está mal hecha la búsqueda?
+  en: A depth-limited search with $L = 3$ finds nothing. The only solution is at level $5$. Is the search
+    wrong?
+opciones:
+- texto:
+    es: 'No: es que el problema no tiene solución'
+    en: 'No: the problem has no solution'
+  porque:
+    es: La tiene, en el nivel $5$.
+    en: It does, at level $5$.
+- texto:
+    es: 'No: con ese límite no puede verla'
+    en: 'No: with that limit it cannot see it'
+  correcta: true
+  porque:
+    es: No baja del nivel $3$.
+    en: It does not go below level $3$.
+- texto:
+    es: 'Sí: tenía que haber repetido los estados'
+    en: 'Yes: it should have repeated the states'
+  porque:
+    es: Repetir no baja más.
+    en: Repeating does not go deeper.
+- texto:
+    es: 'Sí: tenía que haberla encontrado'
+    en: 'Yes: it should have found it'
+  porque:
+    es: Está más abajo del límite.
+    en: It is below the limit.
+explicacion:
+  es: Que no aparezca solo dice que no hay solución hasta ese nivel ([[profundidad-iterativa|profundidad
+    limitada]]).
+  en: Not finding it only says that there is no solution down to that level ([[profundidad-iterativa|depth-limited
+    search]]).

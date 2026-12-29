@@ -1,0 +1,66 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- coste-uniforme
+enunciado:
+  es: 'Haz la búsqueda de coste uniforme de `S` a `G`. ¿Cuántos estados salen de la frontera, contando
+    `S` y `G`, y cuántas veces **baja** el coste de un estado que ya estaba en ella?
+
+
+    Los empates se deshacen por orden alfabético.'
+  en: 'Carry out the uniform-cost search from `S` to `G`. How many states come out of the frontier, counting
+    `S` and `G`, and how many times does the cost of a state already in it **drop**?
+
+
+    Ties are broken alphabetically.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 0.65
+      A:
+      - 1.2
+      - 0
+      B:
+      - 2.4
+      - 0
+      C:
+      - 1.2
+      - 1.3
+      D:
+      - 2.4
+      - 1.3
+      E:
+      - 3.6
+      - 1.3
+      F:
+      - 3.6
+      - 0
+      G:
+      - 4.8
+      - 0.65
+    aristas: A-B:7 A-C:7 B-D:4 C-D:1 D-E:6 D-F:1 E-F:9 E-G:8 F-G:4 S-A:3
+casillas:
+- nombre:
+    es: salen
+    en: come out
+  respuesta: 7
+- nombre:
+    es: bajan
+    en: drop
+  respuesta: 1
+pistas:
+- es: Apunta en cada paso la frontera con los costes.
+  en: At each step write down the frontier with its costs.
+- es: Al sacar un estado, compara el coste de sus vecinos por ese camino con el que tenían.
+  en: When taking out a state, compare the cost of its neighbours along that path with the one they had.
+explicacion:
+  es: 'Paso a paso: sale `S` y quedan `A` (3); sale `A` y quedan `B` (10), `C` (10); sale `B` y quedan
+    `C` (10), `D` (14); sale `C` y quedan `D` (11); sale `D` y quedan `F` (12), `E` (17); sale `F` y quedan
+    `G` (16), `E` (17); sale `G`, la meta ([[coste-uniforme|coste uniforme]]).'
+  en: 'Step by step: `S` comes out and `A` (3) are left; `A` comes out and `B` (10), `C` (10) are left;
+    `B` comes out and `C` (10), `D` (14) are left; `C` comes out and `D` (11) are left; `D` comes out
+    and `F` (12), `E` (17) are left; `F` comes out and `G` (16), `E` (17) are left; `G` comes out: the
+    goal ([[coste-uniforme|uniform cost]]).'

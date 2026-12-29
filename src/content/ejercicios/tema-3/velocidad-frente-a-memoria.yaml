@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-en-anchura
+- completa-y-optima
+enunciado:
+  es: Un programa en anchura mira $10^6$ nodos por segundo y cada nodo ocupa $1000$ bytes. ¿En cuántos
+    segundos llena $16$ GB ($16 · 10^9$ bytes) si guarda todos los que mira?
+  en: A breadth-first program looks at $10^6$ nodes per second and each node takes $1000$ bytes. In how
+    many seconds does it fill $16$ GB ($16 · 10^9$ bytes) if it stores every node it looks at?
+casillas:
+- respuesta: 16
+pistas:
+- es: ¿Cuántos bytes gasta por segundo?
+  en: How many bytes does it use per second?
+explicacion:
+  es: 'Gasta $10^6 · 1000 = 10^9$ bytes por segundo: $\dfrac{16 · 10^9}{10^9} = 16$ segundos. La memoria
+    se acaba mucho antes que la paciencia ([[busqueda-en-anchura|búsqueda en anchura]]).'
+  en: 'It uses $10^6 · 1000 = 10^9$ bytes per second: $\dfrac{16 · 10^9}{10^9} = 16$ seconds. Memory runs
+    out long before patience does ([[busqueda-en-anchura|breadth-first search]]).'

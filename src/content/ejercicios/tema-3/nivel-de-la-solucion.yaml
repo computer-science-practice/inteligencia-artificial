@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- busqueda-en-anchura
+- busqueda-en-profundidad
+enunciado:
+  es: Un árbol tiene $3$ hijos por nodo y $6$ niveles bajo la raíz. La única solución es el **último**
+    nodo del nivel $2$, por la derecha. Se miran los hijos de izquierda a derecha. ¿Cuántos nodos mira
+    la búsqueda en profundidad **antes** que la solución, contando la raíz?
+  en: A tree has $3$ children per node and $6$ levels below the root. The only solution is the **last**
+    node at level $2$, on the right. Children are looked at from left to right. How many nodes does depth-first
+    search look at **before** the solution, counting the root?
+casillas:
+- respuesta: 972
+pistas:
+- es: 'Un nodo del nivel $1$ tiene debajo un árbol de $5$ niveles más: $\dfrac{3^6 - 1}{2} = 364$ nodos,
+    contándolo.'
+  en: 'A node at level $1$ has a tree of $5$ more levels below it: $\dfrac{3^6 - 1}{2} = 364$ nodes, counting
+    itself.'
+- es: Antes de la solución se recorren enteros dos árboles del nivel $1$ y dos del nivel $2$.
+  en: Before the solution, two whole trees from level $1$ and two from level $2$ are covered.
+explicacion:
+  es: 'La raíz, dos árboles de $364$, el tercer nodo del nivel $1$ y dos árboles de $\dfrac{3^5 - 1}{2}
+    = 121$: $1 + 2 · 364 + 1 + 2 · 121 = 972$. En anchura serían $12$ ([[busqueda-en-anchura|búsqueda
+    en anchura]]).'
+  en: 'The root, two trees of $364$, the third node at level $1$ and two trees of $\dfrac{3^5 - 1}{2}
+    = 121$: $1 + 2 · 364 + 1 + 2 · 121 = 972$. Breadth-first would look at $12$ ([[busqueda-en-anchura|breadth-first
+    search]]).'

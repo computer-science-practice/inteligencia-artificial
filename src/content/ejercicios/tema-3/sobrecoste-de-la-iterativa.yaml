@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- profundidad-iterativa
+enunciado:
+  es: Con $b = 2$, la profundidad iterativa genera más del doble que con $b = 10$ en proporción a la anchura.
+    Si $b = 2$ y $d = 10$, ¿cuántos nodos genera la iterativa, sin contar raíces?
+  en: With $b = 2$, the relative extra work of iterative deepening is much larger than with $b = 10$.
+    If $b = 2$ and $d = 10$, how many nodes does iterative deepening generate, not counting roots?
+casillas:
+- respuesta: 4072
+pistas:
+- es: Una vuelta con límite $L$ genera $2 + 4 + \cdots + 2^L = 2^{L+1} - 2$.
+  en: A round with limit $L$ generates $2 + 4 + \cdots + 2^L = 2^{L+1} - 2$.
+- es: Suma eso para $L = 1$ hasta $10$.
+  en: Add that up for $L = 1$ to $10$.
+explicacion:
+  es: '$(2^2 + 2^3 + \cdots + 2^{11}) - 2 · 10 = 4092 - 20 = 4072$. En anchura son $2046$: casi el doble.
+    Con más hijos por nodo, el sobrecoste es menor ([[profundidad-iterativa|profundidad iterativa]]).'
+  en: '$(2^2 + 2^3 + \cdots + 2^{11}) - 2 · 10 = 4092 - 20 = 4072$. Breadth-first gives $2046$: almost
+    double. With more children per node, the extra work is smaller ([[profundidad-iterativa|iterative
+    deepening]]).'

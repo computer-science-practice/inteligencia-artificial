@@ -1,0 +1,70 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: 'Se busca `G` desde `S` **en anchura**. Escribe en qué orden salen los estados de la cola.
+
+
+    Los vecinos se miran por orden alfabético.'
+  en: '`G` is searched for from `S` with **breadth-first** search. Write the order in which the states
+    come out of the queue.
+
+
+    Neighbours are looked at in alphabetical order.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 0.65
+      A:
+      - 1.2
+      - 0
+      B:
+      - 2.4
+      - 0
+      C:
+      - 1.2
+      - 1.3
+      D:
+      - 2.4
+      - 1.3
+      E:
+      - 3.6
+      - 1.3
+      F:
+      - 3.6
+      - 0
+      G:
+      - 4.8
+      - 0.65
+    aristas: A-B:7 A-C:7 B-D:4 C-D:1 D-E:6 D-F:1 E-F:9 E-G:8 F-G:4 S-A:3
+columnas:
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+filas:
+- - S
+  - ?A
+  - ?B
+  - ?C
+  - ?D
+  - ?E
+  - ?F
+  - ?G
+casillas: texto
+explicacion:
+  es: 'La cola: sale `S` y quedan `A`; sale `A` y quedan `B`, `C`; sale `B` y quedan `C`, `D`; sale `C`
+    y quedan `D`; sale `D` y quedan `E`, `F`; sale `E` y quedan `F`, `G`; sale `F` y quedan `G`; sale
+    `G`, la meta ([[busqueda-en-anchura|búsqueda en anchura]]).'
+  en: 'The queue: `S` comes out and `A` are left; `A` comes out and `B`, `C` are left; `B` comes out and
+    `C`, `D` are left; `C` comes out and `D` are left; `D` comes out and `E`, `F` are left; `E` comes
+    out and `F`, `G` are left; `F` comes out and `G` are left; `G` comes out: the goal ([[busqueda-en-anchura|breadth-first
+    search]]).'

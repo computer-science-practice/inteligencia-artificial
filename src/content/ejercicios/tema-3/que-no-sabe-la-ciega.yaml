@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-no-informada
+enunciado:
+  es: ¿Qué le falta a una búsqueda no informada?
+  en: What does an uninformed search lack?
+opciones:
+- texto:
+    es: El coste de cada acción
+    en: The cost of each action
+  porque:
+    es: 'Lo conoce: es parte del problema.'
+    en: 'It knows it: it is part of the problem.'
+- texto:
+    es: Una forma de no repetir estados
+    en: A way of not repeating states
+  porque:
+    es: Puede guardar los explorados.
+    en: It can store the explored ones.
+- texto:
+    es: Una prueba para saber si ha llegado
+    en: A test to know whether it has arrived
+  porque:
+    es: También es parte del problema.
+    en: That is part of the problem too.
+- texto:
+    es: Una pista de lo cerca que está la meta
+    en: A hint of how close the goal is
+  correcta: true
+  porque:
+    es: Por eso mira en todas direcciones.
+    en: That is why it looks in every direction.
+explicacion:
+  es: Solo tiene la descripción del problema ([[busqueda-no-informada|búsqueda no informada]]).
+  en: It only has the description of the problem ([[busqueda-no-informada|uninformed search]]).

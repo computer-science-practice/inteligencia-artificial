@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-en-anchura
+- completa-y-optima
+enunciado:
+  es: ¿En cuál de estos problemas da la búsqueda en anchura una solución óptima?
+  en: In which of these problems does breadth-first search give an optimal solution?
+opciones:
+- texto:
+    es: Enviar un paquete por la red con el menor retardo
+    en: Sending a packet over the network with the least delay
+  porque:
+    es: Cada enlace tiene su retardo.
+    en: Each link has its own delay.
+- texto:
+    es: Ir en coche gastando el mínimo dinero
+    en: Driving somewhere spending the least money
+  porque:
+    es: Cada tramo cuesta distinto.
+    en: Each leg costs a different amount.
+- texto:
+    es: Resolver un puzle en los mínimos movimientos
+    en: Solving a puzzle in the fewest moves
+  correcta: true
+  porque:
+    es: Cada movimiento cuesta $1$.
+    en: Each move costs $1$.
+- texto:
+    es: Volar con el menor tiempo de viaje
+    en: Flying with the shortest travel time
+  porque:
+    es: Menos vuelos no es menos tiempo.
+    en: Fewer flights is not less time.
+pistas:
+- es: Hace falta que todos los pasos cuesten igual.
+  en: All steps must cost the same.
+explicacion:
+  es: Si cada paso vale lo mismo, menos pasos es menos coste ([[busqueda-en-anchura|búsqueda en anchura]]).
+  en: If every step is worth the same, fewer steps is lower cost ([[busqueda-en-anchura|breadth-first
+    search]]).

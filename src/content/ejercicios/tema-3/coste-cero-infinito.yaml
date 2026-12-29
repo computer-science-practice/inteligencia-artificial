@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- coste-uniforme
+- completa-y-optima
+enunciado:
+  es: ¿Por qué se pide, para que coste uniforme sea completa, que todo paso cueste más que una cantidad
+    positiva?
+  en: For uniform cost to be complete, why must every step cost more than some positive amount?
+opciones:
+- texto:
+    es: Para que no siga sin fin una rama que no encarece
+    en: So that it does not follow forever a branch that never gets dearer
+  correcta: true
+  porque:
+    es: Una rama infinita de pasos gratis no acaba.
+    en: An infinite branch of free steps never ends.
+- texto:
+    es: Para que no haya empates en la frontera
+    en: So that there are no ties in the frontier
+  porque:
+    es: Puede haberlos con cualquier coste.
+    en: There can be ties with any cost.
+- texto:
+    es: Para que la meta tenga el coste más alto
+    en: So that the goal has the highest cost
+  porque:
+    es: No hace falta que lo tenga.
+    en: It does not need to.
+- texto:
+    es: Para que los costes se puedan sumar
+    en: So that the costs can be added up
+  porque:
+    es: Los ceros también se suman.
+    en: Zeros can be added too.
+pistas:
+- es: Imagina infinitos pasos que cuestan $0$.
+  en: Imagine infinitely many steps that cost $0$.
+explicacion:
+  es: Sin ese mínimo, puede haber infinitos nodos más baratos que la meta ([[completa-y-optima|completa]]).
+  en: Without that minimum, there may be infinitely many nodes cheaper than the goal ([[completa-y-optima|complete]]).

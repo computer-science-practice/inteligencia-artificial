@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-en-anchura
+- completa-y-optima
+enunciado:
+  es: Un mapa tiene $12$ salas, y desde `S` solo se puede llegar a $7$, contando `S`. La meta es una de
+    las otras. ¿Cuántos estados salen de la cola en anchura antes de decir que no hay solución?
+  en: A map has $12$ rooms, and from `S` only $7$ can be reached, counting `S`. The goal is one of the
+    others. How many states come out of the queue in breadth-first search before it says there is no solution?
+casillas:
+- respuesta: 7
+pistas:
+- es: Termina cuando la cola se queda vacía.
+  en: It ends when the queue is empty.
+explicacion:
+  es: 'Salen los $7$ alcanzables, uno a uno, y la cola se vacía ([[completa-y-optima|completa]]: si no
+    hay solución, también lo dice en un espacio finito).'
+  en: 'The $7$ reachable ones come out, one by one, and the queue empties ([[completa-y-optima|complete]]:
+    if there is no solution, it says so too in a finite space).'

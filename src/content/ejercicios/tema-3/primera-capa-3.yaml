@@ -1,0 +1,23 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: Una búsqueda en anchura sale de `S` moviéndose arriba, abajo, a la izquierda o a la derecha. ¿Cuántas
+    casillas hay en la segunda capa, es decir, a **dos** pasos de `S`?
+  en: A breadth-first search starts at `S`, moving up, down, left or right. How many squares are in the
+    second layer, that is, **two** steps from `S`?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - S.#..
+    - '....G'
+    - ..#..
+    ejes: true
+casillas:
+- respuesta: 2
+explicacion:
+  es: 'Las vecinas de las vecinas, sin contar las ya vistas: $2$ ([[busqueda-en-anchura|búsqueda en anchura]]).'
+  en: 'The neighbours of the neighbours, not counting those already seen: $2$ ([[busqueda-en-anchura|breadth-first
+    search]]).'

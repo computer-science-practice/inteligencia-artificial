@@ -1,0 +1,66 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-en-anchura
+- estados-repetidos
+enunciado:
+  es: En anchura, alguien solo evita meter los estados **ya explorados**, pero sí mete los que ya están
+    en la cola. ¿Qué pasa en este mapa hasta que sale `G`?
+  en: In breadth-first search, someone only avoids adding **explored** states, but does add those already
+    in the queue. What happens in this map until `G` comes out?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 1
+      G:
+      - 3
+      - 1
+    aristas: S-A S-B S-C A-D B-D C-D D-G
+opciones:
+- texto:
+    es: '`D` entra tres veces y el camino sale más largo'
+    en: '`D` goes in three times and the path is longer'
+  porque:
+    es: La primera copia sigue saliendo antes.
+    en: The first copy still comes out first.
+- texto:
+    es: 'Nada: hace exactamente lo mismo'
+    en: 'Nothing: it does exactly the same'
+  porque:
+    es: Mete copias de más.
+    en: It adds extra copies.
+- texto:
+    es: '`D` entra tres veces, pero el camino es igual de corto'
+    en: '`D` goes in three times, but the path is just as short'
+  correcta: true
+  porque:
+    es: Gasta más, sin equivocarse.
+    en: It wastes more, without getting it wrong.
+- texto:
+    es: La búsqueda no acaba nunca
+    en: The search never ends
+  porque:
+    es: Los explorados sí se evitan.
+    en: Explored states are avoided.
+pistas:
+- es: '`D` es vecino de `A`, de `B` y de `C`.'
+  en: '`D` is a neighbour of `A`, `B` and `C`.'
+explicacion:
+  es: Las copias se tiran al salir. Es trabajo de más, no un error ([[estados-repetidos|estados explorados]]).
+  en: The copies are dropped as they come out. It is extra work, not a mistake ([[estados-repetidos|explored
+    states]]).

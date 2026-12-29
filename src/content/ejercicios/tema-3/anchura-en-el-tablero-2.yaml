@@ -1,0 +1,35 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: La búsqueda en anchura sale de `S` y se mueve arriba, abajo, a la izquierda o a la derecha. ¿A cuántos
+    pasos encuentra `G`, y cuántas casillas hay **más cerca** de `S` que `G`, contando `S`?
+  en: Breadth-first search starts at `S` and moves up, down, left or right. How many steps away does it
+    find `G`, and how many squares are **closer** to `S` than `G`, counting `S`?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - ..S.
+    - .##.
+    - '...G'
+    - '#...'
+    ejes: true
+casillas:
+- nombre:
+    es: pasos
+    en: steps
+  respuesta: 3
+- nombre:
+    es: más cerca
+    en: closer
+  respuesta: 5
+pistas:
+- es: Escribe en cada casilla su distancia a `S`, por capas.
+  en: Write in each square its distance from `S`, layer by layer.
+explicacion:
+  es: Por capas hay 1, 2, 2, 2, 3, 2, 1 casillas. `G` está en la $3$, y antes hay $1 + 2 + 2 = 5$ ([[busqueda-en-anchura|búsqueda
+    en anchura]]).
+  en: The layers have 1, 2, 2, 2, 3, 2, 1 squares. `G` is in layer $3$, and before it there are $1 + 2
+    + 2 = 5$ ([[busqueda-en-anchura|breadth-first search]]).

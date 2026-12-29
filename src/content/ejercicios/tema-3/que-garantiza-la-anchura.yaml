@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-en-anchura
+- completa-y-optima
+enunciado:
+  es: ¿Qué solución da siempre la búsqueda en anchura?
+  en: Which solution does breadth-first search always give?
+opciones:
+- texto:
+    es: Una con el menor número de pasos
+    en: One with the fewest steps
+  correcta: true
+  porque:
+    es: Mira por capas.
+    en: It looks layer by layer.
+- texto:
+    es: La de menor coste
+    en: The one with the lowest cost
+  porque:
+    es: Solo si todos los pasos cuestan igual.
+    en: Only if all steps cost the same.
+- texto:
+    es: La que visita menos estados
+    en: The one that visits the fewest states
+  porque:
+    es: Suele mirar muchos.
+    en: It usually looks at many.
+- texto:
+    es: La primera por orden alfabético
+    en: The first in alphabetical order
+  porque:
+    es: Eso solo decide los empates.
+    en: That only settles ties.
+explicacion:
+  es: No hay ninguna solución en una capa anterior, porque ya se habría encontrado ([[busqueda-en-anchura|búsqueda
+    en anchura]]).
+  en: There is no solution in an earlier layer, because it would already have been found ([[busqueda-en-anchura|breadth-first
+    search]]).

@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: Con costes iguales, la búsqueda en anchura se puede parar al **meter** la meta en la cola en lugar
+    de al sacarla. Con $b = 10$ y la meta en el nivel $3$, en el **peor** caso, ¿cuántos nodos se **expanden**
+    así, contando la raíz?
+  en: With equal costs, breadth-first search can stop when **adding** the goal to the queue instead of
+    when taking it out. With $b = 10$ and the goal at level $3$, in the **worst** case, how many nodes
+    are **expanded** this way, counting the root?
+casillas:
+- respuesta: 111
+pistas:
+- es: La meta entra al expandir a su padre, que está en el nivel $2$.
+  en: The goal goes in when its parent, at level $2$, is expanded.
+- es: En el peor caso, su padre es el último de su nivel.
+  en: In the worst case, its parent is the last of its level.
+explicacion:
+  es: $1 + 10 + 100 = 111$. Si se espera a sacarla, se expanden también hasta $999$ del nivel $3$. En
+    anchura es seguro porque el primer camino ya es el más corto; en coste uniforme no lo es ([[busqueda-en-anchura|búsqueda
+    en anchura]]).
+  en: $1 + 10 + 100 = 111$. By waiting until it comes out, up to $999$ from level $3$ are expanded too.
+    In breadth-first search this is safe because the first path is already the shortest; in uniform cost
+    it is not ([[busqueda-en-anchura|breadth-first search]]).

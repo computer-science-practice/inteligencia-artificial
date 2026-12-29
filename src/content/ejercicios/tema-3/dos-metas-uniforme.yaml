@@ -1,0 +1,57 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- coste-uniforme
+- completa-y-optima
+enunciado:
+  es: 'Hay dos metas, `F` y `G`. ¿Con qué coste termina la búsqueda de coste uniforme desde `S`, y cuánto
+    daría la de anchura?
+
+
+    Los vecinos y los empates, por orden alfabético.'
+  en: 'There are two goals, `F` and `G`. With what cost does uniform-cost search from `S` end, and what
+    would breadth-first give?
+
+
+    Neighbours and ties, in alphabetical order.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 2
+      F:
+      - 2
+      - 0
+      G:
+      - 3
+      - 1
+    aristas: S-A:3 S-B:1 A-F:9 B-C:2 C-G:4 F-G:1
+    marcar: F G
+casillas:
+- nombre:
+    es: coste uniforme
+    en: uniform cost
+  respuesta: 7
+- nombre:
+    es: anchura
+    en: breadth-first
+  respuesta: 12
+pistas:
+- es: Cada una se para en la **primera** meta que saca.
+  en: Each one stops at the **first** goal it takes out.
+explicacion:
+  es: 'Coste uniforme saca `G` con $1 + 2 + 4 = 7$. Anchura saca antes `F`, que está a dos pasos: $3 +
+    9 = 12$ ([[coste-uniforme|coste uniforme]]).'
+  en: 'Uniform cost takes out `G` with $1 + 2 + 4 = 7$. Breadth-first takes out `F` first, two steps away:
+    $3 + 9 = 12$ ([[coste-uniforme|uniform cost]]).'

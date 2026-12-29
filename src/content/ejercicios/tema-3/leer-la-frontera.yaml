@@ -1,0 +1,50 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-en-anchura
+- busqueda-en-profundidad
+enunciado:
+  es: En este programa, ¿qué búsqueda sale si se cambia `pop(0)` por `pop()`?
+  en: In this program, which search do you get by changing `pop(0)` to `pop()`?
+figura:
+  codigo:
+    es: "frontera = [inicio]\nvistos = set()\nwhile frontera:\n    s = frontera.pop(0)\n    if es_meta(s):\n\
+      \        break\n    if s in vistos:\n        continue\n    vistos.add(s)\n    frontera.extend(sucesores(s))"
+    en: "frontera = [inicio]              # frontier, start\nvistos = set()                   # seen\n\
+      while frontera:\n    s = frontera.pop(0)\n    if es_meta(s):               # is it the goal?\n \
+      \       break\n    if s in vistos:\n        continue\n    vistos.add(s)\n    frontera.extend(sucesores(s))\
+      \   # successors"
+opciones:
+- texto:
+    es: En anchura
+    en: Breadth-first
+  porque:
+    es: Es la que hay ahora, con `pop(0)`.
+    en: That is the current one, with `pop(0)`.
+- texto:
+    es: En profundidad
+    en: Depth-first
+  correcta: true
+  porque:
+    es: '`pop()` saca el último: la lista es una pila.'
+    en: '`pop()` takes out the last one: the list is a stack.'
+- texto:
+    es: Profundidad iterativa
+    en: Iterative deepening
+  porque:
+    es: No hay ningún límite que vaya creciendo.
+    en: There is no growing limit.
+- texto:
+    es: De coste uniforme
+    en: Uniform cost
+  porque:
+    es: El programa no mira ningún coste.
+    en: The program looks at no cost.
+pistas:
+- es: '`pop(0)` saca el primero; `pop()`, el último.'
+  en: '`pop(0)` takes out the first; `pop()`, the last.'
+explicacion:
+  es: Un solo cambio, qué nodo se saca, convierte una búsqueda en otra ([[busqueda-en-profundidad|búsqueda
+    en profundidad]]).
+  en: A single change, which node is taken out, turns one search into another ([[busqueda-en-profundidad|depth-first
+    search]]).

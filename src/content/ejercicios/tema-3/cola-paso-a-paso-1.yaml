@@ -1,0 +1,66 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: 'Busca `G` desde `S` **en anchura**. Completa qué estado sale en cada paso y cómo queda la cola,
+    por orden.
+
+
+    Los vecinos se miran por orden alfabético.'
+  en: 'Search for `G` from `S` with **breadth-first** search. Fill in which state comes out at each step
+    and what the queue looks like, in order.
+
+
+    Neighbours are looked at in alphabetical order.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 1
+      D:
+      - 3
+      - 0
+      E:
+      - 3
+      - 2
+      G:
+      - 4
+      - 1
+    aristas: A-C:9 A-D:9 B-E:7 C-D:6 C-E:1 C-G:3 D-G:8 E-G:5 S-B:6
+columnas:
+- es: Sale
+  en: Out
+- es: Cola después
+  en: Queue afterwards
+filas:
+- - S
+  - B
+- - ?B
+  - ?E
+- - ?E
+  - ?C, G
+- - ?C
+  - ?G, A, D
+casillas:
+- texto
+- lista
+pistas:
+- es: Sale siempre el primero de la cola; los nuevos van al final.
+  en: The first in the queue always comes out; the new ones go at the end.
+- es: No metas un estado que ya haya salido o que ya esté en la cola.
+  en: Do not add a state that has already come out or is already in the queue.
+explicacion:
+  es: Después sale `G`. El camino es `S-B-E-G`, con $3$ pasos ([[busqueda-en-anchura|búsqueda en anchura]]).
+  en: Then `G` comes out. The path is `S-B-E-G`, with $3$ steps ([[busqueda-en-anchura|breadth-first search]]).

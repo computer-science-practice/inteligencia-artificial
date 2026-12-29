@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- profundidad-iterativa
+enunciado:
+  es: Cada nodo tiene $5$ hijos y la solución está en el nivel $3$. En el peor caso, ¿cuántos nodos genera
+    la profundidad iterativa en total, sin contar las raíces?
+  en: Each node has $5$ children and the solution is at level $3$. In the worst case, how many nodes does
+    iterative deepening generate in total, not counting the roots?
+casillas:
+- respuesta: 190
+pistas:
+- es: El nivel $1$ se genera en las vueltas con $L = 1$ hasta $3$; el último, solo una vez.
+  en: Level $1$ is generated in the rounds with $L = 1$ to $3$; the last one, only once.
+explicacion:
+  es: $3 · 5 + 2 · 25 + 1 · 125 = 190$. En anchura serían $155$ ([[profundidad-iterativa|profundidad iterativa]]).
+  en: $3 · 5 + 2 · 25 + 1 · 125 = 190$. Breadth-first would be $155$ ([[profundidad-iterativa|iterative
+    deepening]]).

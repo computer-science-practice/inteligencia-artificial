@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-no-informada
+- completa-y-optima
+enunciado:
+  es: Dos búsquedas distintas dan, para el mismo problema, caminos de coste $18$ y $15$. Una de ellas
+    es de coste uniforme y los costes son positivos. ¿Qué se puede asegurar?
+  en: Two different searches give, for the same problem, paths of cost $18$ and $15$. One of them is uniform
+    cost and the costs are positive. What can be guaranteed?
+opciones:
+- texto:
+    es: Que la otra es la de anchura
+    en: That the other is breadth-first
+  porque:
+    es: Puede ser la de profundidad.
+    en: It may be depth-first.
+- texto:
+    es: Que el óptimo es $15$ o menos
+    en: That the optimum is $15$ or less
+  porque:
+    es: 'Se puede decir más: es justo $15$.'
+    en: 'More can be said: it is exactly $15$.'
+- texto:
+    es: Que el camino de $18$ tiene más pasos
+    en: That the $18$ path has more steps
+  porque:
+    es: Puede tener menos, pero más caros.
+    en: It may have fewer, but dearer ones.
+- texto:
+    es: Que el óptimo es $15$
+    en: That the optimum is $15$
+  correcta: true
+  porque:
+    es: El de coste uniforme es el menor posible, así que es el de $15$.
+    en: The uniform-cost one is the lowest possible, so it is the $15$ one.
+pistas:
+- es: ¿Cuál de los dos números puede ser el de coste uniforme?
+  en: Which of the two numbers can be the uniform-cost one?
+explicacion:
+  es: Si coste uniforme hubiera dado $18$, no sería óptima, porque hay uno de $15$ ([[completa-y-optima|óptima]]).
+  en: If uniform cost had given $18$, it would not be optimal, because there is one of $15$ ([[completa-y-optima|optimal]]).

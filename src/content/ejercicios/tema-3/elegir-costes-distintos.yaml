@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- coste-uniforme
+- busqueda-en-anchura
+enunciado:
+  es: Un repartidor busca la ruta que gasta menos gasolina. Las calles gastan cantidades distintas y no
+    hay ninguna pista de la dirección. ¿Qué búsqueda conviene?
+  en: A courier looks for the route that uses the least petrol. Streets use different amounts and there
+    is no hint of the direction. Which search is best?
+opciones:
+- texto:
+    es: Coste uniforme
+    en: Uniform cost
+  correcta: true
+  porque:
+    es: Es la única óptima con costes distintos.
+    en: It is the only optimal one with different costs.
+- texto:
+    es: En anchura
+    en: Breadth-first
+  porque:
+    es: Daría la de menos calles.
+    en: It would give the one with fewest streets.
+- texto:
+    es: Profundidad iterativa
+    en: Iterative deepening
+  porque:
+    es: También da la de menos calles.
+    en: It also gives the one with fewest streets.
+- texto:
+    es: En profundidad
+    en: Depth-first
+  porque:
+    es: Daría la primera que encuentre.
+    en: It would give the first one it finds.
+pistas:
+- es: Menos calles no es menos gasolina.
+  en: Fewer streets is not less petrol.
+explicacion:
+  es: Con costes distintos, solo [[coste-uniforme|coste uniforme]] asegura el mínimo.
+  en: With different costs, only [[coste-uniforme|uniform cost]] guarantees the minimum.

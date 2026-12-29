@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-no-informada
+enunciado:
+  es: ¿Verdadero o falso? La meta está al norte del inicio. Una búsqueda no informada mira antes las salas
+    del norte.
+  en: True or false? The goal is north of the start. An uninformed search looks at the northern rooms
+    first.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+explicacion:
+  es: 'No sabe dónde está la meta hasta que llega: mira igual hacia el sur ([[busqueda-no-informada|búsqueda
+    no informada]]).'
+  en: 'It does not know where the goal is until it gets there: it looks south just the same ([[busqueda-no-informada|uninformed
+    search]]).'

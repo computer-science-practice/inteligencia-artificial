@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- coste-uniforme
+enunciado:
+  es: En coste uniforme, la frontera es `B` (6), `D` (11), `F` (14). Sale `B`. De `B` se va a `D` con
+    coste $3$ y a `F` con coste $9$. ¿Qué costes tienen después `D` y `F`?
+  en: In uniform cost, the frontier is `B` (6), `D` (11), `F` (14). `B` comes out. From `B` you can go
+    to `D` with cost $3$ and to `F` with cost $9$. What are the costs of `D` and `F` afterwards?
+casillas:
+- nombre:
+    es: D
+    en: D
+  respuesta: 9
+- nombre:
+    es: F
+    en: F
+  respuesta: 14
+pistas:
+- es: Compara el coste que ya tenían con el del camino por `B`.
+  en: Compare the cost they already had with that of the path through `B`.
+explicacion:
+  es: 'Por `B`, `D` cuesta $6 + 3 = 9$, menos que $11$: baja. `F` costaría $6 + 9 = 15$, más que $14$:
+    se queda ([[coste-uniforme|coste uniforme]]).'
+  en: 'Through `B`, `D` costs $6 + 3 = 9$, less than $11$: it drops. `F` would cost $6 + 9 = 15$, more
+    than $14$: it stays ([[coste-uniforme|uniform cost]]).'

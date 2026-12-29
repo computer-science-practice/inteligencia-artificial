@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- profundidad-iterativa
+enunciado:
+  es: Cada nodo tiene $2$ hijos y la solución está en el nivel $6$. En el peor caso, ¿cuántos nodos genera
+    la profundidad iterativa en total, sin contar las raíces?
+  en: Each node has $2$ children and the solution is at level $6$. In the worst case, how many nodes does
+    iterative deepening generate in total, not counting the roots?
+casillas:
+- respuesta: 240
+pistas:
+- es: El nivel $1$ se genera en las vueltas con $L = 1$ hasta $6$; el último, solo una vez.
+  en: Level $1$ is generated in the rounds with $L = 1$ to $6$; the last one, only once.
+explicacion:
+  es: $6 · 2 + 5 · 4 + 4 · 8 + 3 · 16 + 2 · 32 + 1 · 64 = 240$. En anchura serían $126$ ([[profundidad-iterativa|profundidad
+    iterativa]]).
+  en: $6 · 2 + 5 · 4 + 4 · 8 + 3 · 16 + 2 · 32 + 1 · 64 = 240$. Breadth-first would be $126$ ([[profundidad-iterativa|iterative
+    deepening]]).

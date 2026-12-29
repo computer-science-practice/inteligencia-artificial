@@ -1,0 +1,73 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- coste-uniforme
+enunciado:
+  es: 'Haz la búsqueda de coste uniforme de `S` a `G` y completa la tabla: de qué estado viene cada uno
+    en el camino definitivo y con qué coste sale.'
+  en: 'Carry out the uniform-cost search from `S` to `G` and fill in the table: which state each one comes
+    from on its final path and with what cost it comes out.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 1
+      D:
+      - 3
+      - 0
+      G:
+      - 4
+      - 1
+    aristas: S-A:6 S-B:2 B-C:3 A-C:2 A-D:3 C-D:5 C-G:9 D-G:1
+columnas:
+- es: Estado
+  en: State
+- es: Viene de
+  en: Comes from
+- es: Coste
+  en: Cost
+filas:
+- - A
+  - ?S
+  - ?6
+- - B
+  - ?S
+  - ?2
+- - C
+  - ?B
+  - ?5
+- - D
+  - ?A
+  - ?9
+- - G
+  - ?D
+  - ?10
+casillas:
+- texto
+- texto
+- num
+titulos: true
+pistas:
+- es: '`C` se descubre por `B`, y `D` puede llegar por `A` o por `C`.'
+  en: '`C` is discovered through `B`, and `D` can be reached through `A` or `C`.'
+- es: Cuando el coste de un estado baja, cambia también de dónde viene.
+  en: When a state's cost drops, where it comes from changes too.
+explicacion:
+  es: 'Paso a paso: sale `S` y quedan `B` (2), `A` (6); sale `B` y quedan `C` (5), `A` (6); sale `C` y
+    quedan `A` (6), `D` (10), `G` (14); sale `A` y quedan `D` (9), `G` (14); sale `D` y quedan `G` (10);
+    sale `G`, la meta. El camino es `S-A-D-G` ([[coste-uniforme|coste uniforme]]).'
+  en: 'Step by step: `S` comes out and `B` (2), `A` (6) are left; `B` comes out and `C` (5), `A` (6) are
+    left; `C` comes out and `A` (6), `D` (10), `G` (14) are left; `A` comes out and `D` (9), `G` (14)
+    are left; `D` comes out and `G` (10) are left; `G` comes out: the goal. The path is `S-A-D-G` ([[coste-uniforme|uniform
+    cost]]).'

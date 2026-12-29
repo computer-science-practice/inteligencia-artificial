@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coste-uniforme
+- solucion-y-coste
+enunciado:
+  es: En un mapa se **multiplican por 3** todos los costes. ¿Qué le pasa a la búsqueda de coste uniforme?
+  en: In a map, all costs are **multiplied by 3**. What happens to uniform-cost search?
+opciones:
+- texto:
+    es: Da un camino con menos pasos
+    en: It gives a path with fewer steps
+  porque:
+    es: El camino óptimo no cambia.
+    en: The optimal path does not change.
+- texto:
+    es: Tarda el triple
+    en: It takes three times as long
+  porque:
+    es: Mira los mismos nodos.
+    en: It looks at the same nodes.
+- texto:
+    es: Los estados salen en el mismo orden
+    en: The states come out in the same order
+  correcta: true
+  porque:
+    es: Todas las comparaciones dan lo mismo.
+    en: All the comparisons give the same.
+- texto:
+    es: Deja de ser óptima
+    en: It stops being optimal
+  porque:
+    es: Los costes siguen sin ser negativos.
+    en: The costs are still non-negative.
+pistas:
+- es: Si $a < b$, ¿qué pasa con $3a$ y $3b$?
+  en: If $a < b$, what about $3a$ and $3b$?
+explicacion:
+  es: Multiplicar no cambia quién cuesta menos; sumar una cantidad a cada paso, sí puede ([[coste-uniforme|coste
+    uniforme]]).
+  en: Multiplying does not change who costs less; adding an amount to each step can ([[coste-uniforme|uniform
+    cost]]).

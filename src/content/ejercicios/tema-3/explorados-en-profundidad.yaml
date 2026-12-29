@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-en-profundidad
+- completa-y-optima
+enunciado:
+  es: A la búsqueda en profundidad se le añade un conjunto con **todos** los estados explorados. El espacio
+    es finito. ¿Qué gana y qué pierde?
+  en: Depth-first search is given a set with **all** the explored states. The space is finite. What does
+    it gain and what does it lose?
+opciones:
+- texto:
+    es: Gana velocidad y deja de ser completa
+    en: It gains speed and is no longer complete
+  porque:
+    es: En un espacio finito, así siempre acaba.
+    en: In a finite space, it now always ends.
+- texto:
+    es: Gana ser óptima y pierde velocidad
+    en: It gains optimality and loses speed
+  porque:
+    es: Sigue dando la primera que ve.
+    en: It still gives the first one it sees.
+- texto:
+    es: Gana ser completa y pierde el ahorro de memoria
+    en: It gains completeness and loses the memory saving
+  correcta: true
+  porque:
+    es: El conjunto puede crecer hasta tener todos los estados.
+    en: The set may grow to hold every state.
+- texto:
+    es: 'No gana nada: la solución es la misma'
+    en: 'It gains nothing: the solution is the same'
+  porque:
+    es: Sin él puede dar vueltas sin fin.
+    en: Without it, it may go round forever.
+pistas:
+- es: ¿Qué pasa si hay un bucle? ¿Y cuánto ocupa el conjunto?
+  en: What happens if there is a loop? And how much space does the set take?
+explicacion:
+  es: Por eso la iterativa evita solo las repeticiones del camino ([[busqueda-en-profundidad|búsqueda
+    en profundidad]]).
+  en: That is why iterative deepening only avoids repeats along the path ([[busqueda-en-profundidad|depth-first
+    search]]).

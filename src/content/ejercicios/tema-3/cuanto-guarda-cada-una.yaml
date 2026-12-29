@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- completa-y-optima
+- busqueda-en-profundidad
+enunciado:
+  es: Con $b = 10$ hijos por nodo y un árbol de $m = 8$ niveles, la búsqueda en profundidad guarda, más
+    o menos, $b · m$ nodos. ¿Cuántas **veces** más nodos tiene el nivel $8$ que lo que ella guarda?
+  en: With $b = 10$ children per node and a tree of $m = 8$ levels, depth-first search stores roughly
+    $b · m$ nodes. How many **times** more nodes does level $8$ have than it stores?
+casillas:
+- respuesta: 1250000
+pistas:
+- es: Son $80$ frente a $10^8$.
+  en: It is $80$ against $10^8$.
+explicacion:
+  es: $\dfrac{10^8}{10 · 8} = 1250000$ ([[completa-y-optima|memoria]]).
+  en: $\dfrac{10^8}{10 · 8} = 1250000$ ([[completa-y-optima|memory]]).

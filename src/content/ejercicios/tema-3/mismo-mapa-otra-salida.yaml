@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-en-anchura
+- busqueda-en-profundidad
+enunciado:
+  es: Se añade un pasillo nuevo a un mapa, con coste $1$. El inicio y la meta son los mismos. ¿Qué camino
+    puede salir **peor** (más caro) que antes?
+  en: A new corridor of cost $1$ is added to a map. The start and the goal are the same. Which path may
+    turn out **worse** (dearer) than before?
+opciones:
+- texto:
+    es: El de coste uniforme
+    en: The uniform-cost one
+  porque:
+    es: Los caminos de antes siguen estando.
+    en: The earlier paths are still there.
+- texto:
+    es: El de profundidad o el de anchura
+    en: The depth-first or the breadth-first one
+  correcta: true
+  porque:
+    es: 'No miran costes: pueden cambiar a uno más caro.'
+    en: 'They do not look at costs: they may switch to a dearer one.'
+- texto:
+    es: Cualquiera de los tres
+    en: Any of the three
+  porque:
+    es: El óptimo no puede empeorar por tener más opciones.
+    en: The optimum cannot get worse with more options.
+- texto:
+    es: 'Ninguno: hay más opciones'
+    en: 'None: there are more options'
+  porque:
+    es: Más opciones solo ayuda si se comparan los costes.
+    en: More options only help if costs are compared.
+pistas:
+- es: ¿Quién elige comparando costes?
+  en: Who chooses by comparing costs?
+explicacion:
+  es: El óptimo con más caminos es igual o mejor, pero las otras dos eligen por pasos o por orden ([[completa-y-optima|óptima]]).
+  en: With more paths the optimum is the same or better, but the other two choose by steps or by order
+    ([[completa-y-optima|optimal]]).

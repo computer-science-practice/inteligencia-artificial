@@ -1,0 +1,19 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- busqueda-en-profundidad
+enunciado:
+  es: En profundidad, se llega a `C`, que tiene como vecinos sin explorar a `H` y `K`. En un sitio anterior
+    quedaron pendientes `D` y `E`. ¿Adónde se va ahora, por orden alfabético?
+  en: In depth-first search, `C` is reached, and its unexplored neighbours are `H` and `K`. `D` and `E`
+    were left pending at an earlier place. Where does it go now, in alphabetical order?
+respuestas:
+  es:
+  - H
+  en:
+  - H
+explicacion:
+  es: 'Sigue bajando desde `C`: primero `H`. `D` y `E` esperan hasta que se vuelva atrás ([[busqueda-en-profundidad|búsqueda
+    en profundidad]]).'
+  en: 'It carries on down from `C`: `H` first. `D` and `E` wait until it goes back ([[busqueda-en-profundidad|depth-first
+    search]]).'

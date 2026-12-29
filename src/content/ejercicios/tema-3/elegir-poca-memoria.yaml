@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- profundidad-iterativa
+- busqueda-en-anchura
+enunciado:
+  es: En un puzle, todos los movimientos cuestan igual, hay billones de estados y se quiere la solución
+    con menos movimientos. La búsqueda en anchura se queda sin memoria. ¿Qué se usa?
+  en: In a puzzle, all moves cost the same, there are trillions of states and we want the solution with
+    fewest moves. Breadth-first search runs out of memory. What do we use?
+opciones:
+- texto:
+    es: Profundidad limitada a $1$
+    en: Depth-first limited to $1$
+  porque:
+    es: Solo vería las soluciones de un movimiento.
+    en: It would only see one-move solutions.
+- texto:
+    es: Profundidad sin límite
+    en: Depth-first with no limit
+  porque:
+    es: No asegura la de menos movimientos.
+    en: It does not guarantee fewest moves.
+- texto:
+    es: Coste uniforme
+    en: Uniform cost
+  porque:
+    es: Con costes iguales guarda tanto como la de anchura.
+    en: With equal costs it stores as much as breadth-first.
+- texto:
+    es: Profundidad iterativa
+    en: Iterative deepening
+  correcta: true
+  porque:
+    es: Los mismos pasos mínimos con poca memoria.
+    en: The same minimum steps with little memory.
+pistas:
+- es: Busca la que da los mismos pasos que la anchura y guarda como la profundidad.
+  en: Look for the one that gives the same steps as breadth-first and stores like depth-first.
+explicacion:
+  es: Es su caso ideal ([[profundidad-iterativa|profundidad iterativa]]).
+  en: It is its ideal case ([[profundidad-iterativa|iterative deepening]]).

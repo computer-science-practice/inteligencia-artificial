@@ -15,7 +15,7 @@ Explicación completa de cada tema de la asignatura.
 ## Buscar soluciones
 
 2. [Formular un problema: estados y acciones](tema-2/)
-3. Búsqueda en anchura, en profundidad y de coste uniforme
+3. [Búsqueda en anchura, en profundidad y de coste uniforme](tema-3/)
 4. Heurísticas: búsqueda voraz y A*
 5. Cuándo es buena una heurística
 6. Búsqueda local y algoritmos genéticos

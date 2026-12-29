@@ -1,0 +1,42 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- profundidad-iterativa
+enunciado:
+  es: Se busca `G` desde `S` en profundidad con límite $L = 2$, sin repetir los estados del camino actual.
+    ¿Cuántas veces se visita `D`?
+  en: '`G` is searched for from `S` with depth limit $L = 2$, without repeating the states on the current
+    path. How many times is `D` visited?'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 1
+      G:
+      - 3
+      - 1
+    aristas: S-A S-B S-C A-D B-D C-D D-G
+casillas:
+- respuesta: 3
+pistas:
+- es: Con límite se evita repetir solo dentro del camino, no los ya explorados por otro lado.
+  en: With a limit, only repeats within the path are avoided, not states explored elsewhere.
+explicacion:
+  es: 'Se llega a `D` por `A`, por `B` y por `C`, y en las tres hay que parar: está en el nivel $2$ y
+    `G`, en el $3$ ([[profundidad-iterativa|profundidad limitada]]).'
+  en: '`D` is reached through `A`, `B` and `C`, and all three have to stop: it is at level $2$ and `G`,
+    at $3$ ([[profundidad-iterativa|depth-limited search]]).'

@@ -1,0 +1,55 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: '¿Cuánto **cuesta** el camino de `S` a `G` que da la búsqueda en anchura?
+
+
+    Los vecinos se miran por orden alfabético.'
+  en: 'What is the **cost** of the path from `S` to `G` given by breadth-first search?
+
+
+    Neighbours are looked at in alphabetical order.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 1
+      D:
+      - 3
+      - 0
+      E:
+      - 3
+      - 2
+      G:
+      - 4
+      - 1
+    aristas: A-C:7 B-C:7 B-E:6 C-D:6 C-G:7 D-G:4 E-G:2 S-B:4 S-C:9
+casillas:
+- respuesta: 16
+pistas:
+- es: Primero encuentra el camino sin mirar los costes; después, súmalos.
+  en: First find the path without looking at the costs; then add them up.
+- es: El padre de un estado es el que lo metió en la cola la primera vez.
+  en: The parent of a state is the one that first put it in the queue.
+explicacion:
+  es: 'La cola: sale `S` y quedan `B`, `C`; sale `B` y quedan `C`, `E`; sale `C` y quedan `E`, `A`, `D`,
+    `G`; sale `E` y quedan `A`, `D`, `G`; sale `A` y quedan `D`, `G`; sale `D` y quedan `G`; sale `G`,
+    la meta. El camino es `S-C-G`, que cuesta $9 + 7 = 16$. El óptimo cuesta $12$ ([[busqueda-en-anchura|búsqueda
+    en anchura]]).'
+  en: 'The queue: `S` comes out and `B`, `C` are left; `B` comes out and `C`, `E` are left; `C` comes
+    out and `E`, `A`, `D`, `G` are left; `E` comes out and `A`, `D`, `G` are left; `A` comes out and `D`,
+    `G` are left; `D` comes out and `G` are left; `G` comes out: the goal. The path is `S-C-G`, which
+    costs $9 + 7 = 16$. The optimal one costs $12$ ([[busqueda-en-anchura|breadth-first search]]).'

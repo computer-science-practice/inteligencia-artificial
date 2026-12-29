@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- profundidad-iterativa
+enunciado:
+  es: ¿Qué junta la profundidad iterativa?
+  en: What does iterative deepening combine?
+opciones:
+- texto:
+    es: Las heurísticas y la pila de la profundidad
+    en: Heuristics and the stack of depth-first
+  porque:
+    es: No usa ninguna pista.
+    en: It uses no hints.
+- texto:
+    es: La poca memoria de la profundidad y los pasos mínimos de la anchura
+    en: The low memory of depth-first and the fewest steps of breadth-first
+  correcta: true
+  porque:
+    es: Lo paga repitiendo los primeros niveles.
+    en: It pays for it by repeating the first levels.
+- texto:
+    es: La poca memoria de la anchura y la rapidez de la profundidad
+    en: The low memory of breadth-first and the speed of depth-first
+  porque:
+    es: La anchura gasta mucha memoria.
+    en: Breadth-first uses a lot of memory.
+- texto:
+    es: Los costes de coste uniforme y la cola de la anchura
+    en: The costs of uniform cost and the queue of breadth-first
+  porque:
+    es: No mira los costes ni usa una cola.
+    en: It does not look at costs or use a queue.
+explicacion:
+  es: Es una búsqueda en profundidad con un límite que crece de uno en uno ([[profundidad-iterativa|profundidad
+    iterativa]]).
+  en: It is a depth-first search with a limit that grows one by one ([[profundidad-iterativa|iterative
+    deepening]]).

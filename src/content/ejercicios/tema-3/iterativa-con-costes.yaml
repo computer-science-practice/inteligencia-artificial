@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- profundidad-iterativa
+- coste-uniforme
+enunciado:
+  es: 'Alguien cambia la profundidad iterativa: en lugar de limitar el **nivel**, limita el **coste**
+    del camino, y en cada vuelta sube el límite al menor coste que se pasó. ¿Qué consigue?'
+  en: 'Someone changes iterative deepening: instead of limiting the **level**, it limits the path **cost**,
+    and each round raises the limit to the smallest cost that went over. What does it achieve?'
+opciones:
+- texto:
+    es: 'Nada: el límite podría no llegar nunca al coste óptimo'
+    en: 'Nothing: the limit might never reach the optimal cost'
+  porque:
+    es: Sube en cada vuelta, con costes positivos.
+    en: It goes up in each round, with positive costs.
+- texto:
+    es: Lo mismo que la búsqueda en profundidad
+    en: The same as depth-first search
+  porque:
+    es: El límite evita bajar por lo caro.
+    en: The limit avoids going down expensive paths.
+- texto:
+    es: La solución con menos pasos, con poca memoria
+    en: The solution with fewest steps, with little memory
+  porque:
+    es: Eso lo da el límite de nivel.
+    en: That is what the level limit gives.
+- texto:
+    es: La solución de menor coste, con poca memoria
+    en: The lowest-cost solution, with little memory
+  correcta: true
+  porque:
+    es: Es una versión en profundidad de coste uniforme.
+    en: It is a depth-first version of uniform cost.
+pistas:
+- es: En cada vuelta se ven todos los caminos hasta cierto coste.
+  en: Each round sees all the paths up to a certain cost.
+explicacion:
+  es: El límite va pasando por los costes de menor a mayor, así que la primera meta que cabe es la más
+    barata. Puede repetir mucho si hay muchos costes distintos ([[profundidad-iterativa|profundidad iterativa]]).
+  en: The limit goes through the costs from lowest to highest, so the first goal that fits is the cheapest.
+    It may repeat a lot if there are many different costs ([[profundidad-iterativa|iterative deepening]]).

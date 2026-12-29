@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- completa-y-optima
+enunciado:
+  es: ¿Qué significa que una búsqueda es completa?
+  en: What does it mean for a search to be complete?
+opciones:
+- texto:
+    es: Que encuentra todas las soluciones
+    en: That it finds every solution
+  porque:
+    es: Con una le basta.
+    en: One is enough.
+- texto:
+    es: Que encuentra la mejor solución
+    en: That it finds the best solution
+  porque:
+    es: Eso es ser óptima.
+    en: That is being optimal.
+- texto:
+    es: Que encuentra una solución si existe
+    en: That it finds a solution if there is one
+  correcta: true
+  porque:
+    es: No dice que sea buena.
+    en: It does not say that it is a good one.
+- texto:
+    es: Que mira todos los estados
+    en: That it looks at every state
+  porque:
+    es: Puede parar antes.
+    en: It may stop earlier.
+explicacion:
+  es: 'Completa: la encuentra. Óptima: encuentra la más barata ([[completa-y-optima|completa y óptima]]).'
+  en: 'Complete: it finds one. Optimal: it finds the cheapest ([[completa-y-optima|complete and optimal]]).'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-en-profundidad
+- busqueda-en-anchura
+enunciado:
+  es: ¿Puede la búsqueda en profundidad dar una solución **más barata** que la de anchura?
+  en: Can depth-first search give a **cheaper** solution than breadth-first?
+opciones:
+- texto:
+    es: 'No: la profundidad da siempre más pasos'
+    en: 'No: depth-first always gives more steps'
+  porque:
+    es: Más pasos pueden costar menos.
+    en: More steps may cost less.
+- texto:
+    es: Sí, siempre que guarde los explorados
+    en: Yes, as long as it stores the explored states
+  porque:
+    es: Eso evita bucles, no mejora el coste.
+    en: That avoids loops; it does not improve the cost.
+- texto:
+    es: 'No: la anchura es óptima'
+    en: 'No: breadth-first is optimal'
+  porque:
+    es: Solo con costes iguales.
+    en: Only with equal costs.
+- texto:
+    es: Sí, si los costes son distintos y tiene suerte
+    en: Yes, if the costs differ and it is lucky
+  correcta: true
+  porque:
+    es: Puede bajar por un camino con más pasos, pero baratos.
+    en: It may go down a path with more, but cheap, steps.
+pistas:
+- es: Piensa en un camino directo carísimo y otro largo y barato.
+  en: Think of a very expensive direct path and a long cheap one.
+explicacion:
+  es: 'Sin garantías no significa siempre peor: ninguna de las dos mira los costes ([[busqueda-en-profundidad|búsqueda
+    en profundidad]]).'
+  en: 'No guarantees does not mean always worse: neither of them looks at the costs ([[busqueda-en-profundidad|depth-first
+    search]]).'

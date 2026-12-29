@@ -1,0 +1,50 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coste-uniforme
+enunciado:
+  es: Este programa de coste uniforme a veces no da el óptimo. ¿Por qué?
+  en: This uniform-cost program sometimes does not give the optimum. Why?
+figura:
+  codigo:
+    es: "vistos = {inicio}\nfrontera = [(0, inicio)]\nwhile frontera:\n    g, s = heappop(frontera)\n\
+      \    if es_meta(s):\n        break\n    for t, c in sucesores(s):\n        if t not in vistos:\n\
+      \            vistos.add(t)\n            heappush(frontera, (g + c, t))"
+    en: "vistos = {inicio}                 # seen, start\nfrontera = [(0, inicio)]          # frontier\n\
+      while frontera:\n    g, s = heappop(frontera)\n    if es_meta(s):                # is it the goal?\n\
+      \        break\n    for t, c in sucesores(s):     # successors\n        if t not in vistos:\n  \
+      \          vistos.add(t)\n            heappush(frontera, (g + c, t))"
+opciones:
+- texto:
+    es: Empieza con el coste mal puesto
+    en: It starts with the wrong cost
+  porque:
+    es: Al empezar, el coste es $0$.
+    en: At the start, the cost is $0$.
+- texto:
+    es: Se queda con el primer camino que ve a cada estado
+    en: It keeps the first path it sees to each state
+  correcta: true
+  porque:
+    es: No puede bajar su coste después.
+    en: It cannot lower its cost later.
+- texto:
+    es: Comprueba la meta demasiado tarde
+    en: It checks the goal too late
+  porque:
+    es: Lo hace al sacarla, que es lo correcto.
+    en: It does it when taking it out, which is right.
+- texto:
+    es: Saca el más caro en lugar del más barato
+    en: It takes out the dearest instead of the cheapest
+  porque:
+    es: '`heappop` saca el menor.'
+    en: '`heappop` takes out the smallest.'
+pistas:
+- es: '¿Cuándo se marca un estado como visto: al meterlo o al sacarlo?'
+  en: 'When is a state marked as seen: when adding it or when taking it out?'
+explicacion:
+  es: Marcar al meter vale para la anchura. Con costes hay que marcar al **sacar**, porque puede aparecer
+    un camino mejor ([[coste-uniforme|coste uniforme]]).
+  en: Marking on the way in is fine for breadth-first. With costs you have to mark on the way **out**,
+    because a better path may turn up ([[coste-uniforme|uniform cost]]).

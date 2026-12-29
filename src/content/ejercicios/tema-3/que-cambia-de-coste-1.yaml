@@ -1,0 +1,62 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- coste-uniforme
+enunciado:
+  es: 'Haz la búsqueda de coste uniforme de `S` a `G`. ¿Cuántos estados salen de la frontera, contando
+    `S` y `G`, y cuántas veces **baja** el coste de un estado que ya estaba en ella?
+
+
+    Los empates se deshacen por orden alfabético.'
+  en: 'Carry out the uniform-cost search from `S` to `G`. How many states come out of the frontier, counting
+    `S` and `G`, and how many times does the cost of a state already in it **drop**?
+
+
+    Ties are broken alphabetically.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 1
+      D:
+      - 3
+      - 0
+      E:
+      - 3
+      - 2
+      G:
+      - 4
+      - 1
+    aristas: A-C:7 B-C:7 B-E:6 C-D:6 C-G:7 D-G:4 E-G:2 S-B:4 S-C:9
+casillas:
+- nombre:
+    es: salen
+    en: come out
+  respuesta: 5
+- nombre:
+    es: bajan
+    en: drop
+  respuesta: 1
+pistas:
+- es: Apunta en cada paso la frontera con los costes.
+  en: At each step write down the frontier with its costs.
+- es: Al sacar un estado, compara el coste de sus vecinos por ese camino con el que tenían.
+  en: When taking out a state, compare the cost of its neighbours along that path with the one they had.
+explicacion:
+  es: 'Paso a paso: sale `S` y quedan `B` (4), `C` (9); sale `B` y quedan `C` (9), `E` (10); sale `C`
+    y quedan `E` (10), `D` (15), `A` (16), `G` (16); sale `E` y quedan `G` (12), `D` (15), `A` (16); sale
+    `G`, la meta ([[coste-uniforme|coste uniforme]]).'
+  en: 'Step by step: `S` comes out and `B` (4), `C` (9) are left; `B` comes out and `C` (9), `E` (10)
+    are left; `C` comes out and `E` (10), `D` (15), `A` (16), `G` (16) are left; `E` comes out and `G`
+    (12), `D` (15), `A` (16) are left; `G` comes out: the goal ([[coste-uniforme|uniform cost]]).'
