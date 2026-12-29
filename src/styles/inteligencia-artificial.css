@@ -1,0 +1,14 @@
+/* Estilos propios de Inteligencia Artificial. */
+
+/* Paleta: el azul petróleo de su logo (tono 195, apagado). Más claro en modo oscuro y más oscuro en modo claro, para que el texto de acento tenga contraste. Los grises son los de Starlight. */
+:root {
+	--sl-color-accent-low: hsl(197, 35%, 14%);
+	--sl-color-accent: hsl(196, 42%, 60%);
+	--sl-color-accent-high: hsl(196, 55%, 85%);
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: hsl(196, 45%, 91%);
+	--sl-color-accent: hsl(196, 48%, 29%);
+	--sl-color-accent-high: hsl(198, 52%, 17%);
+}
