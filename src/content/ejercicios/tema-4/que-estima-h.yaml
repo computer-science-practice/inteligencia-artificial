@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica
+enunciado:
+  es: ¿Qué estima $h(n)$?
+  en: What does $h(n)$ estimate?
+opciones:
+- texto:
+    es: El coste que falta desde $n$ hasta la meta
+    en: The cost left from $n$ to the goal
+  correcta: true
+  porque:
+    es: No tiene que ser exacto.
+    en: It does not have to be exact.
+- texto:
+    es: El coste desde el inicio hasta $n$
+    en: The cost from the start to $n$
+  porque:
+    es: Ese es $g(n)$, y es exacto.
+    en: That is $g(n)$, and it is exact.
+- texto:
+    es: El coste total del mejor camino
+    en: The total cost of the best path
+  porque:
+    es: En A*, eso lo estima $f(n)$.
+    en: In A*, that is estimated by $f(n)$.
+- texto:
+    es: El número de sucesores de $n$
+    en: The number of successors of $n$
+  porque:
+    es: No mide cercanía.
+    en: It does not measure closeness.
+explicacion:
+  es: Es la pista que le falta a una búsqueda a ciegas ([[heuristica|heurística]]).
+  en: It is the hint that a blind search lacks ([[heuristica|heuristic]]).

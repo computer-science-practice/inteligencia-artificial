@@ -1,0 +1,54 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- funcion-de-evaluacion
+- a-estrella
+- busqueda-voraz
+enunciado:
+  es: Completa los datos que faltan y di en qué orden saldrían de una misma frontera con A* (los empates,
+    por orden alfabético).
+  en: Fill in the missing data and say in what order they would come out of the same frontier with A*
+    (ties, in alphabetical order).
+columnas:
+- es: Nodo
+  en: Node
+- g
+- h
+- f
+- es: Sale en el puesto
+  en: Position
+filas:
+- - A
+  - '8'
+  - ?6
+  - '14'
+  - ?4
+- - B
+  - ?3
+  - '9'
+  - '12'
+  - ?2
+- - C
+  - '11'
+  - '0'
+  - ?11
+  - ?1
+- - D
+  - '5'
+  - ?7
+  - '12'
+  - ?3
+casillas:
+- texto
+- num
+- num
+- num
+- num
+pistas:
+- es: En cada fila, $f = g + h$.
+  en: In each row, $f = g + h$.
+explicacion:
+  es: '`C` ($11$), `B` y `D` ($12$, por orden alfabético) y `A` ($14$). La [[busqueda-voraz|voraz]] también
+    empezaría por `C`, pero seguiría por `A`.'
+  en: '`C` ($11$), `B` and `D` ($12$, in alphabetical order) and `A` ($14$). [[busqueda-voraz|Greedy]]
+    would also start with `C`, but would go on to `A`.'

@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica
+- a-estrella
+enunciado:
+  es: ¿Cuál de las dos es una estimación, $g(n)$ o $h(n)$?
+  en: Which of the two is an estimate, $g(n)$ or $h(n)$?
+opciones:
+- texto:
+    es: $g(n)$
+    en: $g(n)$
+  porque:
+    es: Es la suma de los costes ya pagados.
+    en: It is the sum of the costs already paid.
+- texto:
+    es: Las dos
+    en: Both
+  porque:
+    es: $g(n)$ se sabe con exactitud.
+    en: $g(n)$ is known exactly.
+- texto:
+    es: $h(n)$
+    en: $h(n)$
+  correcta: true
+  porque:
+    es: Aún no se ha andado lo que falta.
+    en: What is left has not been covered yet.
+- texto:
+    es: Ninguna
+    en: Neither
+  porque:
+    es: Si $h$ fuera exacta siempre, no haría falta buscar.
+    en: If $h$ were always exact, there would be no need to search.
+explicacion:
+  es: $g$ mira hacia atrás; $h$, hacia delante ([[heuristica|heurística]]).
+  en: $g$ looks back; $h$, ahead ([[heuristica|heuristic]]).

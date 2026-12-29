@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica
+- busqueda-voraz
+- a-estrella
+enunciado:
+  es: ¿Cuáles son búsquedas **informadas**?
+  en: Which are **informed** searches?
+opciones:
+- texto:
+    es: Anchura y voraz
+    en: Breadth-first and greedy
+  porque:
+    es: La de anchura no usa ninguna pista.
+    en: Breadth-first uses no hint.
+- texto:
+    es: Voraz y A*
+    en: Greedy and A*
+  correcta: true
+  porque:
+    es: Las dos usan $h$.
+    en: Both use $h$.
+- texto:
+    es: Profundidad y coste uniforme
+    en: Depth-first and uniform cost
+  porque:
+    es: Ninguna de las dos usa $h$.
+    en: Neither uses $h$.
+- texto:
+    es: Coste uniforme y A*
+    en: Uniform cost and A*
+  porque:
+    es: Coste uniforme solo usa $g$.
+    en: Uniform cost only uses $g$.
+explicacion:
+  es: Informada es la que usa una [[heuristica|heurística]].
+  en: Informed means using a [[heuristica|heuristic]].

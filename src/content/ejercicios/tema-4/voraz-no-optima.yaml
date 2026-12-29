@@ -1,0 +1,25 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-voraz
+enunciado:
+  es: ¿Verdadero o falso? La búsqueda voraz encuentra siempre el camino de menor coste.
+  en: True or false? Greedy search always finds the lowest-cost path.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+explicacion:
+  es: No cuenta lo andado y puede meterse por un pasillo largo ([[busqueda-voraz|búsqueda voraz]]).
+  en: It does not count what has been covered and may go down a long corridor ([[busqueda-voraz|greedy
+    search]]).

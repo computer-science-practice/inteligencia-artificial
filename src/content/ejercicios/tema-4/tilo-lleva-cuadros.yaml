@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- heuristica
+enunciado:
+  es: Tilo tiene que apagar $5$ lámparas. Moverse entre dos lámparas distintas cuesta al menos $3$ minutos,
+    y apagar cada una, $1$. Está junto a una lámpara encendida. ¿Qué mínimo de minutos le faltan?
+  en: Tilo has to switch off $5$ lamps. Moving between two different lamps costs at least $3$ minutes,
+    and switching each one off, $1$. It is next to a lamp that is on. What is the minimum number of minutes
+    left?
+casillas:
+- respuesta: 17
+pistas:
+- es: ¿Cuántos viajes hacen falta si ya está junto a una?
+  en: How many trips are needed if it is already next to one?
+explicacion:
+  es: '$5$ lámparas a $1$ minuto y $4$ viajes de $3$: $5 + 12 = 17$. Con $5$ viajes se pasaría ([[heuristica|heurística]]).'
+  en: '$5$ lamps at $1$ minute and $4$ trips of $3$: $5 + 12 = 17$. With $5$ trips it would overshoot
+    ([[heuristica|heuristic]]).'

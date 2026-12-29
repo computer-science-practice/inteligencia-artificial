@@ -1,0 +1,70 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- a-estrella
+enunciado:
+  es: 'Haz A* de `S` a `G`. ¿Con qué $f$ se ve `G` por **primera** vez en la frontera y con cuál sale?
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: 'Run A* from `S` to `G`. With what $f$ is `G` **first** seen in the frontier and with what $f$ does
+    it come out?
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 1
+      D:
+      - 3
+      - 0
+      E:
+      - 3
+      - 2
+      G:
+      - 4
+      - 1
+    aristas: A-C:9 A-D:5 B-C:2 B-E:4 C-D:5 C-G:9 D-G:1 S-A:4 S-B:1
+    heuristica:
+      S: 7
+      A: 4
+      B: 7
+      C: 5
+      D: 1
+      E: 9
+      G: 0
+casillas:
+- nombre:
+    es: al verla
+    en: when seen
+  respuesta: 12
+- nombre:
+    es: al salir
+    en: when it comes out
+  respuesta: 9
+pistas:
+- es: En la meta, $h = 0$, así que $f$ es el coste del camino.
+  en: At the goal, $h = 0$, so $f$ is the cost of the path.
+- es: Entra al sacar el primer vecino suyo.
+  en: It goes in when its first neighbour comes out.
+explicacion:
+  es: 'Con el $g$ entre paréntesis: sale `S` y quedan `B` (1), `A` (4); sale `A` y quedan `B` (1), `D`
+    (9), `C` (13); sale `B` y quedan `C` (3), `E` (5), `D` (9); sale `C` y quedan `E` (5), `D` (8), `G`
+    (12); sale `D` y quedan `E` (5), `G` (9); sale `G`, la meta. Entre una y otra, su coste baja ([[a-estrella|A*]]).'
+  en: 'With $g$ in brackets: `S` comes out and `B` (1), `A` (4) are left; `A` comes out and `B` (1), `D`
+    (9), `C` (13) are left; `B` comes out and `C` (3), `E` (5), `D` (9) are left; `C` comes out and `E`
+    (5), `D` (8), `G` (12) are left; `D` comes out and `E` (5), `G` (9) are left; `G` comes out: the goal.
+    Between the two, its cost drops ([[a-estrella|A*]]).'

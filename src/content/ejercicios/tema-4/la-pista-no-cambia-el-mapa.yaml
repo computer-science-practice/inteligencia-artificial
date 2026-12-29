@@ -1,0 +1,24 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica
+enunciado:
+  es: ¿Verdadero o falso? Al cambiar la heurística de un problema, cambian también los costes de sus caminos.
+  en: True or false? When the heuristic of a problem changes, the costs of its paths change too.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+explicacion:
+  es: Solo cambia el orden en que se prueban los nodos y, con él, quizá el camino que se da ([[heuristica|heurística]]).
+  en: Only the order in which nodes are tried changes and, with it, perhaps the path that is given ([[heuristica|heuristic]]).

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- heuristica
+enunciado:
+  es: Un robot tiene que llevar $7$ cajas a un almacén, y en cada viaje puede llevar $3$. ¿Qué mínimo
+    de viajes da una heurística que no mira distancias?
+  en: A robot has to take $7$ boxes to a warehouse and can carry $3$ on each trip. What minimum number
+    of trips does a heuristic that ignores distances give?
+casillas:
+- respuesta: 3
+pistas:
+- es: Con dos viajes, ¿cuántas cajas lleva como mucho?
+  en: With two trips, how many boxes can it take at most?
+explicacion:
+  es: 'Con $2$ viajes lleva $6$: hacen falta $3$. Es una buena [[heuristica|heurística]]: mira lo mínimo
+    que falta.'
+  en: 'With $2$ trips it takes $6$: $3$ are needed. It is a good [[heuristica|heuristic]]: it looks at
+    the least that is left.'

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- a-estrella
+enunciado:
+  es: En A*, `D` está en la frontera con $g = 11$ y $h = 4$. Sale `B`, con $g = 6$, y de `B` se va a `D`
+    con coste $3$. ¿Cuánto vale ahora $f(D)$?
+  en: In A*, `D` is in the frontier with $g = 11$ and $h = 4$. `B` comes out, with $g = 6$, and you can
+    go from `B` to `D` with cost $3$. What is $f(D)$ now?
+casillas:
+- respuesta: 13
+pistas:
+- es: Cambia $g$; la $h$ depende solo del estado.
+  en: $g$ changes; $h$ depends only on the state.
+explicacion:
+  es: $g$ baja a $6 + 3 = 9$ y $f = 9 + 4 = 13$ ([[a-estrella|A*]]).
+  en: $g$ drops to $6 + 3 = 9$ and $f = 9 + 4 = 13$ ([[a-estrella|A*]]).

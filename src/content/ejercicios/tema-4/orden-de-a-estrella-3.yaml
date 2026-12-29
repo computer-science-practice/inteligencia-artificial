@@ -1,0 +1,79 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- a-estrella
+enunciado:
+  es: '¿En qué orden salen los estados de la frontera al buscar `G` desde `S` con A*?
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: 'In what order do the states come out of the frontier when searching for `G` from `S` with A*?
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 0
+      E:
+      - 2
+      - 1
+      F:
+      - 2
+      - 2
+      G:
+      - 3
+      - 1
+    aristas: A-B:5 A-D:5 A-E:4 B-C:1 B-F:2 C-F:5 D-E:5 D-G:1 E-F:3 E-G:6 F-G:5 S-C:7
+    heuristica:
+      S: 12
+      A: 4
+      B: 5
+      C: 5
+      D: 1
+      E: 2
+      F: 3
+      G: 0
+columnas:
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - S
+  - ?C
+  - ?B
+  - ?F
+  - ?E
+  - ?G
+casillas: texto
+pistas:
+- es: Apunta $g + h$ junto a cada estado que entre.
+  en: Write $g + h$ next to each state that goes in.
+- es: Si un estado de la frontera se alcanza más barato, cambia su $g$.
+  en: If a state in the frontier is reached more cheaply, change its $g$.
+explicacion:
+  es: 'Paso a paso, con el $g$ entre paréntesis: sale `S` y quedan `C` (7); sale `C` y quedan `B` (8),
+    `F` (12); sale `B` y quedan `F` (10), `A` (13); sale `F` y quedan `A` (13), `E` (13), `G` (15); sale
+    `E` y quedan `A` (13), `G` (15), `D` (18); sale `G`, la meta ([[a-estrella|A*]]).'
+  en: 'Step by step, with $g$ in brackets: `S` comes out and `C` (7) are left; `C` comes out and `B` (8),
+    `F` (12) are left; `B` comes out and `F` (10), `A` (13) are left; `F` comes out and `A` (13), `E`
+    (13), `G` (15) are left; `E` comes out and `A` (13), `G` (15), `D` (18) are left; `G` comes out: the
+    goal ([[a-estrella|A*]]).'

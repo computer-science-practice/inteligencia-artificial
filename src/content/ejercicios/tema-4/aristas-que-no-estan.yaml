@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- a-estrella
+enunciado:
+  es: Un camino óptimo de `S` a `G` cuesta $20$. En la frontera de A* hay un nodo con $g = 16$ y $h =
+    7$, y su $h$ **no** se pasa de lo que falta de verdad. ¿Qué se sabe de ese nodo?
+  en: An optimal path from `S` to `G` costs $20$. In the A* frontier there is a node with $g = 16$ and
+    $h = 7$, and its $h$ does **not** exceed what is really left. What do we know about that node?
+opciones:
+- texto:
+    es: Que saldrá de la frontera antes que la meta
+    en: That it will come out of the frontier before the goal
+  porque:
+    es: La meta sale con $20$, antes que $23$.
+    en: The goal comes out with $20$, before $23$.
+- texto:
+    es: Que está en el camino óptimo
+    en: That it is on the optimal path
+  porque:
+    es: Por ahí ya se pasa de $20$.
+    en: That way it already goes over $20$.
+- texto:
+    es: Que por ese camino, pasar por él cuesta $23$ o más
+    en: That along that path, going through it costs $23$ or more
+  correcta: true
+  porque:
+    es: Faltan $7$ como mínimo.
+    en: At least $7$ are left.
+- texto:
+    es: Que su coste real hasta la meta es $4$
+    en: That its real cost to the goal is $4$
+  porque:
+    es: Es $7$ o más.
+    en: It is $7$ or more.
+pistas:
+- es: Calcula $f$ y compárala con $20$.
+  en: Work out $f$ and compare it with $20$.
+explicacion:
+  es: '$f = 16 + 7 = 23 > 20$. A* no llega a sacarlo: ahí está el ahorro ([[a-estrella|A*]]).'
+  en: '$f = 16 + 7 = 23 > 20$. A* never takes it out: that is where the saving lies ([[a-estrella|A*]]).'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-voraz
+- a-estrella
+enunciado:
+  es: Un personaje de un videojuego persigue al jugador. Hay que decidir en menos de un milisegundo y
+    da igual que la ruta sea algo más larga. ¿Qué búsqueda encaja mejor?
+  en: A video game character chases the player. It must decide in under a millisecond and it does not
+    matter if the route is a bit longer. Which search fits best?
+opciones:
+- texto:
+    es: Anchura, con todos los pasillos del mapa
+    en: Breadth-first, with every corridor on the map
+  porque:
+    es: También mira en todas direcciones.
+    en: It also looks in every direction.
+- texto:
+    es: Iterativa, desde el límite cero
+    en: Iterative deepening, from limit zero
+  porque:
+    es: Repite mucho trabajo.
+    en: It repeats a lot of work.
+- texto:
+    es: Coste uniforme, sin ninguna heurística
+    en: Uniform cost, with no heuristic
+  porque:
+    es: Mira en todas direcciones.
+    en: It looks in every direction.
+- texto:
+    es: Voraz, con la distancia hasta el jugador
+    en: Greedy, with the distance to the player
+  correcta: true
+  porque:
+    es: Suele mirar pocos nodos.
+    en: It usually looks at few nodes.
+pistas:
+- es: ¿Qué se puede perder a cambio de rapidez?
+  en: What can be given up in exchange for speed?
+explicacion:
+  es: Sin exigir la mejor ruta, la [[busqueda-voraz|voraz]] da una razonable enseguida.
+  en: If the best route is not required, [[busqueda-voraz|greedy]] quickly gives a reasonable one.

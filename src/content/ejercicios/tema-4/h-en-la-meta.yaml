@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- heuristica
+enunciado:
+  es: ¿Cuánto vale la heurística en la meta?
+  en: What is the heuristic at the goal?
+casillas:
+- respuesta: 0
+explicacion:
+  es: Si ya se ha llegado, no falta nada ([[heuristica|heurística]]).
+  en: Once you have arrived, nothing is left ([[heuristica|heuristic]]).

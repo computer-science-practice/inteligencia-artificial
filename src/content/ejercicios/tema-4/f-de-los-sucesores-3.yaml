@@ -1,0 +1,43 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- a-estrella
+- distancia-de-manhattan
+enunciado:
+  es: A* resuelve este puzle con la suma de distancias de Manhattan; el objetivo es $1$ a $8$ en orden,
+    con el hueco al final. El tablero es el inicial y cada movimiento cuesta $1$. Da la $f$ de cada tablero
+    que sale al mover cada pieza.
+  en: A* solves this puzzle with the sum of Manhattan distances; the target is $1$ to $8$ in order, with
+    the gap at the end. The board is the initial one and each move costs $1$. Give the $f$ of each board
+    obtained by moving each tile.
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - '123'
+    - '.46'
+    - '758'
+columnas:
+- es: Pieza que se mueve
+  en: Tile moved
+- f
+filas:
+- - '1'
+  - ?5
+- - '4'
+  - ?3
+- - '7'
+  - ?5
+casillas:
+- texto
+- num
+pistas:
+- es: $g = 1$ en todos.
+  en: $g = 1$ in all of them.
+- es: 'Al mover una pieza solo cambia **su** distancia: sube o baja $1$.'
+  en: 'Moving a tile only changes **its** distance: it goes up or down by $1$.'
+explicacion:
+  es: Ahora la suma es $3$. Si la pieza se acerca a su sitio, $f = 1 + 2 = 3$; si se aleja, $f = 1 + 4
+    = 5$ ([[a-estrella|A*]]).
+  en: The sum is now $3$. If the tile gets closer to its place, $f = 1 + 2 = 3$; if it moves away, $f
+    = 1 + 4 = 5$ ([[a-estrella|A*]]).

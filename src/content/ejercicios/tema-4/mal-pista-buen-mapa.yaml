@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- a-estrella
+- heuristica
+enunciado:
+  es: Dos programas usan A* en el mismo mapa con heurísticas distintas, y los dos dan el camino óptimo.
+    ¿En qué se pueden diferenciar?
+  en: Two programs use A* on the same map with different heuristics, and both give the optimal path. How
+    can they differ?
+opciones:
+- texto:
+    es: En el coste del camino
+    en: In the cost of the path
+  porque:
+    es: Si los dos son óptimos, es el mismo.
+    en: If both are optimal, it is the same.
+- texto:
+    es: En los sucesores de cada nodo
+    en: In the successors of each node
+  porque:
+    es: Los da el problema, no la heurística.
+    en: They come from the problem, not the heuristic.
+- texto:
+    es: 'En nada: harán lo mismo'
+    en: 'In nothing: they will do the same'
+  porque:
+    es: El orden de salida depende de $h$.
+    en: The order of leaving depends on $h$.
+- texto:
+    es: En los nodos que miran
+    en: In the nodes they look at
+  correcta: true
+  porque:
+    es: La que orienta mejor mira menos.
+    en: The one that guides better looks at fewer.
+pistas:
+- es: ¿Qué cambia una heurística?
+  en: What does a heuristic change?
+explicacion:
+  es: Cambia el orden y, con él, el trabajo ([[heuristica|heurística]]).
+  en: It changes the order and, with it, the work ([[heuristica|heuristic]]).

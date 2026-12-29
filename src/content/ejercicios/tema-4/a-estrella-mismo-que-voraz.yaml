@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- a-estrella
+- busqueda-voraz
+enunciado:
+  es: ¿En cuál de estos casos A* y la voraz sacan **siempre** los nodos en el mismo orden?
+  en: In which of these cases do A* and greedy **always** take out the nodes in the same order?
+opciones:
+- texto:
+    es: Cuando la heurística acierta siempre lo que falta
+    en: When the heuristic is always exactly what is left
+  porque:
+    es: La voraz puede ir a un nodo cercano a la meta, pero caro.
+    en: Greedy may go to a node close to the goal but expensive.
+- texto:
+    es: Cuando todos los nodos de la frontera tienen la misma $g$
+    en: When every node in the frontier has the same $g$
+  correcta: true
+  porque:
+    es: Solo queda $h$ para decidir.
+    en: Only $h$ is left to decide.
+- texto:
+    es: Cuando todos los nodos de la frontera tienen la misma $h$
+    en: When every node in the frontier has the same $h$
+  porque:
+    es: 'Decide $g$: A* se parece a coste uniforme.'
+    en: '$g$ decides: A* resembles uniform cost.'
+- texto:
+    es: Cuando todas las acciones cuestan lo mismo, por ejemplo $1$
+    en: When every action costs the same, for example $1$
+  porque:
+    es: Los nodos más profundos tienen más $g$.
+    en: Deeper nodes have a higher $g$.
+pistas:
+- es: ¿Cuándo no influye $g$ en la suma?
+  en: When does $g$ have no influence on the sum?
+explicacion:
+  es: Si $g$ es igual en todos, el orden de $g + h$ es el de $h$ ([[a-estrella|A*]]).
+  en: If $g$ is the same in all of them, the order of $g + h$ is that of $h$ ([[a-estrella|A*]]).

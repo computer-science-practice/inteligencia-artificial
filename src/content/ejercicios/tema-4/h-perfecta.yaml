@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- a-estrella
+- heuristica
+enunciado:
+  es: En un mapa, $h(n)$ es **exactamente** el coste que falta, y hay un solo camino óptimo de $6$ tramos.
+    ¿Cuántos nodos saca A*, contando el inicio y la meta?
+  en: On a map, $h(n)$ is **exactly** the cost left, and there is a single optimal path with $6$ legs.
+    How many nodes does A* take out, counting the start and the goal?
+casillas:
+- respuesta: 7
+pistas:
+- es: ¿Cuánto vale $f$ en los nodos del camino óptimo? ¿Y fuera de él?
+  en: What is $f$ at the nodes on the optimal path? And off it?
+explicacion:
+  es: En el camino, $f$ vale siempre el coste óptimo; fuera de él, más. Solo salen los $7$ nodos del camino
+    ([[a-estrella|A*]]).
+  en: On the path, $f$ is always the optimal cost; off it, more. Only the $7$ nodes on the path come out
+    ([[a-estrella|A*]]).

@@ -1,0 +1,75 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- a-estrella
+enunciado:
+  es: 'Haz A* de `S` a `G`. ¿Con qué $f$ se ve `G` por **primera** vez en la frontera y con cuál sale?
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: 'Run A* from `S` to `G`. With what $f$ is `G` **first** seen in the frontier and with what $f$ does
+    it come out?
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 0.65
+      A:
+      - 1.2
+      - 0
+      B:
+      - 2.4
+      - 0
+      C:
+      - 1.2
+      - 1.3
+      D:
+      - 2.4
+      - 1.3
+      E:
+      - 3.6
+      - 1.3
+      F:
+      - 3.6
+      - 0
+      G:
+      - 4.8
+      - 0.65
+    aristas: A-C:9 B-C:7 B-D:2 C-D:4 D-E:8 D-F:1 E-G:5 F-G:9 S-A:6 S-C:6
+    heuristica:
+      S: 16
+      A: 18
+      B: 11
+      C: 12
+      D: 9
+      E: 4
+      F: 9
+      G: 0
+casillas:
+- nombre:
+    es: al verla
+    en: when seen
+  respuesta: 20
+- nombre:
+    es: al salir
+    en: when it comes out
+  respuesta: 20
+pistas:
+- es: En la meta, $h = 0$, así que $f$ es el coste del camino.
+  en: At the goal, $h = 0$, so $f$ is the cost of the path.
+- es: Entra al sacar el primer vecino suyo.
+  en: It goes in when its first neighbour comes out.
+explicacion:
+  es: 'Con el $g$ entre paréntesis: sale `S` y quedan `A` (6), `C` (6); sale `C` y quedan `A` (6), `D`
+    (10), `B` (13); sale `D` y quedan `A` (6), `F` (11), `B` (12), `E` (18); sale `F` y quedan `A` (6),
+    `B` (12), `E` (18), `G` (20); sale `G`, la meta. Esta vez no cambia, pero hasta que sale no se sabe
+    ([[a-estrella|A*]]).'
+  en: 'With $g$ in brackets: `S` comes out and `A` (6), `C` (6) are left; `C` comes out and `A` (6), `D`
+    (10), `B` (13) are left; `D` comes out and `A` (6), `F` (11), `B` (12), `E` (18) are left; `F` comes
+    out and `A` (6), `B` (12), `E` (18), `G` (20) are left; `G` comes out: the goal. This time it does
+    not change, but you cannot know until it comes out ([[a-estrella|A*]]).'

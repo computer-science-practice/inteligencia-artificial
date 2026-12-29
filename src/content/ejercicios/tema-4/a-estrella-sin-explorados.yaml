@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- a-estrella
+- busqueda-voraz
+enunciado:
+  es: ¿Y si A* no guarda los explorados, con todos los costes mayores o iguales que $1$? ¿Puede quedarse
+    dando vueltas sin fin entre dos estados cuando hay solución?
+  en: And if A* does not store explored states, with all costs at least $1$? Can it go round for ever
+    between two states when there is a solution?
+opciones:
+- texto:
+    es: 'Sí: le pasa lo mismo que a la búsqueda voraz'
+    en: 'Yes: the same happens as with greedy search'
+  porque:
+    es: La voraz no suma lo andado.
+    en: Greedy does not add what has been covered.
+- texto:
+    es: 'Sí: si la heurística de los dos es muy pequeña'
+    en: 'Yes: if the heuristic of both is very small'
+  porque:
+    es: Por pequeña que sea, $g$ acaba pesando.
+    en: However small, $g$ ends up weighing more.
+- texto:
+    es: 'No: cada vuelta suma a $g$ y al final sale otro nodo'
+    en: 'No: each round adds to $g$ and in the end another node comes out'
+  correcta: true
+  porque:
+    es: La nota de dar vueltas crece sin parar.
+    en: The score of going round keeps growing.
+- texto:
+    es: 'No: A* nunca vuelve a un estado visitado'
+    en: 'No: A* never goes back to a visited state'
+  porque:
+    es: Sin guardarlos, sí puede volver.
+    en: Without storing them, it can.
+pistas:
+- es: ¿Qué pasa con $g$ cada vez que da una vuelta?
+  en: What happens to $g$ each time it goes round?
+explicacion:
+  es: 'Repite trabajo, pero termina: es otra ventaja de sumar $g$ ([[a-estrella|A*]]).'
+  en: 'It repeats work, but it ends: another advantage of adding $g$ ([[a-estrella|A*]]).'

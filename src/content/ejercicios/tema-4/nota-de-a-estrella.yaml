@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- a-estrella
+enunciado:
+  es: En A*, ¿qué estima $f(n)$?
+  en: In A*, what does $f(n)$ estimate?
+opciones:
+- texto:
+    es: La memoria que gasta $n$
+    en: The memory $n$ uses
+  porque:
+    es: No mide memoria.
+    en: It does not measure memory.
+- texto:
+    es: El coste que falta desde $n$
+    en: The cost left from $n$
+  porque:
+    es: Eso es solo $h(n)$.
+    en: That is only $h(n)$.
+- texto:
+    es: El coste total pasando por $n$
+    en: The total cost through $n$
+  correcta: true
+  porque:
+    es: Lo andado más lo que falta.
+    en: What has been covered plus what is left.
+- texto:
+    es: El número de pasos hasta $n$
+    en: The number of steps to $n$
+  porque:
+    es: Los costes no son pasos.
+    en: Costs are not steps.
+explicacion:
+  es: $f(n) = g(n) + h(n)$ ([[a-estrella|A*]]).
+  en: $f(n) = g(n) + h(n)$ ([[a-estrella|A*]]).

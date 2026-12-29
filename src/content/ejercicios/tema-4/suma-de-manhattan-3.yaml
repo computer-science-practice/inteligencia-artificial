@@ -1,0 +1,36 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- distancia-de-manhattan
+- heuristica
+enunciado:
+  es: El objetivo es $1$ a $8$ en orden, con el hueco abajo a la derecha. ¿Cuántas piezas están descolocadas
+    y cuánto suman sus distancias de Manhattan?
+  en: The target is $1$ to $8$ in order, with the gap at the bottom right. How many tiles are misplaced
+    and what do their Manhattan distances add up to?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - '142'
+    - '3.5'
+    - '786'
+casillas:
+- nombre:
+    es: descolocadas
+    en: misplaced
+  respuesta: 5
+- nombre:
+    es: Manhattan
+    en: Manhattan
+  respuesta: 8
+pistas:
+- es: Para cada pieza, cuenta filas y columnas hasta su sitio.
+  en: For each tile, count rows and columns to its place.
+- es: Las que ya están en su sitio suman $0$; el hueco no cuenta.
+  en: Those already in place add $0$; the gap does not count.
+explicacion:
+  es: 'la $2$, $1$, la $3$, $3$, la $4$, $2$, la $5$, $1$, la $6$, $1$: en total, $8$ ([[distancia-de-manhattan|distancia
+    de Manhattan]]).'
+  en: '$2$: $1$, $3$: $3$, $4$: $2$, $5$: $1$, $6$: $1$: in total, $8$ ([[distancia-de-manhattan|Manhattan
+    distance]]).'

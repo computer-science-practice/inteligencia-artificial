@@ -39,7 +39,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 2. [Stating a problem: states and actions](temario/tema-2/) · [summary](resumen/tema-2/) · [exercises](ejercicios/tema-2/) · [exam](ejercicios/tema-2/examen/)
 3. [Breadth-first, depth-first and uniform-cost search](temario/tema-3/) · [summary](resumen/tema-3/) · [exercises](ejercicios/tema-3/) · [exam](ejercicios/tema-3/examen/)
-4. Heuristics: greedy search and A*
+4. [Heuristics: greedy search and A*](temario/tema-4/) · [summary](resumen/tema-4/) · [exercises](ejercicios/tema-4/) · [exam](ejercicios/tema-4/examen/)
 5. When a heuristic is good
 6. Local search and genetic algorithms
 7. Games: minimax

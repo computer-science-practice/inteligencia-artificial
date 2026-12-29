@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- a-estrella
+enunciado:
+  es: Se busca de `S` a `G` y después de `G` a `S`, con A* y buenas heurísticas para cada meta. Las calles
+    son de doble sentido y cuestan igual en los dos. ¿Qué coincide **siempre**?
+  en: We search from `S` to `G` and then from `G` to `S`, with A* and good heuristics for each goal. Streets
+    are two-way and cost the same both ways. What **always** matches?
+opciones:
+- texto:
+    es: Los nodos que salen
+    en: The nodes that come out
+  porque:
+    es: Cada búsqueda se abre desde un lado.
+    en: Each search spreads from one side.
+- texto:
+    es: El coste del camino
+    en: The cost of the path
+  correcta: true
+  porque:
+    es: Es el óptimo, y es el mismo en los dos sentidos.
+    en: It is the optimum, and it is the same both ways.
+- texto:
+    es: El camino, sala por sala
+    en: The path, room by room
+  porque:
+    es: Si hay varios óptimos, pueden dar otro.
+    en: If there are several optimal ones, they may give another.
+- texto:
+    es: Los valores de $h$
+    en: The values of $h$
+  porque:
+    es: Miden distancias a metas distintas.
+    en: They measure distances to different goals.
+pistas:
+- es: Piensa en qué asegura A* y en qué depende del orden.
+  en: Think about what A* guarantees and what depends on the order.
+explicacion:
+  es: Solo se asegura el coste mínimo ([[a-estrella|A*]]).
+  en: Only the minimum cost is guaranteed ([[a-estrella|A*]]).

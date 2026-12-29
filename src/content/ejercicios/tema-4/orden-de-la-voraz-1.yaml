@@ -1,0 +1,63 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- busqueda-voraz
+enunciado:
+  es: 'Se busca `G` desde `S` con la búsqueda **voraz**. Escribe en qué orden salen los estados.
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: '`G` is searched for from `S` with **greedy** search. Write the order in which the states come out.
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 1
+      D:
+      - 3
+      - 0
+      E:
+      - 3
+      - 2
+      G:
+      - 4
+      - 1
+    aristas: A-C:9 A-D:5 B-C:2 B-E:4 C-D:5 C-G:9 D-G:1 S-A:4 S-B:1
+    heuristica:
+      S: 7
+      A: 4
+      B: 7
+      C: 5
+      D: 1
+      E: 9
+      G: 0
+columnas:
+- '1'
+- '2'
+- '3'
+- '4'
+filas:
+- - S
+  - ?A
+  - ?D
+  - ?G
+casillas: texto
+explicacion:
+  es: 'De la frontera sale siempre el de menor $h$, sin mirar los costes: `S`, `A`, `D`, `G` ([[busqueda-voraz|búsqueda
+    voraz]]).'
+  en: 'The one with the lowest $h$ always comes out of the frontier, without looking at the costs: `S`,
+    `A`, `D`, `G` ([[busqueda-voraz|greedy search]]).'

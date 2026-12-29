@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- a-estrella
+- funcion-de-evaluacion
+enunciado:
+  es: Un nodo tiene $g = 4$ y $h = 9$. ¿Cuánto vale su $f$ en A*?
+  en: A node has $g = 4$ and $h = 9$. What is its $f$ in A*?
+casillas:
+- respuesta: 13
+explicacion:
+  es: $f = g + h = 4 + 9 = 13$ ([[a-estrella|A*]]).
+  en: $f = g + h = 4 + 9 = 13$ ([[a-estrella|A*]]).

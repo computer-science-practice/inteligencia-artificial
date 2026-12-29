@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- a-estrella
+enunciado:
+  es: Al empezar A*, ¿cuánto vale $f$ en el estado inicial?
+  en: When A* starts, what is $f$ at the initial state?
+opciones:
+- texto:
+    es: No tiene, porque aún no hay camino
+    en: It has none, because there is no path yet
+  porque:
+    es: El camino vacío cuesta $0$.
+    en: The empty path costs $0$.
+- texto:
+    es: El coste del camino óptimo
+    en: The cost of the optimal path
+  porque:
+    es: Solo si la pista acierta de lleno.
+    en: Only if the hint is spot on.
+- texto:
+    es: Lo que valga su $h$
+    en: Whatever its $h$ is
+  correcta: true
+  porque:
+    es: 'Aún no se ha andado nada: $g = 0$.'
+    en: 'Nothing has been covered yet: $g = 0$.'
+- texto:
+    es: Siempre $0$
+    en: Always $0$
+  porque:
+    es: $0$ es solo su $g$.
+    en: $0$ is only its $g$.
+pistas:
+- es: ¿Cuánto cuesta llegar al inicio desde el inicio?
+  en: How much does it cost to reach the start from the start?
+explicacion:
+  es: '$f = 0 + h$: es la primera estimación del viaje entero ([[a-estrella|A*]]).'
+  en: '$f = 0 + h$: it is the first estimate of the whole trip ([[a-estrella|A*]]).'

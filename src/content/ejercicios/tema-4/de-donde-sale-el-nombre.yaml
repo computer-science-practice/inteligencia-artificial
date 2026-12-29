@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- distancia-de-manhattan
+enunciado:
+  es: Un taxi en una ciudad con calles en cuadrícula avanza $6$ manzanas al este y $4$ al norte. ¿Cuántas
+    manzanas recorre, como mínimo?
+  en: A taxi in a city with a grid of streets goes $6$ blocks east and $4$ north. How many blocks does
+    it cover, at least?
+casillas:
+- respuesta: 10
+explicacion:
+  es: 'No puede cortar por en medio: $6 + 4 = 10$ ([[distancia-de-manhattan|distancia de Manhattan]]).'
+  en: 'It cannot cut across: $6 + 4 = 10$ ([[distancia-de-manhattan|Manhattan distance]]).'

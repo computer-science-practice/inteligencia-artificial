@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica
+enunciado:
+  es: ¿Por qué una heurística tiene que ser rápida de calcular?
+  en: Why does a heuristic have to be quick to compute?
+opciones:
+- texto:
+    es: Porque si no, daría un valor equivocado
+    en: Because otherwise it would give a wrong value
+  porque:
+    es: Las lentas suelen acertar más.
+    en: Slow ones are usually more accurate.
+- texto:
+    es: Porque se calcula en cada nodo
+    en: Because it is computed at every node
+  correcta: true
+  porque:
+    es: Lo que tarde se multiplica por los nodos.
+    en: Whatever it takes is multiplied by the nodes.
+- texto:
+    es: Porque se guarda en la cola
+    en: Because it is stored in the queue
+  porque:
+    es: Guardar un número no depende de lo que tardó.
+    en: Storing a number does not depend on how long it took.
+- texto:
+    es: Porque la meta se comprueba con ella
+    en: Because the goal is checked with it
+  porque:
+    es: La meta tiene su propia prueba.
+    en: The goal has its own test.
+explicacion:
+  es: Una [[heuristica|heurística]] perfecta que tarda como resolver el problema no ahorra nada.
+  en: A perfect [[heuristica|heuristic]] that takes as long as solving the problem saves nothing.

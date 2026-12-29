@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- heuristica
+- distancia-de-manhattan
+enunciado:
+  es: Hay **dos** salidas, `F` y `G`, y vale cualquiera. ¿Qué pista conviene en `S`, con la distancia
+    de Manhattan?
+  en: There are **two** exits, `F` and `G`, and either will do. What hint is best at `S`, using the Manhattan
+    distance?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - F....
+    - '.....'
+    - ..S..
+    - '....G'
+    ejes: true
+casillas:
+- respuesta: 3
+pistas:
+- es: Si basta con una, ¿cuál es lo mínimo que falta?
+  en: If one is enough, what is the least that is left?
+explicacion:
+  es: 'A `F` hay $2 + 2 = 4$ y a `G`, $2 + 1 = 3$: la menor de las dos. Sumarlas sería ir a ambas ([[heuristica|heurística]]).'
+  en: 'To `F` it is $2 + 2 = 4$ and to `G`, $2 + 1 = 3$: the lower of the two. Adding them would mean
+    going to both ([[heuristica|heuristic]]).'

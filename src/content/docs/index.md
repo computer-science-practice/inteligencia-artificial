@@ -38,7 +38,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 2. [Formular un problema: estados y acciones](temario/tema-2/) · [resumen](resumen/tema-2/) · [ejercicios](ejercicios/tema-2/) · [examen](ejercicios/tema-2/examen/)
 3. [Búsqueda en anchura, en profundidad y de coste uniforme](temario/tema-3/) · [resumen](resumen/tema-3/) · [ejercicios](ejercicios/tema-3/) · [examen](ejercicios/tema-3/examen/)
-4. Heurísticas: búsqueda voraz y A*
+4. [Heurísticas: búsqueda voraz y A*](temario/tema-4/) · [resumen](resumen/tema-4/) · [ejercicios](ejercicios/tema-4/) · [examen](ejercicios/tema-4/examen/)
 5. Cuándo es buena una heurística
 6. Búsqueda local y algoritmos genéticos
 7. Juegos: minimax

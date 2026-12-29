@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- distancia-de-manhattan
+enunciado:
+  es: ¿Qué se supone al usar la distancia de Manhattan como heurística en una cuadrícula?
+  en: What is assumed when using the Manhattan distance as a heuristic on a grid?
+opciones:
+- texto:
+    es: Que se puede ir en diagonal
+    en: That you can move diagonally
+  porque:
+    es: Cuenta pasos por filas y columnas.
+    en: It counts steps along rows and columns.
+- texto:
+    es: Que cada paso cuesta distinto
+    en: That each step has a different cost
+  porque:
+    es: Cuenta $1$ por paso.
+    en: It counts $1$ per step.
+- texto:
+    es: Que no hay obstáculos en medio
+    en: That there are no obstacles in between
+  correcta: true
+  porque:
+    es: Si los hay, se queda corta.
+    en: If there are, it falls short.
+- texto:
+    es: Que la meta está en una esquina
+    en: That the goal is in a corner
+  porque:
+    es: Vale para cualquier casilla.
+    en: It works for any square.
+explicacion:
+  es: Es el coste de un problema más fácil, sin muros ([[distancia-de-manhattan|distancia de Manhattan]]).
+  en: It is the cost of an easier problem, without walls ([[distancia-de-manhattan|Manhattan distance]]).

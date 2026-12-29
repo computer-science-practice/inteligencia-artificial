@@ -1,0 +1,63 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-voraz
+enunciado:
+  es: '¿Cuánto cuesta el camino de `S` a `G` que da la búsqueda **voraz**?
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: 'What is the cost of the path from `S` to `G` given by **greedy** search?
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 0
+      E:
+      - 2
+      - 1
+      F:
+      - 2
+      - 2
+      G:
+      - 3
+      - 1
+    aristas: A-B:5 A-D:2 A-E:7 B-C:3 C-F:2 D-E:4 D-G:2 E-F:3 F-G:1 S-A:4 S-B:7 S-C:3
+    heuristica:
+      S: 2
+      A: 2
+      B: 5
+      C: 3
+      D: 0
+      E: 1
+      F: 1
+      G: 0
+casillas:
+- respuesta: 8
+pistas:
+- es: Para elegir, mira solo los números de debajo de las letras.
+  en: To choose, look only at the numbers under the letters.
+- es: El coste del camino se suma al final, con los de los tramos.
+  en: The cost of the path is added up at the end, with those of the legs.
+explicacion:
+  es: 'Salen, por orden, `S`, `A`, `D`, `G`. El camino es `S-A-D-G`: $4 + 2 + 2 = 8$. El óptimo cuesta
+    $6$ ([[busqueda-voraz|búsqueda voraz]]).'
+  en: '`S`, `A`, `D`, `G` come out, in that order. The path is `S-A-D-G`: $4 + 2 + 2 = 8$. The optimal
+    one costs $6$ ([[busqueda-voraz|greedy search]]).'

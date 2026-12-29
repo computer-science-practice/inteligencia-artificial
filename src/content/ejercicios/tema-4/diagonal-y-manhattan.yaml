@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- distancia-de-manhattan
+- heuristica
+enunciado:
+  es: Ahora el robot también puede moverse en diagonal, a $1$ por paso. La meta está $4$ columnas a la
+    derecha y $3$ filas más abajo, sin muros. ¿Cuánto dice Manhattan y cuántos pasos hacen falta?
+  en: Now the robot can also move diagonally, at $1$ per step. The goal is $4$ columns to the right and
+    $3$ rows down, with no walls. What does Manhattan say and how many steps are needed?
+casillas:
+- nombre:
+    es: Manhattan
+    en: Manhattan
+  respuesta: 7
+- nombre:
+    es: pasos
+    en: steps
+  respuesta: 4
+pistas:
+- es: Un paso en diagonal avanza una fila y una columna a la vez.
+  en: A diagonal step moves one row and one column at once.
+explicacion:
+  es: 'Tres pasos en diagonal y uno recto: $4$. Manhattan ya no sirve como mínimo, porque se pasa ([[distancia-de-manhattan|distancia
+    de Manhattan]]).'
+  en: 'Three diagonal steps and one straight: $4$. Manhattan no longer works as a minimum, because it
+    overshoots ([[distancia-de-manhattan|Manhattan distance]]).'

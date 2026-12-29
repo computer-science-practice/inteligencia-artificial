@@ -16,7 +16,7 @@ A condensed version of each topic, for revision.
 
 2. [Stating a problem: states and actions](tema-2/)
 3. [Breadth-first, depth-first and uniform-cost search](tema-3/)
-4. Heuristics: greedy search and A*
+4. [Heuristics: greedy search and A*](tema-4/)
 5. When a heuristic is good
 6. Local search and genetic algorithms
 7. Games: minimax

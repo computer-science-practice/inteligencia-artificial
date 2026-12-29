@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-voraz
+enunciado:
+  es: Desde `S` se puede ir a `A` (coste $2$, $h = 7$) o a `B` (coste $9$, $h = 3$). De `A` a `G` cuesta
+    $8$, y de `B` a `G`, $4$. ¿Qué coste da la voraz y cuál es el mínimo?
+  en: From `S` you can go to `A` (cost $2$, $h = 7$) or to `B` (cost $9$, $h = 3$). From `A` to `G` costs
+    $8$, and from `B` to `G`, $4$. What cost does greedy give and what is the minimum?
+casillas:
+- nombre:
+    es: voraz
+    en: greedy
+  respuesta: 13
+- nombre:
+    es: mínimo
+    en: minimum
+  respuesta: 10
+pistas:
+- es: La voraz va al de menor $h$.
+  en: Greedy goes to the one with the lowest $h$.
+explicacion:
+  es: 'Va a `B`: $9 + 4 = 13$. Por `A` son $2 + 8 = 10$ ([[busqueda-voraz|búsqueda voraz]]).'
+  en: 'It goes to `B`: $9 + 4 = 13$. Through `A` it is $2 + 8 = 10$ ([[busqueda-voraz|greedy search]]).'

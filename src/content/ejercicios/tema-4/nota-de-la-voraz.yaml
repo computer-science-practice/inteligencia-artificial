@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-voraz
+- funcion-de-evaluacion
+enunciado:
+  es: ¿Qué nota $f(n)$ usa la búsqueda voraz?
+  en: What score $f(n)$ does greedy search use?
+opciones:
+- texto:
+    es: $g(n)$
+    en: $g(n)$
+  porque:
+    es: Es la de coste uniforme.
+    en: That is uniform cost.
+- texto:
+    es: $g(n) + h(n)$
+    en: $g(n) + h(n)$
+  porque:
+    es: Es la de A*.
+    en: That is A*.
+- texto:
+    es: $g(n) - h(n)$
+    en: $g(n) - h(n)$
+  porque:
+    es: No es ninguna de las conocidas.
+    en: It is none of the known ones.
+- texto:
+    es: $h(n)$
+    en: $h(n)$
+  correcta: true
+  porque:
+    es: Solo mira lo que parece que falta.
+    en: It only looks at what seems to be left.
+explicacion:
+  es: La que parece más cerca, sin contar lo ya andado ([[busqueda-voraz|búsqueda voraz]]).
+  en: The one that looks closest, without counting what has been covered ([[busqueda-voraz|greedy search]]).

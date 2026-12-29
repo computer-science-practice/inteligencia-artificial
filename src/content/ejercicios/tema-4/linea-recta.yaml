@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica
+enunciado:
+  es: Para buscar rutas a pie por una ciudad, ¿cuál de estas funciones es una buena heurística?
+  en: To look for walking routes in a city, which of these functions is a good heuristic?
+opciones:
+- texto:
+    es: La distancia en línea recta hasta el destino
+    en: The straight-line distance to the destination
+  correcta: true
+  porque:
+    es: Se calcula con dos coordenadas.
+    en: It is computed from two coordinates.
+- texto:
+    es: El número de calles que salen de la esquina
+    en: The number of streets leaving the corner
+  porque:
+    es: No dice nada de lo que falta.
+    en: It says nothing about what is left.
+- texto:
+    es: Lo que se ha andado desde la salida
+    en: What has been walked since the start
+  porque:
+    es: Eso es $g(n)$.
+    en: That is $g(n)$.
+- texto:
+    es: La longitud del mejor camino hasta el destino
+    en: The length of the best path to the destination
+  porque:
+    es: Para saberla hay que resolver el problema.
+    en: To know it you have to solve the problem.
+explicacion:
+  es: Rápida y orienta hacia la meta ([[heuristica|heurística]]).
+  en: Quick, and it points towards the goal ([[heuristica|heuristic]]).

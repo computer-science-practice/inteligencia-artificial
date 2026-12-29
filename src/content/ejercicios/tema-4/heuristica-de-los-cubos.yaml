@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- heuristica
+enunciado:
+  es: Hay que ordenar una pila de libros. En cada paso se quita el de arriba y se inserta en cualquier
+    sitio. ¿Cuál es una pista razonable de los pasos que faltan?
+  en: A pile of books has to be sorted. At each step the top one is removed and inserted anywhere. Which
+    is a reasonable hint of the steps left?
+opciones:
+- texto:
+    es: El número de pasos que se han dado hasta ahora
+    en: The number of steps taken so far
+  porque:
+    es: Eso es $g$.
+    en: That is $g$.
+- texto:
+    es: Los libros que hay encima de la parte de abajo ya ordenada
+    en: The books on top of the bottom part that is already sorted
+  correcta: true
+  porque:
+    es: Cada uno hay que moverlo al menos una vez.
+    en: Each has to be moved at least once.
+- texto:
+    es: El número total de libros de la pila
+    en: The total number of books in the pile
+  porque:
+    es: 'No baja al acercarse a la meta: en ella no valdría $0$.'
+    en: 'It does not drop when approaching the goal: there it would not be $0$.'
+- texto:
+    es: El peso de los libros que están mal colocados
+    en: The weight of the books that are out of place
+  porque:
+    es: El peso no se mide en pasos.
+    en: Weight is not measured in steps.
+pistas:
+- es: Tiene que valer $0$ cuando la pila está ordenada, y medirse en pasos.
+  en: It has to be $0$ when the pile is sorted, and be measured in steps.
+explicacion:
+  es: Mide en pasos lo mínimo que falta ([[heuristica|heurística]]).
+  en: It measures the least that is left, in steps ([[heuristica|heuristic]]).

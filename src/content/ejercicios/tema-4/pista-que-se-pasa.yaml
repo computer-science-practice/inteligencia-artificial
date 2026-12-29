@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- a-estrella
+- heuristica
+enunciado:
+  es: En este mapa la pista de `B` se pasa mucho. ¿Qué coste da A* y cuál es el óptimo?
+  en: On this map the hint for `B` greatly overshoots. What cost does A* give and what is the optimum?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      G:
+      - 2
+      - 1
+    aristas: S-A:4 S-B:2 A-G:5 B-G:3
+    heuristica:
+      S: 5
+      A: 4
+      B: 12
+      G: 0
+casillas:
+- nombre:
+    es: da
+    en: gives
+  respuesta: 9
+- nombre:
+    es: óptimo
+    en: optimum
+  respuesta: 5
+pistas:
+- es: '`B` entra con $f = 2 + 12$.'
+  en: '`B` goes in with $f = 2 + 12$.'
+explicacion:
+  es: 'Sale `A` ($4 + 4 = 8$) y después `G` ($9$), antes que `B` ($14$). El camino por `B` costaba $2
+    + 3 = 5$: la pista lo ha escondido ([[a-estrella|A*]]).'
+  en: '`A` comes out ($4 + 4 = 8$) and then `G` ($9$), before `B` ($14$). The path through `B` cost $2
+    + 3 = 5$: the hint has hidden it ([[a-estrella|A*]]).'

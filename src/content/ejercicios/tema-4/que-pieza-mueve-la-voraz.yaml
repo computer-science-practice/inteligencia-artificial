@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-voraz
+- heuristica
+enunciado:
+  es: Una búsqueda voraz usa las piezas **descolocadas** como heurística; el objetivo es $1$ a $8$ en
+    orden, con el hueco al final. ¿Qué pieza conviene mover al hueco según ella?
+  en: A greedy search uses the **misplaced** tiles as its heuristic; the target is $1$ to $8$ in order,
+    with the gap at the end. Which tile should be moved into the gap according to it?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - '123'
+    - '4.6'
+    - '758'
+opciones:
+- texto:
+    es: La $5$
+    en: Tile $5$
+  correcta: true
+  porque:
+    es: 'Queda en su sitio: solo faltaría la $8$.'
+    en: 'It ends up in place: only $8$ would be left.'
+- texto:
+    es: La $4$
+    en: Tile $4$
+  porque:
+    es: Sale de su sitio.
+    en: It leaves its place.
+- texto:
+    es: La $6$
+    en: Tile $6$
+  porque:
+    es: Sale de su sitio.
+    en: It leaves its place.
+- texto:
+    es: La $2$
+    en: Tile $2$
+  porque:
+    es: Sale de su sitio.
+    en: It leaves its place.
+pistas:
+- es: Cuenta las descolocadas de cada tablero que puede salir.
+  en: Count the misplaced tiles of each board that can result.
+explicacion:
+  es: Mover la $5$ deja $1$ descolocada; mover cualquier otra deja $3$ ([[busqueda-voraz|búsqueda voraz]]).
+  en: Moving $5$ leaves $1$ misplaced; moving any other leaves $3$ ([[busqueda-voraz|greedy search]]).

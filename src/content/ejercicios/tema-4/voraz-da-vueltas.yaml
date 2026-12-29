@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-voraz
+enunciado:
+  es: Una búsqueda voraz **sin** conjunto de explorados está en `A` ($h = 3$). Sus vecinos son `B` ($h
+    = 2$) y `C` ($h = 5$). `B` solo tiene como vecino a `A`. ¿Qué pasa?
+  en: A greedy search **without** a set of explored states is at `A` ($h = 3$). Its neighbours are `B`
+    ($h = 2$) and `C` ($h = 5$). `B`'s only neighbour is `A`. What happens?
+opciones:
+- texto:
+    es: Va de `A` a `B` y de `B` a `A` sin fin
+    en: It goes from `A` to `B` and from `B` to `A` for ever
+  correcta: true
+  porque:
+    es: Siempre hay uno con menos $h$ que `C`.
+    en: There is always one with a lower $h$ than `C`.
+- texto:
+    es: Va a `B`, ve que no hay salida y sigue por `C`
+    en: It goes to `B`, sees no way out and goes on to `C`
+  porque:
+    es: Eso haría si recordara que ya ha visto `A`.
+    en: It would if it remembered having seen `A`.
+- texto:
+    es: Vuelve a `A` una vez y ya no la mete más
+    en: It returns to `A` once and does not add it again
+  porque:
+    es: Sin recordar, la mete cada vez.
+    en: Without memory, it adds it every time.
+- texto:
+    es: Se para en `B`, que tiene la menor $h$
+    en: It stops at `B`, which has the lowest $h$
+  porque:
+    es: Solo se para en la meta.
+    en: It only stops at the goal.
+pistas:
+- es: Desde `B` entra otra vez `A`, con $h = 3$. ¿Quién sale?
+  en: From `B`, `A` goes in again, with $h = 3$. Which one comes out?
+explicacion:
+  es: Sale `A` ($3$), entran `B` ($2$) y `C` ($5$), sale `B`… `C` nunca llega a ser la menor ([[busqueda-voraz|búsqueda
+    voraz]]).
+  en: '`A` ($3$) comes out, `B` ($2$) and `C` ($5$) go in, `B` comes out… `C` is never the lowest ([[busqueda-voraz|greedy
+    search]]).'

@@ -1,0 +1,64 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-voraz
+- a-estrella
+enunciado:
+  es: ¿Qué línea hay que cambiar para que este programa sea A*?
+  en: Which line has to be changed for this program to be A*?
+figura:
+  codigo:
+    es: '1  nota = {}
+
+      2  for t, coste in sucesores(s):
+
+      3      g[t] = g[s] + coste
+
+      4      nota[t] = h[t]
+
+      5      frontera.append(t)
+
+      6  s = min(frontera, key=nota.get)'
+    en: '1  nota = {}                        # score
+
+      2  for t, coste in sucesores(s):    # successors
+
+      3      g[t] = g[s] + coste
+
+      4      nota[t] = h[t]
+
+      5      frontera.append(t)           # frontier
+
+      6  s = min(frontera, key=nota.get)'
+opciones:
+- texto:
+    es: 'La $4$: `nota[t] = g[t] + h[t]`'
+    en: 'Line $4$: `nota[t] = g[t] + h[t]`'
+  correcta: true
+  porque:
+    es: La nota pasa a ser $g + h$.
+    en: The score becomes $g + h$.
+- texto:
+    es: 'La $3$: `g[t] = g[s] + h[t]`'
+    en: 'Line $3$: `g[t] = g[s] + h[t]`'
+  porque:
+    es: $g$ dejaría de ser el coste andado.
+    en: $g$ would no longer be the cost covered.
+- texto:
+    es: 'La $4$: `nota[t] = coste + h[t]`'
+    en: 'Line $4$: `nota[t] = coste + h[t]`'
+  porque:
+    es: Solo cuenta el último tramo.
+    en: It only counts the last leg.
+- texto:
+    es: 'La $6$: `s = min(frontera, key=g.get)`'
+    en: 'Line $6$: `s = min(frontera, key=g.get)`'
+  porque:
+    es: Eso es coste uniforme.
+    en: That is uniform cost.
+pistas:
+- es: ¿Dónde se pone la nota?
+  en: Where is the score set?
+explicacion:
+  es: 'Ahora la nota es solo $h$: es voraz. Con $g + h$ es [[a-estrella|A*]].'
+  en: 'Now the score is only $h$: it is greedy. With $g + h$ it is [[a-estrella|A*]].'

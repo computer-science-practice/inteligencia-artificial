@@ -1,0 +1,72 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- a-estrella
+- busqueda-voraz
+- coste-uniforme
+enunciado:
+  es: '¿Cuántos estados salen de la frontera, contando `S` y `G`, en cada búsqueda?
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: 'How many states come out of the frontier, counting `S` and `G`, in each search?
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 1
+      D:
+      - 3
+      - 0
+      E:
+      - 3
+      - 2
+      G:
+      - 4
+      - 1
+    aristas: A-D:9 B-C:7 C-D:3 C-E:8 C-G:6 D-G:1 E-G:1 S-A:6 S-B:1
+    heuristica:
+      S: 10
+      A: 7
+      B: 9
+      C: 3
+      D: 0
+      E: 0
+      G: 0
+casillas:
+- nombre:
+    es: coste uniforme
+    en: uniform cost
+  respuesta: 6
+- nombre:
+    es: voraz
+    en: greedy
+  respuesta: 4
+- nombre:
+    es: A*
+    en: A*
+  respuesta: 5
+pistas:
+- es: 'Haz cada búsqueda por separado: cambia solo la nota.'
+  en: 'Do each search separately: only the score changes.'
+- es: 'No pares al ver `G`: espera a que salga.'
+  en: 'Do not stop on seeing `G`: wait until it comes out.'
+explicacion:
+  es: 'Coste uniforme: `S`, `B`, `A`, `C`, `D`, `G`. Voraz: `S`, `A`, `D`, `G`, con un camino de $16$.
+    A*: `S`, `B`, `C`, `D`, `G`, con el óptimo, $12$ ([[a-estrella|A*]]).'
+  en: 'Uniform cost: `S`, `B`, `A`, `C`, `D`, `G`. Greedy: `S`, `A`, `D`, `G`, with a path of $16$. A*:
+    `S`, `B`, `C`, `D`, `G`, with the optimum, $12$ ([[a-estrella|A*]]).'

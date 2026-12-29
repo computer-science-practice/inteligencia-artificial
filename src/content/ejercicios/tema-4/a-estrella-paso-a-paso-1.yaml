@@ -1,0 +1,81 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- a-estrella
+enunciado:
+  es: 'Se busca `G` desde `S` con A*. Cada fila da la frontera, con $g+h$ de cada estado. Completa cuál
+    sale y cuánto vale su $f$.
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: '`G` is searched for from `S` with A*. Each row gives the frontier, with $g+h$ for each state. Fill
+    in which one comes out and its $f$.
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 1
+      D:
+      - 3
+      - 0
+      E:
+      - 3
+      - 2
+      G:
+      - 4
+      - 1
+    aristas: A-C:5 B-C:6 B-E:6 C-D:3 C-E:1 C-G:9 D-G:6 E-G:7 S-C:4
+    heuristica:
+      S: 8
+      A: 8
+      B: 10
+      C: 5
+      D: 4
+      E: 4
+      G: 0
+columnas:
+- es: Frontera (g+h)
+  en: Frontier (g+h)
+- es: Sale
+  en: Out
+- f
+filas:
+- - S 0+8
+  - ?S
+  - ?8
+- - C 4+5
+  - ?C
+  - ?9
+- - A 9+8, B 10+10, D 7+4, E 5+4, G 13+0
+  - ?E
+  - ?9
+- - A 9+8, B 10+10, D 7+4, G 12+0
+  - ?D
+  - ?11
+- - A 9+8, B 10+10, G 12+0
+  - ?G
+  - ?12
+casillas:
+- texto
+- texto
+- num
+pistas:
+- es: Suma primero y compara después.
+  en: Add first, compare afterwards.
+explicacion:
+  es: El camino es `S-C-E-G`, con coste $12$ ([[a-estrella|A*]]).
+  en: The path is `S-C-E-G`, with cost $12$ ([[a-estrella|A*]]).

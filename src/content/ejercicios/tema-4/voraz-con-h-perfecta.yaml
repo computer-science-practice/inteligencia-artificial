@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- busqueda-voraz
+- heuristica
+enunciado:
+  es: La heurística es **exacta** en todos los estados. ¿Qué coste da la voraz y cuál es el óptimo?
+  en: The heuristic is **exact** in every state. What cost does greedy give and what is the optimum?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      G:
+      - 2
+      - 1
+    aristas: S-A:9 S-B:3 A-G:2 B-G:5
+    heuristica:
+      S: 8
+      A: 2
+      B: 5
+      G: 0
+casillas:
+- nombre:
+    es: voraz
+    en: greedy
+  respuesta: 11
+- nombre:
+    es: óptimo
+    en: optimum
+  respuesta: 8
+pistas:
+- es: La voraz sigue sin mirar lo que cuesta el primer tramo.
+  en: Greedy still ignores what the first leg costs.
+explicacion:
+  es: 'Va a `A`, que está a $2$ de la meta, y paga $9 + 2 = 11$. Ni con una pista perfecta es óptima:
+    le falta sumar $g$ ([[busqueda-voraz|búsqueda voraz]]).'
+  en: 'It goes to `A`, $2$ away from the goal, and pays $9 + 2 = 11$. Not even with a perfect hint is
+    it optimal: it needs to add $g$ ([[busqueda-voraz|greedy search]]).'

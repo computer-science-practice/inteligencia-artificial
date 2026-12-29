@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-de-evaluacion
+enunciado:
+  es: ¿Qué nodo sacan las búsquedas primero el mejor?
+  en: Which node do best-first searches take out?
+opciones:
+- texto:
+    es: El de mayor $f$
+    en: The one with the highest $f$
+  porque:
+    es: Sería empezar por lo que parece peor.
+    en: That would start with what looks worst.
+- texto:
+    es: El último que entró
+    en: The last one that went in
+  porque:
+    es: Esa es la búsqueda en profundidad.
+    en: That is depth-first search.
+- texto:
+    es: El primero que entró
+    en: The first one that went in
+  porque:
+    es: Esa es la búsqueda en anchura.
+    en: That is breadth-first search.
+- texto:
+    es: El de menor $f$
+    en: The one with the lowest $f$
+  correcta: true
+  porque:
+    es: 'La nota mide coste: cuanto menos, mejor.'
+    en: 'The score measures cost: the lower, the better.'
+explicacion:
+  es: Lo que cambia de una a otra es cómo se calcula $f$ ([[funcion-de-evaluacion|función de evaluación]]).
+  en: What changes from one to another is how $f$ is computed ([[funcion-de-evaluacion|evaluation function]]).

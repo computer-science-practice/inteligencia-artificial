@@ -1,0 +1,35 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-voraz
+- distancia-de-manhattan
+enunciado:
+  es: La búsqueda voraz usa la distancia de Manhattan hasta `G`. ¿Cuánto vale $h$ en `S`, y cuántas de
+    las casillas vecinas de `S` tienen una $h$ **menor**?
+  en: Greedy search uses the Manhattan distance to `G`. What is $h$ at `S`, and how many of the squares
+    next to `S` have a **lower** $h$?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - .S..
+    - ..#.
+    - G...
+    ejes: true
+casillas:
+- nombre:
+    es: en S
+    en: at S
+  respuesta: 3
+- nombre:
+    es: vecinas
+    en: neighbours
+  respuesta: 2
+pistas:
+- es: Se mueve arriba, abajo, a la izquierda o a la derecha; el muro no cuenta como vecina.
+  en: It moves up, down, left or right; the wall does not count as a neighbour.
+explicacion:
+  es: 'Cada paso cambia la distancia en $1$: hacia `G` baja y al contrario sube. Casillas a las que puede
+    ir y que acercan: 2 ([[busqueda-voraz|búsqueda voraz]]).'
+  en: 'Each step changes the distance by $1$: towards `G` it drops, and the other way it rises. Squares
+    it can go to that bring it closer: 2 ([[busqueda-voraz|greedy search]]).'

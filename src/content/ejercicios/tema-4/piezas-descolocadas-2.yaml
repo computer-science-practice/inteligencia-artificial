@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- heuristica
+enunciado:
+  es: El objetivo es tener las piezas en orden, del $1$ al $8$, con el hueco abajo a la derecha. ¿Cuántas
+    piezas están descolocadas?
+  en: The target is to have the tiles in order, from $1$ to $8$, with the gap at the bottom right. How
+    many tiles are misplaced?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - '123'
+    - '4.5'
+    - '786'
+casillas:
+- respuesta: 2
+explicacion:
+  es: 'El hueco no se cuenta. No están en su sitio: 5, 6 ([[heuristica|heurística]]).'
+  en: 'The gap is not counted. Not in their place: 5, 6 ([[heuristica|heuristic]]).'

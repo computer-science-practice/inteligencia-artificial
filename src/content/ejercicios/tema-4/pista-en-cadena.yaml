@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- a-estrella
+- heuristica
+enunciado:
+  es: La heurística de `S` es $10$. Un camino va de `S` a `A` (coste $2$, $h = 3$) y de `A` a `B` (coste
+    $1$, $h = 9$). Si ninguna pista se pasa, ¿cuál es la mejor cota inferior de lo que cuesta en total
+    un camino que empieza por `S-A-B`?
+  en: The heuristic of `S` is $10$. A path goes from `S` to `A` (cost $2$, $h = 3$) and from `A` to `B`
+    (cost $1$, $h = 9$). If no hint overshoots, what is the best lower bound on the total cost of a path
+    that starts with `S-A-B`?
+casillas:
+- respuesta: 12
+pistas:
+- es: Calcula $f$ en `S`, en `A` y en `B`, y quédate con lo que más asegura.
+  en: Work out $f$ at `S`, `A` and `B`, and keep the one that guarantees most.
+explicacion:
+  es: 'Las $f$ son $10$, $5$ y $12$. Las tres son ciertas, así que vale la mayor: $12$. La de `A` decía
+    muy poco ([[a-estrella|A*]]).'
+  en: 'The $f$ values are $10$, $5$ and $12$. All three are true, so the highest counts: $12$. The one
+    at `A` said very little ([[a-estrella|A*]]).'

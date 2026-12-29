@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- a-estrella
+enunciado:
+  es: A* llega a `C` por `S-A-C`. $h(S) = 9$, $h(A) = 6$, $h(C) = 2$; los tramos cuestan $4$ y $3$. ¿Cuánto
+    vale $f(C)$?
+  en: A* reaches `C` along `S-A-C`. $h(S) = 9$, $h(A) = 6$, $h(C) = 2$; the legs cost $4$ and $3$. What
+    is $f(C)$?
+casillas:
+- respuesta: 9
+explicacion:
+  es: '$g(C) = 4 + 3 = 7$ y solo cuenta la $h$ de `C`: $7 + 2 = 9$ ([[a-estrella|A*]]).'
+  en: '$g(C) = 4 + 3 = 7$ and only the $h$ of `C` counts: $7 + 2 = 9$ ([[a-estrella|A*]]).'

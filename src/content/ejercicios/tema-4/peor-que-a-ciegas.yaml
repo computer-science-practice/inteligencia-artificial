@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-voraz
+- heuristica
+enunciado:
+  es: ¿Puede una búsqueda voraz mirar **más** nodos que la de anchura?
+  en: Can a greedy search look at **more** nodes than breadth-first?
+opciones:
+- texto:
+    es: Sí, pero solo si los costes son distintos
+    en: Yes, but only if the costs differ
+  porque:
+    es: La voraz no mira los costes.
+    en: Greedy does not look at costs.
+- texto:
+    es: Sí, si la heurística lleva por mal camino
+    en: Yes, if the heuristic leads the wrong way
+  correcta: true
+  porque:
+    es: Una pista mala es peor que ninguna.
+    en: A bad hint is worse than none.
+- texto:
+    es: No, porque saca los nodos de uno en uno
+    en: No, because it takes nodes out one by one
+  porque:
+    es: La de anchura también.
+    en: So does breadth-first.
+- texto:
+    es: No, porque siempre tiene más información
+    en: No, because it always has more information
+  porque:
+    es: Tener una pista no significa que sea buena.
+    en: Having a hint does not mean it is good.
+pistas:
+- es: Piensa en una meta que está justo detrás de un muro muy largo.
+  en: Think of a goal just behind a very long wall.
+explicacion:
+  es: Todo depende de la [[heuristica|heurística]].
+  en: It all depends on the [[heuristica|heuristic]].

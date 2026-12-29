@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- heuristica
+enunciado:
+  es: Un repartidor quiere la ruta más **rápida**. Está a $30$ km del destino en línea recta, y en ninguna
+    carretera se puede ir a más de $90$ km/h. ¿Cuántos **minutos** le puede dar de pista una heurística
+    que nunca se pase?
+  en: A courier wants the **fastest** route. It is $30$ km from the destination in a straight line, and
+    no road allows more than $90$ km/h. How many **minutes** can a heuristic that never overshoots give
+    as a hint?
+casillas:
+- respuesta: 20
+pistas:
+- es: 'Imagina la mejor situación posible: línea recta y velocidad máxima.'
+  en: 'Imagine the best possible situation: a straight line at top speed.'
+explicacion:
+  es: '$\dfrac{30}{90} · 60 = 20$ minutos. La [[heuristica|heurística]] tiene que medirse en lo mismo
+    que el coste: tiempo, no kilómetros.'
+  en: '$\dfrac{30}{90} · 60 = 20$ minutes. The [[heuristica|heuristic]] must be measured in the same units
+    as the cost: time, not kilometres.'

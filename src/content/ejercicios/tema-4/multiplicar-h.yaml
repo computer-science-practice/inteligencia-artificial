@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- a-estrella
+- busqueda-voraz
+- funcion-de-evaluacion
+enunciado:
+  es: Se usa $f(n) = g(n) + 1000 · h(n)$, con costes y pistas de una cifra. ¿A qué se parece?
+  en: $f(n) = g(n) + 1000 · h(n)$ is used, with one-digit costs and hints. What is it like?
+opciones:
+- texto:
+    es: A la voraz, con $g$ para los empates
+    en: Greedy, with $g$ for the ties
+  correcta: true
+  porque:
+    es: $h$ decide casi siempre.
+    en: $h$ nearly always decides.
+- texto:
+    es: A la de profundidad, con un límite
+    en: Depth-first, with a limit
+  porque:
+    es: No hay pila ni límite.
+    en: There is no stack or limit.
+- texto:
+    es: A la A* de siempre, con otras unidades
+    en: The usual A*, in other units
+  porque:
+    es: Solo cambia de unidades una de las dos.
+    en: Only one of the two changes units.
+- texto:
+    es: A coste uniforme, con $h$ para los empates
+    en: Uniform cost, with $h$ for the ties
+  porque:
+    es: Sería así si se multiplicara $g$.
+    en: It would be so if $g$ were multiplied.
+pistas:
+- es: ¿Qué diferencia de $g$ compensa $1$ de $h$?
+  en: What difference in $g$ makes up for $1$ of $h$?
+explicacion:
+  es: 'Un paso de $h$ vale $1000$ y los caminos cuestan poco: manda $h$ ([[funcion-de-evaluacion|función
+    de evaluación]]).'
+  en: 'One unit of $h$ is worth $1000$ and the paths cost little: $h$ rules ([[funcion-de-evaluacion|evaluation
+    function]]).'

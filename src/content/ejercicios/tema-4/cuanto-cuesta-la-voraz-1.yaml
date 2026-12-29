@@ -1,0 +1,59 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-voraz
+enunciado:
+  es: '¿Cuánto cuesta el camino de `S` a `G` que da la búsqueda **voraz**?
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: 'What is the cost of the path from `S` to `G` given by **greedy** search?
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 1
+      D:
+      - 3
+      - 0
+      E:
+      - 3
+      - 2
+      G:
+      - 4
+      - 1
+    aristas: A-D:2 B-C:9 B-E:4 C-D:2 C-E:1 C-G:2 D-G:4 E-G:5 S-B:9
+    heuristica:
+      S: 12
+      A: 2
+      B: 6
+      C: 1
+      D: 1
+      E: 2
+      G: 0
+casillas:
+- respuesta: 20
+pistas:
+- es: Para elegir, mira solo los números de debajo de las letras.
+  en: To choose, look only at the numbers under the letters.
+- es: El coste del camino se suma al final, con los de los tramos.
+  en: The cost of the path is added up at the end, with those of the legs.
+explicacion:
+  es: 'Salen, por orden, `S`, `B`, `C`, `G`. El camino es `S-B-C-G`: $9 + 9 + 2 = 20$. El óptimo cuesta
+    $16$ ([[busqueda-voraz|búsqueda voraz]]).'
+  en: '`S`, `B`, `C`, `G` come out, in that order. The path is `S-B-C-G`: $9 + 9 + 2 = 20$. The optimal
+    one costs $16$ ([[busqueda-voraz|greedy search]]).'

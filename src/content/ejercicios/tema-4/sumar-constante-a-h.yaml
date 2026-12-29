@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- a-estrella
+- heuristica
+enunciado:
+  es: A la heurística de **todos** los estados, también a la meta, se le suma $100$. ¿Qué le pasa al orden
+    en que A* saca los nodos?
+  en: $100$ is added to the heuristic of **every** state, including the goal. What happens to the order
+    in which A* takes out nodes?
+opciones:
+- texto:
+    es: Se vuelve voraz, porque $h$ pesa más
+    en: It becomes greedy, because $h$ weighs more
+  porque:
+    es: Lo que pesa son las diferencias, y son las mismas.
+    en: What matters is the differences, and they are the same.
+- texto:
+    es: 'Nada: todas las $f$ suben lo mismo'
+    en: 'Nothing: every $f$ goes up by the same'
+  correcta: true
+  porque:
+    es: Las comparaciones no cambian.
+    en: The comparisons do not change.
+- texto:
+    es: Se vuelve coste uniforme, porque $h$ es casi igual en todos
+    en: It becomes uniform cost, because $h$ is almost equal everywhere
+  porque:
+    es: Las diferencias siguen ahí.
+    en: The differences are still there.
+- texto:
+    es: Mira más nodos, porque la pista se pasa
+    en: It looks at more nodes, because the hint overshoots
+  porque:
+    es: Mira los mismos.
+    en: It looks at the same ones.
+pistas:
+- es: Compara $g_1 + h_1 + 100$ con $g_2 + h_2 + 100$.
+  en: Compare $g_1 + h_1 + 100$ with $g_2 + h_2 + 100$.
+explicacion:
+  es: El orden es idéntico. La heurística, eso sí, deja de decir algo con sentido en la meta ([[a-estrella|A*]]).
+  en: The order is identical. The heuristic, though, no longer says anything sensible at the goal ([[a-estrella|A*]]).

@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- a-estrella
+- coste-uniforme
+enunciado:
+  es: Si $h(n) = 0$ en todos los estados, ¿en qué se convierte A*?
+  en: If $h(n) = 0$ in every state, what does A* become?
+opciones:
+- texto:
+    es: En una búsqueda que no acaba
+    en: A search that never ends
+  porque:
+    es: Funciona igual, pero sin pistas.
+    en: It works the same, but without hints.
+- texto:
+    es: En coste uniforme
+    en: Uniform cost
+  correcta: true
+  porque:
+    es: Queda $f = g$.
+    en: $f = g$ is left.
+- texto:
+    es: En profundidad
+    en: Depth-first
+  porque:
+    es: No sigue ninguna rama hasta el fondo.
+    en: It does not follow any branch to the bottom.
+- texto:
+    es: En voraz
+    en: Greedy
+  porque:
+    es: La voraz se queda con $h$.
+    en: Greedy keeps $h$.
+explicacion:
+  es: $f(n) = g(n) + 0 = g(n)$ ([[a-estrella|A*]]).
+  en: $f(n) = g(n) + 0 = g(n)$ ([[a-estrella|A*]]).

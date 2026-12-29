@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- distancia-de-manhattan
+enunciado:
+  es: El robot tiene que ir de `S` a `K`, coger la llave y llevarla a `G`. No hay muros. ¿Qué mínimo de
+    pasos le falta, con la distancia de Manhattan?
+  en: The robot has to go from `S` to `K`, pick up the key and take it to `G`. There are no walls. What
+    is the minimum number of steps left, using the Manhattan distance?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - S....
+    - '...K.'
+    - '.....'
+    - G....
+    ejes: true
+casillas:
+- respuesta: 9
+pistas:
+- es: 'Son dos viajes: hasta la llave y de la llave a la meta.'
+  en: 'It is two trips: to the key and from the key to the goal.'
+explicacion:
+  es: De `S` a `K`, $3 + 1 = 4$; de `K` a `G`, $3 + 2 = 5$. En total, $9$; ir directo a `G` serían $3$,
+    una pista mucho peor ([[distancia-de-manhattan|distancia de Manhattan]]).
+  en: From `S` to `K`, $3 + 1 = 4$; from `K` to `G`, $3 + 2 = 5$. In total, $9$; going straight to `G`
+    would be $3$, a much worse hint ([[distancia-de-manhattan|Manhattan distance]]).

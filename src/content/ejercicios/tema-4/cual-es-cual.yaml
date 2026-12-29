@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-de-evaluacion
+- busqueda-voraz
+- a-estrella
+enunciado:
+  es: En la frontera están `A` ($g = 2$, $h = 10$), `B` ($g = 9$, $h = 2$) y `C` ($g = 5$, $h = 5$). Una
+    búsqueda saca `B`. ¿Cuál puede ser?
+  en: In the frontier are `A` ($g = 2$, $h = 10$), `B` ($g = 9$, $h = 2$) and `C` ($g = 5$, $h = 5$).
+    A search takes out `B`. Which one can it be?
+opciones:
+- texto:
+    es: A*
+    en: A*
+  porque:
+    es: Sacaría `C`, con $f = 10$.
+    en: It would take out `C`, with $f = 10$.
+- texto:
+    es: La voraz
+    en: Greedy
+  correcta: true
+  porque:
+    es: '`B` tiene la menor $h$.'
+    en: '`B` has the lowest $h$.'
+- texto:
+    es: Las tres
+    en: All three
+  porque:
+    es: Cada una saca uno distinto.
+    en: Each takes out a different one.
+- texto:
+    es: Coste uniforme
+    en: Uniform cost
+  porque:
+    es: Sacaría `A`, con $g = 2$.
+    en: It would take out `A`, with $g = 2$.
+pistas:
+- es: Calcula $f$ para cada búsqueda.
+  en: Work out $f$ for each search.
+explicacion:
+  es: 'Los mismos nodos y tres órdenes distintos: todo está en la nota ([[funcion-de-evaluacion|función
+    de evaluación]]).'
+  en: 'The same nodes and three different orders: it is all in the score ([[funcion-de-evaluacion|evaluation
+    function]]).'

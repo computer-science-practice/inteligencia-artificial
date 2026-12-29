@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- a-estrella
+enunciado:
+  es: Un programa de A* suma $h$ al coste del **último tramo** en lugar de a todo lo andado. ¿A qué búsqueda
+    se parece?
+  en: An A* program adds $h$ to the cost of the **last leg** instead of to everything covered. Which search
+    is it like?
+opciones:
+- texto:
+    es: 'A la de anchura: va por capas de igual distancia'
+    en: 'Breadth-first: it goes in layers of equal distance'
+  porque:
+    es: No cuenta pasos.
+    en: It does not count steps.
+- texto:
+    es: A la A* de siempre, aunque con otra heurística
+    en: The usual A*, only with another heuristic
+  porque:
+    es: $h$ no puede depender del camino por el que se llega.
+    en: $h$ cannot depend on the path taken to get there.
+- texto:
+    es: 'A la voraz: olvida casi todo lo que ya ha andado'
+    en: 'Greedy: it forgets almost everything it has covered'
+  correcta: true
+  porque:
+    es: Un camino largo de tramos cortos parece barato.
+    en: A long path of short legs looks cheap.
+- texto:
+    es: 'A coste uniforme: cuenta lo ya andado hasta el nodo'
+    en: 'Uniform cost: it counts what is covered up to the node'
+  porque:
+    es: No suma los tramos anteriores.
+    en: It does not add the earlier legs.
+pistas:
+- es: ¿Qué diferencia ve entre haber andado $3$ o $300$ antes?
+  en: What difference does it see between having covered $3$ or $300$ before?
+explicacion:
+  es: $g$ es la suma de **todos** los tramos desde el inicio ([[a-estrella|A*]]).
+  en: $g$ is the sum of **all** the legs from the start ([[a-estrella|A*]]).

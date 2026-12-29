@@ -1,0 +1,35 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- a-estrella
+- distancia-de-manhattan
+enunciado:
+  es: A* busca de `S` a `G` con la distancia de Manhattan, a $1$ por paso. ¿Cuánto vale $f$ en `S`, y
+    cuál es la **mayor** $f$ de una casilla del camino más corto?
+  en: A* searches from `S` to `G` with the Manhattan distance, at $1$ per step. What is $f$ at `S`, and
+    what is the **highest** $f$ of a square on the shortest path?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - '.....'
+    - ..#..
+    - S.#.G
+    ejes: true
+casillas:
+- nombre:
+    es: en S
+    en: at S
+  respuesta: 4
+- nombre:
+    es: mayor
+    en: highest
+  respuesta: 8
+pistas:
+- es: Mientras te acercas a `G`, $f$ no cambia; cada paso que te aleja la sube $2$.
+  en: While you approach `G`, $f$ does not change; each step away raises it by $2$.
+explicacion:
+  es: 'Hay que subir dos filas para rodear el muro: $f$ pasa de $4$ a $6$ y a $8$, que es el coste real.
+    En la meta, $f$ es siempre el coste del camino ([[a-estrella|A*]]).'
+  en: 'Two rows have to be climbed to get round the wall: $f$ goes from $4$ to $6$ and to $8$, the real
+    cost. At the goal, $f$ is always the cost of the path ([[a-estrella|A*]]).'

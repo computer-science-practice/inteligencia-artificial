@@ -1,0 +1,32 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- heuristica
+enunciado:
+  es: A este puzle le falta **un** movimiento. Si se cuenta también el hueco como pieza descolocada, ¿cuánto
+    da la heurística, y cuánto da bien contada?
+  en: This puzzle is **one** move away. If the gap is also counted as a misplaced tile, what does the
+    heuristic give, and what does it give when counted properly?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - '123'
+    - '456'
+    - '7.8'
+casillas:
+- nombre:
+    es: con hueco
+    en: with gap
+  respuesta: 2
+- nombre:
+    es: sin hueco
+    en: without gap
+  respuesta: 1
+pistas:
+- es: Mira las dos últimas casillas.
+  en: Look at the last two squares.
+explicacion:
+  es: 'Con el hueco daría $2$, más de lo que falta: se pasa. Por eso no se cuenta ([[heuristica|heurística]]).'
+  en: 'With the gap it would give $2$, more than what is left: it overshoots. That is why it is not counted
+    ([[heuristica|heuristic]]).'

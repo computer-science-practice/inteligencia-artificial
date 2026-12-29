@@ -1,0 +1,23 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- a-estrella
+- busqueda-voraz
+enunciado:
+  es: En la frontera están `D` ($g = 2$, $h = 9$), `E` ($g = 8$, $h = 1$), `F` ($g = 5$, $h = 7$). ¿Cuál
+    saca A* y cuál la búsqueda voraz?
+  en: In the frontier are `D` ($g = 2$, $h = 9$), `E` ($g = 8$, $h = 1$), `F` ($g = 5$, $h = 7$). Which
+    one does A* take out, and which one does greedy search?
+columnas:
+- A*
+- es: Voraz
+  en: Greedy
+filas:
+- - ?E
+  - ?E
+casillas: texto
+explicacion:
+  es: 'Los $f$ son $2 + 9 = 11$, $8 + 1 = 9$, $5 + 7 = 12$: A* saca `E`. La voraz solo mira $h$: saca
+    `E` ([[funcion-de-evaluacion|función de evaluación]]).'
+  en: 'The $f$ values are $2 + 9 = 11$, $8 + 1 = 9$, $5 + 7 = 12$: A* takes out `E`. Greedy only looks
+    at $h$: it takes out `E` ([[funcion-de-evaluacion|evaluation function]]).'

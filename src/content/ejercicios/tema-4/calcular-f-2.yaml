@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- a-estrella
+- funcion-de-evaluacion
+enunciado:
+  es: Un nodo tiene $g = 12$ y $h = 0$. ¿Cuánto vale su $f$ en A*?
+  en: A node has $g = 12$ and $h = 0$. What is its $f$ in A*?
+casillas:
+- respuesta: 12
+explicacion:
+  es: $f = g + h = 12 + 0 = 12$ ([[a-estrella|A*]]).
+  en: $f = g + h = 12 + 0 = 12$ ([[a-estrella|A*]]).

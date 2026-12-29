@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- heuristica
+- a-estrella
+enunciado:
+  es: En un buscador de rutas, $g$ está en **minutos** y $h$ es la línea recta en **metros**. ¿Qué pasa
+    con A*?
+  en: In a route finder, $g$ is in **minutes** and $h$ is the straight line in **metres**. What happens
+    to A*?
+opciones:
+- texto:
+    es: Deja de encontrar caminos
+    en: It stops finding paths
+  porque:
+    es: Los encuentra, aunque peores.
+    en: It finds them, though worse ones.
+- texto:
+    es: Funciona igual, porque solo importa el orden
+    en: It works the same, because only the order matters
+  porque:
+    es: El orden de la suma cambia.
+    en: The order of the sum changes.
+- texto:
+    es: $h$ no cuenta y se porta como coste uniforme
+    en: $h$ does not count and it behaves like uniform cost
+  porque:
+    es: 'Al revés: la que casi no cuenta es $g$.'
+    en: 'The other way round: the one that hardly counts is $g$.'
+- texto:
+    es: $h$ es tan grande que se porta casi como voraz
+    en: $h$ is so large that it behaves almost like greedy
+  correcta: true
+  porque:
+    es: Miles de metros tapan unos minutos.
+    en: Thousands of metres drown out a few minutes.
+pistas:
+- es: Suma $12$ minutos y $4000$ metros.
+  en: Add $12$ minutes and $4000$ metres.
+explicacion:
+  es: Solo se pueden sumar cantidades en la misma unidad ([[a-estrella|A*]]).
+  en: Only quantities in the same unit can be added ([[a-estrella|A*]]).

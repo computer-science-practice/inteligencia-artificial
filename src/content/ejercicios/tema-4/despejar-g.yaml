@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- a-estrella
+- funcion-de-evaluacion
+enunciado:
+  es: En A*, un nodo tiene $f = 23$ y $h = 9$. Su padre tiene $g = 8$. ¿Cuánto cuesta el tramo del padre
+    a él?
+  en: In A*, a node has $f = 23$ and $h = 9$. Its parent has $g = 8$. What does the leg from the parent
+    to it cost?
+casillas:
+- respuesta: 6
+pistas:
+- es: Primero, $g = f - h$.
+  en: First, $g = f - h$.
+explicacion:
+  es: $g = 23 - 9 = 14$, y $14 - 8 = 6$ ([[a-estrella|A*]]).
+  en: $g = 23 - 9 = 14$, and $14 - 8 = 6$ ([[a-estrella|A*]]).

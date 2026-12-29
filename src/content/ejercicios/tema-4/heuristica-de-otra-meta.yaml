@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- heuristica
+- a-estrella
+enunciado:
+  es: Tilo tiene guardada la línea recta de cada sala hasta el **jardín**, pero ahora le piden ir a la
+    **tienda**. Usa A* con esos números. ¿Qué pasa?
+  en: Tilo has stored the straight line from each room to the **garden**, but now it is asked to go to
+    the **shop**. It uses A* with those numbers. What happens?
+opciones:
+- texto:
+    es: Da el óptimo, pero mirando siempre más salas
+    en: It gives the optimum, but always looking at more rooms
+  porque:
+    es: No se asegura el óptimo.
+    en: The optimum is not guaranteed.
+- texto:
+    es: Da el óptimo igual, porque $g$ sigue siendo exacta
+    en: It still gives the optimum, because $g$ is still exact
+  porque:
+    es: Con una pista que se pasa, no basta con $g$.
+    en: With a hint that overshoots, $g$ is not enough.
+- texto:
+    es: Puede dar un camino peor, porque lo lleva hacia el jardín
+    en: It may give a worse path, because it leads it towards the garden
+  correcta: true
+  porque:
+    es: Una sala junto a la tienda puede tener una $h$ enorme.
+    en: A room next to the shop may have a huge $h$.
+- texto:
+    es: No encuentra ningún camino hasta la tienda
+    en: It finds no path to the shop
+  porque:
+    es: 'Lo encuentra: acaba mirando todo si hace falta.'
+    en: 'It does: it ends up looking at everything if needed.'
+pistas:
+- es: ¿Cuánto vale esa pista en la propia tienda?
+  en: What is that hint at the shop itself?
+explicacion:
+  es: 'Cada meta necesita su [[heuristica|heurística]]: en la meta tiene que valer $0$.'
+  en: 'Each goal needs its own [[heuristica|heuristic]]: at the goal it has to be $0$.'

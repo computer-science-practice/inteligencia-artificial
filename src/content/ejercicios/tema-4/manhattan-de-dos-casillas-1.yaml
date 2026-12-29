@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- distancia-de-manhattan
+enunciado:
+  es: ¿Cuál es la distancia de Manhattan entre las casillas $(1, 2)$ y $(5, 4)$?
+  en: What is the Manhattan distance between squares $(1, 2)$ and $(5, 4)$?
+casillas:
+- respuesta: 6
+explicacion:
+  es: $|1 - 5| + |2 - 4| = 4 + 2 = 6$ ([[distancia-de-manhattan|distancia de Manhattan]]).
+  en: $|1 - 5| + |2 - 4| = 4 + 2 = 6$ ([[distancia-de-manhattan|Manhattan distance]]).

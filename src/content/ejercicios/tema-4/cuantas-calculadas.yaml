@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- heuristica
+enunciado:
+  es: Sin heurística, un programa mira $50000$ nodos a $2$ microsegundos cada uno. Con ella mira $5000$,
+    pero cada uno tarda $30$ microsegundos. ¿Cuántos **milisegundos** tarda cada versión?
+  en: Without a heuristic, a program looks at $50000$ nodes at $2$ microseconds each. With it, it looks
+    at $5000$, but each takes $30$ microseconds. How many **milliseconds** does each version take?
+casillas:
+- nombre:
+    es: sin
+    en: without
+  respuesta: 100
+- nombre:
+    es: con
+    en: with
+  respuesta: 150
+pistas:
+- es: $1$ milisegundo son $1000$ microsegundos.
+  en: $1$ millisecond is $1000$ microseconds.
+explicacion:
+  es: 'Mira diez veces menos, pero tarda más: la [[heuristica|heurística]] es demasiado lenta.'
+  en: 'It looks at ten times fewer, but takes longer: the [[heuristica|heuristic]] is too slow.'

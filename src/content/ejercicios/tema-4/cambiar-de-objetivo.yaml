@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- heuristica
+- distancia-de-manhattan
+enunciado:
+  es: 'El objetivo del puzle es ahora otro: el hueco **arriba a la izquierda** y, detrás, las piezas $1$
+    a $8$ en orden. ¿Cuánto suman las distancias de Manhattan de este tablero?'
+  en: 'The puzzle now has a different target: the gap at the **top left** and then tiles $1$ to $8$ in
+    order. What do the Manhattan distances of this board add up to?'
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - '12.'
+    - '345'
+    - '678'
+casillas:
+- respuesta: 2
+pistas:
+- es: La pieza $n$ va ahora en la posición $n$, contando desde $0$.
+  en: Tile $n$ now goes in position $n$, counting from $0$.
+explicacion:
+  es: 'El $1$ y el $2$ están una columna a la izquierda de su sitio; el resto está bien: $1 + 1 = 2$.
+    La [[heuristica|heurística]] depende de la meta.'
+  en: '$1$ and $2$ are one column to the left of their place; the rest are fine: $1 + 1 = 2$. The [[heuristica|heuristic]]
+    depends on the goal.'

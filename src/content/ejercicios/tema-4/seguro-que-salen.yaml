@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- a-estrella
+- heuristica
+enunciado:
+  es: El camino óptimo cuesta $15$ y la heurística nunca se pasa. En la búsqueda aparecen nodos con $f$
+    igual a $9$, $12$, $14$, $15$, $17$ y $21$. ¿Cuántos salen **seguro** antes que la meta, sea cual
+    sea el orden de los empates?
+  en: The optimal path costs $15$ and the heuristic never overshoots. Nodes with $f$ equal to $9$, $12$,
+    $14$, $15$, $17$ and $21$ appear in the search. How many **certainly** come out before the goal, whatever
+    the order of ties?
+casillas:
+- respuesta: 3
+pistas:
+- es: La meta sale con $f = 15$.
+  en: The goal comes out with $f = 15$.
+explicacion:
+  es: 'Salen antes los de $f < 15$: $3$. El de $15$ empata con la meta: depende del desempate ([[a-estrella|A*]]).'
+  en: 'Those with $f < 15$ come out first: $3$. The one with $15$ ties with the goal: it depends on the
+    tie-break ([[a-estrella|A*]]).'

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- heuristica
+enunciado:
+  es: Un coche eléctrico quiere gastar el mínimo de **batería**. Cada kilómetro llano gasta $0{,}2$ kWh,
+    bajar gasta menos y nunca se gasta menos de $0{,}1$ kWh por kilómetro. La meta está a $40$ km en línea
+    recta. ¿Cuál es la mayor pista, en kWh, que **seguro** no se pasa?
+  en: An electric car wants to use the least **battery**. Each flat kilometre uses $0{,}2$ kWh, going
+    downhill uses less, and it never uses less than $0{,}1$ kWh per kilometre. The goal is $40$ km away
+    in a straight line. What is the largest hint, in kWh, that **certainly** does not overshoot?
+casillas:
+- respuesta: 4
+pistas:
+- es: 'Piensa en el caso más favorable: todo recto y cuesta abajo.'
+  en: 'Think of the most favourable case: straight and downhill all the way.'
+explicacion:
+  es: $40 · 0{,}1 = 4$. Con $0{,}2$ daría $8$, y si el camino es de bajada se pasaría ([[heuristica|heurística]]).
+  en: $40 · 0{,}1 = 4$. With $0{,}2$ it would give $8$, and on a downhill road that would overshoot ([[heuristica|heuristic]]).

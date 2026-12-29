@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- distancia-de-manhattan
+enunciado:
+  es: ¿Cuál es la distancia de Manhattan entre las casillas $(3, 7)$ y $(0, 2)$?
+  en: What is the Manhattan distance between squares $(3, 7)$ and $(0, 2)$?
+casillas:
+- respuesta: 8
+explicacion:
+  es: $|3 - 0| + |7 - 2| = 3 + 5 = 8$ ([[distancia-de-manhattan|distancia de Manhattan]]).
+  en: $|3 - 0| + |7 - 2| = 3 + 5 = 8$ ([[distancia-de-manhattan|Manhattan distance]]).

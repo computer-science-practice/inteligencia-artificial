@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- heuristica
+enunciado:
+  es: Hay dos heurísticas, $h_1$ y $h_2$, que **nunca** se pasan de lo que falta. En un estado valen $6$
+    y $9$. ¿Qué valor conviene usar ahí?
+  en: There are two heuristics, $h_1$ and $h_2$, that **never** exceed what is left. At one state they
+    are $6$ and $9$. Which value is best to use there?
+opciones:
+- texto:
+    es: '$15$: tiene en cuenta las dos'
+    en: '$15$: it takes both into account'
+  porque:
+    es: La suma puede pasarse.
+    en: The sum may overshoot.
+- texto:
+    es: '$9$: tampoco se pasa y está más cerca'
+    en: '$9$: it does not overshoot either and is closer'
+  correcta: true
+  porque:
+    es: Faltan $9$ como mínimo.
+    en: At least $9$ are left.
+- texto:
+    es: '$6$: es la más prudente'
+    en: '$6$: it is the most cautious'
+  porque:
+    es: Da menos información.
+    en: It gives less information.
+- texto:
+    es: '$7{,}5$: la media de las dos'
+    en: '$7{,}5$: the average of the two'
+  porque:
+    es: No se pasa, pero informa menos que $9$.
+    en: It does not overshoot, but tells less than $9$.
+pistas:
+- es: Si las dos son ciertas, ¿cuánto falta como mínimo?
+  en: If both are true, how much is left at least?
+explicacion:
+  es: La mayor es la que más se acerca sin pasarse ([[heuristica|heurística]]).
+  en: The larger one is the closest without overshooting ([[heuristica|heuristic]]).

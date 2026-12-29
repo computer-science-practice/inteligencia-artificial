@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- distancia-de-manhattan
+enunciado:
+  es: ¿Cuál es la distancia de Manhattan entre las casillas $(6, 1)$ y $(6, 8)$?
+  en: What is the Manhattan distance between squares $(6, 1)$ and $(6, 8)$?
+casillas:
+- respuesta: 7
+explicacion:
+  es: $|6 - 6| + |1 - 8| = 0 + 7 = 7$ ([[distancia-de-manhattan|distancia de Manhattan]]).
+  en: $|6 - 6| + |1 - 8| = 0 + 7 = 7$ ([[distancia-de-manhattan|Manhattan distance]]).

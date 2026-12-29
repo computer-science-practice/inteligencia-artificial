@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- a-estrella
+enunciado:
+  es: En A*, un nodo tiene $g = 2$ y $h = 12$. Un hijo suyo está a coste $7$ y tiene $h = 6$. ¿Cuánto
+    vale $f$ en cada uno?
+  en: In A*, a node has $g = 2$ and $h = 12$. A child of it is at cost $7$ and has $h = 6$. What is $f$
+    at each of them?
+casillas:
+- nombre:
+    es: padre
+    en: parent
+  respuesta: 14
+- nombre:
+    es: hijo
+    en: child
+  respuesta: 15
+pistas:
+- es: La $g$ del hijo es la del padre más el tramo.
+  en: The child's $g$ is the parent's plus the leg.
+- es: La $h$ del padre no se suma a la del hijo.
+  en: The parent's $h$ is not added to the child's.
+explicacion:
+  es: 'Padre: $2 + 12 = 14$. Hijo: $(2 + 7) + 6 = 15$ ([[a-estrella|A*]]).'
+  en: 'Parent: $2 + 12 = 14$. Child: $(2 + 7) + 6 = 15$ ([[a-estrella|A*]]).'

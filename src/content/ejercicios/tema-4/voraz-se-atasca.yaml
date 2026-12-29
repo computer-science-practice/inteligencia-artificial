@@ -1,0 +1,54 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-voraz
+- distancia-de-manhattan
+enunciado:
+  es: El robot usa la búsqueda voraz con la distancia de Manhattan. ¿Qué hace al llegar al fondo de este
+    callejón?
+  en: The robot uses greedy search with the Manhattan distance. What does it do on reaching the end of
+    this dead end?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - '.....'
+    - .###.
+    - S..#G
+    - .###.
+    - '.....'
+    ejes: true
+opciones:
+- texto:
+    es: Vuelve a empezar desde `S` con otra heurística
+    en: It starts again from `S` with another heuristic
+  porque:
+    es: La heurística no cambia.
+    en: The heuristic does not change.
+- texto:
+    es: Saca otras casillas de la frontera, con mayor $h$
+    en: It takes other squares from the frontier, with higher $h$
+  correcta: true
+  porque:
+    es: 'Siguen esperando: por eso no se pierde.'
+    en: 'They are still waiting: that is why it does not get lost.'
+- texto:
+    es: 'Se queda parado: no hay ninguna con menor $h$'
+    en: 'It stops: there is none with a lower $h$'
+  porque:
+    es: Saca la menor que haya, aunque sea mayor que la última.
+    en: It takes the lowest there is, even if higher than the last one.
+- texto:
+    es: Atraviesa el muro, porque $h$ no lo tiene en cuenta
+    en: It goes through the wall, because $h$ ignores it
+  porque:
+    es: $h$ no lo ve, pero los sucesores sí.
+    en: $h$ does not see it, but the successors do.
+pistas:
+- es: ¿Qué queda en la frontera cuando se acaba el callejón?
+  en: What is left in the frontier when the dead end is over?
+explicacion:
+  es: Rodea por arriba o por abajo. Ha perdido el tiempo del callejón, pero llega ([[busqueda-voraz|búsqueda
+    voraz]]).
+  en: It goes round above or below. It has wasted the time spent in the dead end, but it gets there ([[busqueda-voraz|greedy
+    search]]).
