@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- problema-de-planificacion
+- busqueda-hacia-delante
+enunciado:
+  es: 'En el encargo del tema, el plan más corto tiene $6$ acciones: coger la llave, abrir, ir al almacén,
+    coger el cuadro, ir a la sala y dejarlo. Ahora la meta pide **también** que la llave acabe en recepción.
+    ¿Cuántas acciones tiene el plan más corto?'
+  en: 'In the errand from this topic, the shortest plan has $6$ actions: pick the key, unlock, go to the
+    store, pick the painting, go to the room and drop it. Now the goal **also** asks for the key to end
+    up at the desk. How many actions does the shortest plan have?'
+casillas:
+- respuesta: 7
+pistas:
+- es: No hace falta dejarla al final.
+  en: It does not need to be returned at the end.
+- es: '`abrir(sala)` solo pide llevar la llave.'
+  en: '`unlock(room)` only asks for the key to be carried.'
+explicacion:
+  es: 'Se abre nada más coger la llave y se deja allí mismo, sin haberse movido: $6 + 1 = 7$. Volver al
+    final costaría $8$ ([[problema-de-planificacion|problema de planificación]]).'
+  en: 'You unlock as soon as you pick the key and drop it right there, without having moved: $6 + 1 =
+    7$. Going back at the end would take $8$ ([[problema-de-planificacion|planning problem]]).'

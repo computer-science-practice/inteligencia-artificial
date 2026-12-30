@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- busqueda-hacia-delante
+enunciado:
+  es: Desde el principio hay $5$ acciones posibles, y después de cualquiera de ellas, también $5$. ¿Cuántas
+    listas de $6$ acciones hay?
+  en: From the start there are $5$ possible actions, and after any of them, also $5$. How many lists of
+    $6$ actions are there?
+casillas:
+- respuesta: 15625
+pistas:
+- es: Es el factor de ramificación elevado a la profundidad.
+  en: It is the branching factor raised to the depth.
+explicacion:
+  es: $5^6 = 15625$; muchas llevan al mismo estado, y por eso se apuntan los vistos ([[busqueda-hacia-delante|planificar
+    hacia delante]]).
+  en: $5^6 = 15625$; many lead to the same state, which is why those seen are written down ([[busqueda-hacia-delante|forward
+    planning]]).

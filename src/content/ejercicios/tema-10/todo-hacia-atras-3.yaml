@@ -1,0 +1,68 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- busqueda-hacia-atras
+enunciado:
+  es: 'Al principio son verdad `s`, `t` y la meta es `p`, `t`. El plan más corto tiene cuatro acciones.
+    Encuéntralo hacia atrás: escribe, de la última a la primera, la acción y lo que falta al ponerla.
+
+
+    | Acción | Requisitos | Añade | Quita |
+
+    |---|---|---|---|
+
+    | `a1` | `u` | `r` | `u` |
+
+    | `a2` | `r` | `q` | `r` |
+
+    | `a3` | `s` | `u` | — |
+
+    | `a4` | `q`, `t` | `r`, `u` | — |
+
+    | `a5` | `q`, `t` | `p`, `s` | `q` |
+
+    | `a6` | `p` | `q` | `p` |'
+  en: 'At the start `s`, `t` are true and the goal is `p`, `t`. The shortest plan has four actions. Find
+    it backwards: write, from last to first, the action and what is needed once it is placed.
+
+
+    | Action | Preconditions | Adds | Removes |
+
+    |---|---|---|---|
+
+    | `a1` | `u` | `r` | `u` |
+
+    | `a2` | `r` | `q` | `r` |
+
+    | `a3` | `s` | `u` | — |
+
+    | `a4` | `q`, `t` | `r`, `u` | — |
+
+    | `a5` | `q`, `t` | `p`, `s` | `q` |
+
+    | `a6` | `p` | `q` | `p` |'
+columnas:
+- es: Acción
+  en: Action
+- es: Falta
+  en: Needed
+filas:
+- - ?a5
+  - ?q, t
+- - ?a2
+  - ?r, t
+- - ?a1
+  - ?t, u
+- - ?a3
+  - ?s, t
+casillas:
+- texto
+- conjunto
+pistas:
+- es: 'Lo que falta: quita lo que añade la acción y suma sus requisitos.'
+  en: 'What is needed: take away what the action adds and include its preconditions.'
+- es: Al final, todo lo que falta tiene que ser verdad al principio.
+  en: At the end, everything needed must be true at the start.
+explicacion:
+  es: 'El plan, ya en orden: `a3`, `a1`, `a2`, `a5` ([[busqueda-hacia-atras|planificar hacia atrás]]).'
+  en: 'The plan, now in order: `a3`, `a1`, `a2`, `a5` ([[busqueda-hacia-atras|backward planning]]).'

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- plan-de-orden-parcial
+enunciado:
+  es: ¿Qué fija un plan de orden parcial?
+  en: What does a partial-order plan fix?
+opciones:
+- texto:
+    es: La hora a la que empieza cada acción
+    en: The time at which each action starts
+  porque:
+    es: Eso se calcula después.
+    en: That is worked out later.
+- texto:
+    es: Qué acciones van antes que otras
+    en: Which actions go before others
+  correcta: true
+  porque:
+    es: Lo demás queda abierto.
+    en: The rest is left open.
+- texto:
+    es: Solo la primera y la última
+    en: Only the first and the last
+  porque:
+    es: También las de en medio, si hace falta.
+    en: Those in between too, if needed.
+- texto:
+    es: El orden de todas las acciones
+    en: The order of all the actions
+  porque:
+    es: Eso es un plan en lista.
+    en: That is a plan as a list.
+explicacion:
+  es: Cualquier lista que respete las flechas vale ([[plan-de-orden-parcial|plan de orden parcial]]).
+  en: Any list that respects the arrows is valid ([[plan-de-orden-parcial|partial-order plan]]).

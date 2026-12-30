@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- accion-strips
+enunciado:
+  es: Un plan empieza por `ir(recepción, sala)`, con la sala cerrada. ¿Qué falla?
+  en: A plan starts with `go(desk, room)`, with the room locked. What fails?
+opciones:
+- texto:
+    es: Falta el requisito `en(sala)`
+    en: The precondition `at(room)` is missing
+  porque:
+    es: Ese lo añade la acción.
+    en: The action adds that one.
+- texto:
+    es: Quita el hecho `en(recepción)`
+    en: It removes the fact `at(desk)`
+  porque:
+    es: Eso es normal al irse.
+    en: That is normal on leaving.
+- texto:
+    es: Falta el requisito `abierta(sala)`
+    en: The precondition `open(room)` is missing
+  correcta: true
+  porque:
+    es: Hay que abrir antes.
+    en: It has to be unlocked first.
+- texto:
+    es: No añade ningún hecho de la meta
+    en: It adds no fact in the goal
+  porque:
+    es: No es obligatorio.
+    en: That is not required.
+pistas:
+- es: Mira los requisitos de `ir(x, y)`.
+  en: Look at the preconditions of `go(x, y)`.
+explicacion:
+  es: Un plan solo vale si **cada** acción se puede hacer cuando le toca ([[accion-strips|acción]]).
+  en: A plan is only valid if **each** action can be done when its turn comes ([[accion-strips|action]]).

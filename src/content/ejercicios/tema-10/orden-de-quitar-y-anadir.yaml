@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- accion-strips
+enunciado:
+  es: Una acción necesita `p`, quita `p` y añade `p` y `q`. Con el estado nuevo calculado como en el tema,
+    ¿es verdad `p` después?
+  en: An action needs `p`, removes `p` and adds `p` and `q`. With the new state worked out as in this
+    topic, is `p` true afterwards?
+opciones:
+- texto:
+    es: 'No: esa acción no se puede hacer'
+    en: 'No: that action cannot be done'
+  porque:
+    es: Su requisito se cumple.
+    en: Its precondition holds.
+- texto:
+    es: 'No: lo que se quita pesa más que lo que se añade'
+    en: 'No: what is removed outweighs what is added'
+  porque:
+    es: Se quita antes, no después.
+    en: It is removed before, not after.
+- texto:
+    es: Depende del estado en el que se haga
+    en: It depends on the state in which it is done
+  porque:
+    es: En todos da lo mismo.
+    en: It is the same in all of them.
+- texto:
+    es: 'Sí: primero se quita y después se añade'
+    en: 'Yes: first it is removed and then added'
+  correcta: true
+  porque:
+    es: Gana lo que se añade.
+    en: What is added wins.
+pistas:
+- es: 'Aplica la fórmula: (estado − quita) ∪ añade.'
+  en: 'Apply the formula: (state − removes) ∪ adds.'
+explicacion:
+  es: $(\{p\} - \{p\}) ∪ \{p, q\} = \{p, q\}$ ([[accion-strips|acción]]).
+  en: $(\{p\} - \{p\}) ∪ \{p, q\} = \{p, q\}$ ([[accion-strips|action]]).

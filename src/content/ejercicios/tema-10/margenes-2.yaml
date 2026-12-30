@@ -1,0 +1,64 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- camino-critico
+enunciado:
+  es: Cada tarea empieza cuando acaban las que le llegan con una flecha; se puede trabajar en varias a
+    la vez. ¿Cuánto se tarda en todo y qué margen tiene cada tarea?
+  en: Each task starts when those that reach it with an arrow have ended; several can be worked on at
+    once. How long does everything take and what is the slack of each task?
+figura:
+  diagrama:
+    tipo: mapa
+    dirigido: true
+    vertices:
+      A:
+      - 0
+      - 0.3
+      B:
+      - 0
+      - 1.8
+      C:
+      - 1.7
+      - 0.3
+      D:
+      - 1.7
+      - 1.8
+      F:
+      - 3.4
+      - 1
+    aristas: A-C B-D C-F D-F
+    etiquetas:
+      A: 5 h
+      B: 2 h
+      C: 2 h
+      D: 4 h
+      F: 3 h
+columnas:
+- Total
+- es: Margen A
+  en: Slack A
+- es: Margen B
+  en: Slack B
+- es: Margen C
+  en: Slack C
+- es: Margen D
+  en: Slack D
+- es: Margen F
+  en: Slack F
+filas:
+- - ?10
+  - ?0
+  - ?1
+  - ?0
+  - ?1
+  - ?0
+casillas: num
+pistas:
+- es: Primero, de izquierda a derecha, cuándo puede empezar cada una.
+  en: First, from left to right, when each can start.
+- es: Después, desde el final, cuándo tiene que empezar como muy tarde.
+  en: Then, from the end, when it has to start at the latest.
+explicacion:
+  es: 'Camino crítico: `A-C-F`, $5 + 2 + 3 = 10$ horas ([[camino-critico|camino crítico]]).'
+  en: 'Critical path: `A-C-F`, $5 + 2 + 3 = 10$ hours ([[camino-critico|critical path]]).'

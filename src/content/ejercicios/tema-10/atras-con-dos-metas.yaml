@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-hacia-atras
+- submetas-que-chocan
+enunciado:
+  es: 'La meta es `sobre(A, B)` y `sobre(B, C)`. Hacia atrás, ¿por qué no puede ser `apilar(B, C)` la
+    última acción? Requisitos: `suelo(B)`, `libre(B)` y `libre(C)`.'
+  en: 'The goal is `on(A, B)` and `on(B, C)`. Going backwards, why can `stack(B, C)` not be the last action?
+    Preconditions: `floor(B)`, `clear(B)` and `clear(C)`.'
+opciones:
+- texto:
+    es: Pediría `sobre(A, B)` y `libre(B)` a la vez
+    en: It would ask for `on(A, B)` and `clear(B)` at once
+  correcta: true
+  porque:
+    es: '`B` no puede tener algo encima y estar libre.'
+    en: '`B` cannot have something on top and be clear.'
+- texto:
+    es: Porque no añade ningún hecho de la meta
+    en: Because it adds no fact in the goal
+  porque:
+    es: Añade `sobre(B, C)`.
+    en: It adds `on(B, C)`.
+- texto:
+    es: Porque sus requisitos no se cumplen al principio
+    en: Because its preconditions do not hold at the start
+  porque:
+    es: Los puede conseguir otra acción.
+    en: Another action may achieve them.
+- texto:
+    es: Porque quita `sobre(A, B)`, que hace falta
+    en: Because it removes `on(A, B)`, which is needed
+  porque:
+    es: Solo quita `suelo(B)` y `libre(C)`.
+    en: It only removes `floor(B)` and `clear(C)`.
+pistas:
+- es: Escribe lo que faltaría al ponerla la última.
+  en: Write what would be needed if it were placed last.
+explicacion:
+  es: 'Hay que poner `apilar(A, B)` la última: `A` se coloca cuando `B` ya está en su sitio ([[busqueda-hacia-atras|planificar
+    hacia atrás]]).'
+  en: '`stack(A, B)` has to be last: `A` is placed once `B` is already in position ([[busqueda-hacia-atras|backward
+    planning]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- heuristica-sin-borrar
+enunciado:
+  es: Sin borrar sí se llega a la meta desde un estado. ¿Se puede asegurar que hay un plan de verdad?
+  en: Without deleting, the goal can be reached from a state. Can we be sure there is a real plan?
+opciones:
+- texto:
+    es: 'No: puede hacer falta un hecho que ya se quitó'
+    en: 'No: a fact that has already been removed may be needed'
+  correcta: true
+  porque:
+    es: Y no haber forma de recuperarlo.
+    en: With no way to get it back.
+- texto:
+    es: 'Sí: basta con hacer las mismas acciones'
+    en: 'Yes: doing the same actions is enough'
+  porque:
+    es: Alguna puede no poder hacerse.
+    en: One of them may not be possible.
+- texto:
+    es: 'Sí: la heurística es admisible'
+    en: 'Yes: the heuristic is admissible'
+  porque:
+    es: Eso solo dice que no se pasa.
+    en: That only says it does not exceed.
+- texto:
+    es: 'No: porque la heurística siempre se equivoca'
+    en: 'No: because the heuristic is always wrong'
+  porque:
+    es: A veces acierta.
+    en: Sometimes it is right.
+pistas:
+- es: Una llave de un solo uso y dos puertas.
+  en: A single-use key and two doors.
+explicacion:
+  es: Con una llave que se gasta, sin borrar se abren las dos puertas; de verdad, solo una ([[heuristica-sin-borrar|heurística
+    sin borrar]]).
+  en: With a key that is used up, without deleting both doors open; in reality, only one ([[heuristica-sin-borrar|delete
+    relaxation]]).

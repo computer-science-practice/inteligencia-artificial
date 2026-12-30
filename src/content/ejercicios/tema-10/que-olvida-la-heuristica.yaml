@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica-sin-borrar
+enunciado:
+  es: ¿Qué se ignora en la heurística sin borrar?
+  en: What is ignored in the delete-relaxation heuristic?
+opciones:
+- texto:
+    es: Los requisitos de las acciones
+    en: The actions' preconditions
+  porque:
+    es: Se siguen exigiendo.
+    en: They are still required.
+- texto:
+    es: Lo que quitan las acciones
+    en: What the actions remove
+  correcta: true
+  porque:
+    es: Nada de lo conseguido se pierde.
+    en: Nothing achieved is lost.
+- texto:
+    es: Los hechos de la meta
+    en: The facts in the goal
+  porque:
+    es: Es lo que se busca.
+    en: That is what is sought.
+- texto:
+    es: Lo que añaden las acciones
+    en: What the actions add
+  porque:
+    es: Entonces nunca se llegaría.
+    en: Then you would never get there.
+explicacion:
+  es: Es un problema relajado ([[heuristica-sin-borrar|heurística sin borrar]]).
+  en: It is a relaxed problem ([[heuristica-sin-borrar|delete relaxation]]).

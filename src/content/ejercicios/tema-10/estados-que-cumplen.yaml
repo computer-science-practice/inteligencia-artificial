@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- problema-de-planificacion
+enunciado:
+  es: Hay $6$ hechos y la meta pide que $2$ sean verdad. ¿Cuántos de los estados que se pueden escribir
+    la cumplen?
+  en: There are $6$ facts and the goal asks for $2$ to be true. How many of the states that can be written
+    meet it?
+casillas:
+- respuesta: 16
+pistas:
+- es: Los otros hechos pueden ser verdad o no.
+  en: The other facts can be true or not.
+explicacion:
+  es: 'Quedan $4$ libres: $2^4 = 16$ ([[problema-de-planificacion|problema de planificación]]).'
+  en: 'There are $4$ free ones left: $2^4 = 16$ ([[problema-de-planificacion|planning problem]]).'

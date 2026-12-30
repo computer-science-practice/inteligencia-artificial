@@ -22,7 +22,7 @@ Explicación completa de cada tema de la asignatura.
 7. [Juegos: minimax](tema-7/)
 8. [Poda alfa-beta y juegos con azar](tema-8/)
 9. [Problemas con restricciones](tema-9/)
-10. Planificación
+10. [Planificación](tema-10/)
 
 ## Representar lo que se sabe
 

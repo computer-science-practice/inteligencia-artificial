@@ -1,0 +1,54 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- busqueda-hacia-atras
+enunciado:
+  es: 'La meta es `r`, `s`. ¿Qué acciones se pueden poner en último lugar al buscar hacia atrás?
+
+
+    | Acción | Requisitos | Añade | Quita |
+
+    |---|---|---|---|
+
+    | `a1` | `s` | `p`, `r` | — |
+
+    | `a2` | `r`, `u` | `p`, `t` | `r` |
+
+    | `a3` | `t` | `s` | `t` |
+
+    | `a4` | `s` | `r` | — |
+
+    | `a5` | `s`, `t` | `r` | `s` |
+
+    | `a6` | `r`, `t` | `p` | `r` |'
+  en: 'The goal is `r`, `s`. Which actions can be placed last when searching backwards?
+
+
+    | Action | Preconditions | Adds | Removes |
+
+    |---|---|---|---|
+
+    | `a1` | `s` | `p`, `r` | — |
+
+    | `a2` | `r`, `u` | `p`, `t` | `r` |
+
+    | `a3` | `t` | `s` | `t` |
+
+    | `a4` | `s` | `r` | — |
+
+    | `a5` | `s`, `t` | `r` | `s` |
+
+    | `a6` | `r`, `t` | `p` | `r` |'
+columnas:
+- es: Acciones que sirven
+  en: Useful actions
+filas:
+- - ?a1, a3, a4
+casillas: conjunto
+pistas:
+- es: Tienen que añadir algo de la meta y no quitar nada de ella.
+  en: They have to add something in the goal and remove nothing from it.
+explicacion:
+  es: '`a5` consigue `r`, pero quita `s`, que también hace falta ([[busqueda-hacia-atras|planificar hacia
+    atrás]]).'
+  en: '`a5` achieves `r`, but removes `s`, which is needed too ([[busqueda-hacia-atras|backward planning]]).'

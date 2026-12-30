@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- problema-de-planificacion
+enunciado:
+  es: ¿De cuántas formas se pueden colocar tres cajas distintas en montones, si no importa dónde está
+    cada montón?
+  en: In how many ways can three different boxes be arranged in stacks, if it does not matter where each
+    stack is?
+casillas:
+- respuesta: 13
+pistas:
+- es: 'Cuenta por número de montones: tres, dos o uno.'
+  en: 'Count by number of stacks: three, two or one.'
+- es: Con dos montones hay una caja sola y dos apiladas.
+  en: With two stacks there is one box alone and two stacked.
+explicacion:
+  es: Tres sueltas, $1$; dos apiladas y una suelta, $3 · 2 = 6$; una torre, $3! = 6$. En total, $1 + 6
+    + 6 = 13$ ([[problema-de-planificacion|problema de planificación]]).
+  en: Three loose, $1$; two stacked and one loose, $3 · 2 = 6$; one tower, $3! = 6$. In all, $1 + 6 +
+    6 = 13$ ([[problema-de-planificacion|planning problem]]).

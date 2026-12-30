@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-de-planificacion
+enunciado:
+  es: La meta es `está(cuadro, sala)`. En el estado final, Tilo tiene además la llave. ¿Se ha cumplido
+    la meta?
+  en: The goal is `is(painting, room)`. In the final state, Tilo also has the key. Has the goal been met?
+opciones:
+- texto:
+    es: No, hasta que devuelva la llave
+    en: No, until the key is returned
+  porque:
+    es: Nadie lo ha pedido.
+    en: Nobody has asked for that.
+- texto:
+    es: Depende de cómo se llegara
+    en: It depends on how it was reached
+  porque:
+    es: Solo se mira el estado.
+    en: Only the state is looked at.
+- texto:
+    es: Sí, lo demás no importa
+    en: Yes, the rest does not matter
+  correcta: true
+  porque:
+    es: La meta solo pide un hecho.
+    en: The goal only asks for one fact.
+- texto:
+    es: No, sobra un hecho
+    en: No, there is one fact too many
+  porque:
+    es: La meta no describe todo el estado.
+    en: The goal does not describe the whole state.
+explicacion:
+  es: Basta con que la meta esté contenida en el estado ([[problema-de-planificacion|problema de planificación]]).
+  en: It is enough for the goal to be contained in the state ([[problema-de-planificacion|planning problem]]).

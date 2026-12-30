@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- submetas-que-chocan
+enunciado:
+  es: Tres cajas están en el suelo y se quiere `sobre(A, B)` y `sobre(B, C)`. Solo se mueven cajas de
+    una en una y libres. ¿Qué se apila primero?
+  en: Three boxes are on the floor and we want `on(A, B)` and `on(B, C)`. Only clear boxes are moved,
+    one at a time. What is stacked first?
+opciones:
+- texto:
+    es: '`A` sobre `B`'
+    en: '`A` on `B`'
+  porque:
+    es: Después no se podría mover `B`.
+    en: Then `B` could not be moved.
+- texto:
+    es: '`C` sobre `B`'
+    en: '`C` on `B`'
+  porque:
+    es: No está en la meta.
+    en: It is not in the goal.
+- texto:
+    es: '`B` sobre `C`'
+    en: '`B` on `C`'
+  correcta: true
+  porque:
+    es: Se construye de abajo arriba.
+    en: You build from the bottom up.
+- texto:
+    es: Da igual el orden
+    en: The order does not matter
+  porque:
+    es: Con `A` encima, `B` no está libre.
+    en: With `A` on top, `B` is not clear.
+pistas:
+- es: ¿Qué caja no se puede mover con otra encima?
+  en: Which box cannot be moved with another on top?
+explicacion:
+  es: Una torre se hace desde abajo ([[submetas-que-chocan|metas que se estorban]]).
+  en: A tower is built from below ([[submetas-que-chocan|goals that get in each other's way]]).

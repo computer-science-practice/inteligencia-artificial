@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- heuristica-sin-borrar
+enunciado:
+  es: ¿Por qué la heurística sin borrar sirve para **cualquier** problema de planificación?
+  en: Why does the delete-relaxation heuristic work for **any** planning problem?
+opciones:
+- texto:
+    es: Se obtiene de las propias listas de las acciones
+    en: It is obtained from the actions' own lists
+  correcta: true
+  porque:
+    es: No hay que saber de qué va.
+    en: There is no need to know what it is about.
+- texto:
+    es: Porque da siempre el número exacto de acciones
+    en: Because it always gives the exact number of actions
+  porque:
+    es: A veces se queda corta.
+    en: Sometimes it falls short.
+- texto:
+    es: Porque alguien la prepara a mano para cada caso
+    en: Because someone prepares it by hand for each case
+  porque:
+    es: Es justo lo que evita.
+    en: That is exactly what it avoids.
+- texto:
+    es: Porque mide la distancia en línea recta a la meta
+    en: Because it measures the straight-line distance to the goal
+  porque:
+    es: Aquí no hay distancias.
+    en: There are no distances here.
+pistas:
+- es: ¿Qué hay que cambiar para relajar el problema?
+  en: What has to be changed to relax the problem?
+explicacion:
+  es: Basta con ignorar una lista ([[heuristica-sin-borrar|heurística sin borrar]]).
+  en: Ignoring one list is enough ([[heuristica-sin-borrar|delete relaxation]]).

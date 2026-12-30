@@ -1,0 +1,55 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- busqueda-hacia-delante
+- submetas-que-chocan
+enunciado:
+  es: '`bajar(x, y)` pone en el suelo la caja `x`, que está encima de `y`; `apilar(x, y)` pone sobre `y`
+    la caja `x`, que está en el suelo. Las dos cajas tienen que estar libres por arriba.
+
+
+    Se parte del dibujo y se quiere que queden así: `sobre(B, C)`, `sobre(C, A)`, `suelo(A)` y `suelo(D)`.
+    Escribe el plan más corto, de cinco acciones: qué caja se mueve y sobre qué queda (una letra, o `suelo`).'
+  en: '`lower(x, y)` puts on the floor box `x`, which is on top of `y`; `stack(x, y)` puts on `y` box
+    `x`, which is on the floor. Both boxes must be clear on top.
+
+
+    We start from the drawing and want them to end up like this: `on(B, C)`, `on(C, A)`, `floor(A)` and
+    `floor(D)`. Write the shortest plan, with five actions: which box is moved and what it ends up on
+    (a letter, or `floor`).'
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - B
+    - D
+    - A
+    - C
+    piezas: ABCD
+columnas:
+- es: Caja
+  en: Box
+- es: Sobre
+  en: 'On'
+filas:
+- - ?B
+  - ?suelo|floor
+- - ?D
+  - ?suelo|floor
+- - ?A
+  - ?suelo|floor
+- - ?C
+  - ?A
+- - ?B
+  - ?C
+casillas: texto
+pistas:
+- es: 'Una torre se construye desde abajo: ¿qué caja va debajo de todas?'
+  en: 'A tower is built from below: which box goes under all the others?'
+- es: Baja primero solo las que estorban.
+  en: First lower only those in the way.
+explicacion:
+  es: '`bajar(B, D)`, `bajar(D, A)`, `bajar(A, C)`, `apilar(C, A)`, `apilar(B, C)` ([[busqueda-hacia-delante|planificar
+    hacia delante]]).'
+  en: '`lower(B, D)`, `lower(D, A)`, `lower(A, C)`, `stack(C, A)`, `stack(B, C)` ([[busqueda-hacia-delante|forward
+    planning]]).'

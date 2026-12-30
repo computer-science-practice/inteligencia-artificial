@@ -1,0 +1,32 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- busqueda-hacia-atras
+enunciado:
+  es: 'La meta es `q`, `u`. Hacia atrás se elige `a6`. ¿Qué hechos faltan ahora?
+
+
+    | Acción | Requisitos | Añade | Quita |
+
+    |---|---|---|---|
+
+    | `a6` | `q`, `r` | `t`, `u` | `r` |'
+  en: 'The goal is `q`, `u`. Going backwards, `a6` is chosen. Which facts are needed now?
+
+
+    | Action | Preconditions | Adds | Removes |
+
+    |---|---|---|---|
+
+    | `a6` | `q`, `r` | `t`, `u` | `r` |'
+columnas:
+- es: Falta
+  en: Needed
+filas:
+- - ?q, r
+casillas: conjunto
+explicacion:
+  es: 'Se tacha `u` y se apunta lo que necesita la acción: `q`, `r` ([[busqueda-hacia-atras|planificar
+    hacia atrás]]).'
+  en: '`u` is crossed out and what the action needs is written down: `q`, `r` ([[busqueda-hacia-atras|backward
+    planning]]).'

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-de-planificacion
+enunciado:
+  es: En un estado no aparece el hecho `abierta(sala)`. ¿Qué se entiende?
+  en: The fact `open(room)` does not appear in a state. What is understood?
+opciones:
+- texto:
+    es: Que el estado está mal
+    en: That the state is wrong
+  porque:
+    es: Es la forma normal de escribirlo.
+    en: It is the normal way to write it.
+- texto:
+    es: Que no se sabe cómo está
+    en: That it is not known how it is
+  porque:
+    es: Aquí se sabe todo.
+    en: Here everything is known.
+- texto:
+    es: Que la sala está cerrada
+    en: That the room is closed
+  correcta: true
+  porque:
+    es: Lo que no está escrito es falso.
+    en: Whatever is not written is false.
+- texto:
+    es: Que está abierta
+    en: That it is open
+  porque:
+    es: Tendría que aparecer.
+    en: It would have to appear.
+explicacion:
+  es: Solo se escriben los hechos verdaderos ([[problema-de-planificacion|problema de planificación]]).
+  en: Only the true facts are written ([[problema-de-planificacion|planning problem]]).

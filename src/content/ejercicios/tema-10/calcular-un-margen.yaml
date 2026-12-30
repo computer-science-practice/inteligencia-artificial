@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- camino-critico
+enunciado:
+  es: Una tarea puede empezar como pronto a las $4$ horas y como tarde a las $9$. ¿Qué margen tiene?
+  en: A task can start at $4$ hours at the earliest and at $9$ at the latest. What is its slack?
+casillas:
+- respuesta: 5
+explicacion:
+  es: $9 - 4 = 5$ horas ([[camino-critico|margen]]).
+  en: $9 - 4 = 5$ hours ([[camino-critico|slack]]).

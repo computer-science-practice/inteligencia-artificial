@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- accion-strips
+enunciado:
+  es: ¿Con qué tres listas se describe una acción?
+  en: With which three lists is an action described?
+opciones:
+- texto:
+    es: Requisitos, lo que añade y lo que quita
+    en: Preconditions, what it adds and what it removes
+  correcta: true
+  porque:
+    es: Son las listas de STRIPS.
+    en: They are the STRIPS lists.
+- texto:
+    es: Variables, dominios y restricciones
+    en: Variables, domains and constraints
+  porque:
+    es: Eso es un problema del tema 9.
+    en: That is a problem from topic 9.
+- texto:
+    es: Estado inicial, estado final y coste
+    en: Initial state, final state and cost
+  porque:
+    es: Vale para muchos estados, no para uno.
+    en: It works for many states, not for one.
+- texto:
+    es: Requisitos, meta y plan
+    en: Preconditions, goal and plan
+  porque:
+    es: Los dos últimos son del problema.
+    en: The last two belong to the problem.
+explicacion:
+  es: Con eso se calcula el estado siguiente ([[accion-strips|acción]]).
+  en: That is enough to work out the next state ([[accion-strips|action]]).

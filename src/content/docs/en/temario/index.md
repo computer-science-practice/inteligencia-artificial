@@ -22,7 +22,7 @@ A full explanation of each topic in the subject.
 7. [Games: minimax](tema-7/)
 8. [Alpha-beta pruning and games of chance](tema-8/)
 9. [Constraint satisfaction problems](tema-9/)
-10. Planning
+10. [Planning](tema-10/)
 
 ## Representing knowledge
 

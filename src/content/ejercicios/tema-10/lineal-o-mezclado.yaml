@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- submetas-que-chocan
+enunciado:
+  es: Alguien resuelve la meta parte por parte, sin deshacer nunca lo conseguido, y no encuentra plan.
+    ¿Qué se puede decir?
+  en: Someone solves the goal part by part, never undoing what has been achieved, and finds no plan. What
+    can be said?
+opciones:
+- texto:
+    es: Hay que quitar una de las partes de la meta
+    en: One of the parts of the goal has to be removed
+  porque:
+    es: Cambia el problema.
+    en: That changes the problem.
+- texto:
+    es: No hay ningún plan que cumpla la meta completa
+    en: There is no plan that meets the whole goal
+  porque:
+    es: Solo falla esa forma de buscarlo.
+    en: Only that way of searching fails.
+- texto:
+    es: Hay que cambiar el orden de las partes, y saldrá
+    en: The order of the parts has to be changed, and it will work
+  porque:
+    es: A veces fallan todos los órdenes.
+    en: Sometimes every order fails.
+- texto:
+    es: Puede haberlo mezclando las acciones de las dos partes
+    en: There may be one mixing the actions of both parts
+  correcta: true
+  porque:
+    es: Es lo que pasa con las cajas.
+    en: That is what happens with the boxes.
+pistas:
+- es: Recuerda el ejemplo de `sobre(A, B)` y `sobre(B, C)`.
+  en: Remember the example of `on(A, B)` and `on(B, C)`.
+explicacion:
+  es: Las metas se estorban ([[submetas-que-chocan|metas que se estorban]]).
+  en: The goals get in each other's way ([[submetas-que-chocan|goals that get in each other's way]]).

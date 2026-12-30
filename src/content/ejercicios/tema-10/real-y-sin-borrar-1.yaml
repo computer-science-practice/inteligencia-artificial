@@ -1,0 +1,42 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- heuristica-sin-borrar
+enunciado:
+  es: '`bajar(x, y)` pone en el suelo la caja `x`, que está encima de `y`; `apilar(x, y)` pone sobre `y`
+    la caja `x`, que está en el suelo. Las dos cajas tienen que estar libres por arriba.
+
+
+    Se parte del dibujo y se quiere que queden así: `sobre(C, B)`, `suelo(A)` y `suelo(B)`. ¿Cuántas acciones
+    hacen falta, y cuántas si ninguna quitara nada?'
+  en: '`lower(x, y)` puts on the floor box `x`, which is on top of `y`; `stack(x, y)` puts on `y` box
+    `x`, which is on the floor. Both boxes must be clear on top.
+
+
+    We start from the drawing and want them to end up like this: `on(C, B)`, `floor(A)` and `floor(B)`.
+    How many actions are needed, and how many if none removed anything?'
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - C
+    - B
+    - A
+    piezas: ABC
+casillas:
+- nombre:
+    es: de verdad
+    en: really
+  respuesta: 3
+- nombre:
+    es: sin borrar
+    en: without deleting
+  respuesta: 2
+pistas:
+- es: Sin borrar, un `sobre` que se cumple al principio se cumple siempre.
+  en: Without deleting, an `on` that holds at the start always holds.
+explicacion:
+  es: 'De verdad: `bajar(C, B)`, `bajar(B, A)`, `apilar(C, B)`. Sin borrar: `bajar(C, B)`, `bajar(B, A)`
+    ([[heuristica-sin-borrar|heurística sin borrar]]).'
+  en: 'Really: `lower(C, B)`, `lower(B, A)`, `stack(C, B)`. Without deleting: `lower(C, B)`, `lower(B,
+    A)` ([[heuristica-sin-borrar|delete relaxation]]).'

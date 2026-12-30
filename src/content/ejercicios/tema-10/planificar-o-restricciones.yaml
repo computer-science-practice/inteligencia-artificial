@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- problema-de-planificacion
+- problema-de-restricciones
+enunciado:
+  es: ¿Cuál de estos encargos es de planificación y **no** un problema con restricciones como los del
+    tema 9?
+  en: Which of these tasks is planning and **not** a constraint problem like those in topic 9?
+opciones:
+- texto:
+    es: Asignar un aula a cada una de $30$ clases
+    en: Assigning a room to each of $30$ classes
+  porque:
+    es: Las variables ya están dadas.
+    en: The variables are already given.
+- texto:
+    es: Colorear un mapa con cuatro colores
+    en: Colouring a map with four colours
+  porque:
+    es: No hay ningún orden de acciones.
+    en: There is no order of actions.
+- texto:
+    es: Repartir los turnos de la semana que viene
+    en: Sharing out next week's shifts
+  porque:
+    es: Se da un valor a cada turno.
+    en: Each shift is given a value.
+- texto:
+    es: Decidir qué pasos dar para vaciar un almacén
+    en: Deciding which steps to take to empty a store
+  correcta: true
+  porque:
+    es: No se sabe cuántos pasos ni cuáles.
+    en: Neither how many steps nor which is known.
+pistas:
+- es: ¿En cuál se construye una lista de longitud desconocida?
+  en: In which one is a list of unknown length built?
+explicacion:
+  es: 'Si se fija la longitud del plan, se puede convertir en uno con restricciones: una variable por
+    paso ([[problema-de-planificacion|problema de planificación]]).'
+  en: 'If the length of the plan is fixed, it can be turned into one with constraints: one variable per
+    step ([[problema-de-planificacion|planning problem]]).'

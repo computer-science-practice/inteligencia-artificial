@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- camino-critico
+enunciado:
+  es: Una tarea tiene margen $0$. ¿Qué pasa si se retrasa una hora?
+  en: A task has slack $0$. What happens if it is delayed by an hour?
+opciones:
+- texto:
+    es: Se puede quitar del plan
+    en: It can be removed from the plan
+  porque:
+    es: Hay que hacerla igual.
+    en: It still has to be done.
+- texto:
+    es: 'Nada: se recupera después'
+    en: 'Nothing: it is made up later'
+  porque:
+    es: No hay hueco donde hacerlo.
+    en: There is no gap for that.
+- texto:
+    es: Otra tarea dura una hora menos
+    en: Another task takes one hour less
+  porque:
+    es: Las duraciones no cambian.
+    en: Durations do not change.
+- texto:
+    es: Todo acaba una hora más tarde
+    en: Everything ends an hour later
+  correcta: true
+  porque:
+    es: Está en el camino crítico.
+    en: It is on the critical path.
+explicacion:
+  es: Margen $0$ es no poder esperar ([[camino-critico|camino crítico]]).
+  en: Slack $0$ means it cannot wait ([[camino-critico|critical path]]).

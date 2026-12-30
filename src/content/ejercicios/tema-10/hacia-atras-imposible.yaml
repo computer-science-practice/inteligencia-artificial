@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-hacia-atras
+enunciado:
+  es: Hacia atrás, lo que falta incluye a la vez `en(sala)` y `en(almacén)`. ¿Qué se puede hacer con ese
+    nodo?
+  en: Going backwards, what is needed includes both `at(room)` and `at(store)`. What can be done with
+    that node?
+opciones:
+- texto:
+    es: Quitar uno de los dos, el que sobre
+    en: Remove one of the two, whichever is extra
+  porque:
+    es: Los dos hacen falta.
+    en: Both are needed.
+- texto:
+    es: Darlo por terminado, porque son dos hechos conocidos
+    en: Take it as finished, because they are two known facts
+  porque:
+    es: Tendrían que cumplirse al principio.
+    en: They would have to hold at the start.
+- texto:
+    es: 'Descartarlo: Tilo no puede estar en dos sitios'
+    en: 'Discard it: Tilo cannot be in two places'
+  correcta: true
+  porque:
+    es: Ningún estado alcanzable lo cumple.
+    en: No reachable state meets it.
+- texto:
+    es: 'Seguir: ya lo arreglará alguna acción anterior'
+    en: 'Go on: some earlier action will fix it'
+  porque:
+    es: Ninguna deja a Tilo en dos sitios.
+    en: None leaves Tilo in two places.
+pistas:
+- es: ¿Hay algún estado con los dos hechos?
+  en: Is there any state with both facts?
+explicacion:
+  es: 'Si el planificador no lo sabe, sigue buscando por ahí sin salida: conviene decirle qué hechos no
+    pueden ir juntos ([[busqueda-hacia-atras|planificar hacia atrás]]).'
+  en: 'If the planner does not know, it keeps searching a dead end: it helps to tell it which facts cannot
+    go together ([[busqueda-hacia-atras|backward planning]]).'

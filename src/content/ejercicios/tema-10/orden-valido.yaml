@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- plan-de-orden-parcial
+enunciado:
+  es: En el plan de Tilo, `abrir` va después de `llave` y antes de `sala`; `almacén` va después de `llave`,
+    y `cuadro`, después de `almacén` y antes de `sala`. ¿Qué lista **no** vale?
+  en: In Tilo's plan, `unlock` goes after `key` and before `room`; `store` goes after `key`, and `painting`,
+    after `store` and before `room`. Which list is **not** valid?
+opciones:
+- texto:
+    es: '`llave`, `almacén`, `cuadro`, `abrir`, `sala`'
+    en: '`key`, `store`, `painting`, `unlock`, `room`'
+  porque:
+    es: Abre justo a tiempo.
+    en: It unlocks just in time.
+- texto:
+    es: '`llave`, `almacén`, `abrir`, `cuadro`, `sala`'
+    en: '`key`, `store`, `unlock`, `painting`, `room`'
+  porque:
+    es: Basta con abrir antes de entrar.
+    en: Unlocking before going in is enough.
+- texto:
+    es: '`llave`, `abrir`, `almacén`, `cuadro`, `sala`'
+    en: '`key`, `unlock`, `store`, `painting`, `room`'
+  porque:
+    es: Respeta todo.
+    en: It respects everything.
+- texto:
+    es: '`llave`, `almacén`, `cuadro`, `sala`, `abrir`'
+    en: '`key`, `store`, `painting`, `room`, `unlock`'
+  correcta: true
+  porque:
+    es: Entra antes de abrir.
+    en: It goes in before unlocking.
+pistas:
+- es: Comprueba una por una las parejas "antes de".
+  en: Check the "before" pairs one by one.
+explicacion:
+  es: '`abrir` tiene que ir antes que `sala` ([[plan-de-orden-parcial|plan de orden parcial]]).'
+  en: '`unlock` has to go before `room` ([[plan-de-orden-parcial|partial-order plan]]).'

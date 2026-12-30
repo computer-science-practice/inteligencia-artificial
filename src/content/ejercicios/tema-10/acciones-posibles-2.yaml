@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- busqueda-hacia-delante
+- accion-strips
+enunciado:
+  es: '`bajar(x, y)` pone en el suelo la caja `x`, que está encima de `y`; `apilar(x, y)` pone sobre `y`
+    la caja `x`, que está en el suelo. Las dos cajas tienen que estar libres por arriba.
+
+
+    ¿Cuántas acciones distintas se pueden hacer ahora?'
+  en: '`lower(x, y)` puts on the floor box `x`, which is on top of `y`; `stack(x, y)` puts on `y` box
+    `x`, which is on the floor. Both boxes must be clear on top.
+
+
+    How many different actions can be done now?'
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - ABC
+    piezas: ABC
+casillas:
+- respuesta: 6
+explicacion:
+  es: Son `apilar(A, B)`, `apilar(A, C)`, `apilar(B, A)`, `apilar(B, C)`, `apilar(C, A)`, `apilar(C, B)`
+    ([[busqueda-hacia-delante|planificar hacia delante]]).
+  en: They are `stack(A, B)`, `stack(A, C)`, `stack(B, A)`, `stack(B, C)`, `stack(C, A)`, `stack(C, B)`
+    ([[busqueda-hacia-delante|forward planning]]).

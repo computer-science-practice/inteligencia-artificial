@@ -1,0 +1,31 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- accion-strips
+enunciado:
+  es: ¿Qué estado queda al ejecutar esto?
+  en: What state is left after running this?
+figura:
+  codigo:
+    es: 'hechos = {"p", "q", "r"}
+
+      suma, quita = {"s"}, {"p", "r"}
+
+      print(sorted((hechos - quita) | suma))'
+    en: 'facts = {"p", "q", "r"}
+
+      adds, removes = {"s"}, {"p", "r"}
+
+      print(sorted((facts - removes) | adds))'
+columnas:
+- es: Hechos
+  en: Facts
+filas:
+- - ?q, s
+casillas: conjunto
+pistas:
+- es: '`-` quita y `|` une.'
+  en: '`-` removes and `|` joins.'
+explicacion:
+  es: Se quitan `p` y `r` y se añade `s` ([[accion-strips|acción]]).
+  en: '`p` and `r` are removed and `s` is added ([[accion-strips|action]]).'

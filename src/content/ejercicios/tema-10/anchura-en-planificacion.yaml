@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-hacia-delante
+- busqueda-en-anchura
+enunciado:
+  es: Se planifica hacia delante con búsqueda en anchura. ¿Qué plan se obtiene?
+  en: We plan forwards with breadth-first search. Which plan is obtained?
+opciones:
+- texto:
+    es: Uno con el menor número de acciones
+    en: One with the fewest actions
+  correcta: true
+  porque:
+    es: Mira los estados por niveles.
+    en: It looks at states level by level.
+- texto:
+    es: El primero por orden alfabético
+    en: The first in alphabetical order
+  porque:
+    es: Eso solo desempata.
+    en: That only breaks ties.
+- texto:
+    es: El de menor duración total
+    en: The one with the shortest total duration
+  porque:
+    es: No mira cuánto dura cada acción.
+    en: It does not look at how long each action takes.
+- texto:
+    es: Uno cualquiera, quizá muy largo
+    en: Any one, maybe very long
+  porque:
+    es: Eso pasa en profundidad.
+    en: That happens with depth-first.
+pistas:
+- es: ¿Qué garantiza la anchura cuando todas las aristas cuestan lo mismo?
+  en: What does breadth-first guarantee when all edges cost the same?
+explicacion:
+  es: Cada acción cuenta $1$ ([[busqueda-hacia-delante|planificar hacia delante]]).
+  en: Each action counts as $1$ ([[busqueda-hacia-delante|forward planning]]).

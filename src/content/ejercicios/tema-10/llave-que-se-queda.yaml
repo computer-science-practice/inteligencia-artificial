@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- problema-de-planificacion
+- accion-strips
+enunciado:
+  es: La sala se abre con una llave que solo está en la propia sala, y no hay otra forma de abrirla. ¿Qué
+    hace una búsqueda hacia delante que recuerda los estados vistos?
+  en: The room is unlocked with a key that is only in the room itself, and there is no other way to unlock
+    it. What does a forward search that remembers the states seen do?
+opciones:
+- texto:
+    es: Encuentra un plan más largo dando un rodeo
+    en: It finds a longer plan by taking a detour
+  porque:
+    es: No hay ninguno.
+    en: There is none.
+- texto:
+    es: Da vueltas para siempre sin llegar a decir nada
+    en: It goes round for ever without ever saying anything
+  porque:
+    es: No repite estados.
+    en: It does not repeat states.
+- texto:
+    es: Encuentra un plan que atraviesa la puerta cerrada
+    en: It finds a plan that goes through the locked door
+  porque:
+    es: El requisito no se cumple.
+    en: The precondition does not hold.
+- texto:
+    es: Recorre todos los estados que puede y dice que no hay plan
+    en: It goes through every state it can and says there is no plan
+  correcta: true
+  porque:
+    es: Los estados son un número finito.
+    en: There is a finite number of states.
+pistas:
+- es: ¿Cuántos estados distintos puede haber?
+  en: How many different states can there be?
+explicacion:
+  es: Con hechos que son verdad o no, los estados se acaban ([[problema-de-planificacion|problema de planificación]]).
+  en: With facts that are true or not, states run out ([[problema-de-planificacion|planning problem]]).

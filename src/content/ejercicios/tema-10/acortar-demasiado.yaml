@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- camino-critico
+enunciado:
+  es: El camino crítico dura $10$ horas y el siguiente más largo, que no comparte ninguna tarea con él,
+    $8$. Se acorta una tarea crítica en $5$ horas. ¿Cuánto se adelanta el final?
+  en: The critical path takes $10$ hours and the next longest, which shares no task with it, $8$. A critical
+    task is shortened by $5$ hours. By how much is the end brought forward?
+casillas:
+- respuesta: 2
+pistas:
+- es: ¿Cuál es el camino más largo después del cambio?
+  en: Which is the longest path after the change?
+explicacion:
+  es: 'Ahora manda el otro: se acaba a las $8$ horas, $10 - 8 = 2$ antes ([[camino-critico|camino crítico]]).'
+  en: 'Now the other one rules: it ends at $8$ hours, $10 - 8 = 2$ earlier ([[camino-critico|critical
+    path]]).'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- heuristica-sin-borrar
+enunciado:
+  es: Ni siquiera sin borrar se puede llegar a la meta desde un estado. ¿Qué significa?
+  en: Even without deleting, the goal cannot be reached from a state. What does it mean?
+opciones:
+- texto:
+    es: Que la heurística no es admisible en ese estado
+    en: That the heuristic is not admissible at that state
+  porque:
+    es: Lo sigue siendo.
+    en: It still is.
+- texto:
+    es: Que hay que añadir más acciones al plan
+    en: That more actions have to be added to the plan
+  porque:
+    es: Ninguna combinación llega.
+    en: No combination gets there.
+- texto:
+    es: 'Que desde ahí no hay plan: se puede descartar'
+    en: 'That there is no plan from there: it can be discarded'
+  correcta: true
+  porque:
+    es: El problema real es más difícil.
+    en: The real problem is harder.
+- texto:
+    es: Que hay plan, pero es muy largo
+    en: That there is a plan, but a very long one
+  porque:
+    es: Cualquier plan real valdría también sin borrar.
+    en: Any real plan would also work without deleting.
+pistas:
+- es: Un plan de verdad, ¿funcionaría también sin borrar?
+  en: Would a real plan also work without deleting?
+explicacion:
+  es: Si hubiera plan real, sin borrar también llegaría ([[heuristica-sin-borrar|heurística sin borrar]]).
+  en: If there were a real plan, without deleting it would get there too ([[heuristica-sin-borrar|delete
+    relaxation]]).

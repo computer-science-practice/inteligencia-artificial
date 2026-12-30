@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- plan-de-orden-parcial
+- submetas-que-chocan
+enunciado:
+  es: En un plan de orden parcial, `a1` consigue `p` para que la use `a3`. Otra acción, `a2`, quita `p`,
+    y no tiene flechas con ellas. ¿Qué hay que añadir?
+  en: In a partial-order plan, `a1` achieves `p` so that `a3` can use it. Another action, `a2`, removes
+    `p`, and has no arrows with them. What must be added?
+opciones:
+- texto:
+    es: Que `a2` vaya entre `a1` y `a3`, siempre
+    en: That `a2` always goes between `a1` and `a3`
+  porque:
+    es: Es justo lo que estropea el plan.
+    en: That is exactly what spoils the plan.
+- texto:
+    es: 'Nada: el orden abierto siempre vale'
+    en: 'Nothing: open order is always valid'
+  porque:
+    es: Alguna lista fallaría.
+    en: Some list would fail.
+- texto:
+    es: Que `a2` vaya antes de `a1` o después de `a3`
+    en: That `a2` goes before `a1` or after `a3`
+  correcta: true
+  porque:
+    es: Así no se cuela en medio.
+    en: That way it does not slip in between.
+- texto:
+    es: Que `a3` vaya antes de `a1`
+    en: That `a3` goes before `a1`
+  porque:
+    es: '`a3` necesita lo que consigue `a1`.'
+    en: '`a3` needs what `a1` achieves.'
+pistas:
+- es: ¿En qué lista llegaría `a3` sin `p`?
+  en: In which list would `a3` arrive without `p`?
+explicacion:
+  es: Cualquier lista que salga del dibujo tiene que funcionar ([[plan-de-orden-parcial|plan de orden
+    parcial]]).
+  en: Any list that comes out of the drawing must work ([[plan-de-orden-parcial|partial-order plan]]).

@@ -1,0 +1,71 @@
+tipo: test
+dificultad: alta
+conceptos:
+- camino-critico
+enunciado:
+  es: En el dibujo se puede acortar **una** tarea en $2$ horas. ¿Cuál es la que más adelanta el final?
+  en: In the drawing, **one** task can be shortened by $2$ hours. Which one brings the end forward the
+    most?
+figura:
+  diagrama:
+    tipo: mapa
+    dirigido: true
+    vertices:
+      A:
+      - 0
+      - 0.6
+      B:
+      - 1.6
+      - 0
+      C:
+      - 1.6
+      - 1.3
+      D:
+      - 3.2
+      - 0.6
+      E:
+      - 0
+      - 2.3
+    aristas: A-B A-C B-D C-D
+    etiquetas:
+      A: 4 h
+      B: 3 h
+      C: 6 h
+      D: 2 h
+      E: 5 h
+opciones:
+- texto:
+    es: '`B`, porque va justo antes de `D`'
+    en: '`B`, because it goes right before `D`'
+  porque:
+    es: Tiene $3$ horas de margen.
+    en: It has $3$ hours of slack.
+- texto:
+    es: '`E`, porque no depende de ninguna'
+    en: '`E`, because it depends on none'
+  porque:
+    es: Acaba mucho antes que las demás.
+    en: It ends long before the rest.
+- texto:
+    es: '`A` o `C`: las dos adelantan $2$ horas'
+    en: '`A` or `C`: both bring it forward $2$ hours'
+  correcta: true
+  porque:
+    es: Están en el camino crítico, y ningún otro las alcanza.
+    en: They are on the critical path, and no other catches up.
+- texto:
+    es: Solo `C`, porque es la que dura más
+    en: Only `C`, because it takes longest
+  porque:
+    es: '`A` también es crítica.'
+    en: '`A` is critical too.'
+pistas:
+- es: El total es $12$ horas.
+  en: The total is $12$ hours.
+- es: Comprueba si, al acortar, pasa a mandar otro camino.
+  en: Check whether another path takes over after shortening.
+explicacion:
+  es: '`A-C-D` suma $4 + 6 + 2 = 12$; `A-B-D`, $4 + 3 + 2 = 9$. Al acortar `A` o `C`, el total baja a
+    $10$ ([[camino-critico|camino crítico]]).'
+  en: '`A-C-D` adds up to $4 + 6 + 2 = 12$; `A-B-D`, $4 + 3 + 2 = 9$. Shortening `A` or `C` brings the
+    total down to $10$ ([[camino-critico|critical path]]).'

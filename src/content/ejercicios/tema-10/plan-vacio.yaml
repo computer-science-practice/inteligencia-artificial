@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- problema-de-planificacion
+enunciado:
+  es: La meta ya se cumple en el estado inicial. ¿Cuántas acciones tiene el plan más corto?
+  en: The goal already holds in the initial state. How many actions does the shortest plan have?
+casillas:
+- respuesta: 0
+explicacion:
+  es: 'Ninguna: el plan vacío ya vale ([[problema-de-planificacion|problema de planificación]]).'
+  en: 'None: the empty plan is already valid ([[problema-de-planificacion|planning problem]]).'

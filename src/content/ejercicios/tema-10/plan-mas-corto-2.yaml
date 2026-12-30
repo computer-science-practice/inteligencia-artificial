@@ -1,0 +1,65 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- busqueda-hacia-delante
+- problema-de-planificacion
+enunciado:
+  es: 'Al principio son verdad `r`, `u` y la meta es `s`, `u`. Escribe el plan más corto, que tiene cuatro
+    acciones.
+
+
+    | Acción | Requisitos | Añade | Quita |
+
+    |---|---|---|---|
+
+    | `a1` | `p`, `r` | `q` | `r` |
+
+    | `a2` | `u` | `q`, `r` | `u` |
+
+    | `a3` | `p`, `s` | `r` | `s` |
+
+    | `a4` | `q` | `s`, `t` | — |
+
+    | `a5` | `s` | `q`, `u` | `s` |
+
+    | `a6` | `p` | `t` | `p` |'
+  en: 'At the start `r`, `u` are true and the goal is `s`, `u`. Write the shortest plan, which has four
+    actions.
+
+
+    | Action | Preconditions | Adds | Removes |
+
+    |---|---|---|---|
+
+    | `a1` | `p`, `r` | `q` | `r` |
+
+    | `a2` | `u` | `q`, `r` | `u` |
+
+    | `a3` | `p`, `s` | `r` | `s` |
+
+    | `a4` | `q` | `s`, `t` | — |
+
+    | `a5` | `s` | `q`, `u` | `s` |
+
+    | `a6` | `p` | `t` | `p` |'
+columnas:
+- '1'
+- '2'
+- '3'
+- '4'
+filas:
+- - ?a2
+  - ?a4
+  - ?a5
+  - ?a4
+casillas: texto
+pistas:
+- es: Apunta los hechos verdaderos después de cada acción.
+  en: Write down the true facts after each action.
+- es: Mira qué acción consigue la meta y qué necesita.
+  en: See which action achieves the goal and what it needs.
+explicacion:
+  es: Los estados son $\{$`r`, `u`$\}$ → $\{$`q`, `r`$\}$ → $\{$`q`, `r`, `s`, `t`$\}$ → $\{$`q`, `r`,
+    `t`, `u`$\}$ → $\{$`q`, `r`, `s`, `t`, `u`$\}$ ([[busqueda-hacia-delante|planificar hacia delante]]).
+  en: The states are $\{$`r`, `u`$\}$ → $\{$`q`, `r`$\}$ → $\{$`q`, `r`, `s`, `t`$\}$ → $\{$`q`, `r`,
+    `t`, `u`$\}$ → $\{$`q`, `r`, `s`, `t`, `u`$\}$ ([[busqueda-hacia-delante|forward planning]]).

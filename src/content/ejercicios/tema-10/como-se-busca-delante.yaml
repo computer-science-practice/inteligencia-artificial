@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-hacia-delante
+enunciado:
+  es: Hacia delante, ¿qué acciones se prueban en cada estado?
+  en: Going forwards, which actions are tried at each state?
+opciones:
+- texto:
+    es: Las que añaden algún hecho de la meta
+    en: Those that add some fact in the goal
+  porque:
+    es: Así se eligen hacia atrás.
+    en: That is how they are chosen backwards.
+- texto:
+    es: Todas las acciones que hay
+    en: All the actions there are
+  porque:
+    es: Muchas no se pueden hacer.
+    en: Many cannot be done.
+- texto:
+    es: Las que tienen sus requisitos cumplidos
+    en: Those whose preconditions hold
+  correcta: true
+  porque:
+    es: Las demás no se pueden hacer.
+    en: The others cannot be done.
+- texto:
+    es: Las que no quitan ningún hecho
+    en: Those that remove no fact
+  porque:
+    es: Quitar está permitido.
+    en: Removing is allowed.
+explicacion:
+  es: Por eso a veces se prueban muchas que no llevan a nada ([[busqueda-hacia-delante|planificar hacia
+    delante]]).
+  en: That is why sometimes many are tried that lead nowhere ([[busqueda-hacia-delante|forward planning]]).

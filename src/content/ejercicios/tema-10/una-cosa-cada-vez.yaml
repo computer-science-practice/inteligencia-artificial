@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- accion-strips
+enunciado:
+  es: Tilo solo puede llevar una cosa a la vez. Se añade el hecho `manos_libres`. ¿Cómo queda `coger(o,
+    x)`?
+  en: Tilo can only carry one thing at a time. The fact `hands_free` is added. What does `pick(o, x)`
+    look like?
+opciones:
+- texto:
+    es: 'No cambia: basta con que `dejar` lo añada'
+    en: 'It does not change: it is enough for `drop` to add it'
+  porque:
+    es: Nada impediría coger dos.
+    en: Nothing would stop two being picked.
+- texto:
+    es: Necesita también `manos_libres` y lo quita
+    en: It also needs `hands_free` and removes it
+  correcta: true
+  porque:
+    es: Hasta que deje algo.
+    en: Until something is dropped.
+- texto:
+    es: Añade también `manos_libres`, sin necesitarlo
+    en: It also adds `hands_free`, without needing it
+  porque:
+    es: Al coger, las manos se ocupan.
+    en: On picking up, hands become busy.
+- texto:
+    es: Necesita también `manos_libres` y no quita nada más
+    en: It also needs `hands_free` and removes nothing else
+  porque:
+    es: Podría coger otra cosa después.
+    en: Another thing could be picked up afterwards.
+pistas:
+- es: ¿Qué pasa con las manos después de coger?
+  en: What happens to the hands after picking up?
+explicacion:
+  es: Y `dejar(o, x)` lo vuelve a añadir ([[accion-strips|acción]]).
+  en: And `drop(o, x)` adds it back ([[accion-strips|action]]).

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- accion-strips
+enunciado:
+  es: '`coger(o, x)` tiene dos huecos: `o` puede ser uno de $7$ objetos y `x`, una de $5$ salas. ¿Cuántas
+    acciones concretas salen?'
+  en: '`pick(o, x)` has two slots: `o` can be one of $7$ objects and `x`, one of $5$ rooms. How many concrete
+    actions come out?'
+casillas:
+- respuesta: 35
+pistas:
+- es: Cada objeto, con cada sala.
+  en: Each object, with each room.
+explicacion:
+  es: $7 · 5 = 35$. Con más huecos, el número crece muy deprisa ([[accion-strips|acción]]).
+  en: $7 · 5 = 35$. With more slots, the number grows very fast ([[accion-strips|action]]).

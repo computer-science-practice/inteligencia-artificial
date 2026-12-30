@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- accion-strips
+enunciado:
+  es: ¿Qué hecho quita `ir(recepción, almacén)`?
+  en: Which fact does `go(desk, store)` remove?
+opciones:
+- texto:
+    es: No quita ninguno
+    en: It removes none
+  porque:
+    es: Estaría en dos sitios a la vez.
+    en: Tilo would be in two places at once.
+- texto:
+    es: '`abierta(almacén)`'
+    en: '`open(store)`'
+  porque:
+    es: Entrar no cierra la puerta.
+    en: Going in does not lock the door.
+- texto:
+    es: '`en(recepción)`'
+    en: '`at(desk)`'
+  correcta: true
+  porque:
+    es: Tilo ya no está allí.
+    en: Tilo is no longer there.
+- texto:
+    es: '`en(almacén)`'
+    en: '`at(store)`'
+  porque:
+    es: Ese lo añade.
+    en: It adds that one.
+explicacion:
+  es: Si se olvida, Tilo acaba en todas partes ([[accion-strips|acción]]).
+  en: If it is forgotten, Tilo ends up everywhere ([[accion-strips|action]]).

@@ -1,0 +1,44 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- camino-critico
+enunciado:
+  es: En el montaje del dibujo, ¿cuánto se tardaría en total si poner las luces (`L`) durase $1$ hora
+    en lugar de $2$?
+  en: In the set-up in the drawing, how long would everything take if fitting the lights (`L`) took $1$
+    hour instead of $2$?
+figura:
+  diagrama:
+    tipo: mapa
+    dirigido: true
+    vertices:
+      P:
+      - 0
+      - 0.9
+      L:
+      - 1.7
+      - 2.3
+      C:
+      - 1.7
+      - 0
+      R:
+      - 1.7
+      - 1.15
+      V:
+      - 3.4
+      - 0.9
+    aristas: P-C P-R C-V R-V L-V
+    etiquetas:
+      P: 3 h
+      L: 2 h
+      C: 2 h
+      R: 1 h
+      V: 1 h
+casillas:
+- respuesta: 6
+pistas:
+- es: ¿Está `L` en el camino crítico?
+  en: Is `L` on the critical path?
+explicacion:
+  es: 'Lo mismo, $3 + 2 + 1 = 6$: `L` tenía margen ([[camino-critico|camino crítico]]).'
+  en: 'The same, $3 + 2 + 1 = 6$: `L` had slack ([[camino-critico|critical path]]).'

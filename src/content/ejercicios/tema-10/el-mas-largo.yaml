@@ -1,0 +1,24 @@
+tipo: test
+dificultad: baja
+conceptos:
+- camino-critico
+enunciado:
+  es: ¿Verdadero o falso? El camino crítico es el camino más corto del dibujo.
+  en: True or false? The critical path is the shortest path in the drawing.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+explicacion:
+  es: 'Es el más **largo**: hasta que no acaba, no se ha terminado ([[camino-critico|camino crítico]]).'
+  en: 'It is the **longest**: until it ends, the work is not finished ([[camino-critico|critical path]]).'

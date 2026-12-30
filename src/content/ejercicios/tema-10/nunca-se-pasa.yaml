@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica-sin-borrar
+- heuristica-admisible
+enunciado:
+  es: La heurística sin borrar da $5$. ¿Qué se sabe del plan más corto?
+  en: The delete-relaxation heuristic gives $5$. What is known about the shortest plan?
+opciones:
+- texto:
+    es: Que tiene $5$ acciones o menos
+    en: That it has $5$ actions or fewer
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Que tiene justo $5$ acciones
+    en: That it has exactly $5$ actions
+  porque:
+    es: Puede quedarse corta.
+    en: It may fall short.
+- texto:
+    es: Que tiene $5$ acciones o más
+    en: That it has $5$ actions or more
+  correcta: true
+  porque:
+    es: Nunca se pasa.
+    en: It never exceeds it.
+- texto:
+    es: 'Nada: es solo una idea'
+    en: 'Nothing: it is only an idea'
+  porque:
+    es: Es admisible.
+    en: It is admissible.
+explicacion:
+  es: Quitar trabas solo puede acortar ([[heuristica-sin-borrar|heurística sin borrar]]).
+  en: Removing obstacles can only make it shorter ([[heuristica-sin-borrar|delete relaxation]]).

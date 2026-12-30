@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-hacia-atras
+- busqueda-hacia-delante
+enunciado:
+  es: ¿De dónde sale la búsqueda hacia atrás?
+  en: Where does backward search leave from?
+opciones:
+- texto:
+    es: De un plan al azar
+    en: From a random plan
+  porque:
+    es: Eso sería una búsqueda local.
+    en: That would be a local search.
+- texto:
+    es: De la acción más barata
+    en: From the cheapest action
+  porque:
+    es: No mira los costes.
+    en: It does not look at costs.
+- texto:
+    es: Del estado inicial
+    en: From the initial state
+  porque:
+    es: Eso es hacia delante.
+    en: That is forwards.
+- texto:
+    es: De la meta
+    en: From the goal
+  correcta: true
+  porque:
+    es: Y acaba en lo que ya se cumple.
+    en: And it ends at what already holds.
+explicacion:
+  es: Solo mira acciones que sirven para lo que falta ([[busqueda-hacia-atras|planificar hacia atrás]]).
+  en: It only looks at actions that are useful for what is needed ([[busqueda-hacia-atras|backward planning]]).

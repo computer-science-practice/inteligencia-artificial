@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- accion-strips
+enunciado:
+  es: Una acción necesita `p` y `q`. ¿En qué estado se puede hacer?
+  en: An action needs `p` and `q`. In which state can it be done?
+opciones:
+- texto:
+    es: En el que tiene `p` y `r`
+    en: In the one with `p` and `r`
+  porque:
+    es: Falta `q`.
+    en: '`q` is missing.'
+- texto:
+    es: En el que solo tiene `q`
+    en: In the one with only `q`
+  porque:
+    es: Falta `p`.
+    en: '`p` is missing.'
+- texto:
+    es: En el que tiene `p`, `q` y `r`
+    en: In the one with `p`, `q` and `r`
+  correcta: true
+  porque:
+    es: Están los dos requisitos.
+    en: Both preconditions are there.
+- texto:
+    es: En el que no tiene ninguno
+    en: In the one with none
+  porque:
+    es: Faltan los dos.
+    en: Both are missing.
+explicacion:
+  es: Los requisitos tienen que estar todos; puede haber más ([[accion-strips|acción]]).
+  en: All the preconditions must be there; there may be more ([[accion-strips|action]]).

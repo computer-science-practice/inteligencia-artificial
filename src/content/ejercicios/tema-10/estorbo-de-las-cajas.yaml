@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- submetas-que-chocan
+enunciado:
+  es: Se quiere `sobre(A, B)` y `sobre(B, C)` desde el dibujo. Alguien consigue primero `sobre(B, C)`
+    con una sola acción. ¿Cuántas acciones le faltan, como mínimo, desde ahí?
+  en: We want `on(A, B)` and `on(B, C)` from the drawing. Someone first achieves `on(B, C)` with a single
+    action. At least how many actions are left from there?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - '..'
+    - C.
+    - AB
+    piezas: ABC
+casillas:
+- respuesta: 4
+pistas:
+- es: 'Ahora hay una torre: `A` abajo, `C` en medio y `B` arriba.'
+  en: 'Now there is a tower: `A` at the bottom, `C` in the middle and `B` on top.'
+- es: Para mover `A` hay que quitar las dos de encima.
+  en: To move `A` you have to remove the two above.
+explicacion:
+  es: 'Bajar `B`, bajar `C`, apilar `B` sobre `C` y `A` sobre `B`: con la primera, $5$ en total, frente
+    a las $3$ del mejor plan ([[submetas-que-chocan|metas que se estorban]]).'
+  en: 'Lower `B`, lower `C`, stack `B` on `C` and `A` on `B`: with the first, $5$ in all, against the
+    $3$ of the best plan ([[submetas-que-chocan|goals that get in each other''s way]]).'

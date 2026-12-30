@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- plan-de-orden-parcial
+enunciado:
+  es: Dos robots se reparten un plan de orden parcial. ¿Qué acciones pueden hacer a la vez?
+  en: Two robots share a partial-order plan. Which actions can they do at the same time?
+opciones:
+- texto:
+    es: Dos cualesquiera, porque son dos robots
+    en: Any two, because there are two robots
+  porque:
+    es: Las flechas siguen mandando.
+    en: The arrows still rule.
+- texto:
+    es: Dos seguidas, unidas por una flecha
+    en: Two consecutive ones, joined by an arrow
+  porque:
+    es: La segunda espera a la primera.
+    en: The second waits for the first.
+- texto:
+    es: Solo la primera y la última del plan
+    en: Only the first and the last in the plan
+  porque:
+    es: La última espera a las demás.
+    en: The last one waits for the others.
+- texto:
+    es: Dos que no tengan un camino de flechas entre ellas
+    en: Two with no path of arrows between them
+  correcta: true
+  porque:
+    es: Ninguna espera a la otra.
+    en: Neither waits for the other.
+pistas:
+- es: Las flechas dicen quién espera a quién.
+  en: The arrows say who waits for whom.
+explicacion:
+  es: 'Y que no se estorben: el orden parcial ya lo tiene en cuenta ([[plan-de-orden-parcial|plan de orden
+    parcial]]).'
+  en: 'And they must not interfere: the partial order already takes that into account ([[plan-de-orden-parcial|partial-order
+    plan]]).'

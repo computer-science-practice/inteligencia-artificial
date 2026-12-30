@@ -1,0 +1,76 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- camino-critico
+enunciado:
+  es: Cada tarea empieza cuando acaban las que le llegan con una flecha. Escribe cuándo puede empezar
+    cada una como pronto y como tarde, sin retrasar el final.
+  en: Each task starts when those that reach it with an arrow have ended. Write the earliest and the latest
+    each one can start, without delaying the end.
+figura:
+  diagrama:
+    tipo: mapa
+    dirigido: true
+    vertices:
+      A:
+      - 0
+      - 0.8
+      B:
+      - 0
+      - 2
+      C:
+      - 1.7
+      - 0
+      D:
+      - 1.7
+      - 1.3
+      E:
+      - 1.7
+      - 2.5
+      F:
+      - 3.4
+      - 1.2
+    aristas: A-C A-D B-D B-E C-F D-F E-F
+    etiquetas:
+      A: 4 h
+      B: 1 h
+      C: 2 h
+      D: 3 h
+      E: 7 h
+      F: 3 h
+columnas:
+- ''
+- A
+- B
+- C
+- D
+- E
+- F
+filas:
+- - es: Más pronto
+    en: Earliest
+  - ?0
+  - ?0
+  - ?4
+  - ?4
+  - ?1
+  - ?8
+- - es: Más tarde
+    en: Latest
+  - ?1
+  - ?0
+  - ?6
+  - ?5
+  - ?1
+  - ?8
+casillas: num
+pistas:
+- es: 'Más pronto: el mayor de los finales de las anteriores.'
+  en: 'Earliest: the highest of the ends of the previous ones.'
+- es: 'Más tarde: el menor de los comienzos de las siguientes, menos lo que dura.'
+  en: 'Latest: the lowest of the starts of the following ones, minus how long it takes.'
+explicacion:
+  es: 'Total: $11$ horas. Camino crítico: `B-E-F`. Márgenes: `A`, $1$, `C`, $2$, `D`, $1$ ([[camino-critico|camino
+    crítico]]).'
+  en: 'Total: $11$ hours. Critical path: `B-E-F`. Slacks: `A`, $1$, `C`, $2$, `D`, $1$ ([[camino-critico|critical
+    path]]).'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- problema-de-planificacion
+- tipos-de-entorno
+enunciado:
+  es: Mientras Tilo va al almacén, alguien se lleva el cuadro. ¿Qué supuesto de la planificación de este
+    tema ha fallado?
+  en: While Tilo is on the way to the store, someone takes the painting. Which assumption of this topic's
+    planning has failed?
+opciones:
+- texto:
+    es: Que la meta puede tener varios hechos
+    en: That the goal can have several facts
+  porque:
+    es: Tampoco influye.
+    en: That has no influence either.
+- texto:
+    es: Que solo las acciones de Tilo cambian el estado
+    en: That only Tilo's actions change the state
+  correcta: true
+  porque:
+    es: El entorno era dinámico.
+    en: The environment was dynamic.
+- texto:
+    es: Que lo que no está escrito es falso
+    en: That whatever is not written is false
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Que cada acción tiene requisitos
+    en: That each action has preconditions
+  porque:
+    es: Eso sigue siendo así.
+    en: That is still so.
+pistas:
+- es: Piensa en los tipos de entorno del tema 1.
+  en: Think of the types of environment in topic 1.
+explicacion:
+  es: Un robot de verdad comprueba, y si algo no cuadra vuelve a planificar ([[problema-de-planificacion|problema
+    de planificación]]).
+  en: A real robot checks, and if something does not add up it plans again ([[problema-de-planificacion|planning
+    problem]]).

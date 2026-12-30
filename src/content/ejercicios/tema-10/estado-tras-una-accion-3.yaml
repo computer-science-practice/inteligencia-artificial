@@ -1,0 +1,30 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- accion-strips
+enunciado:
+  es: 'Ahora son verdad `q`, `t`. Se hace `a3`. ¿Qué hechos son verdad después?
+
+
+    | Acción | Requisitos | Añade | Quita |
+
+    |---|---|---|---|
+
+    | `a3` | `q`, `t` | `r`, `s` | `t` |'
+  en: 'Now `q`, `t` are true. `a3` is done. Which facts are true afterwards?
+
+
+    | Action | Preconditions | Adds | Removes |
+
+    |---|---|---|---|
+
+    | `a3` | `q`, `t` | `r`, `s` | `t` |'
+columnas:
+- es: Hechos
+  en: Facts
+filas:
+- - ?q, r, s
+casillas: conjunto
+explicacion:
+  es: Se quita `t` y se añade `r`, `s`; lo demás sigue igual ([[accion-strips|acción]]).
+  en: '`t` is removed and `r`, `s` is added; the rest stays the same ([[accion-strips|action]]).'

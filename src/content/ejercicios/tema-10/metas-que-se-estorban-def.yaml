@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- submetas-que-chocan
+enunciado:
+  es: ¿Cuándo se estorban dos partes de la meta?
+  en: When do two parts of the goal get in each other's way?
+opciones:
+- texto:
+    es: Cuando una es más larga que otra
+    en: When one takes longer than the other
+  porque:
+    es: Da igual lo largas que sean.
+    en: How long they are does not matter.
+- texto:
+    es: Cuando necesitan la misma acción
+    en: When they need the same action
+  porque:
+    es: Eso ayuda.
+    en: That helps.
+- texto:
+    es: Cuando no comparten ningún hecho
+    en: When they share no fact
+  porque:
+    es: Entonces no se molestan.
+    en: Then they do not interfere.
+- texto:
+    es: Cuando conseguir una deshace la otra
+    en: When achieving one undoes the other
+  correcta: true
+  porque:
+    es: No se pueden hacer una tras otra.
+    en: They cannot be done one after the other.
+explicacion:
+  es: Hay que mezclar sus acciones ([[submetas-que-chocan|metas que se estorban]]).
+  en: Their actions have to be mixed ([[submetas-que-chocan|goals that get in each other's way]]).

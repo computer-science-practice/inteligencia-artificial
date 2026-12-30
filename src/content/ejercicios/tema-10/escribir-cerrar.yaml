@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- accion-strips
+enunciado:
+  es: Tilo tiene la llave y está fuera de la sala, que está abierta. ¿Cómo se escribe `cerrar(sala)`?
+  en: Tilo has the key and is outside the room, which is open. How is `lock(room)` written?
+opciones:
+- texto:
+    es: Necesita `abierta(sala)`; añade `lleva(llave)` y no quita nada
+    en: Needs `open(room)`; adds `carries(key)` and removes nothing
+  porque:
+    es: Cerrar no da una llave.
+    en: Locking does not give you a key.
+- texto:
+    es: Necesita `lleva(llave)` y `abierta(sala)`; quita `abierta(sala)`
+    en: Needs `carries(key)` and `open(room)`; removes `open(room)`
+  correcta: true
+  porque:
+    es: No hace falta el hecho "cerrada".
+    en: No "locked" fact is needed.
+- texto:
+    es: Necesita `lleva(llave)`; quita `lleva(llave)` y `abierta(sala)`
+    en: Needs `carries(key)`; removes `carries(key)` and `open(room)`
+  porque:
+    es: La llave no se gasta.
+    en: The key is not used up.
+- texto:
+    es: Necesita `lleva(llave)`; añade `abierta(sala)` y no quita nada
+    en: Needs `carries(key)`; adds `open(room)` and removes nothing
+  porque:
+    es: Eso es abrir.
+    en: That is unlocking.
+pistas:
+- es: '"Cerrada" es que no aparezca `abierta(sala)`.'
+  en: '"Locked" means `open(room)` does not appear.'
+explicacion:
+  es: Se quita el hecho y ya está ([[accion-strips|acción]]).
+  en: The fact is removed and that is it ([[accion-strips|action]]).

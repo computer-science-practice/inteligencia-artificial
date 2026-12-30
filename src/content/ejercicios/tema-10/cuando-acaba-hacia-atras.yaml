@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-hacia-atras
+enunciado:
+  es: ¿Cuándo termina la búsqueda hacia atrás?
+  en: When does backward search end?
+opciones:
+- texto:
+    es: Cuando se han usado todas las acciones
+    en: When all the actions have been used
+  porque:
+    es: Muchas no hacen falta.
+    en: Many are not needed.
+- texto:
+    es: Cuando se llega a la meta
+    en: When the goal is reached
+  porque:
+    es: De ahí se sale.
+    en: That is where you leave from.
+- texto:
+    es: Cuando no queda ningún hecho por mirar
+    en: When there is no fact left to look at
+  porque:
+    es: Pueden quedar, si ya son verdad.
+    en: Some may be left, if they are already true.
+- texto:
+    es: Cuando lo que falta ya se cumple al principio
+    en: When what is needed already holds at the start
+  correcta: true
+  porque:
+    es: No hay que hacer nada más antes.
+    en: Nothing else has to be done before.
+explicacion:
+  es: Lo que falta tiene que estar contenido en el inicio ([[busqueda-hacia-atras|planificar hacia atrás]]).
+  en: What is needed must be contained in the start ([[busqueda-hacia-atras|backward planning]]).

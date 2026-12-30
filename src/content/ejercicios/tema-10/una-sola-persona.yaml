@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- camino-critico
+- plan-de-orden-parcial
+enunciado:
+  es: Cinco tareas duran $3$, $2$, $2$, $1$ y $1$ horas, y el camino crítico suma $6$. Si solo hay **una**
+    persona, ¿cuánto se tarda?
+  en: Five tasks take $3$, $2$, $2$, $1$ and $1$ hours, and the critical path adds up to $6$. If there
+    is only **one** person, how long does it take?
+casillas:
+- respuesta: 9
+pistas:
+- es: No se puede trabajar en dos a la vez.
+  en: Two cannot be worked on at once.
+explicacion:
+  es: 'Todas seguidas: $3 + 2 + 2 + 1 + 1 = 9$. El camino crítico supone que hay gente de sobra ([[camino-critico|camino
+    crítico]]).'
+  en: 'One after another: $3 + 2 + 2 + 1 + 1 = 9$. The critical path assumes there are enough people ([[camino-critico|critical
+    path]]).'

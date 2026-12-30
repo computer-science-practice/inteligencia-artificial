@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-hacia-atras
+enunciado:
+  es: Hacia atrás, un nodo no es un estado completo. ¿Qué es?
+  en: Going backwards, a node is not a complete state. What is it?
+opciones:
+- texto:
+    es: Los hechos que tienen que cumplirse; de los demás no dice nada
+    en: The facts that must hold; it says nothing about the others
+  correcta: true
+  porque:
+    es: Representa a muchos estados a la vez.
+    en: It stands for many states at once.
+- texto:
+    es: Los hechos que son verdad; los demás son falsos
+    en: The facts that are true; the others are false
+  porque:
+    es: Eso es un estado, hacia delante.
+    en: That is a state, going forwards.
+- texto:
+    es: Las acciones que todavía no se han usado en el plan
+    en: The actions not used in the plan yet
+  porque:
+    es: Una acción se puede repetir.
+    en: An action can be repeated.
+- texto:
+    es: Los hechos que hay que quitar antes de llegar a la meta
+    en: The facts to be removed before reaching the goal
+  porque:
+    es: Son los que hacen falta.
+    en: They are the ones needed.
+pistas:
+- es: La meta tampoco describe todo el estado.
+  en: The goal does not describe the whole state either.
+explicacion:
+  es: Por eso se mira si está **contenido** en el inicio ([[busqueda-hacia-atras|planificar hacia atrás]]).
+  en: That is why you check whether it is **contained** in the start ([[busqueda-hacia-atras|backward
+    planning]]).

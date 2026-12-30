@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- accion-strips
+enunciado:
+  es: Una acción no menciona el hecho `p`, que ahora es verdad. ¿Qué pasa con `p` al hacerla?
+  en: An action does not mention the fact `p`, which is true now. What happens to `p` when it is done?
+opciones:
+- texto:
+    es: Pasa a ser falso
+    en: It becomes false
+  porque:
+    es: Tendría que quitarlo.
+    en: It would have to remove it.
+- texto:
+    es: Impide hacer la acción
+    en: It prevents the action
+  porque:
+    es: Que sobren hechos no estorba.
+    en: Extra facts are not in the way.
+- texto:
+    es: Deja de saberse
+    en: It becomes unknown
+  porque:
+    es: El estado siempre se sabe.
+    en: The state is always known.
+- texto:
+    es: Sigue siendo verdad
+    en: It stays true
+  correcta: true
+  porque:
+    es: Solo cambia lo que está en las listas.
+    en: Only what is in the lists changes.
+explicacion:
+  es: Lo que no se menciona, no cambia ([[accion-strips|acción]]).
+  en: What is not mentioned does not change ([[accion-strips|action]]).

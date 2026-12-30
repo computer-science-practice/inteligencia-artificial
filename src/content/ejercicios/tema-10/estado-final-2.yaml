@@ -1,0 +1,46 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- accion-strips
+enunciado:
+  es: 'Al principio son verdad `t`, `u`. Se hacen, por orden, `a2`, `a3`, `a5`. ¿Qué hechos son verdad
+    después de cada una?
+
+
+    | Acción | Requisitos | Añade | Quita |
+
+    |---|---|---|---|
+
+    | `a2` | `t` | `q` | `t` |
+
+    | `a3` | `u` | `s`, `t` | `u` |
+
+    | `a5` | `q`, `t` | `p` | `t` |'
+  en: 'At the start `t`, `u` are true. `a2`, `a3`, `a5` are done, in that order. Which facts are true
+    after each one?
+
+
+    | Action | Preconditions | Adds | Removes |
+
+    |---|---|---|---|
+
+    | `a2` | `t` | `q` | `t` |
+
+    | `a3` | `u` | `s`, `t` | `u` |
+
+    | `a5` | `q`, `t` | `p` | `t` |'
+columnas:
+- a2
+- a3
+- a5
+filas:
+- - ?q, u
+  - ?q, s, t
+  - ?p, q, s
+casillas: conjunto
+pistas:
+- es: Primero quita y después añade.
+  en: First remove and then add.
+explicacion:
+  es: Al final son verdad `p`, `q`, `s` ([[accion-strips|acción]]).
+  en: At the end `p`, `q`, `s` are true ([[accion-strips|action]]).

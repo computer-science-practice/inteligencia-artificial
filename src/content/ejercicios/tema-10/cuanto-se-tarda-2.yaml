@@ -1,0 +1,37 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- camino-critico
+enunciado:
+  es: Cada tarea dura lo que pone a su lado y empieza cuando acaban las que le llegan con una flecha.
+    ¿Cuántas horas se tarda en todo, si se puede trabajar en varias a la vez?
+  en: Each task takes the time next to it and starts when those that reach it with an arrow have ended.
+    How many hours does everything take, if several can be worked on at once?
+figura:
+  diagrama:
+    tipo: mapa
+    dirigido: true
+    vertices:
+      A:
+      - 0
+      - 0.7
+      B:
+      - 1.6
+      - 0
+      C:
+      - 1.6
+      - 1.4
+      D:
+      - 3.2
+      - 0.7
+    aristas: A-B A-C B-D C-D
+    etiquetas:
+      A: 2 h
+      B: 4 h
+      C: 1 h
+      D: 3 h
+casillas:
+- respuesta: 9
+explicacion:
+  es: 'El camino más largo es `A-B-D`: $2 + 4 + 3 = 9$ ([[camino-critico|camino crítico]]).'
+  en: 'The longest path is `A-B-D`: $2 + 4 + 3 = 9$ ([[camino-critico|critical path]]).'

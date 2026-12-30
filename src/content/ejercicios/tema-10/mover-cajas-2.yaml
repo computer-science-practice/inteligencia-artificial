@@ -1,0 +1,35 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-hacia-delante
+- accion-strips
+enunciado:
+  es: '`bajar(x, y)` pone en el suelo la caja `x`, que está encima de `y`; `apilar(x, y)` pone sobre `y`
+    la caja `x`, que está en el suelo. Las dos cajas tienen que estar libres por arriba.
+
+
+    Se parte del dibujo y se quiere que queden así: `sobre(A, B)`, `sobre(C, A)` y `suelo(B)`. ¿Cuántas
+    acciones hacen falta como mínimo?'
+  en: '`lower(x, y)` puts on the floor box `x`, which is on top of `y`; `stack(x, y)` puts on `y` box
+    `x`, which is on the floor. Both boxes must be clear on top.
+
+
+    We start from the drawing and want them to end up like this: `on(A, B)`, `on(C, A)` and `floor(B)`.
+    What is the minimum number of actions needed?'
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - '..'
+    - C.
+    - AB
+    piezas: ABC
+casillas:
+- respuesta: 3
+pistas:
+- es: Para mover una caja apilada hay que bajarla antes al suelo.
+  en: To move a stacked box you first have to lower it to the floor.
+explicacion:
+  es: 'Por ejemplo: `bajar(C, A)`, `apilar(A, B)`, `apilar(C, A)` ([[busqueda-hacia-delante|planificar
+    hacia delante]]).'
+  en: 'For example: `lower(C, A)`, `stack(A, B)`, `stack(C, A)` ([[busqueda-hacia-delante|forward planning]]).'

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- camino-critico
+enunciado:
+  es: Una tarea espera a otras tres, que acaban a las $4$, a las $9$ y a las $6$ horas. Dura $3$ horas.
+    ¿Cuándo acaba como pronto?
+  en: A task waits for three others, which end at $4$, $9$ and $6$ hours. It takes $3$ hours. When does
+    it end at the earliest?
+casillas:
+- respuesta: 12
+pistas:
+- es: Tiene que esperar a la última.
+  en: It has to wait for the last one.
+explicacion:
+  es: Empieza a las $9$ y acaba a las $9 + 3 = 12$ ([[camino-critico|camino crítico]]).
+  en: It starts at $9$ and ends at $9 + 3 = 12$ ([[camino-critico|critical path]]).

@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- problema-de-planificacion
+enunciado:
+  es: Hay $8$ hechos que pueden ser verdad o no. ¿Cuántos estados distintos se pueden escribir, como mucho?
+  en: There are $8$ facts that can be true or not. At most, how many different states can be written?
+casillas:
+- respuesta: 256
+explicacion:
+  es: $2^8 = 256$ ([[problema-de-planificacion|problema de planificación]]).
+  en: $2^8 = 256$ ([[problema-de-planificacion|planning problem]]).

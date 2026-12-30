@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- accion-strips
+enunciado:
+  es: Aquí los requisitos solo pueden pedir que un hecho sea verdad. Una acción necesita que la sala esté
+    **vacía**, y solo hay hechos como `está(o, sala)`. ¿Cómo se arregla?
+  en: Here preconditions can only ask for a fact to be true. An action needs the room to be **empty**,
+    and there are only facts like `is(o, room)`. How is this fixed?
+opciones:
+- texto:
+    es: Escribiendo todos los objetos que no están en la sala como requisitos
+    en: Writing all the objects not in the room as preconditions
+  porque:
+    es: Solo se pueden pedir hechos verdaderos.
+    en: Only true facts can be asked for.
+- texto:
+    es: Quitando de la acción todos los hechos `está(o, sala)` posibles
+    en: Making the action remove every possible fact `is(o, room)`
+  porque:
+    es: Haría desaparecer los objetos.
+    en: It would make the objects vanish.
+- texto:
+    es: Con un hecho `vacía(sala)` que las demás acciones mantengan al día
+    en: With a fact `empty(room)` that the other actions keep up to date
+  correcta: true
+  porque:
+    es: Dejar algo lo quita.
+    en: Dropping something removes it.
+- texto:
+    es: 'No hace falta nada: lo que no está escrito ya es falso'
+    en: 'Nothing is needed: whatever is not written is already false'
+  porque:
+    es: Pero la acción no lo comprobaría.
+    en: But the action would not check it.
+pistas:
+- es: ¿Qué hecho verdadero diría lo mismo?
+  en: Which true fact would say the same?
+explicacion:
+  es: Es lo mismo que `libre(x)` con las cajas ([[accion-strips|acción]]).
+  en: It is the same as `clear(x)` with the boxes ([[accion-strips|action]]).

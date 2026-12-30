@@ -1,0 +1,46 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- heuristica-sin-borrar
+enunciado:
+  es: '`bajar(x, y)` pone en el suelo la caja `x`, que está encima de `y`; `apilar(x, y)` pone sobre `y`
+    la caja `x`, que está en el suelo. Las dos cajas tienen que estar libres por arriba.
+
+
+    Se parte del dibujo y se quiere que queden así: `sobre(A, C)`, `sobre(C, B)`, `suelo(B)` y `suelo(D)`.
+    ¿Cuántas acciones hacen falta, y cuántas dice la heurística sin borrar?'
+  en: '`lower(x, y)` puts on the floor box `x`, which is on top of `y`; `stack(x, y)` puts on `y` box
+    `x`, which is on the floor. Both boxes must be clear on top.
+
+
+    We start from the drawing and want them to end up like this: `on(A, C)`, `on(C, B)`, `floor(B)` and
+    `floor(D)`. How many actions are needed, and how many does the delete-relaxation heuristic say?'
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - A
+    - C
+    - D
+    - B
+    piezas: ABCD
+casillas:
+- nombre:
+    es: de verdad
+    en: really
+  respuesta: 5
+- nombre:
+    es: heurística
+    en: heuristic
+  respuesta: 4
+pistas:
+- es: Encuentra primero el plan de verdad.
+  en: Find the real plan first.
+- es: Sin borrar, lo que hay al principio sigue valiendo hasta el final.
+  en: Without deleting, what is there at the start still holds at the end.
+explicacion:
+  es: 'De verdad: `bajar(A, C)`, `bajar(C, D)`, `bajar(D, B)`, `apilar(C, B)`, `apilar(A, C)`. Sin borrar:
+    `bajar(A, C)`, `bajar(C, D)`, `bajar(D, B)`, `apilar(C, B)` ([[heuristica-sin-borrar|heurística sin
+    borrar]]).'
+  en: 'Really: `lower(A, C)`, `lower(C, D)`, `lower(D, B)`, `stack(C, B)`, `stack(A, C)`. Without deleting:
+    `lower(A, C)`, `lower(C, D)`, `lower(D, B)`, `stack(C, B)` ([[heuristica-sin-borrar|delete relaxation]]).'

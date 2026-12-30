@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-hacia-atras
+- busqueda-hacia-delante
+enunciado:
+  es: Hay $500$ acciones que se pueden hacer desde el principio, pero solo $2$ consiguen algo de la meta.
+    ¿Por dónde parece mejor buscar?
+  en: There are $500$ actions that can be done from the start, but only $2$ achieve something in the goal.
+    Which way does it seem better to search?
+opciones:
+- texto:
+    es: 'Hacia delante: hay más acciones donde elegir'
+    en: 'Forwards: there are more actions to choose from'
+  porque:
+    es: Eso es justo el problema.
+    en: That is precisely the problem.
+- texto:
+    es: 'Da igual: las dos miran los mismos estados'
+    en: 'No difference: both look at the same states'
+  porque:
+    es: Miran cosas muy distintas.
+    en: They look at very different things.
+- texto:
+    es: 'Hacia delante: es la única que da un plan válido'
+    en: 'Forwards: it is the only one that gives a valid plan'
+  porque:
+    es: Las dos lo dan.
+    en: Both do.
+- texto:
+    es: 'Hacia atrás: se abren muchas menos ramas'
+    en: 'Backwards: far fewer branches are opened'
+  correcta: true
+  porque:
+    es: Solo mira lo que sirve.
+    en: It only looks at what is useful.
+pistas:
+- es: Compara el número de hijos de cada nodo.
+  en: Compare the number of children of each node.
+explicacion:
+  es: Cuenta el factor de ramificación en cada dirección ([[busqueda-hacia-atras|planificar hacia atrás]]).
+  en: What counts is the branching factor in each direction ([[busqueda-hacia-atras|backward planning]]).
