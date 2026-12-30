@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- ganancia-de-informacion
+- podar-un-arbol
+enunciado:
+  es: Al construir un árbol para saber qué clientes se irán, el atributo con más ganancia es el **número
+    de teléfono**. ¿Qué se hace?
+  en: When building a tree to find out which customers will leave, the attribute with the highest gain
+    is the **phone number**. What do you do?
+opciones:
+- texto:
+    es: 'Quitarlo: separa a cada uno, pero no dice nada de otros clientes'
+    en: 'Remove it: it separates each one, but says nothing about other customers'
+  correcta: true
+  porque:
+    es: Cada valor sale una sola vez.
+    en: Each value appears only once.
+- texto:
+    es: Dejarlo para el último nivel, donde ya no quedan más atributos
+    en: Leave it for the last level, where there are no more attributes left
+  porque:
+    es: Seguiría aprendiendo de memoria.
+    en: It would still be learning by heart.
+- texto:
+    es: Ponerlo en la raíz, porque el método elige siempre la mayor ganancia
+    en: Put it at the root, because the method always chooses the highest gain
+  porque:
+    es: El método lo haría, y saldría un árbol inútil.
+    en: The method would do so, and give a useless tree.
+- texto:
+    es: Normalizarlo de $0$ a $1$ para que pese lo mismo que los demás
+    en: Normalise it from $0$ to $1$ so that it weighs the same as the others
+  porque:
+    es: Un árbol no usa distancias.
+    en: A tree does not use distances.
+pistas:
+- es: ¿Servirá esa pregunta para un cliente nuevo?
+  en: Will that question be any use for a new customer?
+explicacion:
+  es: Los atributos con muchos valores tienen ventaja en la ganancia ([[ganancia-de-informacion|ganancia]]).
+  en: Attributes with many values have an advantage in the gain ([[ganancia-de-informacion|gain]]).

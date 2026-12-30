@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- podar-un-arbol
+enunciado:
+  es: Un árbol de $14$ niveles acierta el $100 \%$ en entrenamiento y el $71 \%$ en validación. Limitado
+    a $4$ niveles, acierta el $86 \%$ y el $83 \%$. ¿Cuál se usa?
+  en: A tree with $14$ levels gets $100 \%$ right in training and $71 \%$ in validation. Limited to $4$
+    levels, it gets $86 \%$ and $83 \%$. Which one is used?
+opciones:
+- texto:
+    es: 'El de $4$: falla menos con casos nuevos'
+    en: 'The one with $4$: it fails less with new cases'
+  correcta: true
+  porque:
+    es: $83 \%$ frente a $71 \%$.
+    en: $83 \%$ against $71 \%$.
+- texto:
+    es: 'El de $14$: acierta todos los ejemplos'
+    en: 'The one with $14$: it gets every example right'
+  porque:
+    es: Se los ha aprendido de memoria.
+    en: It has learnt them by heart.
+- texto:
+    es: 'El de $14$: la media de los dos es mayor'
+    en: 'The one with $14$: the average of the two is higher'
+  porque:
+    es: El entrenamiento no cuenta para elegir.
+    en: Training does not count for choosing.
+- texto:
+    es: 'Ninguno: hay que probar con $20$ niveles'
+    en: 'Neither: $20$ levels should be tried'
+  porque:
+    es: Sobreajustaría todavía más.
+    en: It would overfit even more.
+pistas:
+- es: Se elige con la validación.
+  en: You choose with validation.
+explicacion:
+  es: Los diez niveles de más solo explicaban casualidades ([[podar-un-arbol|podar]]).
+  en: The ten extra levels only explained coincidences ([[podar-un-arbol|pruning]]).

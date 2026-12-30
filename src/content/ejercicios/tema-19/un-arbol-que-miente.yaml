@@ -1,0 +1,38 @@
+tipo: test
+dificultad: alta
+conceptos:
+- podar-un-arbol
+- sobreajuste
+enunciado:
+  es: Se entrenan dos árboles con dos mitades al azar de los mismos datos, y salen con raíces **distintas**
+    y respuestas distintas en uno de cada cuatro casos. ¿Qué indica?
+  en: Two trees are trained with two random halves of the same data, and they come out with **different**
+    roots and different answers in one of every four cases. What does it indicate?
+opciones:
+- texto:
+    es: Los datos no sirven para nada, porque un buen atributo saldría siempre en la raíz
+    en: The data is useless, because a good attribute would always come out at the root
+  porque:
+    es: Pueden ser dos atributos muy igualados.
+    en: They may be two very close attributes.
+- texto:
+    es: 'Uno de los dos está mal programado: con los mismos atributos la raíz tiene que ser la misma'
+    en: 'One of the two is badly programmed: with the same attributes the root has to be the same'
+  porque:
+    es: Los ejemplos eran otros.
+    en: The examples were different.
+- texto:
+    es: 'Dependen demasiado de los datos que les tocan: convendría un bosque o árboles más bajos'
+    en: 'They depend too much on the data they get: a forest or shallower trees would be better'
+  correcta: true
+  porque:
+    es: Cambian con cada muestra.
+    en: They change with each sample.
+pistas:
+- es: ¿Qué ha cambiado entre un entrenamiento y otro?
+  en: What changed between one training and the other?
+explicacion:
+  es: 'Un cambio pequeño arriba cambia todo lo de abajo: es el punto débil de un árbol solo ([[podar-un-arbol|bosque
+    aleatorio]]).'
+  en: 'A small change at the top changes everything below: it is the weak point of a single tree ([[podar-un-arbol|random
+    forest]]).'

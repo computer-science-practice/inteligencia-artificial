@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- vecinos-mas-cercanos
+enunciado:
+  es: Hay $900$ ejemplos guardados. ¿Cuántas distancias se calculan para clasificar un caso nuevo con
+    $k = 7$, si se mira todo?
+  en: There are $900$ examples stored. How many distances are worked out to classify a new case with $k
+    = 7$, if everything is looked at?
+casillas:
+- respuesta: 900
+explicacion:
+  es: Hay que medirlas todas para saber cuáles son las $7$ menores ([[vecinos-mas-cercanos|vecinos más
+    cercanos]]).
+  en: They all have to be measured to know which are the $7$ smallest ([[vecinos-mas-cercanos|nearest
+    neighbours]]).

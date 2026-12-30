@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- arbol-de-decision
+- construir-el-arbol
+enunciado:
+  es: Un árbol completo de sí o no tiene $64$ hojas, todas a la misma altura. ¿Cuántas preguntas se hacen
+    para clasificar un caso? ¿Cuántas comparaciones de distancia harían los vecinos con $6400$ ejemplos?
+  en: A complete yes-or-no tree has $64$ leaves, all at the same depth. How many questions are asked to
+    classify a case? How many distances would the neighbours measure with $6400$ examples?
+casillas:
+- nombre:
+    es: preguntas
+    en: questions
+  respuesta: 6
+- nombre:
+    es: distancias
+    en: distances
+  respuesta: 6400
+pistas:
+- es: Cada pregunta divide por dos las hojas que quedan.
+  en: Each question halves the leaves that are left.
+explicacion:
+  es: '$2^6 = 64$: seis preguntas contra $6400$ distancias ([[arbol-de-decision|árbol de decisión]]).'
+  en: '$2^6 = 64$: six questions against $6400$ distances ([[arbol-de-decision|decision tree]]).'

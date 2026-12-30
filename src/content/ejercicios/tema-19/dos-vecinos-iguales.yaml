@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- vecinos-mas-cercanos
+enunciado:
+  es: Con $k = 2$, los vecinos son `A` y `B`. ¿Qué forma de desempatar tiene más sentido?
+  en: With $k = 2$, the neighbours are `A` and `B`. Which way of breaking the tie makes most sense?
+opciones:
+- texto:
+    es: Dar siempre la clase `A`, por orden alfabético
+    en: Always give class `A`, in alphabetical order
+  porque:
+    es: El nombre no dice nada.
+    en: The name says nothing.
+- texto:
+    es: Repetir la cuenta hasta que salga otro resultado
+    en: Repeat the calculation until another result comes out
+  porque:
+    es: Saldría siempre lo mismo.
+    en: It would always come out the same.
+- texto:
+    es: Contestar que ese caso no es de ninguna clase
+    en: Answer that the case belongs to neither class
+  porque:
+    es: Es de una de las dos.
+    en: It belongs to one of the two.
+- texto:
+    es: Dar la clase del más cercano de los dos
+    en: Give the class of the nearer of the two
+  correcta: true
+  porque:
+    es: Es el que más se parece.
+    en: It is the most similar one.
+pistas:
+- es: ¿Qué más se sabe de los vecinos, además de su clase?
+  en: What else is known about the neighbours, besides their class?
+explicacion:
+  es: Lo mismo se consigue con votos según la distancia, o con un $k$ impar ([[vecinos-mas-cercanos|vecinos
+    más cercanos]]).
+  en: The same is achieved with votes according to distance, or with an odd $k$ ([[vecinos-mas-cercanos|nearest
+    neighbours]]).

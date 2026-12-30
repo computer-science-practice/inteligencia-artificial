@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- podar-un-arbol
+enunciado:
+  es: ¿Para qué se **poda** un árbol de decisión?
+  en: Why is a decision tree **pruned**?
+opciones:
+- texto:
+    es: Para que falle menos con casos nuevos
+    en: So that it fails less with new cases
+  correcta: true
+  porque:
+    es: Quita ramas que explican casualidades.
+    en: It removes branches that explain coincidences.
+- texto:
+    es: Para que use todos los atributos
+    en: So that it uses all the attributes
+  porque:
+    es: Suele usar menos.
+    en: It usually uses fewer.
+- texto:
+    es: Para que acierte más en entrenamiento
+    en: So that it gets more right in training
+  porque:
+    es: Ahí suele acertar algo menos.
+    en: There it usually gets slightly fewer right.
+- texto:
+    es: Para que se construya más deprisa
+    en: So that it is built faster
+  porque:
+    es: Se poda después de construirlo.
+    en: It is pruned after being built.
+explicacion:
+  es: Es una defensa contra el sobreajuste ([[podar-un-arbol|podar]]).
+  en: It is a defence against overfitting ([[podar-un-arbol|pruning]]).

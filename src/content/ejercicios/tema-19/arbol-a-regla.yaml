@@ -1,0 +1,61 @@
+tipo: test
+dificultad: media
+conceptos:
+- arbol-de-decision
+enunciado:
+  es: Mira el árbol. ¿Qué regla sale del camino que acaba en "no"?
+  en: Look at the tree. Which rule comes from the path that ends in "no"?
+figura:
+  diagrama:
+    tipo: arbol
+    forma: caja
+    raiz:
+      n: talla|fit
+      h:
+      - n: color|colour
+        e: L|L
+        h:
+        - n: sí|yes
+          e: verde|green
+          marca: true
+        - n: no|no
+          e: rojo|red
+          marca: true
+      - n: sí|yes
+        e: M|M
+        marca: true
+      - n: sí|yes
+        e: S|S
+        marca: true
+opciones:
+- texto:
+    es: Si no se vende, la talla es L y el color, rojo
+    en: If it is not sold, the fit is L and the colour, red
+  porque:
+    es: Está al revés.
+    en: It is the wrong way round.
+- texto:
+    es: Si el color es rojo, entonces no
+    en: If the colour is red, then no
+  porque:
+    es: Falta la talla.
+    en: The fit is missing.
+- texto:
+    es: Si la talla es L y el color, rojo, entonces no
+    en: If the fit is L and the colour, red, then no
+  correcta: true
+  porque:
+    es: Los dos pasos del camino, con "y".
+    en: Both steps of the path, with "and".
+- texto:
+    es: Si la talla es L o el color es rojo, entonces no
+    en: If the fit is L or the colour is red, then no
+  porque:
+    es: Una S roja da sí.
+    en: A red S gives yes.
+pistas:
+- es: Baja desde la raíz y une cada respuesta con "y".
+  en: Go down from the root and join each answer with "and".
+explicacion:
+  es: Un camino, una regla, como en los sistemas de reglas ([[arbol-de-decision|árbol de decisión]]).
+  en: One path, one rule, as in rule-based systems ([[arbol-de-decision|decision tree]]).

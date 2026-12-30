@@ -1,0 +1,55 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- ganancia-de-informacion
+- construir-el-arbol
+enunciado:
+  es: 'Un grupo tiene $8$ "sí" y $8$ "no". Dos atributos lo reparten así:
+
+
+    |  | parte 1 | parte 2 |
+
+    |---|---|---|
+
+    | P | $6$ sí, $2$ no | $2$ sí, $6$ no |
+
+    | Q | $4$ sí, $0$ no | $4$ sí, $8$ no |
+
+
+    ¿Cuántos aciertos tiene cada uno, y qué ganancia (con tres decimales)?'
+  en: 'A group has $8$ "yes" and $8$ "no". Two attributes split it like this:
+
+
+    |  | part 1 | part 2 |
+
+    |---|---|---|
+
+    | P | $6$ yes, $2$ no | $2$ yes, $6$ no |
+
+    | Q | $4$ yes, $0$ no | $4$ yes, $8$ no |
+
+
+    How many hits does each one have, and what gain (with three decimals)?'
+columnas:
+- ''
+- es: aciertos
+  en: hits
+- es: ganancia
+  en: gain
+filas:
+- - P
+  - ?12
+  - ?0,189
+- - Q
+  - ?12
+  - ?0,311
+casillas: num
+titulos: true
+pistas:
+- es: La entropía de $6$ y $2$ es $0{,}811$; la de $4$ y $8$, $0{,}918$.
+  en: The entropy of $6$ and $2$ is $0{,}811$; that of $4$ and $8$, $0{,}918$.
+explicacion:
+  es: 'Los dos aciertan $12$. Pero Q deja una parte resuelta del todo, y su ganancia es mayor: $1 - \frac{12}{16}
+    · 0{,}918 ≈ 0{,}311$ frente a $1 - 0{,}811 = 0{,}189$ ([[ganancia-de-informacion|ganancia]]).'
+  en: 'Both get $12$ right. But Q leaves one part completely settled, and its gain is higher: $1 - \frac{12}{16}
+    · 0{,}918 ≈ 0{,}311$ against $1 - 0{,}811 = 0{,}189$ ([[ganancia-de-informacion|gain]]).'

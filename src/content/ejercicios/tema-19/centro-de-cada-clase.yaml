@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- vecinos-mas-cercanos
+- distancias
+enunciado:
+  es: Para no guardar todos los datos, se guarda solo el **centro** (la media) de cada clase. Los `A`
+    son $(1, 1)$, $(3, 1)$ y $(2, 4)$; los `B`, $(6, 5)$, $(8, 7)$ y $(7, 3)$. ¿Cuál es la distancia **al
+    cuadrado** de $(4, 4)$ a cada centro?
+  en: So as not to keep all the data, only the **centre** (the average) of each class is kept. The `A`
+    are $(1, 1)$, $(3, 1)$ and $(2, 4)$; the `B`, $(6, 5)$, $(8, 7)$ and $(7, 3)$. What is the **squared**
+    distance from $(4, 4)$ to each centre?
+casillas:
+- nombre:
+    es: al centro A
+    en: to centre A
+  respuesta: 8
+- nombre:
+    es: al centro B
+    en: to centre B
+  respuesta: 10
+pistas:
+- es: 'Haz primero las dos medias: una por cada coordenada.'
+  en: 'First work out the two averages: one for each coordinate.'
+explicacion:
+  es: 'Centros $(2, 2)$ y $(7, 5)$: $4 + 4 = 8$ y $9 + 1 = 10$. Saldría `A`, con solo dos distancias ([[distancias|distancias]]).'
+  en: 'Centres $(2, 2)$ and $(7, 5)$: $4 + 4 = 8$ and $9 + 1 = 10$. It would come out `A`, with only two
+    distances ([[distancias|distances]]).'

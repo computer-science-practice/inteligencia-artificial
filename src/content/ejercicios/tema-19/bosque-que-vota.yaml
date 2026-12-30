@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- podar-un-arbol
+enunciado:
+  es: Tres árboles aciertan cada uno el $80 \%$, y sus fallos son **independientes**. Votan entre dos
+    clases. ¿Qué porcentaje acierta la mayoría?
+  en: Three trees each get $80 \%$ right, and their mistakes are **independent**. They vote between two
+    classes. What percentage does the majority get right?
+casillas:
+- respuesta: 89.6
+pistas:
+- es: Aciertan los tres, o justo dos de los tres.
+  en: All three are right, or exactly two of the three.
+explicacion:
+  es: '$0{,}8^3 + 3 · 0{,}8^2 · 0{,}2 = 0{,}512 + 0{,}384 = 0{,}896$. Si fallaran siempre en los mismos
+    casos, no se ganaría nada: por eso cada uno ve datos distintos ([[podar-un-arbol|bosque aleatorio]]).'
+  en: '$0{,}8^3 + 3 · 0{,}8^2 · 0{,}2 = 0{,}512 + 0{,}384 = 0{,}896$. If they always failed on the same
+    cases, nothing would be gained: that is why each one sees different data ([[podar-un-arbol|random
+    forest]]).'

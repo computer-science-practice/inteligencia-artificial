@@ -1,0 +1,78 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- construir-el-arbol
+- arbol-de-decision
+enunciado:
+  es: 'Perros de un refugio, y si comen pienso especial:
+
+
+    | tamaño | pelo | edad | ¿especial? |
+
+    |---|---|---|---|
+
+    | pequeño | corto | joven | no |
+
+    | grande | corto | joven | no |
+
+    | pequeño | corto | cachorro | no |
+
+    | grande | largo | mayor | sí |
+
+    | pequeño | largo | joven | no |
+
+    | grande | corto | cachorro | sí |
+
+    | pequeño | largo | cachorro | no |
+
+    | pequeño | largo | mayor | sí |
+
+
+    Con cada atributo se hacen grupos, y cada grupo dice su clase más frecuente. ¿Cuántos ejemplos de
+    los 8 se aciertan con cada uno?'
+  en: 'Dogs in a shelter, and whether they eat special food:
+
+
+    | size | coat | age | special? |
+
+    |---|---|---|---|
+
+    | small | short | young | no |
+
+    | large | short | young | no |
+
+    | small | short | puppy | no |
+
+    | large | long | old | yes |
+
+    | small | long | young | no |
+
+    | large | short | puppy | yes |
+
+    | small | long | puppy | no |
+
+    | small | long | old | yes |
+
+
+    Groups are made with each attribute, and each group says its most frequent class. How many of the
+    8 examples are right with each one?'
+columnas:
+- es: tamaño
+  en: size
+- es: pelo
+  en: coat
+- es: edad
+  en: age
+filas:
+- - ?6
+  - ?5
+  - ?7
+casillas: num
+pistas:
+- es: En cada valor del atributo, cuenta los "sí" y los "no", y quédate con el mayor.
+  en: For each value of the attribute, count the "yes" and the "no", and keep the larger.
+explicacion:
+  es: 'El que más separa es "edad": joven, 0 sí y 3 no; cachorro, 1 sí y 2 no; mayor, 2 sí y 0 no ([[construir-el-arbol|construir
+    el árbol]]).'
+  en: 'The one that separates best is "age": young, 0 yes and 3 no; puppy, 1 yes and 2 no; old, 2 yes
+    and 0 no ([[construir-el-arbol|building the tree]]).'

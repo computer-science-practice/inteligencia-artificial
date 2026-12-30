@@ -1,0 +1,76 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- ganancia-de-informacion
+- construir-el-arbol
+enunciado:
+  es: 'Camisetas de una tienda, y si se vendieron:
+
+
+    | color | talla | rebajado | ¿vendida? |
+
+    |---|---|---|---|
+
+    | verde | L | no | sí |
+
+    | verde | M | sí | sí |
+
+    | verde | S | no | sí |
+
+    | verde | M | no | sí |
+
+    | rojo | S | no | sí |
+
+    | rojo | L | sí | no |
+
+    | rojo | L | no | no |
+
+    | rojo | M | no | sí |
+
+
+    ¿Cuál es la ganancia de información de cada atributo? Usa tres decimales.'
+  en: 'T-shirts in a shop, and whether they were sold:
+
+
+    | colour | fit | on sale | sold? |
+
+    |---|---|---|---|
+
+    | green | L | no | yes |
+
+    | green | M | yes | yes |
+
+    | green | S | no | yes |
+
+    | green | M | no | yes |
+
+    | red | S | no | yes |
+
+    | red | L | yes | no |
+
+    | red | L | no | no |
+
+    | red | M | no | yes |
+
+
+    What is the information gain of each attribute? Use three decimals.'
+columnas:
+- es: color
+  en: colour
+- es: talla
+  en: fit
+- es: rebajado
+  en: on sale
+filas:
+- - ?0,311
+  - ?0,467
+  - ?0,074
+casillas: num
+pistas:
+- es: La entropía de todo el grupo es $0{,}811$. Una parte de una sola clase no suma nada.
+  en: The entropy of the whole group is $0{,}811$. A part with a single class adds nothing.
+explicacion:
+  es: 'Media de las partes: color, $0{,}5$; talla, $0{,}344$; rebajado, $0{,}738$. La raíz pregunta por
+    "talla" ([[ganancia-de-informacion|ganancia]]).'
+  en: 'Average of the parts: colour, $0{,}5$; fit, $0{,}344$; on sale, $0{,}738$. The root asks about
+    "fit" ([[ganancia-de-informacion|gain]]).'

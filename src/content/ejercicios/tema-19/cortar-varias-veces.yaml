@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- construir-el-arbol
+enunciado:
+  es: Con un atributo numérico, la clase es "sí" solo entre $20$ y $40$. ¿Puede aprenderlo un árbol que
+    solo hace preguntas "¿$x >$ corte?"?
+  en: With a numerical attribute, the class is "yes" only between $20$ and $40$. Can it be learnt by a
+    tree that only asks "$x >$ cut?" questions?
+opciones:
+- texto:
+    es: 'Sí: pregunta dos veces por el mismo atributo, con dos cortes'
+    en: 'Yes: it asks twice about the same attribute, with two cuts'
+  correcta: true
+  porque:
+    es: '"¿Más de $20$?" y después "¿más de $40$?".'
+    en: '"More than $20$?" and then "more than $40$?".'
+- texto:
+    es: 'No: cada atributo se puede usar una sola vez en todo el árbol'
+    en: 'No: each attribute can be used only once in the whole tree'
+  porque:
+    es: Con números se puede repetir.
+    en: With numbers it can be repeated.
+- texto:
+    es: 'Sí: pregunta "¿es igual a $30$?", que es el centro'
+    en: 'Yes: it asks "is it equal to $30$?", which is the centre'
+  porque:
+    es: Dejaría fuera el $25$.
+    en: It would leave out $25$.
+- texto:
+    es: 'No: haría falta un corte que separe las clases de una vez'
+    en: 'No: one cut that separates the classes at once would be needed'
+  porque:
+    es: Se separan en dos pasos.
+    en: They are separated in two steps.
+pistas:
+- es: ¿Qué queda por separar después de la primera pregunta?
+  en: What is left to separate after the first question?
+explicacion:
+  es: Un número se puede volver a cortar dentro de cada parte ([[construir-el-arbol|construir el árbol]]).
+  en: A number can be cut again inside each part ([[construir-el-arbol|building the tree]]).

@@ -1,0 +1,29 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- vecinos-mas-cercanos
+- elegir-k
+enunciado:
+  es: Con $k = 3$, los vecinos son `A` a distancia $1$, `B` a distancia $2$ y `B` a distancia $4$. Cada
+    uno vota con peso $\frac{1}{\text{distancia}}$. ¿Cuánto suma cada clase? ¿Cuál gana?
+  en: With $k = 3$, the neighbours are `A` at distance $1$, `B` at distance $2$ and `B` at distance $4$.
+    Each one votes with weight $\frac{1}{\text{distance}}$. What does each class add up to? Which one
+    wins?
+columnas:
+- A
+- B
+- es: gana
+  en: wins
+filas:
+- - ?1
+  - ?0,75
+  - ?A
+casillas: texto
+pistas:
+- es: El vecino a distancia $4$ solo pesa $0{,}25$.
+  en: The neighbour at distance $4$ only weighs $0{,}25$.
+explicacion:
+  es: $B$ suma $0{,}5 + 0{,}25 = 0{,}75$, menos que $1$. Con votos iguales habría ganado `B` ([[vecinos-mas-cercanos|vecinos
+    más cercanos]]).
+  en: $B$ adds up to $0{,}5 + 0{,}25 = 0{,}75$, less than $1$. With equal votes `B` would have won ([[vecinos-mas-cercanos|nearest
+    neighbours]]).

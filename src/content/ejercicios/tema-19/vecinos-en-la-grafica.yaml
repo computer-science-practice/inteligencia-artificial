@@ -1,0 +1,81 @@
+tipo: test
+dificultad: media
+conceptos:
+- vecinos-mas-cercanos
+enunciado:
+  es: Los puntos llenos son de la clase `A` y los vacíos, de la `B`. ¿Qué clase recibe "?" con $k = 3$?
+  en: The filled dots are of class `A` and the empty ones, of class `B`. Which class does "?" get with
+    $k = 3$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Clase A, llenos: (1, 3), (2, 5) y (4, 5). Clase B, vacíos: (5, 3), (6, 1) y (7, 4). El nuevo
+        está en (4, 4).'
+      en: 'Class A, filled: (1, 3), (2, 5) and (4, 5). Class B, empty: (5, 3), (6, 1) and (7, 4). The
+        new one is at (4, 4).'
+    x:
+    - 0
+    - 8
+    y:
+    - 0
+    - 6
+    puntos:
+    - x: 1
+      y: 3
+      color: 0
+    - x: 2
+      y: 5
+      color: 0
+    - x: 4
+      y: 5
+      color: 0
+    - x: 5
+      y: 3
+      color: 3
+      abierto: true
+    - x: 6
+      y: 1
+      color: 3
+      abierto: true
+    - x: 7
+      y: 4
+      color: 3
+      abierto: true
+    - x: 4
+      y: 4
+      color: 1
+      etiqueta: '?'
+    paso:
+    - 1
+    - 1
+    ejes:
+    - x
+    - y
+opciones:
+- texto:
+    es: La clase `A`
+    en: Class `A`
+  correcta: true
+  porque:
+    es: Dos de los tres más cercanos.
+    en: Two of the three nearest.
+- texto:
+    es: Hay empate a votos
+    en: There is a tie in votes
+  porque:
+    es: Son tres votos.
+    en: There are three votes.
+- texto:
+    es: La clase `B`
+    en: Class `B`
+  porque:
+    es: De los tres, solo uno es `B`.
+    en: Only one of the three is `B`.
+pistas:
+- es: 'Cuenta cuadros: las distancias al cuadrado son $1$, $2$ y $5$.'
+  en: 'Count squares: the squared distances are $1$, $2$ and $5$.'
+explicacion:
+  es: 'Los vecinos son $(4, 5)$, $(5, 3)$ y $(2, 5)$: `A`, `B` y `A` ([[vecinos-mas-cercanos|vecinos más
+    cercanos]]).'
+  en: 'The neighbours are $(4, 5)$, $(5, 3)$ and $(2, 5)$: `A`, `B` and `A` ([[vecinos-mas-cercanos|nearest
+    neighbours]]).'

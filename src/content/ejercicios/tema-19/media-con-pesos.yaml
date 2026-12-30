@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- ganancia-de-informacion
+enunciado:
+  es: Un grupo de $20$, con entropía $1$, se reparte en una parte de $15$, con entropía $0{,}8$, y otra
+    de $5$, con entropía $0$. ¿Cuál es la ganancia?
+  en: A group of $20$, with entropy $1$, is split into a part of $15$, with entropy $0{,}8$, and another
+    of $5$, with entropy $0$. What is the gain?
+casillas:
+- respuesta: 0.4
+pistas:
+- es: La parte de $15$ pesa el triple que la de $5$.
+  en: The part of $15$ weighs three times as much as the part of $5$.
+explicacion:
+  es: $1 - \left( \frac{15}{20} · 0{,}8 + \frac{5}{20} · 0 \right) = 1 - 0{,}6 = 0{,}4$ ([[ganancia-de-informacion|ganancia]]).
+  en: $1 - \left( \frac{15}{20} · 0{,}8 + \frac{5}{20} · 0 \right) = 1 - 0{,}6 = 0{,}4$ ([[ganancia-de-informacion|gain]]).

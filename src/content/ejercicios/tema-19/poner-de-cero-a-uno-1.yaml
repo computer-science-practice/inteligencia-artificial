@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- normalizar
+enunciado:
+  es: Un atributo va de 10 a 50 en los datos de entrenamiento. ¿Cuánto vale 30 al normalizarlo a $[0,
+    1]$?
+  en: An attribute goes from 10 to 50 in the training data. What does 30 become when normalised to $[0,
+    1]$?
+casillas:
+- respuesta: 0.5
+explicacion:
+  es: $\frac{30 - 10}{50 - 10} = 0{,}5$ ([[normalizar|normalizar]]).
+  en: $\frac{30 - 10}{50 - 10} = 0{,}5$ ([[normalizar|normalise]]).

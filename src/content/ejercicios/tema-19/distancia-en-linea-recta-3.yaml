@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- distancias
+enunciado:
+  es: ¿Cuál es la distancia **euclídea** entre $(3; 1)$ y $(9; 9)$?
+  en: What is the **Euclidean** distance between $(3; 1)$ and $(9; 9)$?
+casillas:
+- respuesta: 10
+explicacion:
+  es: $\sqrt{6^2 + 8^2} = 10$ ([[distancias|distancias]]).
+  en: $\sqrt{6^2 + 8^2} = 10$ ([[distancias|distances]]).

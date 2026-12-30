@@ -1,0 +1,37 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- construir-el-arbol
+enunciado:
+  es: 'Un atributo numérico y la clase de cada ejemplo:
+
+
+    | valor | $50$ | $62$ | $70$ | $74$ | $90$ |
+
+    |---|---|---|---|---|---|
+
+    | clase | no | no | no | no | sí |
+
+
+    Se prueban los puntos medios entre dos valores seguidos de **distinta** clase. ¿Qué corte separa del
+    todo las dos clases?'
+  en: 'A numerical attribute and the class of each example:
+
+
+    | value | $50$ | $62$ | $70$ | $74$ | $90$ |
+
+    |---|---|---|---|---|---|
+
+    | class | no | no | no | no | yes |
+
+
+    The midpoints between two consecutive values of **different** classes are tried. Which cut separates
+    the two classes completely?'
+casillas:
+- respuesta: 82
+pistas:
+- es: Solo hay un sitio donde cambia la clase.
+  en: There is only one place where the class changes.
+explicacion:
+  es: 'Cambia entre 74 y 90: $\frac{74 + 90}{2} = 82$ ([[construir-el-arbol|construir el árbol]]).'
+  en: 'It changes between 74 and 90: $\frac{74 + 90}{2} = 82$ ([[construir-el-arbol|building the tree]]).'

@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- construir-el-arbol
+- ganancia-de-informacion
+enunciado:
+  es: 'Las ganancias son: color, $0{,}12$; peso, $0{,}41$; forma, $0{,}33$. ¿Por qué atributo pregunta
+    la raíz?'
+  en: 'The gains are: colour, $0{,}12$; weight, $0{,}41$; shape, $0{,}33$. Which attribute does the root
+    ask about?'
+respuestas:
+  es:
+  - peso
+  en:
+  - weight
+explicacion:
+  es: El de más ganancia ([[construir-el-arbol|construir el árbol]]).
+  en: The one with the highest gain ([[construir-el-arbol|building the tree]]).

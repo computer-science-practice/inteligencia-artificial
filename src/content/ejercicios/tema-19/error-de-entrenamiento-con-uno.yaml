@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- elegir-k
+enunciado:
+  es: Con $k = 1$, se clasifican los **mismos** ejemplos de entrenamiento, y no hay dos iguales. ¿Qué
+    porcentaje se acierta?
+  en: With $k = 1$, the **same** training examples are classified, and no two are equal. What percentage
+    is right?
+casillas:
+- respuesta: 100
+pistas:
+- es: ¿Cuál es el vecino más cercano de un ejemplo que está guardado?
+  en: What is the nearest neighbour of an example that is stored?
+explicacion:
+  es: 'Cada uno es su propio vecino, a distancia $0$. Por eso ese $100 \%$ no dice nada: hay que validar
+    con otros datos ([[elegir-k|elegir k]]).'
+  en: 'Each one is its own neighbour, at distance $0$. That is why that $100 \%$ says nothing: you have
+    to validate with other data ([[elegir-k|choosing k]]).'

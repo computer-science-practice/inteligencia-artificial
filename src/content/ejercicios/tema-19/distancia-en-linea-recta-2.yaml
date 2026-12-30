@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- distancias
+enunciado:
+  es: ¿Cuál es la distancia **euclídea** entre $(0; 5)$ y $(12; 0)$?
+  en: What is the **Euclidean** distance between $(0; 5)$ and $(12; 0)$?
+casillas:
+- respuesta: 13
+explicacion:
+  es: $\sqrt{12^2 + 5^2} = 13$ ([[distancias|distancias]]).
+  en: $\sqrt{12^2 + 5^2} = 13$ ([[distancias|distances]]).

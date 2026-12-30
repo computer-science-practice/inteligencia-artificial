@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- distancias
+enunciado:
+  es: El caso nuevo es $(0, 0)$, y los ejemplos, $P = (3, 3)$ y $Q = (0, 5)$. ¿Cuál es el más cercano
+    con cada distancia?
+  en: The new case is $(0, 0)$, and the examples, $P = (3, 3)$ and $Q = (0, 5)$. Which is the nearest
+    with each distance?
+opciones:
+- texto:
+    es: '$Q$ con las dos: un atributo no cambia nada'
+    en: '$Q$ with both: one attribute does not change at all'
+  porque:
+    es: En línea recta, $P$ gana.
+    en: In a straight line, $P$ wins.
+- texto:
+    es: $P$ con la euclídea y $Q$ con la de Manhattan
+    en: $P$ with the Euclidean and $Q$ with the Manhattan
+  correcta: true
+  porque:
+    es: $4{,}24 < 5$, pero $6 > 5$.
+    en: $4{,}24 < 5$, but $6 > 5$.
+- texto:
+    es: '$P$ con las dos: está más cerca en el dibujo'
+    en: '$P$ with both: it is closer in the drawing'
+  porque:
+    es: Con Manhattan suma $3 + 3$.
+    en: With Manhattan it adds up to $3 + 3$.
+- texto:
+    es: $Q$ con la euclídea y $P$ con la de Manhattan
+    en: $Q$ with the Euclidean and $P$ with the Manhattan
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+pistas:
+- es: Calcula las cuatro distancias.
+  en: Work out the four distances.
+explicacion:
+  es: La distancia forma parte del modelo, y también se elige con validación ([[distancias|distancias]]).
+  en: The distance is part of the model, and it is also chosen with validation ([[distancias|distances]]).

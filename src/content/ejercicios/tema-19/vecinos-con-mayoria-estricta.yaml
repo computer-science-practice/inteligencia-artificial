@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vecinos-mas-cercanos
+- precision-y-sensibilidad
+enunciado:
+  es: Un modelo de vecinos con $k = 5$ avisa de una avería si hay **al menos dos** vecinos averiados,
+    en lugar de tres. ¿Qué cambia?
+  en: A neighbours model with $k = 5$ gives a fault warning if there are **at least two** faulty neighbours,
+    instead of three. What changes?
+opciones:
+- texto:
+    es: No cambia nada, porque los vecinos son los mismos cinco
+    en: Nothing changes, because the neighbours are the same five
+  porque:
+    es: Cambia lo que se decide con ellos.
+    en: What is decided with them changes.
+- texto:
+    es: La sensibilidad sube o se queda igual, con más falsas alarmas posibles
+    en: Recall goes up or stays the same, with more possible false alarms
+  correcta: true
+  porque:
+    es: Es bajar el umbral.
+    en: It amounts to lowering the threshold.
+- texto:
+    es: La precisión sube siempre, porque hay más avisos que antes
+    en: Precision always goes up, because there are more warnings than before
+  porque:
+    es: Pueden ser avisos malos.
+    en: They may be bad warnings.
+- texto:
+    es: La sensibilidad baja, porque hacen falta menos votos para avisar
+    en: Recall goes down, because fewer votes are needed to give a warning
+  porque:
+    es: Con menos votos se avisa más.
+    en: With fewer votes there are more warnings.
+pistas:
+- es: Los casos con justo dos vecinos averiados pasan de "no" a "sí".
+  en: The cases with exactly two faulty neighbours go from "no" to "yes".
+explicacion:
+  es: El voto también es una puntuación con su umbral ([[precision-y-sensibilidad|sensibilidad]]).
+  en: The vote is also a score with its threshold ([[precision-y-sensibilidad|recall]]).

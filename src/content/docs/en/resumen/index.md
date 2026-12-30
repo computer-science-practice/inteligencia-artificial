@@ -40,7 +40,7 @@ A condensed version of each topic, for revision.
 ## Learning from data
 
 18. [Types of learning and how to evaluate them](tema-18/)
-19. Nearest neighbours and decision trees
+19. [Nearest neighbours and decision trees](tema-19/)
 20. The perceptron and support vector machines
 21. Neural networks and deep learning
 22. Clustering

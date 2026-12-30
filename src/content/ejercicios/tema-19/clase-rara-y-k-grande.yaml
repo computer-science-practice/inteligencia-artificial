@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- elegir-k
+- precision-y-sensibilidad
+enunciado:
+  es: Hay $990$ ejemplos normales y $10$ averías. Se usa $k = 25$ con votos iguales. ¿Qué sensibilidad
+    tendrá para las averías?
+  en: There are $990$ normal examples and $10$ faults. $k = 25$ is used with equal votes. What recall
+    will it have for the faults?
+opciones:
+- texto:
+    es: 'Cero: nunca puede haber $13$ averías entre los vecinos'
+    en: 'Zero: there can never be $13$ faults among the neighbours'
+  correcta: true
+  porque:
+    es: Solo hay $10$.
+    en: There are only $10$.
+- texto:
+    es: $0{,}4$, porque son $10$ averías entre $25$ vecinos
+    en: $0{,}4$, because it is $10$ faults among $25$ neighbours
+  porque:
+    es: Con $10$ votos de $25$ se pierde.
+    en: With $10$ votes out of $25$ it loses.
+- texto:
+    es: No se sabe sin conocer las distancias a los ejemplos
+    en: It cannot be known without the distances to the examples
+  porque:
+    es: Da igual cuáles sean.
+    en: It makes no difference what they are.
+- texto:
+    es: Cerca de $1$, porque acierta el $99 \%$ de los casos
+    en: Close to $1$, because it gets $99 \%$ of the cases right
+  porque:
+    es: Eso es la exactitud.
+    en: That is accuracy.
+pistas:
+- es: ¿Cuántos votos hacen falta para ganar? ¿Cuántas averías hay?
+  en: How many votes are needed to win? How many faults are there?
+explicacion:
+  es: Con clases raras, un $k$ grande las borra ([[elegir-k|elegir k]]).
+  en: With rare classes, a large $k$ wipes them out ([[elegir-k|choosing k]]).

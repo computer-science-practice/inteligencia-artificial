@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- ganancia-de-informacion
+enunciado:
+  es: 'Un grupo de $16$, mitad "sí" y mitad "no", se reparte en tres: $4$ "sí"; $4$ "no"; y $4$ "sí" con
+    $4$ "no". Otro atributo lo reparte en dos: $7$ y $1$, y $1$ y $7$. ¿Qué ganancia tiene cada uno? Usa
+    tres decimales.'
+  en: 'A group of $16$, half "yes" and half "no", is split into three: $4$ "yes"; $4$ "no"; and $4$ "yes"
+    with $4$ "no". Another attribute splits it into two: $7$ and $1$, and $1$ and $7$. What gain does
+    each one have? Use three decimals.'
+casillas:
+- nombre:
+    es: en tres
+    en: into three
+  respuesta: 0.5
+- nombre:
+    es: en dos
+    en: into two
+  respuesta: 0.45643556
+pistas:
+- es: La entropía de $7$ y $1$ es $0{,}544$.
+  en: The entropy of $7$ and $1$ is $0{,}544$.
+explicacion:
+  es: '$1 - \frac{8}{16} · 1 = 0{,}5$ y $1 - 0{,}544 = 0{,}456$. Están cerca: con otros datos podría ganar
+    el segundo ([[ganancia-de-informacion|ganancia]]).'
+  en: '$1 - \frac{8}{16} · 1 = 0{,}5$ and $1 - 0{,}544 = 0{,}456$. They are close: with other data the
+    second could win ([[ganancia-de-informacion|gain]]).'

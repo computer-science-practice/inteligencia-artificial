@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- elegir-k
+- vecinos-mas-cercanos
+enunciado:
+  es: Un ejemplo `A` se apuntó por error como `B`, en medio de muchos `A`. ¿A qué casos nuevos perjudica
+    con $k = 1$ y con $k = 5$?
+  en: An `A` example was recorded as `B` by mistake, in the middle of many `A`. Which new cases does it
+    harm with $k = 1$ and with $k = 5$?
+opciones:
+- texto:
+    es: A ninguno, porque un error suelto no cambia nunca el resultado
+    en: None, because a single mistake never changes the result
+  porque:
+    es: Con $k = 1$, sí.
+    en: With $k = 1$, it does.
+- texto:
+    es: A todos por igual, porque el modelo usa todos los datos
+    en: All of them equally, because the model uses all the data
+  porque:
+    es: Solo votan los $k$ más cercanos.
+    en: Only the $k$ nearest vote.
+- texto:
+    es: Con $1$, a los que caen junto a él; con $5$, casi a ninguno
+    en: With $1$, those that fall next to it; with $5$, almost none
+  correcta: true
+  porque:
+    es: Los otros cuatro votan `A`.
+    en: The other four vote `A`.
+- texto:
+    es: Con $1$, casi a ninguno; con $5$, a los que caen junto a él
+    en: With $1$, almost none; with $5$, those that fall next to it
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+pistas:
+- es: Piensa en quién vota en cada caso.
+  en: Think about who votes in each case.
+explicacion:
+  es: Un $k$ algo mayor aguanta mejor los datos malos ([[elegir-k|elegir k]]).
+  en: A slightly larger $k$ copes better with bad data ([[elegir-k|choosing k]]).

@@ -1,0 +1,64 @@
+tipo: test
+dificultad: media
+conceptos:
+- normalizar
+- distancias
+enunciado:
+  es: 'Personas con (edad en años, sueldo en euros). Se quiere saber a quién se parece más $(30; 2000)$.
+
+
+    | persona | edad | sueldo |
+
+    |---|---|---|
+
+    | P | $31$ | $2100$ |
+
+    | Q | $65$ | $2010$ |
+
+
+    ¿Quién sale más cerca **sin** normalizar, con la distancia euclídea? ¿Es razonable?'
+  en: 'People with (age in years, salary in euros). The aim is to find who $(30; 2000)$ is most like.
+
+
+    | person | age | salary |
+
+    |---|---|---|
+
+    | P | $31$ | $2100$ |
+
+    | Q | $65$ | $2010$ |
+
+
+    Who comes out nearer **without** normalising, with the Euclidean distance? Is it reasonable?'
+opciones:
+- texto:
+    es: 'Q: es razonable, porque el sueldo importa más'
+    en: 'Q: it is reasonable, because salary matters more'
+  porque:
+    es: Pesa más solo por la unidad.
+    en: It weighs more only because of the unit.
+- texto:
+    es: 'Q: los euros mandan y la edad casi no cuenta'
+    en: 'Q: euros dominate and age hardly counts'
+  correcta: true
+  porque:
+    es: $\sqrt{35^2 + 10^2} ≈ 36{,}4$ frente a $100$.
+    en: $\sqrt{35^2 + 10^2} ≈ 36{,}4$ against $100$.
+- texto:
+    es: 'P: la edad es casi la misma, y es lo que importa'
+    en: 'P: the age is almost the same, and that is what matters'
+  porque:
+    es: Sin normalizar, el $100$ de sueldo pesa más.
+    en: Without normalising, the $100$ of salary weighs more.
+- texto:
+    es: 'P: su distancia es $1$, la diferencia de edad'
+    en: 'P: its distance is $1$, the difference in age'
+  porque:
+    es: También cuenta el sueldo.
+    en: Salary counts too.
+pistas:
+- es: Calcula las dos distancias.
+  en: Work out both distances.
+explicacion:
+  es: Si el sueldo se midiera en miles, saldría P. Por eso se normaliza ([[normalizar|normalizar]]).
+  en: If the salary were measured in thousands, P would win. That is why you normalise ([[normalizar|normalise]]).

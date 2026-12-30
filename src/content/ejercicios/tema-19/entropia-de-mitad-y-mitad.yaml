@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- entropia
+enunciado:
+  es: En un grupo hay $9$ "sí" y $9$ "no". ¿Cuál es su entropía?
+  en: In a group there are $9$ "yes" and $9$ "no". What is its entropy?
+casillas:
+- respuesta: 1
+explicacion:
+  es: Es la más alta que puede haber con dos clases ([[entropia|entropía]]).
+  en: It is the highest there can be with two classes ([[entropia|entropy]]).

@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- arbol-de-decision
+- vecinos-mas-cercanos
+enunciado:
+  es: Con validación cruzada, un árbol acierta $84$, $86$, $85$ y $85$ por ciento, y los vecinos, $95$,
+    $70$, $93$ y $78$. ¿Cuál es la media de cada uno?
+  en: With cross-validation, a tree gets $84$, $86$, $85$ and $85$ percent right, and the neighbours,
+    $95$, $70$, $93$ and $78$. What is the average of each?
+casillas:
+- nombre:
+    es: árbol
+    en: tree
+  respuesta: 85
+- nombre:
+    es: vecinos
+    en: neighbours
+  respuesta: 84
+pistas:
+- es: Son dos medias de cuatro números.
+  en: They are two averages of four numbers.
+explicacion:
+  es: 'Casi iguales, pero los vecinos cambian mucho de un grupo a otro: con datos nuevos, el árbol da
+    menos sorpresas ([[validacion-cruzada|validación cruzada]]).'
+  en: 'Almost equal, but the neighbours change a lot from one group to another: with new data, the tree
+    gives fewer surprises ([[validacion-cruzada|cross-validation]]).'

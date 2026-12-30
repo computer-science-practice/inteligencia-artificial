@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- normalizar
+enunciado:
+  es: En entrenamiento, un atributo va de $20$ a $60$. Llega un caso nuevo con $70$. ¿Cuánto vale normalizado
+    con esos datos?
+  en: In training, an attribute goes from $20$ to $60$. A new case arrives with $70$. What is it worth
+    normalised with that data?
+casillas:
+- respuesta: 1.25
+pistas:
+- es: Se usan el mínimo y el máximo del entrenamiento, aunque el resultado se salga de $[0, 1]$.
+  en: The training minimum and maximum are used, even if the result goes outside $[0, 1]$.
+explicacion:
+  es: '$\frac{70 - 20}{60 - 20} = 1{,}25$: es normal que un caso nuevo se salga un poco ([[normalizar|normalizar]]).'
+  en: '$\frac{70 - 20}{60 - 20} = 1{,}25$: it is normal for a new case to go slightly outside ([[normalizar|normalise]]).'

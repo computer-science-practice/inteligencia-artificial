@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- vecinos-mas-cercanos
+- arbol-de-decision
+enunciado:
+  es: Un reloj con poca memoria tiene que reconocer si alguien anda, corre o duerme, miles de veces al
+    día. Hay un millón de ejemplos. ¿Qué conviene meter en el reloj?
+  en: A watch with little memory has to recognise whether someone is walking, running or sleeping, thousands
+    of times a day. There are a million examples. What should be put in the watch?
+opciones:
+- texto:
+    es: Los ejemplos sin etiqueta
+    en: The examples without labels
+  porque:
+    es: No servirían para clasificar.
+    en: They would be no use for classifying.
+- texto:
+    es: Los vecinos con $k = 99$
+    en: The neighbours with $k = 99$
+  porque:
+    es: También guarda el millón.
+    en: It also keeps the million.
+- texto:
+    es: Los vecinos con $k = 1$
+    en: The neighbours with $k = 1$
+  porque:
+    es: Hay que guardar y mirar el millón.
+    en: All million have to be kept and looked at.
+- texto:
+    es: Un árbol ya entrenado
+    en: An already trained tree
+  correcta: true
+  porque:
+    es: Unas pocas preguntas, sin guardar los datos.
+    en: A few questions, without keeping the data.
+pistas:
+- es: Compara cuánto guarda y cuánto calcula cada uno al preguntar.
+  en: Compare how much each one stores and works out when asked.
+explicacion:
+  es: Los vecinos entrenan gratis y preguntan caro; los árboles, al revés ([[vecinos-mas-cercanos|vecinos
+    más cercanos]]).
+  en: Neighbours train for free and are expensive to ask; trees, the opposite ([[vecinos-mas-cercanos|nearest
+    neighbours]]).

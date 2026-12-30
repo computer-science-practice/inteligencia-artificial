@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vecinos-mas-cercanos
+- arbol-de-decision
+enunciado:
+  es: Marca si cada frase es verdadera o falsa.
+  en: Mark whether each sentence is true or false.
+opciones:
+- texto:
+    es: F Un ejemplo nuevo obliga a entrenar otra vez los vecinos
+    en: A new example forces the neighbours to be trained again
+  correcta: true
+  porque:
+    es: Basta con guardarlo.
+    en: It is enough to store it.
+- texto:
+    es: V Normalizar un atributo numérico (de $0$ a $1$) no cambia lo que separa un árbol
+    en: Normalising a numerical attribute (from $0$ to $1$) does not change what a tree separates
+  correcta: true
+  porque:
+    es: El orden es el mismo, y los cortes se mueven con él.
+    en: The order is the same, and the cuts move with it.
+- texto:
+    es: V Un árbol puede acertar todo el entrenamiento y fallar mucho después
+    en: A tree can get all the training right and fail a lot afterwards
+  correcta: true
+  porque:
+    es: Es el sobreajuste.
+    en: That is overfitting.
+- texto:
+    es: F Un atributo con ganancia $0$ en la raíz no se usará en ningún nodo
+    en: An attribute with gain $0$ at the root will not be used in any node
+  correcta: true
+  porque:
+    es: Más abajo puede separar.
+    en: Further down it may separate.
+pistas:
+- es: Para la última, piensa en el caso de "distintos".
+  en: For the last one, think of the "different" case.
+explicacion:
+  es: Los vecinos miden; los árboles preguntan ([[arbol-de-decision|árbol de decisión]]).
+  en: Neighbours measure; trees ask ([[arbol-de-decision|decision tree]]).

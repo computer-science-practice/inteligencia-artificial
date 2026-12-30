@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- normalizar
+enunciado:
+  es: ¿Cuándo hace más falta **normalizar** antes de usar vecinos?
+  en: When is it most necessary to **normalise** before using neighbours?
+opciones:
+- texto:
+    es: Si hay muy pocos ejemplos guardados
+    en: If there are very few examples stored
+  porque:
+    es: No depende de cuántos haya.
+    en: It does not depend on how many there are.
+- texto:
+    es: Si todos los atributos van de $0$ a $10$
+    en: If all the attributes go from $0$ to $10$
+  porque:
+    es: Ya tienen la misma escala.
+    en: They already have the same scale.
+- texto:
+    es: Si un atributo va de $0$ a $1$ y otro, de $0$ a $50 \, 000$
+    en: If one attribute goes from $0$ to $1$ and another, from $0$ to $50 \, 000$
+  correcta: true
+  porque:
+    es: El segundo mandaría solo.
+    en: The second would decide on its own.
+- texto:
+    es: Si hay más de dos clases distintas
+    en: If there are more than two different classes
+  porque:
+    es: Las clases no entran en la distancia.
+    en: Classes do not come into the distance.
+explicacion:
+  es: La distancia suma los atributos, y gana el de números más grandes ([[normalizar|normalizar]]).
+  en: The distance adds up the attributes, and the one with the largest numbers wins ([[normalizar|normalise]]).

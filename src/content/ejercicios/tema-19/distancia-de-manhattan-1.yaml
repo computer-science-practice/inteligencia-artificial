@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- distancias
+enunciado:
+  es: ¿Cuál es la distancia **de Manhattan** entre $(2; 7)$ y $(5; 3)$?
+  en: What is the **Manhattan** distance between $(2; 7)$ and $(5; 3)$?
+casillas:
+- respuesta: 7
+explicacion:
+  es: $3 + 4 = 7$ ([[distancias|distancias]]).
+  en: $3 + 4 = 7$ ([[distancias|distances]]).

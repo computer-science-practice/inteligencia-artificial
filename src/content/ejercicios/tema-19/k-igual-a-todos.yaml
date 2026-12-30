@@ -1,0 +1,16 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- elegir-k
+enunciado:
+  es: Hay $70$ ejemplos de `sano` y $30$ de `enfermo`. Con $k = 100$, ¿qué dirá siempre el método?
+  en: There are $70$ examples of `healthy` and $30$ of `ill`. With $k = 100$, what will the method always
+    say?
+respuestas:
+  es:
+  - sano
+  en:
+  - healthy
+explicacion:
+  es: Votan todos, y gana la clase más frecuente ([[elegir-k|elegir k]]).
+  en: Everyone votes, and the most frequent class wins ([[elegir-k|choosing k]]).

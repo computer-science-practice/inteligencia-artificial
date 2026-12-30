@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vecinos-mas-cercanos
+enunciado:
+  es: ¿Qué hace el método de los vecinos más cercanos durante el **entrenamiento**?
+  en: What does the nearest neighbours method do during **training**?
+opciones:
+- texto:
+    es: Ajustar unos pesos
+    en: Fit some weights
+  porque:
+    es: No tiene pesos.
+    en: It has no weights.
+- texto:
+    es: Dibujar una frontera
+    en: Draw a border
+  porque:
+    es: No la calcula nunca.
+    en: It never works one out.
+- texto:
+    es: Hacer preguntas
+    en: Ask questions
+  porque:
+    es: Eso son los árboles.
+    en: Those are trees.
+- texto:
+    es: Guardar los ejemplos
+    en: Keep the examples
+  correcta: true
+  porque:
+    es: El trabajo viene al preguntar.
+    en: The work comes when asking.
+explicacion:
+  es: Por eso entrenar es rápido y preguntar, lento ([[vecinos-mas-cercanos|vecinos más cercanos]]).
+  en: That is why training is fast and asking is slow ([[vecinos-mas-cercanos|nearest neighbours]]).

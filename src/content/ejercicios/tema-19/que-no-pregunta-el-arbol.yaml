@@ -1,0 +1,61 @@
+tipo: test
+dificultad: media
+conceptos:
+- arbol-de-decision
+enunciado:
+  es: Este árbol salió de datos con tamaño, pelo y edad. ¿Qué se puede decir del **pelo**?
+  en: This tree came from data with size, coat and age. What can be said about the **coat**?
+figura:
+  diagrama:
+    tipo: arbol
+    forma: caja
+    raiz:
+      n: edad|age
+      h:
+      - n: no|no
+        e: joven|young
+        marca: true
+      - n: tamaño|size
+        e: cachorro|puppy
+        h:
+        - n: no|no
+          e: pequeño|small
+          marca: true
+        - n: sí|yes
+          e: grande|large
+          marca: true
+      - n: sí|yes
+        e: mayor|old
+        marca: true
+opciones:
+- texto:
+    es: Que no tiene nada que ver con el pienso
+    en: That it has nothing to do with the food
+  porque:
+    es: Puede influir y no haber hecho falta.
+    en: It may have an influence and not have been needed.
+- texto:
+    es: Que faltan ramas y el árbol está mal hecho
+    en: That branches are missing and the tree is wrong
+  porque:
+    es: Las hojas ya están claras.
+    en: The leaves are already clear.
+- texto:
+    es: Que todos los perros lo tienen igual de largo
+    en: That all the dogs have the same coat length
+  porque:
+    es: Podrían ser distintos.
+    en: They could be different.
+- texto:
+    es: Que no hizo falta para separar esos ejemplos
+    en: That it was not needed to separate those examples
+  correcta: true
+  porque:
+    es: Nunca fue el de más ganancia.
+    en: It was never the one with the highest gain.
+pistas:
+- es: El árbol deja de preguntar cuando cada hoja es de una sola clase.
+  en: The tree stops asking when each leaf has a single class.
+explicacion:
+  es: Un árbol usa solo los atributos que necesita ([[arbol-de-decision|árbol de decisión]]).
+  en: A tree uses only the attributes it needs ([[arbol-de-decision|decision tree]]).

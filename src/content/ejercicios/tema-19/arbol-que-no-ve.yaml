@@ -1,0 +1,74 @@
+tipo: test
+dificultad: alta
+conceptos:
+- construir-el-arbol
+- ganancia-de-informacion
+enunciado:
+  es: 'La clase es "sí" cuando $A$ y $B$ son **distintos**:
+
+
+    | A | B | clase |
+
+    |---|---|---|
+
+    | $0$ | $0$ | no |
+
+    | $0$ | $1$ | sí |
+
+    | $1$ | $0$ | sí |
+
+    | $1$ | $1$ | no |
+
+
+    ¿Qué ganancia tienen $A$ y $B$ en la raíz, y qué quiere decir?'
+  en: 'The class is "yes" when $A$ and $B$ are **different**:
+
+
+    | A | B | class |
+
+    |---|---|---|
+
+    | $0$ | $0$ | no |
+
+    | $0$ | $1$ | yes |
+
+    | $1$ | $0$ | yes |
+
+    | $1$ | $1$ | no |
+
+
+    What gain do $A$ and $B$ have at the root, and what does it mean?'
+opciones:
+- texto:
+    es: 'Los dos $1$: cualquiera de los dos separa las clases del todo'
+    en: 'Both $1$: either of them separates the classes completely'
+  porque:
+    es: Con $A = 0$ hay un "sí" y un "no".
+    en: With $A = 0$ there is one "yes" and one "no".
+- texto:
+    es: 'Los dos $0$: no hay ningún árbol que acierte los cuatro ejemplos'
+    en: 'Both $0$: there is no tree that gets all four examples right'
+  porque:
+    es: Uno de dos niveles los acierta.
+    en: One with two levels does.
+- texto:
+    es: 'Los dos $0$: por separado no dicen nada, pero juntos lo dicen todo'
+    en: 'Both $0$: separately they say nothing, but together they say everything'
+  correcta: true
+  porque:
+    es: El método mira los atributos de uno en uno.
+    en: The method looks at attributes one at a time.
+- texto:
+    es: 'Uno $1$ y el otro $0$: basta con preguntar por el primero'
+    en: 'One $1$ and the other $0$: it is enough to ask about the first'
+  porque:
+    es: Son simétricos.
+    en: They are symmetrical.
+pistas:
+- es: Mira cuántos "sí" y "no" quedan en cada parte.
+  en: Look at how many "yes" and "no" are left in each part.
+explicacion:
+  es: Si se parase por tener ganancia $0$, no aprendería algo que sí se puede aprender ([[construir-el-arbol|construir
+    el árbol]]).
+  en: If it stopped because the gain is $0$, it would fail to learn something that can be learnt ([[construir-el-arbol|building
+    the tree]]).

@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- normalizar
+enunciado:
+  es: Un atributo va de 0 a 72 en los datos de entrenamiento. ¿Cuánto vale 18 al normalizarlo a $[0, 1]$?
+  en: An attribute goes from 0 to 72 in the training data. What does 18 become when normalised to $[0,
+    1]$?
+casillas:
+- respuesta: 0.25
+explicacion:
+  es: $\frac{18 - 0}{72 - 0} = 0{,}25$ ([[normalizar|normalizar]]).
+  en: $\frac{18 - 0}{72 - 0} = 0{,}25$ ([[normalizar|normalise]]).

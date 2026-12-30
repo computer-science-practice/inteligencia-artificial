@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vecinos-mas-cercanos
+enunciado:
+  es: ¿Qué está **mal** en esta función de los $k$ vecinos más cercanos?
+  en: What is **wrong** with this $k$ nearest neighbours function?
+figura:
+  codigo:
+    es: "def clasifica(x, k):\n    lejos = sorted(datos, key=lambda p: -dist(p[0], x))\n    votos = Counter(clase\
+      \ for _, clase in lejos[:k])\n    return votos.most_common(1)[0][0]"
+    en: "def classify(x, k):\n    found = sorted(data, key=lambda p: -dist(p[0], x))\n    votes = Counter(kind\
+      \ for _, kind in found[:k])\n    return votes.most_common(1)[0][0]"
+opciones:
+- texto:
+    es: Falta entrenar el modelo antes de llamar a la función
+    en: The model has to be trained before calling the function
+  porque:
+    es: Basta con tener los datos.
+    en: It is enough to have the data.
+- texto:
+    es: Devuelve la distancia y no la clase que ha ganado
+    en: It returns the distance and not the class that has won
+  porque:
+    es: Devuelve la clase más votada.
+    en: It returns the class with the most votes.
+- texto:
+    es: 'Votan los $k$ más lejanos: sobra el signo menos'
+    en: 'The $k$ farthest vote: the minus sign should not be there'
+  correcta: true
+  porque:
+    es: Ordena de mayor a menor distancia.
+    en: It sorts from largest to smallest distance.
+- texto:
+    es: Mira solo $k$ ejemplos y tendría que medirlos todos
+    en: It only looks at $k$ examples and should measure them all
+  porque:
+    es: Los mide todos al ordenar.
+    en: It measures them all when sorting.
+pistas:
+- es: ¿En qué orden quedan los ejemplos?
+  en: In what order do the examples end up?
+explicacion:
+  es: Con `dist(p[0], x)`, sin el menos, funciona ([[vecinos-mas-cercanos|vecinos más cercanos]]).
+  en: With `dist(p[0], x)`, without the minus, it works ([[vecinos-mas-cercanos|nearest neighbours]]).

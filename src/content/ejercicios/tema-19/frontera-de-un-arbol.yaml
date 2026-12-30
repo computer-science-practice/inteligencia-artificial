@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- arbol-de-decision
+enunciado:
+  es: Un árbol con dos atributos numéricos, $x$ e $y$, hace preguntas como "¿$x > 3$?". ¿Qué forma tienen
+    las zonas que corresponden a sus hojas?
+  en: A tree with two numerical attributes, $x$ and $y$, asks questions like "$x > 3$?". What shape are
+    the zones that correspond to its leaves?
+opciones:
+- texto:
+    es: Rectángulos con los lados paralelos a los ejes
+    en: Rectangles with sides parallel to the axes
+  correcta: true
+  porque:
+    es: Cada pregunta corta por una recta horizontal o vertical.
+    en: Each question cuts along a horizontal or vertical line.
+- texto:
+    es: Dos zonas separadas por una recta inclinada
+    en: Two zones separated by a slanted line
+  porque:
+    es: Ninguna pregunta junta $x$ e $y$.
+    en: No question joins $x$ and $y$.
+- texto:
+    es: Tiras verticales, porque pregunta por $x$
+    en: Vertical strips, because it asks about $x$
+  porque:
+    es: También puede preguntar por $y$.
+    en: It can also ask about $y$.
+- texto:
+    es: Círculos alrededor de cada ejemplo
+    en: Circles around each example
+  porque:
+    es: Un árbol no mide distancias.
+    en: A tree does not measure distances.
+pistas:
+- es: Dibuja en un plano la recta $x = 3$ y, en uno de los lados, $y = 5$.
+  en: Draw the line $x = 3$ on a plane and, on one of the sides, $y = 5$.
+explicacion:
+  es: Una frontera inclinada la tiene que imitar con muchos escalones ([[arbol-de-decision|árbol de decisión]]).
+  en: It has to imitate a slanted border with many steps ([[arbol-de-decision|decision tree]]).

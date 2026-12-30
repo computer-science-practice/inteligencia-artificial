@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- arbol-de-decision
+- podar-un-arbol
+enunciado:
+  es: Un nodo pregunta por el viento, y sus **dos** hojas dicen "sí". ¿Qué cambia si se sustituye por
+    una hoja que diga "sí"?
+  en: A node asks about the wind, and **both** of its leaves say "yes". What changes if it is replaced
+    with a leaf that says "yes"?
+opciones:
+- texto:
+    es: Nada en las respuestas, y el árbol queda más pequeño
+    en: Nothing in the answers, and the tree is smaller
+  correcta: true
+  porque:
+    es: La pregunta no decidía nada.
+    en: The question did not decide anything.
+- texto:
+    es: El árbol acertará más con casos nuevos que antes
+    en: The tree will get more right with new cases than before
+  porque:
+    es: Da las mismas respuestas.
+    en: It gives the same answers.
+- texto:
+    es: El árbol acertará menos en entrenamiento que antes
+    en: The tree will get fewer right in training than before
+  porque:
+    es: Da las mismas respuestas.
+    en: It gives the same answers.
+- texto:
+    es: 'No se puede: el viento tenía la mayor ganancia'
+    en: 'It cannot be done: the wind had the highest gain'
+  porque:
+    es: La ganancia no obliga a dejarlo.
+    en: The gain does not force you to keep it.
+pistas:
+- es: 'Sigue los dos caminos: ¿qué contesta cada uno?'
+  en: 'Follow both paths: what does each one answer?'
+explicacion:
+  es: Puede pasar si el método reparte un grupo donde gana la misma clase en los dos lados ([[podar-un-arbol|podar]]).
+  en: It can happen if the method splits a group where the same class wins on both sides ([[podar-un-arbol|pruning]]).

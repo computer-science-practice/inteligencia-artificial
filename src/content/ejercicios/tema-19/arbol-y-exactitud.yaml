@@ -1,0 +1,71 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-de-decision
+- exactitud
+enunciado:
+  es: 'Este árbol se aplica a cuatro días nuevos:
+
+
+    | cielo | viento | ¿paseo? |
+
+    |---|---|---|
+
+    | sol | no | sí |
+
+    | nubes | no | sí |
+
+    | lluvia | sí | no |
+
+    | nubes | sí | sí |
+
+
+    ¿Cuál es su exactitud en ellos?'
+  en: 'This tree is applied to four new days:
+
+
+    | sky | wind | walk? |
+
+    |---|---|---|
+
+    | sun | no | yes |
+
+    | clouds | no | yes |
+
+    | rain | yes | no |
+
+    | clouds | yes | yes |
+
+
+    What is its accuracy on them?'
+figura:
+  diagrama:
+    tipo: arbol
+    forma: caja
+    raiz:
+      n: cielo|sky
+      h:
+      - n: sí|yes
+        e: sol|sun
+        marca: true
+      - n: sí|yes
+        e: lluvia|rain
+        marca: true
+      - n: viento|wind
+        e: nubes|clouds
+        h:
+        - n: no|no
+          e: no|no
+          marca: true
+        - n: sí|yes
+          e: sí|yes
+          marca: true
+casillas:
+- respuesta: 0.5
+pistas:
+- es: Baja por el árbol con cada día y compara.
+  en: Go down the tree with each day and compare.
+explicacion:
+  es: 'Dice sí, no, sí y sí: acierta el primero y el último ([[arbol-de-decision|árbol de decisión]]).'
+  en: 'It says yes, no, yes and yes: it gets the first and the last right ([[arbol-de-decision|decision
+    tree]]).'

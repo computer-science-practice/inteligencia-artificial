@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- vecinos-mas-cercanos
+- elegir-k
+enunciado:
+  es: Los vecinos de un caso, de cerca a lejos, son `gato`, `perro`, `perro`. ¿Qué dice el método con
+    $k = 1$?
+  en: The neighbours of a case, from near to far, are `cat`, `dog`, `dog`. What does the method say with
+    $k = 1$?
+respuestas:
+  es:
+  - gato
+  en:
+  - cat
+explicacion:
+  es: Solo cuenta el más cercano ([[vecinos-mas-cercanos|vecinos más cercanos]]).
+  en: Only the nearest one counts ([[vecinos-mas-cercanos|nearest neighbours]]).

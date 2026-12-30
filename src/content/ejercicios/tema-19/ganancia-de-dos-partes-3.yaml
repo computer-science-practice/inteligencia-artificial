@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- ganancia-de-informacion
+- entropia
+enunciado:
+  es: 'Un atributo reparte un grupo en dos partes: una con 5 "sí" y 1 "no", y otra con 0 "sí" y 4 "no".
+    ¿Cuál es su ganancia de información? Usa tres decimales.'
+  en: 'An attribute splits a group into two parts: one with 5 "yes" and 1 "no", and another with 0 "yes"
+    and 4 "no". What is its information gain? Use three decimals.'
+casillas:
+- respuesta: 0.60998655
+  tolerancia: 0.02
+pistas:
+- es: Calcula la entropía de todo el grupo y réstale la media de las partes, cada una con el peso de su
+    tamaño.
+  en: Work out the entropy of the whole group and subtract the average of the parts, each weighted by
+    its size.
+explicacion:
+  es: 'Grupo: $1$. Partes: $0{,}65$ y $0$, con media $0{,}39$. Ganancia: $0{,}61$ ([[ganancia-de-informacion|ganancia]]).'
+  en: 'Group: $1$. Parts: $0{,}65$ and $0$, with average $0{,}39$. Gain: $0{,}61$ ([[ganancia-de-informacion|gain]]).'

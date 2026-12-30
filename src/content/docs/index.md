@@ -62,7 +62,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 ### Aprender de los datos
 
 18. [Tipos de aprendizaje y cómo se evalúan](temario/tema-18/) · [resumen](resumen/tema-18/) · [ejercicios](ejercicios/tema-18/) · [examen](ejercicios/tema-18/examen/)
-19. Vecinos más cercanos y árboles de decisión
+19. [Vecinos más cercanos y árboles de decisión](temario/tema-19/) · [resumen](resumen/tema-19/) · [ejercicios](ejercicios/tema-19/) · [examen](ejercicios/tema-19/examen/)
 20. Perceptrón y máquinas de vectores de soporte
 21. Redes neuronales y aprendizaje profundo
 22. Agrupamiento

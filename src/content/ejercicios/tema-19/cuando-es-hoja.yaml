@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- construir-el-arbol
+enunciado:
+  es: Al construir un árbol, llegan a un nodo $6$ ejemplos, todos "no", y quedan dos atributos. ¿Qué se
+    hace?
+  en: When building a tree, $6$ examples reach a node, all "no", and there are two attributes left. What
+    do you do?
+opciones:
+- texto:
+    es: Una hoja que dice "no"
+    en: A leaf that says "no"
+  correcta: true
+  porque:
+    es: Ya no hay nada que separar.
+    en: There is nothing left to separate.
+- texto:
+    es: Preguntar por el de más ganancia
+    en: Ask about the one with the highest gain
+  porque:
+    es: Todas las ganancias son $0$.
+    en: All the gains are $0$.
+- texto:
+    es: Volver al nodo anterior
+    en: Go back to the previous node
+  porque:
+    es: El método no vuelve atrás.
+    en: The method does not go back.
+- texto:
+    es: Preguntar por los dos atributos
+    en: Ask about both attributes
+  porque:
+    es: No aportan nada.
+    en: They add nothing.
+explicacion:
+  es: Un grupo de una sola clase es una hoja ([[construir-el-arbol|construir el árbol]]).
+  en: A group with a single class is a leaf ([[construir-el-arbol|building the tree]]).

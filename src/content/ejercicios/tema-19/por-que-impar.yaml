@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- elegir-k
+enunciado:
+  es: Con dos clases, ¿por qué se suele elegir un $k$ **impar**?
+  en: With two classes, why is an **odd** $k$ usually chosen?
+opciones:
+- texto:
+    es: Para que no haya empates
+    en: So that there are no ties
+  correcta: true
+  porque:
+    es: Con $4$ podría salir $2$ a $2$.
+    en: With $4$ it could come out $2$ to $2$.
+- texto:
+    es: Porque pesa más el más cercano
+    en: Because the nearest weighs more
+  porque:
+    es: Todos votan igual.
+    en: They all have the same vote.
+- texto:
+    es: Porque sobreajusta menos
+    en: Because it overfits less
+  porque:
+    es: Eso depende del tamaño de $k$.
+    en: That depends on the size of $k$.
+- texto:
+    es: Porque se calcula antes
+    en: Because it is worked out faster
+  porque:
+    es: Hay que medir todas las distancias igual.
+    en: All the distances have to be measured anyway.
+explicacion:
+  es: Con un número impar de votos, una de las dos gana ([[elegir-k|elegir k]]).
+  en: With an odd number of votes, one of the two wins ([[elegir-k|choosing k]]).

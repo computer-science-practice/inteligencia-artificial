@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- arbol-de-decision
+- vecinos-mas-cercanos
+enunciado:
+  es: Un banco tiene que **explicar por escrito** a cada persona por qué se le niega un préstamo. ¿Qué
+    encaja mejor?
+  en: A bank has to **explain in writing** to each person why a loan is refused. What fits best?
+opciones:
+- texto:
+    es: 'Un árbol pequeño: el camino es la explicación'
+    en: 'A small tree: the path is the explanation'
+  correcta: true
+  porque:
+    es: '"Si… y…, entonces no".'
+    en: '"If… and…, then no".'
+- texto:
+    es: Un bosque de quinientos árboles, porque acierta más
+    en: A forest of five hundred trees, because it is right more often
+  porque:
+    es: No se puede leer.
+    en: It cannot be read.
+- texto:
+    es: 'Los vecinos: basta decir que otros como tú no pagaron'
+    en: 'Neighbours: it is enough to say that others like you did not pay'
+  porque:
+    es: No dice qué habría que cambiar.
+    en: It does not say what would have to change.
+- texto:
+    es: Un árbol sin límite de altura, para dar muchos motivos
+    en: A tree with no height limit, to give many reasons
+  porque:
+    es: Sobreajusta y no se entiende.
+    en: It overfits and cannot be understood.
+pistas:
+- es: ¿Qué método da un motivo corto?
+  en: Which method gives a short reason?
+explicacion:
+  es: Poder explicarlo a veces vale más que unos aciertos de más ([[arbol-de-decision|árbol de decisión]]).
+  en: Being able to explain it is sometimes worth more than a few extra hits ([[arbol-de-decision|decision
+    tree]]).

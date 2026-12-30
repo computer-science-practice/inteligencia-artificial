@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- normalizar
+enunciado:
+  es: Un atributo va de 150 a 200 en los datos de entrenamiento. ¿Cuánto vale 175 al normalizarlo a $[0,
+    1]$?
+  en: An attribute goes from 150 to 200 in the training data. What does 175 become when normalised to
+    $[0, 1]$?
+casillas:
+- respuesta: 0.5
+explicacion:
+  es: $\frac{175 - 150}{200 - 150} = 0{,}5$ ([[normalizar|normalizar]]).
+  en: $\frac{175 - 150}{200 - 150} = 0{,}5$ ([[normalizar|normalise]]).

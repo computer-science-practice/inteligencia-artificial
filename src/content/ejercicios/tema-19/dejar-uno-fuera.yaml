@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- elegir-k
+- validacion-cruzada
+enunciado:
+  es: 'Ejemplos en una recta: $1$ (`A`), $2$ (`A`), $4$ (`B`), $5$ (`A`), $8$ (`B`), $10$ (`B`). Se valida
+    dejando **uno fuera** cada vez, con $k = 1$. ¿Cuántos de los seis se aciertan?'
+  en: 'Examples on a line: $1$ (`A`), $2$ (`A`), $4$ (`B`), $5$ (`A`), $8$ (`B`), $10$ (`B`). Validation
+    is done leaving **one out** each time, with $k = 1$. How many of the six are right?'
+casillas:
+- respuesta: 4
+pistas:
+- es: Para cada punto, busca el vecino más cercano entre los **otros** cinco.
+  en: For each point, look for the nearest neighbour among the **other** five.
+explicacion:
+  es: Fallan el $4$ (su vecino es el $5$, `A`) y el $5$ (su vecino es el $4$, `B`) ([[elegir-k|elegir
+    k]]).
+  en: $4$ fails (its neighbour is $5$, `A`) and so does $5$ (its neighbour is $4$, `B`) ([[elegir-k|choosing
+    k]]).

@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- entropia
+enunciado:
+  es: Un grupo tiene cuatro clases con el mismo número de ejemplos cada una. ¿Cuál es su entropía?
+  en: A group has four classes with the same number of examples each. What is its entropy?
+casillas:
+- respuesta: 2
+pistas:
+- es: Cada proporción es $\frac{1}{4}$, y $\log_2 \frac{1}{4} = -2$.
+  en: Each proportion is $\frac{1}{4}$, and $\log_2 \frac{1}{4} = -2$.
+explicacion:
+  es: '$4 · \frac{1}{4} · 2 = 2$: con más de dos clases, puede pasar de $1$ ([[entropia|entropía]]).'
+  en: '$4 · \frac{1}{4} · 2 = 2$: with more than two classes, it can go over $1$ ([[entropia|entropy]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- arbol-de-decision
+enunciado:
+  es: Llega un caso al que le falta el valor del atributo de la **raíz**. ¿Qué es lo más razonable?
+  en: A case arrives with the value of the **root** attribute missing. What is most reasonable?
+opciones:
+- texto:
+    es: Quitar la raíz y empezar por el segundo nivel
+    en: Remove the root and start from the second level
+  porque:
+    es: Hay varios nodos en ese nivel.
+    en: There are several nodes at that level.
+- texto:
+    es: Bajar por la rama que siguió la mayoría de los ejemplos
+    en: Go down the branch most of the examples followed
+  correcta: true
+  porque:
+    es: Es lo más probable sin saber más.
+    en: It is the most likely without knowing more.
+- texto:
+    es: Entrenar otro árbol con ese caso incluido
+    en: Train another tree including that case
+  porque:
+    es: No se sabe su clase.
+    en: Its class is not known.
+- texto:
+    es: Contestar siempre "no", que es lo más prudente
+    en: Always answer "no", which is the most prudent
+  porque:
+    es: Depende de lo que cueste cada error.
+    en: It depends on what each error costs.
+pistas:
+- es: Busca la respuesta que usa lo que se sabe de los demás.
+  en: Look for the answer that uses what is known about the others.
+explicacion:
+  es: Otra opción es bajar por todas y votar según cuántos ejemplos fueron por cada una ([[arbol-de-decision|árbol
+    de decisión]]).
+  en: Another option is to go down all of them and vote according to how many examples went each way ([[arbol-de-decision|decision
+    tree]]).

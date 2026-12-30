@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- podar-un-arbol
+enunciado:
+  es: En validación llegan a un nodo $10$ ejemplos. Con las ramas que tiene debajo se aciertan $6$. Si
+    se cambia por una hoja que diga "no", se aciertan $7$. ¿Se poda? ¿Cuántos aciertos se ganan?
+  en: In validation, $10$ examples reach a node. With the branches below it, $6$ are right. If it is replaced
+    with a leaf that says "no", $7$ are right. Is it pruned? How many more are right?
+opciones:
+- texto:
+    es: 'No: habría que ganar al menos la mitad de los ejemplos'
+    en: 'No: at least half of the examples should be gained'
+  porque:
+    es: Basta con no empeorar.
+    en: It is enough not to get worse.
+- texto:
+    es: 'Sí: se gana un acierto, y el árbol queda más simple'
+    en: 'Yes: one more is right, and the tree becomes simpler'
+  correcta: true
+  porque:
+    es: $7 > 6$.
+    en: $7 > 6$.
+- texto:
+    es: Sí, pero se pierde un acierto a cambio de sencillez
+    en: Yes, but one right answer is lost in exchange for simplicity
+  porque:
+    es: Se gana, no se pierde.
+    en: It is gained, not lost.
+- texto:
+    es: 'No: las ramas se aprendieron de los datos'
+    en: 'No: the branches were learnt from the data'
+  porque:
+    es: Se aprendieron, y no mejoran.
+    en: They were learnt, and they do not improve it.
+pistas:
+- es: Compara los aciertos de validación con ramas y sin ellas.
+  en: Compare the validation hits with branches and without them.
+explicacion:
+  es: 'Muchas veces se poda también si hay empate: el más simple ([[podar-un-arbol|podar]]).'
+  en: 'It is often pruned in a tie too: the simpler one ([[podar-un-arbol|pruning]]).'

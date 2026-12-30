@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- construir-el-arbol
+enunciado:
+  es: Hay $5$ atributos de sí o no. ¿Cuántas ganancias calcula ID3, como mucho, para construir un árbol
+    de altura $3$ (tres niveles de preguntas)?
+  en: There are $5$ yes-or-no attributes. How many gains does ID3 work out, at most, to build a tree of
+    height $3$ (three levels of questions)?
+casillas:
+- respuesta: 25
+pistas:
+- es: En la raíz se miran $5$; en cada nodo del segundo nivel, uno menos.
+  en: At the root $5$ are looked at; in each node of the second level, one fewer.
+explicacion:
+  es: $5 + 2 · 4 + 4 · 3 = 25$. Probar todos los árboles posibles costaría muchísimo más ([[construir-el-arbol|construir
+    el árbol]]).
+  en: $5 + 2 · 4 + 4 · 3 = 25$. Trying every possible tree would cost far more ([[construir-el-arbol|building
+    the tree]]).

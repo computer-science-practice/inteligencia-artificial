@@ -1,0 +1,55 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- vecinos-mas-cercanos
+- distancias
+enunciado:
+  es: 'Tres ejemplos de plantas:
+
+
+    |  | hoja | flor | sitio | clase |
+
+    |---|---|---|---|---|
+
+    | 1 | ancha | blanca | sombra | riego |
+
+    | 2 | fina | blanca | sol | seco |
+
+    | 3 | ancha | roja | sol | seco |
+
+
+    Llega una planta de hoja **ancha**, flor **blanca** y en **sol**. ¿Cuál es la distancia de Hamming
+    a cada una?'
+  en: 'Three examples of plants:
+
+
+    |  | leaf | flower | place | class |
+
+    |---|---|---|---|---|
+
+    | 1 | broad | white | shade | water |
+
+    | 2 | thin | white | sun | dry |
+
+    | 3 | broad | red | sun | dry |
+
+
+    A plant arrives with a **broad** leaf, a **white** flower and in the **sun**. What is the Hamming
+    distance to each one?'
+columnas:
+- '1'
+- '2'
+- '3'
+filas:
+- - ?1
+  - ?1
+  - ?1
+casillas: num
+pistas:
+- es: Cuenta en cuántas columnas son distintas.
+  en: Count in how many columns they are different.
+explicacion:
+  es: 'Las tres están a distancia $1$: con $k = 3$ gana "seco", y con $k = 1$ habría empate. Con pocas
+    palabras, los empates son normales ([[distancias|distancias]]).'
+  en: 'All three are at distance $1$: with $k = 3$ "dry" wins, and with $k = 1$ there would be a tie.
+    With few words, ties are common ([[distancias|distances]]).'

@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- entropia
+enunciado:
+  es: En un grupo hay $12$ ejemplos, todos de la misma clase. ¿Cuál es su entropía?
+  en: In a group there are $12$ examples, all of the same class. What is its entropy?
+casillas:
+- respuesta: 0
+explicacion:
+  es: No está nada mezclado ([[entropia|entropía]]).
+  en: It is not mixed at all ([[entropia|entropy]]).

@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- ganancia-de-informacion
+enunciado:
+  es: Un grupo tiene entropía $0{,}95$. Al preguntar por un atributo, la media de las entropías de las
+    partes es $0{,}6$. ¿Cuál es la ganancia?
+  en: A group has entropy $0{,}95$. When asking about an attribute, the average of the entropies of the
+    parts is $0{,}6$. What is the gain?
+casillas:
+- respuesta: 0.35
+explicacion:
+  es: 'Es lo que baja: $0{,}95 - 0{,}6 = 0{,}35$ ([[ganancia-de-informacion|ganancia]]).'
+  en: 'It is how much it drops: $0{,}95 - 0{,}6 = 0{,}35$ ([[ganancia-de-informacion|gain]]).'

@@ -1,0 +1,76 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- ganancia-de-informacion
+- construir-el-arbol
+enunciado:
+  es: 'Si se dio el paseo o no, según el día:
+
+
+    | cielo | viento | frío | ¿paseo? |
+
+    |---|---|---|---|
+
+    | sol | sí | no | sí |
+
+    | lluvia | no | no | sí |
+
+    | lluvia | sí | no | sí |
+
+    | nubes | no | no | no |
+
+    | nubes | sí | no | sí |
+
+    | sol | no | no | sí |
+
+    | nubes | no | sí | no |
+
+    | sol | no | sí | sí |
+
+
+    ¿Cuál es la ganancia de información de cada atributo? Usa tres decimales.'
+  en: 'Whether the walk took place or not, depending on the day:
+
+
+    | sky | wind | cold | walk? |
+
+    |---|---|---|---|
+
+    | sun | yes | no | yes |
+
+    | rain | no | no | yes |
+
+    | rain | yes | no | yes |
+
+    | clouds | no | no | no |
+
+    | clouds | yes | no | yes |
+
+    | sun | no | no | yes |
+
+    | clouds | no | yes | no |
+
+    | sun | no | yes | yes |
+
+
+    What is the information gain of each attribute? Use three decimals.'
+columnas:
+- es: cielo
+  en: sky
+- es: viento
+  en: wind
+- es: frío
+  en: cold
+filas:
+- - ?0,467
+  - ?0,204
+  - ?0,074
+casillas: num
+pistas:
+- es: La entropía de todo el grupo es $0{,}811$. Una parte de una sola clase no suma nada.
+  en: The entropy of the whole group is $0{,}811$. A part with a single class adds nothing.
+explicacion:
+  es: 'Media de las partes: cielo, $0{,}344$; viento, $0{,}607$; frío, $0{,}738$. La raíz pregunta por
+    "cielo" ([[ganancia-de-informacion|ganancia]]).'
+  en: 'Average of the parts: sky, $0{,}344$; wind, $0{,}607$; cold, $0{,}738$. The root asks about "sky"
+    ([[ganancia-de-informacion|gain]]).'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vecinos-mas-cercanos
+- normalizar
+enunciado:
+  es: Un modelo de vecinos acierta el $92 \%$ con dos atributos. Se añaden cincuenta que no tienen nada
+    que ver, ya normalizados, y baja al $68 \%$. Con un árbol, apenas baja. ¿Por qué?
+  en: A neighbours model gets $92 \%$ right with two attributes. Fifty unrelated ones are added, already
+    normalised, and it drops to $68 \%$. With a tree, it hardly drops. Why?
+opciones:
+- texto:
+    es: En la distancia pesan todos; el árbol elige por cuáles pregunta
+    en: In the distance they all count; the tree chooses which ones to ask about
+  correcta: true
+  porque:
+    es: Los inútiles tienen poca ganancia.
+    en: The useless ones have little gain.
+- texto:
+    es: El árbol usa todos los atributos, y los vecinos solo usan $k$ de ellos
+    en: The tree uses all the attributes, and the neighbours only $k$ of them
+  porque:
+    es: $k$ son ejemplos, no atributos.
+    en: $k$ is examples, not attributes.
+- texto:
+    es: Los vecinos necesitan que haya un atributo por cada ejemplo guardado
+    en: The neighbours need one attribute for each example stored
+  porque:
+    es: No hay ninguna regla así.
+    en: There is no such rule.
+- texto:
+    es: Normalizar ha borrado la información de los dos primeros atributos
+    en: Normalising has erased the information in the first two attributes
+  porque:
+    es: Cambia la escala, no el orden.
+    en: It changes the scale, not the order.
+pistas:
+- es: ¿Cómo entra cada atributo en cada método?
+  en: How does each attribute come into each method?
+explicacion:
+  es: Con vecinos, elegir bien los atributos es la mitad del trabajo ([[vecinos-mas-cercanos|vecinos más
+    cercanos]]).
+  en: With neighbours, choosing the attributes well is half the job ([[vecinos-mas-cercanos|nearest neighbours]]).

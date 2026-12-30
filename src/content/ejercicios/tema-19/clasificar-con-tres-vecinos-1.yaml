@@ -1,0 +1,46 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- vecinos-mas-cercanos
+- distancias
+enunciado:
+  es: Clasifica el punto $(4; 3)$ con $k = 3$ y la distancia euclídea. Escribe la distancia **al cuadrado**
+    a cada ejemplo y la clase que gana.
+  en: Classify the point $(4; 3)$ with $k = 3$ and the Euclidean distance. Write the **squared** distance
+    to each example and the winning class.
+columnas:
+- es: ejemplo
+  en: example
+- es: clase
+  en: class
+- es: cuadrado
+  en: square
+filas:
+- - (1; 1)
+  - A
+  - ?13
+- - (2; 4)
+  - A
+  - ?5
+- - (5; 2)
+  - B
+  - ?2
+- - (6; 5)
+  - B
+  - ?8
+- - (3; 6)
+  - A
+  - ?10
+- - es: gana
+    en: wins
+  - ?B
+  - '-'
+casillas: texto
+pistas:
+- es: 'Para ordenar las distancias no hace falta la raíz: el cuadrado da el mismo orden.'
+  en: 'To sort the distances you do not need the root: the square gives the same order.'
+explicacion:
+  es: 'Los tres más cercanos tienen cuadrados 2, 5, 8 y clases B, A, B: gana B ([[vecinos-mas-cercanos|vecinos
+    más cercanos]]).'
+  en: 'The three nearest have squares 2, 5, 8 and classes B, A, B: B wins ([[vecinos-mas-cercanos|nearest
+    neighbours]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- podar-un-arbol
+enunciado:
+  es: Se pide que cada hoja tenga **al menos $5$ ejemplos**. Un nodo tiene $8$ y la mejor pregunta los
+    reparte en $6$ y $2$. ¿Qué se hace?
+  en: Each leaf is required to have **at least $5$ examples**. A node has $8$ and the best question splits
+    them into $6$ and $2$. What do you do?
+opciones:
+- texto:
+    es: Se hace, y la de $2$ se borra
+    en: It is asked, and the leaf with $2$ is deleted
+  porque:
+    es: Esos casos se quedarían sin respuesta.
+    en: Those cases would be left without an answer.
+- texto:
+    es: Se añaden ejemplos a la de $2$
+    en: Examples are added to the one with $2$
+  porque:
+    es: No se inventan datos.
+    en: Data is not made up.
+- texto:
+    es: No se hace esa pregunta
+    en: That question is not asked
+  correcta: true
+  porque:
+    es: Dejaría una hoja con $2$.
+    en: It would leave a leaf with $2$.
+- texto:
+    es: Se hace, porque $6$ pasa de $5$
+    en: It is asked, because $6$ is over $5$
+  porque:
+    es: Las dos partes tienen que cumplirlo.
+    en: Both parts have to meet it.
+pistas:
+- es: El límite vale para todas las hojas que salgan.
+  en: The limit applies to all the resulting leaves.
+explicacion:
+  es: Si ninguna otra pregunta lo cumple, el nodo es una hoja ([[podar-un-arbol|parar antes]]).
+  en: If no other question meets it, the node is a leaf ([[podar-un-arbol|stopping earlier]]).

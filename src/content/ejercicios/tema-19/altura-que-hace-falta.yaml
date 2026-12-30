@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- construir-el-arbol
+enunciado:
+  es: Hay $4$ atributos de sí o no, y todas las combinaciones están en los datos, cada una con su clase.
+    ¿Cuántas hojas tiene, como mucho, el árbol que sale?
+  en: There are $4$ yes-or-no attributes, and all the combinations are in the data, each with its class.
+    How many leaves does the resulting tree have, at most?
+casillas:
+- respuesta: 16
+pistas:
+- es: En cada nivel se pregunta por un atributo distinto, y las ramas se doblan.
+  en: At each level a different attribute is asked about, and the branches double.
+explicacion:
+  es: '$2^4 = 16$: una hoja por ejemplo, que es aprenderse la tabla ([[construir-el-arbol|construir el
+    árbol]]).'
+  en: '$2^4 = 16$: one leaf per example, which amounts to learning the table by heart ([[construir-el-arbol|building
+    the tree]]).'

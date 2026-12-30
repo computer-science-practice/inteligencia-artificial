@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vecinos-mas-cercanos
+enunciado:
+  es: 'Los cinco vecinos más cercanos de un caso son, en orden: `B`, `A`, `A`, `B`, `A`. ¿Qué clase da
+    el método con $k = 5$?'
+  en: 'The five nearest neighbours of a case are, in order: `B`, `A`, `A`, `B`, `A`. Which class does
+    the method give with $k = 5$?'
+opciones:
+- texto:
+    es: Hay empate
+    en: There is a tie
+  porque:
+    es: Son cinco votos.
+    en: There are five votes.
+- texto:
+    es: Depende de la distancia
+    en: It depends on the distance
+  porque:
+    es: En el voto simple, no.
+    en: Not in a simple vote.
+- texto:
+    es: La clase `B`
+    en: Class `B`
+  porque:
+    es: Eso es con $k = 1$.
+    en: That is with $k = 1$.
+- texto:
+    es: La clase `A`
+    en: Class `A`
+  correcta: true
+  porque:
+    es: Tres votos contra dos.
+    en: Three votes against two.
+explicacion:
+  es: Gana la más repetida ([[vecinos-mas-cercanos|vecinos más cercanos]]).
+  en: The most repeated one wins ([[vecinos-mas-cercanos|nearest neighbours]]).

@@ -1,0 +1,39 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- arbol-de-decision
+enunciado:
+  es: Este árbol decide si se sale de paseo. ¿Qué dice un día con **nubes** y **viento**?
+  en: This tree decides whether to go for a walk. What does it say on a day with **clouds** and **wind**?
+figura:
+  diagrama:
+    tipo: arbol
+    forma: caja
+    raiz:
+      n: cielo|sky
+      h:
+      - n: sí|yes
+        e: sol|sun
+        marca: true
+      - n: sí|yes
+        e: lluvia|rain
+        marca: true
+      - n: viento|wind
+        e: nubes|clouds
+        h:
+        - n: no|no
+          e: no|no
+          marca: true
+        - n: sí|yes
+          e: sí|yes
+          marca: true
+respuestas:
+  es:
+  - sí
+  en:
+  - 'yes'
+explicacion:
+  es: Nubes lleva a preguntar por el viento, y con viento la hoja dice sí ([[arbol-de-decision|árbol de
+    decisión]]).
+  en: Clouds leads to asking about the wind, and with wind the leaf says yes ([[arbol-de-decision|decision
+    tree]]).

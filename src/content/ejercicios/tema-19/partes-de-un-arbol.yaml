@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arbol-de-decision
+enunciado:
+  es: En un árbol de decisión, ¿qué hay en una **hoja**?
+  en: In a decision tree, what is in a **leaf**?
+opciones:
+- texto:
+    es: Una distancia
+    en: A distance
+  porque:
+    es: Es cosa de los vecinos.
+    en: That is for the neighbours.
+- texto:
+    es: Un atributo
+    en: An attribute
+  porque:
+    es: Está en los nodos de dentro.
+    en: It is in the inner nodes.
+- texto:
+    es: Una clase
+    en: A class
+  correcta: true
+  porque:
+    es: Es la respuesta.
+    en: It is the answer.
+- texto:
+    es: Un valor del atributo
+    en: A value of the attribute
+  porque:
+    es: Está en las ramas.
+    en: It is on the branches.
+explicacion:
+  es: Nodos que preguntan, ramas que responden y hojas que deciden ([[arbol-de-decision|árbol de decisión]]).
+  en: Nodes that ask, branches that answer and leaves that decide ([[arbol-de-decision|decision tree]]).

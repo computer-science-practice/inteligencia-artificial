@@ -1,0 +1,53 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- construir-el-arbol
+enunciado:
+  es: 'En el paseo, la raíz es el cielo. Con sol y con lluvia siempre es "sí". Quedan los días con **nubes**:
+
+
+    | viento | frío | ¿paseo? |
+
+    |---|---|---|
+
+    | no | no | no |
+
+    | sí | no | sí |
+
+    | no | sí | no |
+
+
+    ¿Qué ganancia tienen ahí el viento y el frío? Usa tres decimales.'
+  en: 'For the walk, the root is the sky. With sun and with rain it is always "yes". The days with **clouds**
+    are left:
+
+
+    | wind | cold | walk? |
+
+    |---|---|---|
+
+    | no | no | no |
+
+    | yes | no | yes |
+
+    | no | yes | no |
+
+
+    What gain do wind and cold have there? Use three decimals.'
+casillas:
+- nombre:
+    es: viento
+    en: wind
+  respuesta: 0.91829583
+- nombre:
+    es: frío
+    en: cold
+  respuesta: 0.25162917
+pistas:
+- es: 'El grupo tiene un "sí" y dos "no": entropía $0{,}918$.'
+  en: 'The group has one "yes" and two "no": entropy $0{,}918$.'
+explicacion:
+  es: 'El viento separa del todo. Con el frío queda una parte con uno y uno: $0{,}9183 - \frac{2}{3} ·
+    1 ≈ 0{,}252$ ([[construir-el-arbol|construir el árbol]]).'
+  en: 'The wind separates completely. With the cold there is a part with one and one: $0{,}9183 - \frac{2}{3}
+    · 1 ≈ 0{,}252$ ([[construir-el-arbol|building the tree]]).'

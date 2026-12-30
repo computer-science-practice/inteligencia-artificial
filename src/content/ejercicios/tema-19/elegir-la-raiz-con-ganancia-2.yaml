@@ -1,0 +1,76 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- ganancia-de-informacion
+- construir-el-arbol
+enunciado:
+  es: 'Perros de un refugio, y si comen pienso especial:
+
+
+    | tamaño | pelo | edad | ¿especial? |
+
+    |---|---|---|---|
+
+    | pequeño | corto | joven | no |
+
+    | grande | corto | joven | no |
+
+    | pequeño | corto | cachorro | no |
+
+    | grande | largo | mayor | sí |
+
+    | pequeño | largo | joven | no |
+
+    | grande | corto | cachorro | sí |
+
+    | pequeño | largo | cachorro | no |
+
+    | pequeño | largo | mayor | sí |
+
+
+    ¿Cuál es la ganancia de información de cada atributo? Usa tres decimales.'
+  en: 'Dogs in a shelter, and whether they eat special food:
+
+
+    | size | coat | age | special? |
+
+    |---|---|---|---|
+
+    | small | short | young | no |
+
+    | large | short | young | no |
+
+    | small | short | puppy | no |
+
+    | large | long | old | yes |
+
+    | small | long | young | no |
+
+    | large | short | puppy | yes |
+
+    | small | long | puppy | no |
+
+    | small | long | old | yes |
+
+
+    What is the information gain of each attribute? Use three decimals.'
+columnas:
+- es: tamaño
+  en: size
+- es: pelo
+  en: coat
+- es: edad
+  en: age
+filas:
+- - ?0,159
+  - ?0,049
+  - ?0,61
+casillas: num
+pistas:
+- es: La entropía de todo el grupo es $0{,}954$. Una parte de una sola clase no suma nada.
+  en: The entropy of the whole group is $0{,}954$. A part with a single class adds nothing.
+explicacion:
+  es: 'Media de las partes: tamaño, $0{,}796$; pelo, $0{,}906$; edad, $0{,}344$. La raíz pregunta por
+    "edad" ([[ganancia-de-informacion|ganancia]]).'
+  en: 'Average of the parts: size, $0{,}796$; coat, $0{,}906$; age, $0{,}344$. The root asks about "age"
+    ([[ganancia-de-informacion|gain]]).'

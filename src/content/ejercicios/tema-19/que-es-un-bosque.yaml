@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- podar-un-arbol
+enunciado:
+  es: ¿Cómo da su respuesta un **bosque aleatorio**?
+  en: How does a **random forest** give its answer?
+opciones:
+- texto:
+    es: Votan muchos árboles distintos
+    en: Many different trees vote
+  correcta: true
+  porque:
+    es: Cada uno ha visto una parte de los datos.
+    en: Each one has seen a part of the data.
+- texto:
+    es: Se juntan todos en un árbol
+    en: They are all joined into one tree
+  porque:
+    es: Siguen siendo muchos.
+    en: They are still many.
+- texto:
+    es: Se elige un árbol al azar
+    en: A tree is chosen at random
+  porque:
+    es: Lo que es al azar son los datos de cada uno.
+    en: What is random is each one's data.
+- texto:
+    es: Responde el árbol más alto
+    en: The tallest tree answers
+  porque:
+    es: Todos cuentan.
+    en: They all count.
+explicacion:
+  es: Los fallos de uno los compensan los demás ([[podar-un-arbol|bosque aleatorio]]).
+  en: One tree's mistakes are made up for by the others ([[podar-un-arbol|random forest]]).

@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- distancias
+enunciado:
+  es: 'Dos coches: (rojo, gasolina, grande, manual) y (rojo, eléctrico, grande, automático). ¿Cuál es
+    su distancia **de Hamming**?'
+  en: 'Two cars: (red, petrol, large, manual) and (red, electric, large, automatic). What is their **Hamming**
+    distance?'
+casillas:
+- respuesta: 2
+explicacion:
+  es: 'Cambian el motor y las marchas: $2$ de los $4$ atributos ([[distancias|distancias]]).'
+  en: 'The engine and the gearbox change: $2$ of the $4$ attributes ([[distancias|distances]]).'

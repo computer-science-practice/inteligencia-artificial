@@ -1,0 +1,37 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- construir-el-arbol
+enunciado:
+  es: 'Un atributo numérico y la clase de cada ejemplo:
+
+
+    | valor | $3$ | $5$ | $8$ | $14$ | $20$ |
+
+    |---|---|---|---|---|---|
+
+    | clase | sí | sí | sí | no | no |
+
+
+    Se prueban los puntos medios entre dos valores seguidos de **distinta** clase. ¿Qué corte separa del
+    todo las dos clases?'
+  en: 'A numerical attribute and the class of each example:
+
+
+    | value | $3$ | $5$ | $8$ | $14$ | $20$ |
+
+    |---|---|---|---|---|---|
+
+    | class | yes | yes | yes | no | no |
+
+
+    The midpoints between two consecutive values of **different** classes are tried. Which cut separates
+    the two classes completely?'
+casillas:
+- respuesta: 11
+pistas:
+- es: Solo hay un sitio donde cambia la clase.
+  en: There is only one place where the class changes.
+explicacion:
+  es: 'Cambia entre 8 y 14: $\frac{8 + 14}{2} = 11$ ([[construir-el-arbol|construir el árbol]]).'
+  en: 'It changes between 8 and 14: $\frac{8 + 14}{2} = 11$ ([[construir-el-arbol|building the tree]]).'

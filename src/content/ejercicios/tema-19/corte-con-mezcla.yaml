@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- construir-el-arbol
+enunciado:
+  es: 'Las edades y la clase de siete ejemplos:
+
+
+    | edad | $10$ | $14$ | $20$ | $26$ | $30$ | $44$ | $50$ |
+
+    |---|---|---|---|---|---|---|---|
+
+    | clase | no | no | sí | no | sí | sí | sí |
+
+
+    Se prueban los puntos medios donde cambia la clase, y se elige el corte con **más aciertos** (cada
+    lado dice su clase más frecuente; si empatan, el menor). ¿Qué corte es y cuántos acierta?'
+  en: 'The ages and the class of seven examples:
+
+
+    | age | $10$ | $14$ | $20$ | $26$ | $30$ | $44$ | $50$ |
+
+    |---|---|---|---|---|---|---|---|
+
+    | class | no | no | yes | no | yes | yes | yes |
+
+
+    The midpoints where the class changes are tried, and the cut with **the most hits** is chosen (each
+    side says its most frequent class; in a tie, the smaller). Which cut is it and how many does it get
+    right?'
+casillas:
+- nombre:
+    es: corte
+    en: cut
+  respuesta: 17
+- nombre:
+    es: aciertos
+    en: hits
+  respuesta: 6
+pistas:
+- es: Los candidatos son $17$, $23$ y $28$.
+  en: The candidates are $17$, $23$ and $28$.
+explicacion:
+  es: 'Con $17$: dos "no" a la izquierda, y cuatro "sí" y un "no" a la derecha, $6$. Con $23$, $5$. Con
+    $28$ también salen $6$, y gana el menor ([[construir-el-arbol|construir el árbol]]).'
+  en: 'With $17$: two "no" on the left, and four "yes" and one "no" on the right, $6$. With $23$, $5$.
+    With $28$ there are also $6$, and the smaller wins ([[construir-el-arbol|building the tree]]).'

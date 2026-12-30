@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- ganancia-de-informacion
+- entropia
+enunciado:
+  es: Un grupo tiene $12$ "sí" y $4$ "no". ¿Cuál es la ganancia **más alta** que puede tener un atributo
+    cualquiera? Usa tres decimales.
+  en: A group has $12$ "yes" and $4$ "no". What is the **highest** gain any attribute can have? Use three
+    decimals.
+casillas:
+- respuesta: 0.81127812
+pistas:
+- es: ¿Cuánto vale la media de las partes en el mejor caso?
+  en: What is the average of the parts in the best case?
+explicacion:
+  es: Si todas las partes son puras, su media es $0$ y la ganancia es toda la entropía del grupo ([[ganancia-de-informacion|ganancia]]).
+  en: If all the parts are pure, their average is $0$ and the gain is the whole entropy of the group ([[ganancia-de-informacion|gain]]).

@@ -1,0 +1,34 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- arbol-de-decision
+enunciado:
+  es: ¿Cuántas reglas "si… entonces…" salen de este árbol, una por camino?
+  en: How many "if… then…" rules come out of this tree, one per path?
+figura:
+  diagrama:
+    tipo: arbol
+    forma: caja
+    raiz:
+      n: edad|age
+      h:
+      - n: no|no
+        e: joven|young
+        marca: true
+      - n: tamaño|size
+        e: cachorro|puppy
+        h:
+        - n: no|no
+          e: pequeño|small
+          marca: true
+        - n: sí|yes
+          e: grande|large
+          marca: true
+      - n: sí|yes
+        e: mayor|old
+        marca: true
+casillas:
+- respuesta: 4
+explicacion:
+  es: Tantas como hojas ([[arbol-de-decision|árbol de decisión]]).
+  en: As many as there are leaves ([[arbol-de-decision|decision tree]]).

@@ -1,0 +1,32 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- normalizar
+- vecinos-mas-cercanos
+enunciado:
+  es: 'Dos atributos: $x$ va de $0$ a $10$ e $y$, de $0$ a $1000$. Ejemplos: $P = (2, 500)$ y $Q = (9,
+    420)$. Caso nuevo: $(3, 400)$. ¿Cuál es la distancia **de Manhattan** a cada uno **después de normalizar**?
+    ¿Cuál era el más cercano antes de normalizar?'
+  en: 'Two attributes: $x$ goes from $0$ to $10$ and $y$, from $0$ to $1000$. Examples: $P = (2, 500)$
+    and $Q = (9, 420)$. New case: $(3, 400)$. What is the **Manhattan** distance to each one **after normalising**?
+    Which one was the nearest before normalising?'
+columnas:
+- es: a P
+  en: to P
+- es: a Q
+  en: to Q
+- es: antes
+  en: before
+filas:
+- - ?0,2
+  - ?0,62
+  - ?Q
+casillas: texto
+pistas:
+- es: Divide las diferencias de $x$ entre $10$ y las de $y$ entre $1000$.
+  en: Divide the differences in $x$ by $10$ and those in $y$ by $1000$.
+explicacion:
+  es: '$P$: $0{,}1 + 0{,}1 = 0{,}2$; $Q$: $0{,}6 + 0{,}02 = 0{,}62$. Sin normalizar eran $101$ y $26$:
+    ganaba $Q$ ([[normalizar|normalizar]]).'
+  en: '$P$: $0{,}1 + 0{,}1 = 0{,}2$; $Q$: $0{,}6 + 0{,}02 = 0{,}62$. Without normalising they were $101$
+    and $26$: $Q$ won ([[normalizar|normalise]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- elegir-k
+enunciado:
+  es: 'Errores de validación: $k = 1$, $14 \%$; $k = 3$, $9 \%$; $k = 5$, $7 \%$; $k = 15$, $10 \%$; $k
+    = 51$, $24 \%$. ¿Qué pasa con $k = 1$ y con $k = 51$?'
+  en: 'Validation errors: $k = 1$, $14 \%$; $k = 3$, $9 \%$; $k = 5$, $7 \%$; $k = 15$, $10 \%$; $k =
+    51$, $24 \%$. What is happening with $k = 1$ and with $k = 51$?'
+opciones:
+- texto:
+    es: 'Con $1$ sobreajusta y con $51$ subajusta: se elige $5$'
+    en: 'With $1$ it overfits and with $51$ it underfits: $5$ is chosen'
+  correcta: true
+  porque:
+    es: El menor error de validación.
+    en: The lowest validation error.
+- texto:
+    es: 'Con los dos sobreajusta: se elige $1$, que falla menos que $51$'
+    en: 'With both it overfits: $1$ is chosen, which fails less than $51$'
+  porque:
+    es: $5$ falla menos que los dos.
+    en: $5$ fails less than both.
+- texto:
+    es: 'Con $1$ subajusta y con $51$ sobreajusta: se elige $5$'
+    en: 'With $1$ it underfits and with $51$ it overfits: $5$ is chosen'
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+- texto:
+    es: 'Con los dos subajusta: hay que probar un $k$ mayor que $51$'
+    en: 'With both it underfits: a $k$ larger than $51$ must be tried'
+  porque:
+    es: El error ya está subiendo.
+    en: The error is already going up.
+pistas:
+- es: Un $k$ pequeño hace caso a cada dato suelto.
+  en: A small $k$ listens to every single piece of data.
+explicacion:
+  es: Entre los dos extremos está el punto bueno ([[elegir-k|elegir k]]).
+  en: The good point is between the two extremes ([[elegir-k|choosing k]]).

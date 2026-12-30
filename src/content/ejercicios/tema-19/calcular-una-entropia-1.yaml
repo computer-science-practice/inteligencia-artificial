@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- entropia
+enunciado:
+  es: Un grupo tiene 6 ejemplos "sí" y 2 "no". ¿Cuál es su entropía? Usa tres decimales.
+  en: A group has 6 "yes" examples and 2 "no". What is its entropy? Use three decimals.
+casillas:
+- respuesta: 0.81127812
+pistas:
+- es: Las proporciones son $\frac{6}{8}$ y $\frac{2}{8}$. Usa logaritmos en base $2$.
+  en: The proportions are $\frac{6}{8}$ and $\frac{2}{8}$. Use logarithms in base $2$.
+explicacion:
+  es: $-\frac{6}{8} \log_2 \frac{6}{8} - \frac{2}{8} \log_2 \frac{2}{8} ≈ 0{,}811$ ([[entropia|entropía]]).
+  en: $-\frac{6}{8} \log_2 \frac{6}{8} - \frac{2}{8} \log_2 \frac{2}{8} ≈ 0{,}811$ ([[entropia|entropy]]).

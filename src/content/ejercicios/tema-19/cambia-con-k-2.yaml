@@ -1,0 +1,40 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- elegir-k
+- vecinos-mas-cercanos
+enunciado:
+  es: '¿Qué clase da el método al punto $(4; 5)$ con $k = 1$, $k = 3$ y $k = 5$ (distancia euclídea)?
+
+
+    | ejemplo | $(6; 8)$ | $(3; 4)$ | $(4; 2)$ | $(4; 7)$ | $(2; 4)$ | $(3; 1)$ | $(8; 2)$ |
+
+    |---|---|---|---|---|---|---|---|
+
+    | clase | B | B | B | A | A | A | A |'
+  en: 'What class does the method give to the point $(4; 5)$ with $k = 1$, $k = 3$ and $k = 5$ (Euclidean
+    distance)?
+
+
+    | example | $(6; 8)$ | $(3; 4)$ | $(4; 2)$ | $(4; 7)$ | $(2; 4)$ | $(3; 1)$ | $(8; 2)$ |
+
+    |---|---|---|---|---|---|---|---|
+
+    | class | B | B | B | A | A | A | A |'
+columnas:
+- k = 1
+- k = 3
+- k = 5
+filas:
+- - ?B
+  - ?A
+  - ?B
+casillas: texto
+pistas:
+- es: Calcula las distancias al cuadrado y ordena los ejemplos una sola vez.
+  en: Work out the squared distances and sort the examples only once.
+explicacion:
+  es: 'De cerca a lejos: B (2), A (4), A (5), B (9), B (13), A (17), A (25), con el cuadrado de la distancia
+    entre paréntesis ([[elegir-k|elegir k]]).'
+  en: 'From near to far: B (2), A (4), A (5), B (9), B (13), A (17), A (25), with the square of the distance
+    in brackets ([[elegir-k|choosing k]]).'

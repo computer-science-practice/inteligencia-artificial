@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- vecinos-mas-cercanos
+enunciado:
+  es: 'Los vecinos también sirven para una **regresión**: se da la **media** de los $k$ más cercanos.
+    Para un piso, los tres pisos más parecidos costaron $180$, $210$ y $195$ (en miles de euros). ¿Qué
+    precio se da?'
+  en: 'Neighbours are also useful for **regression**: you give the **average** of the $k$ nearest. For
+    a flat, the three most similar flats cost $180$, $210$ and $195$ (in thousands of euros). What price
+    is given?'
+casillas:
+- respuesta: 195
+pistas:
+- es: 'No se vota: se hace la media.'
+  en: 'There is no vote: you take the average.'
+explicacion:
+  es: $\frac{180 + 210 + 195}{3} = 195$ mil euros ([[vecinos-mas-cercanos|vecinos más cercanos]]).
+  en: $\frac{180 + 210 + 195}{3} = 195$ thousand euros ([[vecinos-mas-cercanos|nearest neighbours]]).

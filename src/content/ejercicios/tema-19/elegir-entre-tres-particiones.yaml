@@ -1,0 +1,33 @@
+tipo: test
+dificultad: media
+conceptos:
+- ganancia-de-informacion
+enunciado:
+  es: Un grupo de $10$ "sí" y $10$ "no" se puede repartir de tres maneras. ¿Cuál tiene **más** ganancia?
+  en: A group of $10$ "yes" and $10$ "no" can be split in three ways. Which one has the **highest** gain?
+opciones:
+- texto:
+    es: En $1$ y $0$, y $9$ y $10$
+    en: Into $1$ and $0$, and $9$ and $10$
+  porque:
+    es: La parte pura es de un solo ejemplo.
+    en: The pure part is a single example.
+- texto:
+    es: En $9$ y $1$, y $1$ y $9$
+    en: Into $9$ and $1$, and $1$ and $9$
+  correcta: true
+  porque:
+    es: Las dos partes quedan casi puras.
+    en: Both parts are almost pure.
+- texto:
+    es: En $6$ y $4$, y $4$ y $6$
+    en: Into $6$ and $4$, and $4$ and $6$
+  porque:
+    es: Siguen muy mezcladas.
+    en: They are still very mixed.
+pistas:
+- es: Mira lo mezclada que queda cada parte y cuántos ejemplos tiene.
+  en: Look at how mixed each part is and how many examples it has.
+explicacion:
+  es: Una parte pura muy pequeña ayuda poco, porque pesa poco ([[ganancia-de-informacion|ganancia]]).
+  en: A very small pure part helps little, because it weighs little ([[ganancia-de-informacion|gain]]).

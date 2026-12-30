@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- distancias
+enunciado:
+  es: Distancia entre $(3, \text{rojo}, \text{sí})$ y $(5, \text{azul}, \text{sí})$, sumando la diferencia
+    del número dividida entre $10$ y un $1$ por cada palabra distinta. ¿Cuánto es?
+  en: Distance between $(3, \text{red}, \text{yes})$ and $(5, \text{blue}, \text{yes})$, adding the difference
+    in the number divided by $10$ and a $1$ for each different word. How much is it?
+casillas:
+- respuesta: 1.2
+pistas:
+- es: El número aporta $\frac{2}{10}$; las palabras, cuántas cambian.
+  en: The number contributes $\frac{2}{10}$; the words, how many change.
+explicacion:
+  es: '$0{,}2 + 1 + 0 = 1{,}2$: así se mezclan números y palabras ([[distancias|distancias]]).'
+  en: '$0{,}2 + 1 + 0 = 1{,}2$: that is how numbers and words are mixed ([[distancias|distances]]).'

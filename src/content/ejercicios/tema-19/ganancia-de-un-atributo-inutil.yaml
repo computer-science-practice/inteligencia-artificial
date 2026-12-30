@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- ganancia-de-informacion
+enunciado:
+  es: 'Un grupo tiene $12$ "sí" y $6$ "no". Un atributo lo reparte en dos: $8$ "sí" y $4$ "no", y $4$
+    "sí" y $2$ "no". ¿Cuál es su ganancia?'
+  en: 'A group has $12$ "yes" and $6$ "no". An attribute splits it into two: $8$ "yes" and $4$ "no", and
+    $4$ "yes" and $2$ "no". What is its gain?'
+casillas:
+- respuesta: 0
+pistas:
+- es: Compara las proporciones de cada parte con las del grupo.
+  en: Compare the proportions in each part with those of the group.
+explicacion:
+  es: 'Las partes tienen la misma proporción que el grupo, dos a uno: la pregunta no aclara nada ([[ganancia-de-informacion|ganancia]]).'
+  en: 'The parts have the same proportion as the group, two to one: the question clears up nothing ([[ganancia-de-informacion|gain]]).'

@@ -1,0 +1,15 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- construir-el-arbol
+enunciado:
+  es: A un nodo llegan $5$ "sí" y $2$ "no", y ya **no quedan** atributos. ¿Qué dice la hoja?
+  en: $5$ "yes" and $2$ "no" reach a node, and there are **no** attributes left. What does the leaf say?
+respuestas:
+  es:
+  - sí
+  en:
+  - 'yes'
+explicacion:
+  es: La clase más frecuente del grupo ([[construir-el-arbol|construir el árbol]]).
+  en: The most frequent class in the group ([[construir-el-arbol|building the tree]]).

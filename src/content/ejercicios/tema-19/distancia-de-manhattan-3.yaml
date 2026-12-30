@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- distancias
+enunciado:
+  es: ¿Cuál es la distancia **de Manhattan** entre $(10; 4)$ y $(6; 9)$?
+  en: What is the **Manhattan** distance between $(10; 4)$ and $(6; 9)$?
+casillas:
+- respuesta: 9
+explicacion:
+  es: $4 + 5 = 9$ ([[distancias|distancias]]).
+  en: $4 + 5 = 9$ ([[distancias|distances]]).

@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- arbol-de-decision
+enunciado:
+  es: 'Al preguntar por la luz, los ejemplos quedan así: con mucha, $7$ "sí" y $2$ "no"; con poca, $1$
+    "sí" y $5$ "no". Si cada parte dice su clase más frecuente, ¿cuántos se aciertan?'
+  en: 'When asking about the light, the examples end up like this: with a lot, $7$ "yes" and $2$ "no";
+    with little, $1$ "yes" and $5$ "no". If each part says its most frequent class, how many are right?'
+casillas:
+- respuesta: 12
+explicacion:
+  es: $7 + 5 = 12$ de $15$ ([[arbol-de-decision|árbol de decisión]]).
+  en: $7 + 5 = 12$ out of $15$ ([[arbol-de-decision|decision tree]]).

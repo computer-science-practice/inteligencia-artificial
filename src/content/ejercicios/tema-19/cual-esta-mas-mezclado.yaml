@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entropia
+enunciado:
+  es: ¿Qué grupo tiene **más** entropía?
+  en: Which group has the **highest** entropy?
+opciones:
+- texto:
+    es: $5$ "sí" y $6$ "no"
+    en: $5$ "yes" and $6$ "no"
+  correcta: true
+  porque:
+    es: Casi a partes iguales.
+    en: Almost equal parts.
+- texto:
+    es: $30$ "sí" y $0$ "no"
+    en: $30$ "yes" and $0$ "no"
+  porque:
+    es: Tiene entropía $0$.
+    en: It has entropy $0$.
+- texto:
+    es: $10$ "sí" y $1$ "no"
+    en: $10$ "yes" and $1$ "no"
+  porque:
+    es: Casi todos son iguales.
+    en: Almost all are the same.
+- texto:
+    es: $20$ "sí" y $5$ "no"
+    en: $20$ "yes" and $5$ "no"
+  porque:
+    es: Manda una clase.
+    en: One class dominates.
+explicacion:
+  es: Cuenta la proporción, no el número de ejemplos ([[entropia|entropía]]).
+  en: The proportion counts, not the number of examples ([[entropia|entropy]]).
