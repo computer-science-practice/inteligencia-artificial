@@ -1,0 +1,9 @@
+nombre: { es: "Red semántica", en: "Semantic network" }
+tipo: definicion
+definicion:
+  es: "Grafo dirigido con conceptos, individuos y valores unidos por relaciones con nombre, como \"es un\" y \"ejemplar de\"."
+  en: "Directed graph with concepts, individuals and values joined by named relations, such as \"is a\" and \"instance of\"."
+relacionados: [herencia, tripleta, { id: grafos/grafo-dirigido, nombre: { es: "grafo dirigido", en: "directed graph" } }]
+errores:
+  - es: "Usar \"es un\" para un individuo: una clase es un tipo de otra; un individuo es un ejemplar."
+    en: "Using \"is a\" for an individual: a class is a kind of another; an individual is an instance."

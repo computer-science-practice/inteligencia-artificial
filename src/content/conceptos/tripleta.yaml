@@ -1,0 +1,7 @@
+nombre: { es: "Tripleta", en: "Triple" }
+tipo: definicion
+definicion:
+  es: "Afirmación con sujeto, relación y objeto. En la web se escriben en RDF y se consultan con SPARQL."
+  en: "Statement with a subject, a relation and an object. On the web they are written in RDF and queried with SPARQL."
+alias: { es: ["RDF", "SPARQL", "grafo de conocimiento"], en: ["RDF", "SPARQL", "knowledge graph"] }
+relacionados: [red-semantica, ontologia]

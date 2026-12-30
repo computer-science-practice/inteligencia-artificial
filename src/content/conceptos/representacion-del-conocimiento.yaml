@@ -1,0 +1,6 @@
+nombre: { es: "Representación del conocimiento", en: "Knowledge representation" }
+tipo: definicion
+definicion:
+  es: "Forma de escribir lo que se sabe para que un programa deduzca cosas nuevas. Incluye la notación y la manera de deducir con ella."
+  en: "Way of writing down what is known so that a program can deduce new things. It includes the notation and the way of deducing with it."
+relacionados: [base-de-conocimiento, ia-simbolica]

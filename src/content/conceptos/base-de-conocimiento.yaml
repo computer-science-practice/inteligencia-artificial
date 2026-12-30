@@ -1,0 +1,10 @@
+nombre: { es: "Base de conocimiento", en: "Knowledge base" }
+tipo: definicion
+definicion:
+  es: "Hechos y conocimiento general sobre un tema, guardados aparte del motor de inferencia, que es el programa que deduce con ellos."
+  en: "Facts and general knowledge about a subject, stored apart from the inference engine, which is the program that deduces with them."
+alias: { es: ["Motor de inferencia"], en: ["Inference engine"] }
+relacionados: [representacion-del-conocimiento, red-semantica]
+errores:
+  - es: "Confundirla con una base de datos, que solo devuelve lo que se ha guardado."
+    en: "Mistaking it for a database, which only returns what has been stored."

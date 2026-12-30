@@ -1,0 +1,9 @@
+nombre: { es: "Herencia y valores por defecto", en: "Inheritance and default values" }
+tipo: regla
+definicion:
+  es: "Un nodo tiene las propiedades de las clases que están por encima. Se usa el primer valor que se encuentra al subir, el más cercano, así que una clase concreta puede corregir a una general."
+  en: "A node has the properties of the classes above it. The first value found on the way up is used, the closest one, so a specific class can correct a general one."
+relacionados: [red-semantica]
+errores:
+  - es: "Usar el valor de la clase más general aunque haya otro más cerca."
+    en: "Using the value of the most general class even if there is another one closer."

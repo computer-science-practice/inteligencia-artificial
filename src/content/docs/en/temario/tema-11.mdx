@@ -1,0 +1,166 @@
+---
+title: 'Topic 11. Logic, semantic networks and ontologies'
+description: 'How to write down what is known so that a machine can draw conclusions: logic, concept networks and shared vocabularies.'
+sidebar:
+  label: '11. Logic, semantic networks and ontologies'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+A visitor asks Tilo: "Is that watercolour, `Niebla` (Fog), insured?" The record of `Niebla` says nothing about insurance. But anyone at the museum knows: all the works are insured, and a watercolour is a picture, which is a work.
+
+Tilo has the data. What is missing is a way of **writing** it that makes it possible to reach that answer.
+
+## Knowledge, not just data
+
+<Explica concepto="representacion-del-conocimiento">
+
+**Knowledge representation** is the way of writing down what is known so that a program can **deduce** things nobody has written. It has two parts that go together:
+
+- how it is written: the **notation**;
+- how what is missing is obtained: the **inference**.
+
+</Explica>
+
+A good notation lets you say what is needed, can be understood when read and allows deduction in a reasonable time. The three pull in different directions: the more you can say, the more deduction costs.
+
+<Explica concepto="base-de-conocimiento">
+
+A **knowledge base** stores what is known about a subject: particular facts ("`Niebla` is a watercolour") and general knowledge ("every watercolour is a picture"). The **inference engine** is the program that deduces from it.
+
+They are kept **separate**: the same engine works for another subject if the base is changed.
+
+</Explica>
+
+That is the difference from an ordinary database, which returns what has been stored. This one also answers with what **follows** from what is stored.
+
+## With logic
+
+The first notation is [predicate logic](https://computer-science-practice.github.io/logica/en/temario/tema-6/). What Tilo knows looks like this:
+
+- $\text{Watercolour}(\text{niebla})$
+- $∀x \, (\text{Watercolour}(x) → \text{Picture}(x))$
+- $∀x \, (\text{Picture}(x) → \text{Work}(x))$
+- $∀x \, (\text{Work}(x) → \text{Insured}(x))$
+
+From there $\text{Insured}(\text{niebla})$ is deduced, in three steps. It has clear advantages: there are no two ways of understanding it and what is deduced is certain. And two problems:
+
+- **It is slow.** With many formulas there are a huge number of ways to combine them, and in predicate logic the program may never end.
+- **It admits no exceptions.** "Birds fly" is false as soon as a penguin turns up. We say it anyway and carry on quite happily.
+
+The other notations give up part of what can be said in exchange for deducing faster or accepting exceptions.
+
+## Semantic networks
+
+<Explica concepto="red-semantica">
+
+A **semantic network** is a directed graph: the nodes are concepts, individuals or values, and the arrows, named relations. Two relations appear in almost all of them:
+
+- **is a**: joins a class to a more general one (a watercolour **is a** picture);
+- **instance of**: joins an individual to its class (`Niebla` is an **instance of** watercolour).
+
+</Explica>
+
+<Diagrama nombre="tema-11/red" />
+
+It is best not to mix the two. "A watercolour is a picture" talks about **all** watercolours; "`Niebla` is an instance of watercolour", about a single thing. `Niebla` has no instances: there are not "several `Niebla`".
+
+<Explica concepto="herencia">
+
+With **inheritance**, a node has the properties of the classes above it. To find the value of a property you look first in the node itself and then go up through "instance of" and "is a". **The first value** found is used: the closest one.
+
+</Explica>
+
+- Is `Niebla` insured? Its node does not say, nor does the watercolour one, nor the picture one. The work one does: **yes**.
+- How much light can `Niebla` take? Watercolour says it: $50$ lux. The pictures' $200$ is no longer looked at.
+
+That is how exceptions come in: each class says what is normal, and a more specific one corrects it. The value above is a **default value**.
+
+A semantic network is drawn and understood right away, but it has a problem: everyone uses the names and arrows they like. What exactly does a "has" arrow between picture and frame say? That they all have one? That some do? That they may?
+
+## Triples and ontologies
+
+The museum wants to share its data with others. If here they say "author" and there "created by", the programs do not understand each other. They need to agree on the words **and what they mean**.
+
+<Explica concepto="tripleta">
+
+A **triple** is a statement with three parts: **subject**, **relation** and **object**. Each arrow in the network is one: (`Marea`, author, `Iria`).
+
+On the web they are written in the **RDF** format. Each thing and each relation has a unique address, similar to that of a page, so that two museums know they are talking about the same thing.
+
+</Explica>
+
+<Explica concepto="ontologia">
+
+An **ontology** describes, precisely and by agreement, the concepts of a subject: the **classes** and how they are ordered, the **relations**, with the class they leave from (their **domain**) and the one they reach (their **range**), and the **rules** they follow.
+
+With it, a program can deduce and also find contradictions.
+
+</Explica>
+
+The museum's could say:
+
+- the relation "painted" leaves from a person and reaches a picture;
+- "painted by" is the **inverse** of "painted";
+- "is in" is **transitive**: if a picture is in room 2 and room 2 is on floor 1, the picture is on floor 1;
+- person and work are **disjoint**: nothing is both.
+
+If someone writes (`Iria`, painted, `Marea`), the program deduces that `Iria` is a person, that `Marea` is a picture and that `Marea` is painted by `Iria`. Nobody has told it so. And if another record says that `Iria` is a work, it warns you: that cannot be.
+
+The web's ontologies are written with languages such as **OWL**, and are queried with **SPARQL**, which looks for triples that fit a pattern. Search engines and assistants use huge bases of this kind, called **knowledge graphs**.
+
+In Python, a few lines are enough to store triples and inherit:
+
+```python
+facts = [("picture", "is_a", "work"),
+          ("watercolour", "is_a", "picture"),
+          ("Niebla", "instance", "watercolour"),
+          ("work", "insured", "yes"),
+          ("picture", "light", 200),
+          ("watercolour", "light", 50)]
+
+def value_of(node, prop):
+    pending = [node]
+    while pending:
+        s = pending.pop(0)             # closest first
+        for (a, relation, parent) in facts:
+            if a == s and relation == prop:
+                return parent
+            if a == s and relation in ("is_a", "instance"):
+                pending.append(parent)
+    return None                           # not known
+
+print(value_of("Niebla", "insured"), value_of("Niebla", "light"))
+print(value_of("Niebla", "author"))
+```
+
+```text
+yes 50
+None
+```
+
+## What is not written
+
+Someone asks who painted `Niebla`, and it is not on record. Does it have no author, or is it not known?
+
+<Explica concepto="mundo-abierto-y-cerrado">
+
+- **Closed world**: whatever is neither written nor deduced is **false**. Databases and planning (topic 10) work this way.
+- **Open world**: whatever is neither written nor deduced is **not known**. The web's ontologies work this way.
+
+</Explica>
+
+The first works well when the data is complete, like the list of tickets sold today. The second, when data from many places is brought together and some may always be missing.
+
+## Tilo's answer
+
+Tilo goes up the network: `Niebla` is a watercolour, a watercolour is a picture, a picture is a work, and works are insured. "Yes, it is insured," comes the answer. "And who painted it?" "I don't know. The record doesn't say," replies Tilo, and not "nobody". With what is written down, that is the correct answer.
+
+## To practise
+
+- Draw a semantic network with the animals on a farm. Include an exception.
+- Add an open-air sculpture to the museum's network. Which properties does it inherit? Which would have to be corrected?
+- Is "neighbour of" transitive? And "older than"? Which has an inverse?
+- An airline and a register of species seen in a park: open or closed world?

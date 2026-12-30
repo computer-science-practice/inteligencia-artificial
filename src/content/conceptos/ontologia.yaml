@@ -1,0 +1,7 @@
+nombre: { es: "Ontología", en: "Ontology" }
+tipo: definicion
+definicion:
+  es: "Descripción precisa y acordada de los conceptos de un tema: clases, relaciones con su dominio y su rango, y reglas. Permite deducir y encontrar contradicciones."
+  en: "Precise, agreed description of the concepts of a subject: classes, relations with their domain and range, and rules. It allows deduction and finding contradictions."
+alias: { es: ["OWL", "dominio y rango", "clases disjuntas"], en: ["OWL", "domain and range", "disjoint classes"] }
+relacionados: [tripleta, red-semantica, mundo-abierto-y-cerrado]

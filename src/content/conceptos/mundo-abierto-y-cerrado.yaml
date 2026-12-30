@@ -1,0 +1,9 @@
+nombre: { es: "Mundo abierto y mundo cerrado", en: "Open world and closed world" }
+tipo: definicion
+definicion:
+  es: "En un mundo cerrado, lo que no está escrito ni se deduce es falso. En uno abierto, simplemente no se sabe."
+  en: "In a closed world, whatever is neither written nor deduced is false. In an open one, it is simply not known."
+relacionados: [ontologia, problema-de-planificacion]
+errores:
+  - es: "Contestar \"no\" en un mundo abierto solo porque falta el dato."
+    en: "Answering \"no\" in an open world just because the data is missing."

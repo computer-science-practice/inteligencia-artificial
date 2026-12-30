@@ -1,0 +1,167 @@
+---
+title: 'Tema 11. Lógica, redes semánticas y ontologías'
+description: 'Cómo escribir lo que se sabe para que una máquina pueda sacar conclusiones: lógica, redes de conceptos y vocabularios compartidos.'
+sidebar:
+  label: '11. Lógica, redes semánticas y ontologías'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Una visitante pregunta a Tilo: "¿Está asegurada esa acuarela, `Niebla`?". En la ficha de `Niebla` no pone nada del seguro. Pero cualquiera del museo lo sabe: todas las obras están aseguradas, y una acuarela es un cuadro, que es una obra.
+
+Tilo tiene los datos. Le falta una forma de **escribirlos** que permita llegar a esa respuesta.
+
+## Conocimiento, no solo datos
+
+<Explica concepto="representacion-del-conocimiento">
+
+La **representación del conocimiento** es la forma de escribir lo que se sabe para que un programa pueda **deducir** cosas que nadie ha escrito. Tiene dos partes que van juntas:
+
+- cómo se escribe: la **notación**;
+- cómo se saca lo que falta: la **inferencia**.
+
+</Explica>
+
+Una buena notación permite decir lo que hace falta, se entiende al leerla y deja deducir en un tiempo razonable. Las tres cosas tiran en direcciones distintas: cuanto más se puede decir, más cuesta deducir.
+
+<Explica concepto="base-de-conocimiento">
+
+Una **base de conocimiento** guarda lo que se sabe de un tema: hechos concretos ("`Niebla` es una acuarela") y conocimiento general ("toda acuarela es un cuadro"). El **motor de inferencia** es el programa que deduce a partir de ella.
+
+Se guardan **separados**: el mismo motor sirve para otro tema si se cambia la base.
+
+</Explica>
+
+En eso se diferencia de una base de datos corriente, que devuelve lo que se ha guardado. Esta responde también con lo que **se sigue** de lo guardado.
+
+## Con lógica
+
+La primera notación es la [lógica de predicados](https://computer-science-practice.github.io/logica/temario/tema-6/). Lo que sabe Tilo queda así:
+
+- $\text{Acuarela}(\text{niebla})$
+- $∀x \, (\text{Acuarela}(x) → \text{Cuadro}(x))$
+- $∀x \, (\text{Cuadro}(x) → \text{Obra}(x))$
+- $∀x \, (\text{Obra}(x) → \text{Asegurada}(x))$
+
+De ahí se deduce $\text{Asegurada}(\text{niebla})$, en tres pasos. Tiene ventajas claras: no hay dos formas de entenderla y lo que se deduce es seguro. Y dos problemas:
+
+- **Es lenta.** Con muchas fórmulas hay muchísimas formas de combinarlas, y en lógica de predicados puede que el programa no termine nunca.
+- **No admite excepciones.** "Las aves vuelan" es falso en cuanto aparece un pingüino. Nosotros lo decimos igual y seguimos tan tranquilos.
+
+Las demás notaciones renuncian a parte de lo que se puede decir a cambio de deducir más deprisa o de aceptar excepciones.
+
+## Redes semánticas
+
+<Explica concepto="red-semantica">
+
+Una **red semántica** es un grafo dirigido: los nodos son conceptos, individuos o valores, y las flechas, relaciones con nombre. Dos relaciones están en casi todas:
+
+- **es un**: une una clase con otra más general (la acuarela **es un** cuadro);
+- **ejemplar de**: une un individuo con su clase (`Niebla` es un **ejemplar de** acuarela).
+
+</Explica>
+
+<Diagrama nombre="tema-11/red" />
+
+Conviene no mezclar las dos. "La acuarela es un cuadro" habla de **todas** las acuarelas; "`Niebla` es un ejemplar de acuarela", de una sola cosa. `Niebla` no tiene ejemplares: no hay "varias `Niebla`".
+
+<Explica concepto="herencia">
+
+Con la **herencia**, un nodo tiene las propiedades de las clases que están por encima de él. Para saber cuánto vale una propiedad se mira primero en el propio nodo y después se sube por "ejemplar de" y "es un". Se usa **el primer valor** que se encuentra: el más cercano.
+
+</Explica>
+
+- ¿Está asegurada `Niebla`? No lo dice su nodo, ni el de acuarela, ni el de cuadro. Sí el de obra: **sí**.
+- ¿Cuánta luz admite `Niebla`? Lo dice acuarela: $50$ lux. El $200$ de los cuadros ya no se mira.
+
+Así entran las excepciones: cada clase dice lo normal, y una más concreta lo corrige. El valor de arriba es un **valor por defecto**.
+
+
+Una red semántica se dibuja y se entiende enseguida, pero tiene un problema: cada cual pone los nombres y las flechas que quiere. ¿Qué dice exactamente una flecha "tiene" entre cuadro y marco? ¿Que todos lo tienen? ¿Que alguno? ¿Que pueden tenerlo?
+
+## Tripletas y ontologías
+
+El museo quiere compartir sus datos con otros. Si aquí se dice "autora" y allí "creado por", los programas no se entienden. Hace falta acordar las palabras **y lo que significan**.
+
+<Explica concepto="tripleta">
+
+Una **tripleta** es una afirmación con tres partes: **sujeto**, **relación** y **objeto**. Cada flecha de la red es una: (`Marea`, autora, `Iria`).
+
+En la web se escriben con el formato **RDF**. Cada cosa y cada relación tiene una dirección única, parecida a la de una página, para que dos museos sepan que hablan de lo mismo.
+
+</Explica>
+
+<Explica concepto="ontologia">
+
+Una **ontología** describe, de forma precisa y acordada, los conceptos de un tema: las **clases** y cómo se ordenan, las **relaciones**, con la clase de la que salen (su **dominio**) y a la que llegan (su **rango**), y las **reglas** que cumplen.
+
+Con ella, un programa puede deducir y también encontrar contradicciones.
+
+</Explica>
+
+En la del museo se podría decir:
+
+- la relación "pintó" sale de una persona y llega a un cuadro;
+- "pintado por" es la **inversa** de "pintó";
+- "está en" es **transitiva**: si un cuadro está en la sala 2 y la sala 2 está en la planta 1, el cuadro está en la planta 1;
+- persona y obra son **disjuntas**: nada es las dos cosas.
+
+Si alguien escribe (`Iria`, pintó, `Marea`), el programa deduce que `Iria` es una persona, que `Marea` es un cuadro y que `Marea` está pintado por `Iria`. Nadie se lo ha dicho. Y si otra ficha dice que `Iria` es una obra, avisa: no puede ser.
+
+Las ontologías de la web se escriben con lenguajes como **OWL**, y se consultan con **SPARQL**, que busca tripletas que encajen con un patrón. Los buscadores y los asistentes usan bases enormes de este tipo, llamadas **grafos de conocimiento**.
+
+En Python, unas pocas líneas bastan para guardar tripletas y heredar:
+
+```python
+hechos = [("cuadro", "es_un", "obra"),
+          ("acuarela", "es_un", "cuadro"),
+          ("Niebla", "ejemplar", "acuarela"),
+          ("obra", "seguro", "sí"),
+          ("cuadro", "luz", 200),
+          ("acuarela", "luz", 50)]
+
+def valor_de(nodo, prop):
+    pendientes = [nodo]
+    while pendientes:
+        s = pendientes.pop(0)             # primero lo más cercano
+        for (a, relacion, padre) in hechos:
+            if a == s and relacion == prop:
+                return padre
+            if a == s and relacion in ("es_un", "ejemplar"):
+                pendientes.append(padre)
+    return None                           # no se sabe
+
+print(valor_de("Niebla", "seguro"), valor_de("Niebla", "luz"))
+print(valor_de("Niebla", "autora"))
+```
+
+```text
+sí 50
+None
+```
+
+## Lo que no está escrito
+
+Se pregunta quién pintó `Niebla`, y no consta. ¿No tiene autora, o no se sabe?
+
+<Explica concepto="mundo-abierto-y-cerrado">
+
+- **Mundo cerrado**: lo que no está escrito ni se deduce es **falso**. Así trabajan las bases de datos y la planificación (tema 10).
+- **Mundo abierto**: lo que no está escrito ni se deduce **no se sabe**. Así trabajan las ontologías de la web.
+
+</Explica>
+
+El primero va bien cuando los datos están completos, como la lista de entradas vendidas hoy. El segundo, cuando se juntan datos de muchos sitios y siempre puede faltar alguno.
+
+## La respuesta de Tilo
+
+Tilo sube por la red: `Niebla` es una acuarela, la acuarela es un cuadro, el cuadro es una obra, y las obras están aseguradas. "Sí, está asegurada", contesta. "¿Y quién la pintó?" "No lo sé. En la ficha no lo pone", responde Tilo, y no "nadie". Con lo que tiene escrito, es lo correcto.
+
+## Para practicar
+
+- Dibuja una red semántica con los animales de una granja. Incluye una excepción.
+- Añade a la red del museo una escultura al aire libre. ¿Qué propiedades hereda? ¿Cuál habría que corregir?
+- ¿"Vecino de" es transitiva? ¿Y "más antiguo que"? ¿Cuál tiene inversa?
+- Una aerolínea y un registro de especies vistas en un parque: ¿mundo abierto o cerrado?
