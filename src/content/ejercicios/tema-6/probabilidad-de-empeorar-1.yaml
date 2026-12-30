@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- enfriamiento-simulado
+enunciado:
+  es: Se busca el máximo. El vecino elegido empeora en $3$ y la temperatura es $6$. ¿Con qué probabilidad
+    se acepta? Dos decimales.
+  en: We are looking for the maximum. The chosen neighbour is worse by $3$ and the temperature is $6$.
+    With what probability is it accepted? Two decimals.
+casillas:
+- respuesta: 0.60653066
+  tolerancia: 0.03
+pistas:
+- es: $\Delta$ es negativo.
+  en: $\Delta$ is negative.
+- es: $P = e^{\Delta / T}$.
+  en: $P = e^{\Delta / T}$.
+explicacion:
+  es: $e^{-3 / 6} ≈ 0{,}61$ ([[enfriamiento-simulado|enfriamiento simulado]]).
+  en: $e^{-3 / 6} ≈ 0{,}61$ ([[enfriamiento-simulado|simulated annealing]]).

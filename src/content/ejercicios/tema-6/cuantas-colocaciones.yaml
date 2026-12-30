@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-local
+enunciado:
+  es: Hay que elegir qué cuadros, de $20$, se cuelgan en una sala. Un individuo son $20$ bits. ¿Cuántos
+    individuos distintos hay?
+  en: You have to choose which of $20$ paintings to hang in a room. An individual is $20$ bits. How many
+    different individuals are there?
+casillas:
+- respuesta: 1048576
+pistas:
+- es: Cada bit tiene dos valores.
+  en: Each bit has two values.
+explicacion:
+  es: $2^{20} = 1048576$. Una población de $100$ mira muy pocos en cada vuelta ([[busqueda-local|búsqueda
+    local]]).
+  en: $2^{20} = 1048576$. A population of $100$ looks at very few in each round ([[busqueda-local|local
+    search]]).

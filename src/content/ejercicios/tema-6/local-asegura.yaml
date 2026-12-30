@@ -1,0 +1,25 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-local
+- maximo-local
+enunciado:
+  es: ¿Verdadero o falso? El ascenso de colinas encuentra siempre el mejor estado.
+  en: True or false? Hill climbing always finds the best state.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+explicacion:
+  es: Puede pararse en un [[maximo-local|máximo local]].
+  en: It may stop at a [[maximo-local|local maximum]].

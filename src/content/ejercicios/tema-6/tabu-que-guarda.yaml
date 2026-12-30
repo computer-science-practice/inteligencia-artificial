@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-tabu
+enunciado:
+  es: ¿Para qué sirve la lista tabú?
+  en: What is the tabu list for?
+opciones:
+- texto:
+    es: Para guardar todos los estados del problema
+    en: To store every state in the problem
+  porque:
+    es: Solo guarda los últimos.
+    en: It only stores the latest ones.
+- texto:
+    es: Para no volver enseguida a donde ya se estuvo
+    en: So as not to go straight back to where it has been
+  correcta: true
+  porque:
+    es: Así sale de un máximo local.
+    en: That is how it leaves a local maximum.
+- texto:
+    es: Para apuntar las mejores soluciones encontradas
+    en: To write down the best solutions found
+  porque:
+    es: La mejor se guarda aparte.
+    en: The best one is kept separately.
+- texto:
+    es: Para saber qué vecinos hay que mirar antes
+    en: To know which neighbours to look at first
+  porque:
+    es: Dice cuáles no se pueden elegir.
+    en: It says which ones cannot be chosen.
+explicacion:
+  es: Sin ella, después de empeorar volvería al mismo sitio ([[busqueda-tabu|búsqueda tabú]]).
+  en: Without it, after getting worse it would return to the same place ([[busqueda-tabu|tabu search]]).

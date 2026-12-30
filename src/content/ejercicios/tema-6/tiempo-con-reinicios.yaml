@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- reinicio-aleatorio
+enunciado:
+  es: Un intento tarda $4$ milisegundos y acierta con probabilidad $0{,}05$. ¿Cuántos milisegundos se
+    tarda de media en acertar?
+  en: An attempt takes $4$ milliseconds and succeeds with probability $0{,}05$. How many milliseconds
+    does it take on average to succeed?
+casillas:
+- respuesta: 80
+pistas:
+- es: ¿Cuántos intentos hacen falta de media?
+  en: How many attempts does it take on average?
+explicacion:
+  es: $\dfrac{1}{0{,}05} = 20$ intentos, y $20 · 4 = 80$ ([[reinicio-aleatorio|reinicio aleatorio]]).
+  en: $\dfrac{1}{0{,}05} = 20$ attempts, and $20 · 4 = 80$ ([[reinicio-aleatorio|random restart]]).

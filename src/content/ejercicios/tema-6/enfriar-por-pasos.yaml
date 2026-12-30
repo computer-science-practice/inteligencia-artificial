@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- enfriamiento-simulado
+enunciado:
+  es: La temperatura empieza en $100$ y en cada paso se multiplica por $0{,}8$. ¿Cuánto vale después de
+    $3$ pasos?
+  en: The temperature starts at $100$ and is multiplied by $0{,}8$ at each step. What is it after $3$
+    steps?
+casillas:
+- respuesta: 51.2
+pistas:
+- es: $100 · 0{,}8 · 0{,}8 · 0{,}8$.
+  en: $100 · 0{,}8 · 0{,}8 · 0{,}8$.
+explicacion:
+  es: $100 · 0{,}8^3 = 51{,}2$ ([[enfriamiento-simulado|enfriamiento simulado]]).
+  en: $100 · 0{,}8^3 = 51{,}2$ ([[enfriamiento-simulado|simulated annealing]]).

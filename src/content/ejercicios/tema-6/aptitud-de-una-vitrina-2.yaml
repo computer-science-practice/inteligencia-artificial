@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- algoritmo-genetico
+enunciado:
+  es: 'Una vitrina aguanta $10$ kg. Las piezas: A, 3 kg y vale 6; B, 5 kg y vale 8; C, 4 kg y vale 7;
+    D, 2 kg y vale 2; E, 6 kg y vale 10. Cada bit dice si se pone la pieza, de A a E. La aptitud es el
+    valor total, o $0$ si pesa demasiado. ¿Cuál es la aptitud de `10101` y de `01010`?'
+  en: 'A display case holds $10$ kg. The pieces: A, 3 kg and worth 6; B, 5 kg and worth 8; C, 4 kg and
+    worth 7; D, 2 kg and worth 2; E, 6 kg and worth 10. Each bit says whether the piece is included, from
+    A to E. The fitness is the total value, or $0$ if it weighs too much. What is the fitness of `10101`
+    and of `01010`?'
+casillas:
+- nombre:
+    es: el primero
+    en: the first
+  respuesta: 0
+- nombre:
+    es: el segundo
+    en: the second
+  respuesta: 10
+pistas:
+- es: Suma primero los kilos.
+  en: Add up the kilos first.
+explicacion:
+  es: 'Pesan $13$ y $7$ kg. Aptitudes: $0$ y $10$ ([[algoritmo-genetico|algoritmo genético]]).'
+  en: 'They weigh $13$ and $7$ kg. Fitness: $0$ and $10$ ([[algoritmo-genetico|genetic algorithm]]).'

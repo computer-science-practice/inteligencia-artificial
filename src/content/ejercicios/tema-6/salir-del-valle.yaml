@@ -1,0 +1,23 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- enfriamiento-simulado
+- maximo-local
+enunciado:
+  es: Tilo está en un sitio de valor $6$. Para llegar al mejor tiene que pasar por uno de $4$ y después
+    por uno de $3$; a partir de ahí todo mejora. Con temperatura fija $T = 2$, ¿con qué probabilidad se
+    aceptan los **dos** pasos malos, si se proponen seguidos?
+  en: Tilo is at a spot of value $6$. To reach the best one it has to go through one of $4$ and then one
+    of $3$; from there everything improves. With a fixed temperature $T = 2$, with what probability are
+    **both** bad steps accepted, if they are proposed one after the other?
+casillas:
+- respuesta: 0.22313016
+  tolerancia: 0.03
+pistas:
+- es: Los dos pasos empeoran en $2$ y en $1$.
+  en: The two steps are worse by $2$ and by $1$.
+- es: 'Tienen que aceptarse los dos: multiplica.'
+  en: 'Both have to be accepted: multiply.'
+explicacion:
+  es: $e^{-2/2} · e^{-1/2} = e^{-1{,}5} ≈ 0{,}223$ ([[enfriamiento-simulado|enfriamiento simulado]]).
+  en: $e^{-2/2} · e^{-1/2} = e^{-1{,}5} ≈ 0{,}223$ ([[enfriamiento-simulado|simulated annealing]]).

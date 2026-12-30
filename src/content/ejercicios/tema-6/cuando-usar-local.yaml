@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-local
+enunciado:
+  es: ¿Para qué problema encaja mejor la búsqueda local?
+  en: Which problem suits local search best?
+opciones:
+- texto:
+    es: Encontrar la salida de un laberinto
+    en: Finding the way out of a maze
+  porque:
+    es: Ahí la solución es el camino.
+    en: There the solution is the path.
+- texto:
+    es: Repartir 200 exámenes en aulas y horas
+    en: Assigning 200 exams to rooms and times
+  correcta: true
+  porque:
+    es: Solo importa el reparto final.
+    en: Only the final assignment matters.
+- texto:
+    es: Dar los movimientos que resuelven un puzle
+    en: Giving the moves that solve a puzzle
+  porque:
+    es: También se pide el camino.
+    en: The path is asked for too.
+- texto:
+    es: Decidir si un número es par
+    en: Deciding whether a number is even
+  porque:
+    es: No hay nada que buscar.
+    en: There is nothing to search for.
+explicacion:
+  es: Cuenta la configuración, no cómo se llega ([[busqueda-local|búsqueda local]]).
+  en: The configuration counts, not how you get there ([[busqueda-local|local search]]).

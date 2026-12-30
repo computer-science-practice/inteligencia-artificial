@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- cruce-y-mutacion
+enunciado:
+  es: Se cruzan `1100` y `0011`, con el corte en un sitio al azar (después del bit $1$, del $2$ o del
+    $3$). ¿Con qué probabilidad es `1111` alguno de los dos hijos?
+  en: '`1100` and `0011` are crossed, with the cut at a random place (after bit $1$, $2$ or $3$). With
+    what probability is one of the two children `1111`?'
+casillas:
+- respuesta: 0.33333333
+pistas:
+- es: Prueba los tres cortes.
+  en: Try all three cuts.
+explicacion:
+  es: 'Solo sale con el corte en medio: `11` + `11`. Con los otros quedan `1011` y `0100`, o `1101` y
+    `0010` ([[cruce-y-mutacion|cruce]]).'
+  en: 'It is only obtained with the cut in the middle: `11` + `11`. The others give `1011` and `0100`,
+    or `1101` and `0010` ([[cruce-y-mutacion|crossover]]).'

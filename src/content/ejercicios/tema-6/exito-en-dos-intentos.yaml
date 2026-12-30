@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- reinicio-aleatorio
+enunciado:
+  es: Cada intento de un ascenso de colinas acierta con probabilidad $0{,}3$. ¿Cuál es la probabilidad
+    de acertar **al menos una vez** en $3$ intentos?
+  en: Each attempt of a hill climb succeeds with probability $0{,}3$. What is the probability of succeeding
+    **at least once** in $3$ attempts?
+casillas:
+- respuesta: 0.657
+pistas:
+- es: Calcula la probabilidad de fallar las tres veces.
+  en: Work out the probability of failing all three times.
+explicacion:
+  es: $1 - 0{,}7^3 = 1 - 0{,}343 = 0{,}657$ ([[reinicio-aleatorio|reinicio aleatorio]]).
+  en: $1 - 0{,}7^3 = 1 - 0{,}343 = 0{,}657$ ([[reinicio-aleatorio|random restart]]).

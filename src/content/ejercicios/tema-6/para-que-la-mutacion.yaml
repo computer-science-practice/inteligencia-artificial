@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cruce-y-mutacion
+enunciado:
+  es: Todos los individuos de una población tienen un $0$ en el tercer bit. ¿Qué puede poner ahí un $1$?
+  en: Every individual in a population has a $0$ in the third bit. What can put a $1$ there?
+opciones:
+- texto:
+    es: Solo la mutación
+    en: Only mutation
+  correcta: true
+  porque:
+    es: Cambia bits al azar.
+    en: It changes bits at random.
+- texto:
+    es: La selección
+    en: Selection
+  porque:
+    es: Solo elige entre los que hay.
+    en: It only chooses among those there are.
+- texto:
+    es: Solo el cruce
+    en: Only crossover
+  porque:
+    es: Mezcla lo que hay, y ahí solo hay ceros.
+    en: It mixes what there is, and there are only zeros there.
+- texto:
+    es: El cruce o la mutación
+    en: Crossover or mutation
+  porque:
+    es: El cruce no crea bits nuevos en un sitio.
+    en: Crossover does not create new bits in a place.
+explicacion:
+  es: La [[cruce-y-mutacion|mutación]] trae variedad que ya se había perdido.
+  en: '[[cruce-y-mutacion|Mutation]] brings back variety that had been lost.'

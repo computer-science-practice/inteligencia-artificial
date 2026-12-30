@@ -18,7 +18,7 @@ A condensed version of each topic, for revision.
 3. [Breadth-first, depth-first and uniform-cost search](tema-3/)
 4. [Heuristics: greedy search and A*](tema-4/)
 5. [When a heuristic is good](tema-5/)
-6. Local search and genetic algorithms
+6. [Local search and genetic algorithms](tema-6/)
 7. Games: minimax
 8. Alpha-beta pruning and games of chance
 9. Constraint satisfaction problems

@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- busqueda-tabu
+enunciado:
+  es: Se busca el máximo con búsqueda tabú. El estado actual vale $20$. Los vecinos son `P` ($18$), `Q`
+    ($19$) y `R` ($15$), y `Q` está en la lista tabú. ¿Adónde se va?
+  en: We look for the maximum with tabu search. The current state is worth $20$. The neighbours are `P`
+    ($18$), `Q` ($19$) and `R` ($15$), and `Q` is in the tabu list. Where does it go?
+respuestas:
+  es:
+  - P
+  en:
+  - P
+pistas:
+- es: Se mueve siempre, aunque empeore.
+  en: It always moves, even if it gets worse.
+explicacion:
+  es: '`Q` no se puede elegir; el mejor de los otros es `P` ($18$). El $20$ se guarda aparte ([[busqueda-tabu|búsqueda
+    tabú]]).'
+  en: '`Q` cannot be chosen; the best of the others is `P` ($18$). The $20$ is kept separately ([[busqueda-tabu|tabu
+    search]]).'

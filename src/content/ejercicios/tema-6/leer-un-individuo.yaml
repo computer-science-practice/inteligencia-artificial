@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- algoritmo-genetico
+enunciado:
+  es: Un individuo de $5$ bits dice qué luces se encienden, de la $1$ a la $5$. ¿Cuántas enciende `01101`?
+  en: A $5$-bit individual says which lights are switched on, from $1$ to $5$. How many does `01101` switch
+    on?
+casillas:
+- respuesta: 3
+explicacion:
+  es: La $2$, la $3$ y la $5$ ([[algoritmo-genetico|algoritmo genético]]).
+  en: $2$, $3$ and $5$ ([[algoritmo-genetico|genetic algorithm]]).

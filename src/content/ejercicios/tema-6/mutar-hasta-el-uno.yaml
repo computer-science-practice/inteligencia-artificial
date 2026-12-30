@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- cruce-y-mutacion
+enunciado:
+  es: Para pasar de `10110` a `10011` por mutación, cada bit cambia con probabilidad $0{,}2$. ¿Con qué
+    probabilidad se consigue de una vez?
+  en: To go from `10110` to `10011` by mutation, each bit changes with probability $0{,}2$. With what
+    probability is it achieved in one go?
+casillas:
+- respuesta: 0.02048
+  tolerancia: 0.02
+pistas:
+- es: ¿Cuántos bits tienen que cambiar y cuántos no?
+  en: How many bits have to change and how many do not?
+explicacion:
+  es: 'Cambian dos y se quedan tres: $0{,}2^2 · 0{,}8^3 = 0{,}04 · 0{,}512 = 0{,}02048$ ([[cruce-y-mutacion|mutación]]).'
+  en: 'Two change and three stay: $0{,}2^2 · 0{,}8^3 = 0{,}04 · 0{,}512 = 0{,}02048$ ([[cruce-y-mutacion|mutation]]).'

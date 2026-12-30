@@ -1,0 +1,48 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- ascenso-de-colinas
+enunciado:
+  es: 'Se mueve cada vez la cámara que más baja los conflictos. Con empate, la columna de más a la izquierda
+    y, en ella, la fila de más arriba. ¿Cuántos conflictos hay al empezar, cuántos tras el primer movimiento
+    y cuántos cuando se para?
+
+
+    Una cámara por columna. Dos se estorban si están en la misma fila o en la misma diagonal.'
+  en: 'Each time, the camera that lowers the conflicts most is moved. On a tie, the leftmost column and,
+    within it, the topmost row. How many conflicts are there at the start, after the first move and when
+    it stops?
+
+
+    One camera per column. Two are in each other''s way if they are in the same row or on the same diagonal.'
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - '....'
+    - .C.C
+    - C.C.
+    - '....'
+    damero: true
+    ejes: true
+casillas:
+- nombre:
+    es: al empezar
+    en: at the start
+  respuesta: 5
+- nombre:
+    es: tras el primero
+    en: after the first
+  respuesta: 2
+- nombre:
+    es: al parar
+    en: when it stops
+  respuesta: 0
+pistas:
+- es: Hay $12$ movimientos posibles. Empieza por las cámaras que más estorban.
+  en: There are $12$ possible moves. Start with the cameras that are most in the way.
+explicacion:
+  es: Las filas, por columnas, pasan por `3232` → `3132` → `3142`, con $5$, $2$, $0$ conflictos ([[ascenso-de-colinas|ascenso
+    de colinas]]).
+  en: The rows, by columns, go through `3232` → `3132` → `3142`, with $5$, $2$, $0$ conflicts ([[ascenso-de-colinas|hill
+    climbing]]).

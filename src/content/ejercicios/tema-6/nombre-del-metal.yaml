@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- enfriamiento-simulado
+enunciado:
+  es: Con $T$ muy alta, ¿qué cambios se aceptan?
+  en: With a very high $T$, which changes are accepted?
+opciones:
+- texto:
+    es: Solo los que mejoran
+    en: Only those that are better
+  porque:
+    es: Eso pasa con $T$ casi $0$.
+    en: That happens with $T$ almost $0$.
+- texto:
+    es: Solo los que empeoran
+    en: Only those that are worse
+  porque:
+    es: Los que mejoran se aceptan siempre.
+    en: Those that are better are always accepted.
+- texto:
+    es: Ninguno, porque aún no ha enfriado
+    en: None, because it has not cooled yet
+  porque:
+    es: Es cuando más se mueve.
+    en: That is when it moves the most.
+- texto:
+    es: Casi todos, mejoren o empeoren
+    en: Almost all, better or worse
+  correcta: true
+  porque:
+    es: $e^{\Delta / T}$ está cerca de $1$.
+    en: $e^{\Delta / T}$ is close to $1$.
+explicacion:
+  es: Al principio explora ([[enfriamiento-simulado|enfriamiento simulado]]).
+  en: At first it explores ([[enfriamiento-simulado|simulated annealing]]).

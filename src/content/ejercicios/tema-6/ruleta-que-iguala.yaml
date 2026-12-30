@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seleccion-por-ruleta
+enunciado:
+  es: Tres individuos valen $1001$, $1002$ y $1010$. La ruleta los elige casi por igual, aunque el tercero
+    es claramente el mejor. ¿Qué arreglo ayuda?
+  en: Three individuals are worth $1001$, $1002$ and $1010$. The roulette wheel chooses them almost equally,
+    although the third is clearly the best. Which fix helps?
+opciones:
+- texto:
+    es: Tirar la ruleta más veces seguidas
+    en: Spin the wheel more times in a row
+  porque:
+    es: Seguiría repartiendo igual.
+    en: It would still share equally.
+- texto:
+    es: Restar $1000$ a todas las aptitudes
+    en: Subtract $1000$ from every fitness
+  correcta: true
+  porque:
+    es: Quedan $1$, $2$ y $10$.
+    en: That leaves $1$, $2$ and $10$.
+- texto:
+    es: Multiplicar todas las aptitudes por $1000$
+    en: Multiply every fitness by $1000$
+  porque:
+    es: Las probabilidades no cambian.
+    en: The probabilities do not change.
+- texto:
+    es: Sumar $1000$ a todas las aptitudes
+    en: Add $1000$ to every fitness
+  porque:
+    es: Se igualan todavía más.
+    en: They become even more equal.
+pistas:
+- es: ¿Qué cambia al sumar, al restar y al multiplicar?
+  en: What changes when adding, subtracting and multiplying?
+explicacion:
+  es: La tercera pasa de $\dfrac{1010}{3013} ≈ 0{,}34$ a $\dfrac{10}{13} ≈ 0{,}77$ ([[seleccion-por-ruleta|selección
+    por ruleta]]).
+  en: The third goes from $\dfrac{1010}{3013} ≈ 0{,}34$ to $\dfrac{10}{13} ≈ 0{,}77$ ([[seleccion-por-ruleta|roulette-wheel
+    selection]]).

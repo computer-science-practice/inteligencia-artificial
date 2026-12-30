@@ -1,0 +1,21 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- cruce-y-mutacion
+enunciado:
+  es: Se cruzan `10110` y `01001`, cortando después del bit $2$. ¿Qué dos hijos salen? El primero empieza
+    como el primer padre.
+  en: '`10110` and `01001` are crossed, cutting after bit $2$. Which two children are obtained? The first
+    one starts like the first parent.'
+columnas:
+- es: Primer hijo
+  en: First child
+- es: Segundo hijo
+  en: Second child
+filas:
+- - ?10001
+  - ?01110
+casillas: texto
+explicacion:
+  es: '`10` + `001` y `01` + `110` ([[cruce-y-mutacion|cruce por un punto]]).'
+  en: '`10` + `001` and `01` + `110` ([[cruce-y-mutacion|one-point crossover]]).'

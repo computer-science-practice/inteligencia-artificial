@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- enfriamiento-simulado
+enunciado:
+  es: Un programa enfría tan deprisa que en cinco pasos la temperatura es casi $0$. ¿A qué se parece?
+  en: A program cools so fast that in five steps the temperature is almost $0$. What is it like?
+opciones:
+- texto:
+    es: A un paseo al azar, que no va a ninguna parte
+    en: A random walk, which goes nowhere
+  porque:
+    es: Eso pasa si no se enfría nunca.
+    en: That happens if it never cools.
+- texto:
+    es: A un algoritmo genético con muy poca población
+    en: A genetic algorithm with a tiny population
+  porque:
+    es: No hay cruce.
+    en: There is no crossover.
+- texto:
+    es: A una búsqueda en anchura, que mira por capas
+    en: Breadth-first search, which looks in layers
+  porque:
+    es: No hay capas ni cola.
+    en: There are no layers or queue.
+- texto:
+    es: A una escalada, que se atasca en un máximo local
+    en: A climb, which gets stuck at a local maximum
+  correcta: true
+  porque:
+    es: Ya no acepta empeorar.
+    en: It no longer accepts getting worse.
+pistas:
+- es: ¿Qué cambios se aceptan con $T$ casi $0$?
+  en: Which changes are accepted with $T$ almost $0$?
+explicacion:
+  es: Hay que bajar la temperatura despacio para poder escapar ([[enfriamiento-simulado|enfriamiento simulado]]).
+  en: The temperature has to drop slowly to be able to escape ([[enfriamiento-simulado|simulated annealing]]).

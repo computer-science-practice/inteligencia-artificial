@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- enfriamiento-simulado
+enunciado:
+  es: Al bajar la temperatura, ¿qué pasa con los cambios que empeoran?
+  en: As the temperature drops, what happens to changes for the worse?
+opciones:
+- texto:
+    es: Se aceptan igual que antes
+    en: They are accepted just as before
+  porque:
+    es: La probabilidad depende de $T$.
+    en: The probability depends on $T$.
+- texto:
+    es: Se aceptan cada vez menos
+    en: They are accepted less and less
+  correcta: true
+  porque:
+    es: $e^{\Delta / T}$ se acerca a $0$.
+    en: $e^{\Delta / T}$ approaches $0$.
+- texto:
+    es: Dejan de mirarse
+    en: They are no longer looked at
+  porque:
+    es: Se eligen, pero casi siempre se rechazan.
+    en: They are chosen, but almost always rejected.
+- texto:
+    es: Se aceptan cada vez más
+    en: They are accepted more and more
+  porque:
+    es: Eso pasaría al calentar.
+    en: That would happen when heating.
+explicacion:
+  es: Al final se porta como una escalada ([[enfriamiento-simulado|enfriamiento simulado]]).
+  en: At the end it behaves like a climb ([[enfriamiento-simulado|simulated annealing]]).

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-local
+enunciado:
+  es: Un estado es el orden en que se visitan $6$ salas, y un vecino sale al **intercambiar** dos cualesquiera.
+    ¿Cuántos vecinos tiene?
+  en: A state is the order in which $6$ rooms are visited, and a neighbour is obtained by **swapping**
+    any two. How many neighbours does it have?
+casillas:
+- respuesta: 15
+pistas:
+- es: Cuenta las parejas de $6$ cosas.
+  en: Count the pairs among $6$ things.
+explicacion:
+  es: $\dfrac{6 · 5}{2} = 15$ ([[busqueda-local|búsqueda local]]).
+  en: $\dfrac{6 · 5}{2} = 15$ ([[busqueda-local|local search]]).

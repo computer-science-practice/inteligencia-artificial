@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- cruce-y-mutacion
+enunciado:
+  es: Cada bit muta con probabilidad $0{,}1$. ¿Con qué probabilidad se queda **igual** un individuo de
+    $4$ bits?
+  en: Each bit mutates with probability $0{,}1$. With what probability does a $4$-bit individual stay
+    **the same**?
+casillas:
+- respuesta: 0.6561
+pistas:
+- es: Los cuatro bits tienen que no mutar.
+  en: All four bits have to not mutate.
+explicacion:
+  es: $0{,}9^4 = 0{,}6561$ ([[cruce-y-mutacion|mutación]]).
+  en: $0{,}9^4 = 0{,}6561$ ([[cruce-y-mutacion|mutation]]).

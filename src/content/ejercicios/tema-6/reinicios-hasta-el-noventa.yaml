@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- reinicio-aleatorio
+enunciado:
+  es: Con ocho reinas, cada intento acierta con probabilidad $0{,}14$. ¿Cuántos intentos hacen falta,
+    como mínimo, para acertar alguna vez con probabilidad $0{,}9$ o más?
+  en: With eight queens, each attempt succeeds with probability $0{,}14$. How many attempts are needed,
+    at least, to succeed at some point with probability $0{,}9$ or more?
+casillas:
+- respuesta: 16
+pistas:
+- es: $1 - 0{,}86^n ≥ 0{,}9$.
+  en: $1 - 0{,}86^n ≥ 0{,}9$.
+- es: Usa logaritmos o prueba valores de $n$.
+  en: Use logarithms or try values of $n$.
+explicacion:
+  es: $0{,}86^n ≤ 0{,}1$. Con $n = 15$ sale $0{,}104$ y con $n = 16$, $0{,}0895$. Son muchos más que la
+    media, unos $7$ ([[reinicio-aleatorio|reinicio aleatorio]]).
+  en: $0{,}86^n ≤ 0{,}1$. With $n = 15$ it is $0{,}104$ and with $n = 16$, $0{,}0895$. That is many more
+    than the average, about $7$ ([[reinicio-aleatorio|random restart]]).

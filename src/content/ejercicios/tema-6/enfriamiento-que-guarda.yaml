@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- enfriamiento-simulado
+enunciado:
+  es: Un programa de enfriamiento simulado devuelve el estado en el que termina. ¿Qué mejora sencilla
+    no puede empeorar el resultado?
+  en: A simulated annealing program returns the state it ends in. Which simple improvement cannot make
+    the result worse?
+opciones:
+- texto:
+    es: Enfriar más deprisa
+    en: Cooling faster
+  porque:
+    es: Explora menos.
+    en: It explores less.
+- texto:
+    es: Empezar con una temperatura más baja
+    en: Starting with a lower temperature
+  porque:
+    es: Podría atascarse antes.
+    en: It might get stuck sooner.
+- texto:
+    es: Devolver el mejor estado visto
+    en: Returning the best state seen
+  correcta: true
+  porque:
+    es: Ha podido pasar por uno mejor y dejarlo.
+    en: It may have gone through a better one and left it.
+- texto:
+    es: Rechazar todo lo que empeore
+    en: Rejecting everything that is worse
+  porque:
+    es: Se atascaría en el primer máximo local.
+    en: It would get stuck at the first local maximum.
+pistas:
+- es: ¿Es siempre el último estado el mejor de los visitados?
+  en: Is the last state always the best of those visited?
+explicacion:
+  es: Es la idea del elitismo, con un solo individuo ([[enfriamiento-simulado|enfriamiento simulado]]).
+  en: It is the idea of elitism, with a single individual ([[enfriamiento-simulado|simulated annealing]]).

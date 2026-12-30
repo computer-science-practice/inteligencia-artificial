@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- seleccion-por-ruleta
+- algoritmo-genetico
+enunciado:
+  es: El mejor individuo tiene aptitud $30$ y la suma de todas es $100$. Se eligen $4$ padres con la ruleta,
+    cada vez entre todos. ¿Con qué probabilidad **no** sale nunca el mejor?
+  en: The best individual has fitness $30$ and the sum of them all is $100$. $4$ parents are chosen with
+    the roulette wheel, each time from all of them. With what probability does the best **never** come
+    up?
+casillas:
+- respuesta: 0.2401
+pistas:
+- es: Tiene que no salir las cuatro veces.
+  en: It has to not come up all four times.
+explicacion:
+  es: '$0{,}7^4 = 0{,}2401$: casi una de cada cuatro veces se perdería. Por eso se usa el elitismo ([[algoritmo-genetico|algoritmo
+    genético]]).'
+  en: '$0{,}7^4 = 0{,}2401$: it would be lost almost one time in four. That is why elitism is used ([[algoritmo-genetico|genetic
+    algorithm]]).'

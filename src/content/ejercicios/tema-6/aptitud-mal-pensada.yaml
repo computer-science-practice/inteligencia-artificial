@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- algoritmo-genetico
+enunciado:
+  es: Un algoritmo genético diseña rutas para Tilo y la aptitud es "metros recorridos sin chocar". ¿Qué
+    puede salir?
+  en: A genetic algorithm designs routes for Tilo and the fitness is "metres covered without crashing".
+    What may come out?
+opciones:
+- texto:
+    es: Un robot que da vueltas en círculo
+    en: A robot that goes round in circles
+  correcta: true
+  porque:
+    es: No choca y recorre muchos metros.
+    en: It does not crash and covers many metres.
+- texto:
+    es: Un robot que no se mueve del sitio
+    en: A robot that does not move at all
+  porque:
+    es: Recorrería cero metros.
+    en: It would cover zero metres.
+- texto:
+    es: Un robot que visita todas las salas
+    en: A robot that visits every room
+  porque:
+    es: Nada en la aptitud lo pide.
+    en: Nothing in the fitness asks for it.
+- texto:
+    es: Un robot que va por el camino más corto
+    en: A robot that takes the shortest path
+  porque:
+    es: Recorrería pocos metros.
+    en: It would cover few metres.
+pistas:
+- es: Optimiza exactamente lo que se le pide.
+  en: It optimises exactly what it is asked for.
+explicacion:
+  es: 'Hay que medir lo que de verdad se quiere: por ejemplo, salas distintas visitadas ([[algoritmo-genetico|algoritmo
+    genético]]).'
+  en: 'You have to measure what you really want: for example, different rooms visited ([[algoritmo-genetico|genetic
+    algorithm]]).'

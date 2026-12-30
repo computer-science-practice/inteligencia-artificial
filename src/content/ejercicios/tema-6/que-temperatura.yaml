@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- enfriamiento-simulado
+enunciado:
+  es: ¿Qué temperatura hay que poner para que un cambio que empeora en $10$ se acepte con probabilidad
+    $e^{-1}$, casi $0{,}37$?
+  en: What temperature makes a change that is worse by $10$ be accepted with probability $e^{-1}$, almost
+    $0{,}37$?
+casillas:
+- respuesta: 10
+pistas:
+- es: $\Delta / T = -1$.
+  en: $\Delta / T = -1$.
+explicacion:
+  es: $\dfrac{-10}{T} = -1$, así que $T = 10$. La temperatura se compara con el tamaño de los cambios
+    ([[enfriamiento-simulado|enfriamiento simulado]]).
+  en: $\dfrac{-10}{T} = -1$, so $T = 10$. The temperature is compared with the size of the changes ([[enfriamiento-simulado|simulated
+    annealing]]).

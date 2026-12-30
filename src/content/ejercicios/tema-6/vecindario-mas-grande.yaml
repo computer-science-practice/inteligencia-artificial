@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-local
+- maximo-local
+enunciado:
+  es: En las cámaras, se permite que un vecino salga al mover **dos** a la vez. ¿Qué cambia?
+  en: With the cameras, a neighbour can now be obtained by moving **two** at once. What changes?
+opciones:
+- texto:
+    es: Hay menos sitios donde atascarse, pero cada paso cuesta más
+    en: There are fewer places to get stuck, but each step costs more
+  correcta: true
+  porque:
+    es: Hay muchos más vecinos que mirar.
+    en: There are many more neighbours to look at.
+- texto:
+    es: 'No cambia nada: las soluciones siguen siendo las mismas'
+    en: 'Nothing changes: the solutions are still the same'
+  porque:
+    es: Son las mismas, pero se llega de otra forma.
+    en: They are the same, but reached differently.
+- texto:
+    es: Hay más sitios donde atascarse, pero cada paso cuesta menos
+    en: There are more places to get stuck, but each step costs less
+  porque:
+    es: Es justo al revés.
+    en: It is exactly the opposite.
+- texto:
+    es: Se asegura la mejor solución, porque se mira más lejos
+    en: The best solution is guaranteed, because it looks further
+  porque:
+    es: Aún puede haber máximos locales.
+    en: There may still be local maxima.
+pistas:
+- es: Un máximo local lo es respecto a sus vecinos. ¿Y si hay más?
+  en: A local maximum is one with respect to its neighbours. What if there are more?
+explicacion:
+  es: Elegir los vecinos es la decisión más importante de una [[busqueda-local|búsqueda local]].
+  en: Choosing the neighbours is the most important decision in a [[busqueda-local|local search]].

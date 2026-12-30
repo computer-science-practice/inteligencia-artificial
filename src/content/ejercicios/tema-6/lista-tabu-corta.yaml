@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-tabu
+enunciado:
+  es: Una búsqueda tabú guarda solo **un** estado en la lista. En una fila de sitios, sube a una cima,
+    baja al vecino y vuelve a subir… ¿Puede volver enseguida a la cima?
+  en: A tabu search keeps only **one** state in the list. On a row of spots, it climbs a peak, goes down
+    to the neighbour and climbs again… Can it go straight back to the peak?
+opciones:
+- texto:
+    es: 'Sí: la lista solo guarda los estados malos'
+    en: 'Yes: the list only keeps bad states'
+  porque:
+    es: Guarda los últimos, buenos o malos.
+    en: It keeps the latest ones, good or bad.
+- texto:
+    es: 'Sí: con un solo estado no sirve de nada'
+    en: 'Yes: with a single state it is useless'
+  porque:
+    es: En una fila, basta para no volver atrás.
+    en: On a row, it is enough to avoid going back.
+- texto:
+    es: 'No: una búsqueda tabú nunca baja de una cima'
+    en: 'No: a tabu search never goes down from a peak'
+  porque:
+    es: Sí que baja, aunque empeore.
+    en: It does go down, even if it gets worse.
+- texto:
+    es: 'No: la cima es el estado que está en la lista'
+    en: 'No: the peak is the state in the list'
+  correcta: true
+  porque:
+    es: Tiene que seguir por el otro lado.
+    en: It has to carry on along the other side.
+pistas:
+- es: ¿Qué estado acaba de dejar?
+  en: Which state has it just left?
+explicacion:
+  es: 'En problemas con más vecinos, un ciclo de tres o cuatro estados sí la engañaría: la lista tiene
+    que ser algo mayor ([[busqueda-tabu|búsqueda tabú]]).'
+  en: 'In problems with more neighbours, a cycle of three or four states would fool it: the list has to
+    be somewhat longer ([[busqueda-tabu|tabu search]]).'

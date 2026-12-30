@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- maximo-local
+enunciado:
+  es: Un ascenso de colinas llega a un estado en el que todos los vecinos valen **igual** que él. ¿Qué
+    hace, tal como lo hemos definido?
+  en: Hill climbing reaches a state in which all the neighbours are worth **the same** as it. What does
+    it do, as we have defined it?
+opciones:
+- texto:
+    es: Vuelve al estado anterior
+    en: It returns to the previous state
+  porque:
+    es: No lo recuerda.
+    en: It does not remember it.
+- texto:
+    es: Pasa a uno al azar
+    en: It moves to a random one
+  porque:
+    es: Es una variante, no la que hemos visto.
+    en: That is a variant, not the one we have seen.
+- texto:
+    es: Empieza de nuevo en otro sitio
+    en: It starts again somewhere else
+  porque:
+    es: Eso es el reinicio aleatorio.
+    en: That is random restart.
+- texto:
+    es: Se para
+    en: It stops
+  correcta: true
+  porque:
+    es: Ninguno mejora.
+    en: None is better.
+pistas:
+- es: ¿Cuándo pasa a un vecino?
+  en: When does it move to a neighbour?
+explicacion:
+  es: Es una meseta. Hay variantes que permiten dar unos pasos en llano ([[maximo-local|máximo local]]).
+  en: It is a plateau. Some variants allow a few steps on the flat ([[maximo-local|local maximum]]).

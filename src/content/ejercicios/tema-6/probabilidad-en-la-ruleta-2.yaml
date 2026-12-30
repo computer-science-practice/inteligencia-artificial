@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- seleccion-por-ruleta
+enunciado:
+  es: Las aptitudes de una población son $12$, $3$, $10$, $15$. ¿Con qué probabilidad elige la ruleta
+    al individuo número $1$?
+  en: The fitness values of a population are $12$, $3$, $10$, $15$. With what probability does the roulette
+    wheel choose individual number $1$?
+casillas:
+- respuesta: 0.3
+explicacion:
+  es: $\dfrac{12}{12 + 3 + 10 + 15} = \dfrac{12}{40} = 0{,}3$ ([[seleccion-por-ruleta|selección por ruleta]]).
+  en: $\dfrac{12}{12 + 3 + 10 + 15} = \dfrac{12}{40} = 0{,}3$ ([[seleccion-por-ruleta|roulette-wheel selection]]).

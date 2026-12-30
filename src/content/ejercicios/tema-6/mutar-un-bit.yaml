@@ -1,0 +1,15 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- cruce-y-mutacion
+enunciado:
+  es: ¿En qué se convierte `110100` si muta el cuarto bit?
+  en: What does `110100` become if the fourth bit mutates?
+respuestas:
+  es:
+  - '110000'
+  en:
+  - '110000'
+explicacion:
+  es: El cuarto era $1$ y pasa a $0$ ([[cruce-y-mutacion|mutación]]).
+  en: The fourth was $1$ and becomes $0$ ([[cruce-y-mutacion|mutation]]).

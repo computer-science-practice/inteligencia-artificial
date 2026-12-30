@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- algoritmo-genetico
+enunciado:
+  es: Una población tiene aptitudes $4, 9, 7, 12$. En la siguiente generación son $8, 12, 11, 5$. ¿Cuánto
+    sube la **media**?
+  en: A population has fitness values $4, 9, 7, 12$. In the next generation they are $8, 12, 11, 5$. By
+    how much does the **average** rise?
+casillas:
+- respuesta: 1
+pistas:
+- es: Calcula las dos medias.
+  en: Work out both averages.
+explicacion:
+  es: De $\dfrac{32}{4} = 8$ a $\dfrac{36}{4} = 9$. El mejor sigue valiendo $12$ ([[algoritmo-genetico|algoritmo
+    genético]]).
+  en: From $\dfrac{32}{4} = 8$ to $\dfrac{36}{4} = 9$. The best is still worth $12$ ([[algoritmo-genetico|genetic
+    algorithm]]).

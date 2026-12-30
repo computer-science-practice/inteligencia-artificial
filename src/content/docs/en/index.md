@@ -41,7 +41,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 3. [Breadth-first, depth-first and uniform-cost search](temario/tema-3/) · [summary](resumen/tema-3/) · [exercises](ejercicios/tema-3/) · [exam](ejercicios/tema-3/examen/)
 4. [Heuristics: greedy search and A*](temario/tema-4/) · [summary](resumen/tema-4/) · [exercises](ejercicios/tema-4/) · [exam](ejercicios/tema-4/examen/)
 5. [When a heuristic is good](temario/tema-5/) · [summary](resumen/tema-5/) · [exercises](ejercicios/tema-5/) · [exam](ejercicios/tema-5/examen/)
-6. Local search and genetic algorithms
+6. [Local search and genetic algorithms](temario/tema-6/) · [summary](resumen/tema-6/) · [exercises](ejercicios/tema-6/) · [exam](ejercicios/tema-6/examen/)
 7. Games: minimax
 8. Alpha-beta pruning and games of chance
 9. Constraint satisfaction problems

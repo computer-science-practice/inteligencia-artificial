@@ -1,0 +1,52 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- ascenso-de-colinas
+enunciado:
+  es: 'Se busca el valor más **alto** con ascenso de colinas, empezando en el sitio $6$. ¿En qué sitio
+    se para?
+
+
+    Los vecinos de un sitio son el de su izquierda y el de su derecha.'
+  en: 'We look for the **highest** value with hill climbing, starting at spot $6$. At which spot does
+    it stop?
+
+
+    The neighbours of a spot are the one on its left and the one on its right.'
+figura:
+  datos:
+    tipo: barras
+    descripcion:
+      es: 'Valores de los sitios, por orden: 4, 6, 9, 7, 3, 2, 5, 8, 6.'
+      en: 'Values of the spots, in order: 4, 6, 9, 7, 3, 2, 5, 8, 6.'
+    categorias:
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    series:
+    - valores:
+      - 4
+      - 6
+      - 9
+      - 7
+      - 3
+      - 2
+      - 5
+      - 8
+      - 6
+    ejeY:
+      es: valor
+      en: value
+casillas:
+- respuesta: 8
+explicacion:
+  es: 'Pasa por $6$, $7$, $8$: valores $2$, $5$, $8$. Ahí ningún vecino mejora ([[ascenso-de-colinas|ascenso
+    de colinas]]).'
+  en: 'It goes through $6$, $7$, $8$: values $2$, $5$, $8$. There no neighbour is better ([[ascenso-de-colinas|hill
+    climbing]]).'

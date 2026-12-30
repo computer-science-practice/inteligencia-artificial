@@ -1,0 +1,54 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- busqueda-tabu
+enunciado:
+  es: 'Búsqueda tabú en una fila de sitios, buscando el máximo. La lista guarda los **dos** últimos sitios
+    en los que ha estado, sin contar el actual. Se empieza en el $1$. Completa por dónde pasa.
+
+
+    Los valores, por orden: $2, 5, 3, 1, 4, 8$.'
+  en: 'Tabu search on a row of spots, looking for the maximum. The list keeps the **two** latest spots
+    it has been at, not counting the current one. It starts at $1$. Fill in where it goes.
+
+
+    The values, in order: $2, 5, 3, 1, 4, 8$.'
+columnas:
+- es: Paso
+  en: Step
+- es: Sitio
+  en: Spot
+- es: Valor
+  en: Value
+filas:
+- - '0'
+  - '1'
+  - '2'
+- - '1'
+  - ?2
+  - ?5
+- - '2'
+  - ?3
+  - ?3
+- - '3'
+  - ?4
+  - ?1
+- - '4'
+  - ?5
+  - ?4
+- - '5'
+  - ?6
+  - ?8
+casillas:
+- texto
+- num
+- num
+titulos: true
+pistas:
+- es: 'No puede volver atrás: el anterior está en la lista.'
+  en: 'It cannot go back: the previous one is in the list.'
+explicacion:
+  es: En el $2$, el ascenso de colinas se pararía. La lista le impide volver y lo obliga a cruzar el valle
+    hasta el $6$ ([[busqueda-tabu|búsqueda tabú]]).
+  en: At $2$, hill climbing would stop. The list stops it from going back and forces it across the valley
+    to $6$ ([[busqueda-tabu|tabu search]]).

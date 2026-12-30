@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- maximo-local
+enunciado:
+  es: En una fila de sitios, los valores son $4, 4, 4, 4$. ¿Cómo se llama esa zona?
+  en: On a row of spots, the values are $4, 4, 4, 4$. What is that area called?
+opciones:
+- texto:
+    es: Máximo global
+    en: Global maximum
+  porque:
+    es: Haría falta saber que no hay nada mayor.
+    en: You would need to know that nothing is higher.
+- texto:
+    es: Vecindario
+    en: Neighbourhood
+  porque:
+    es: Es el conjunto de vecinos de un estado.
+    en: That is the set of neighbours of a state.
+- texto:
+    es: Generación
+    en: Generation
+  porque:
+    es: Es de los algoritmos genéticos.
+    en: That belongs to genetic algorithms.
+- texto:
+    es: Meseta
+    en: Plateau
+  correcta: true
+  porque:
+    es: Todos los vecinos valen igual.
+    en: All the neighbours are worth the same.
+explicacion:
+  es: No hay pista de hacia dónde ir ([[maximo-local|máximo local]]).
+  en: There is no hint of where to go ([[maximo-local|local maximum]]).

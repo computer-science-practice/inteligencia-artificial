@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cruce-y-mutacion
+enunciado:
+  es: Una población es `1100`, `1010` y `1001`. ¿Qué individuo **no** puede salir solo con cruces, por
+    muchos que se hagan?
+  en: A population is `1100`, `1010` and `1001`. Which individual can **not** be obtained by crossovers
+    alone, however many are made?
+opciones:
+- texto:
+    es: '`0111`'
+    en: '`0111`'
+  correcta: true
+  porque:
+    es: Todos tienen un $1$ en el primer bit.
+    en: They all have a $1$ in the first bit.
+- texto:
+    es: '`1011`'
+    en: '`1011`'
+  porque:
+    es: El tercero y el cuarto bit los da la mezcla.
+    en: The third and fourth bits come from mixing.
+- texto:
+    es: '`1000`'
+    en: '`1000`'
+  porque:
+    es: Cada uno de los tres últimos sitios tiene algún $0$.
+    en: Each of the last three places has some $0$.
+- texto:
+    es: '`1111`'
+    en: '`1111`'
+  porque:
+    es: Cada sitio tiene algún $1$.
+    en: Each place has some $1$.
+pistas:
+- es: Mira la población por columnas.
+  en: Look at the population by columns.
+explicacion:
+  es: 'En el primer bit no hay ningún $0$: haría falta una [[cruce-y-mutacion|mutación]].'
+  en: 'There is no $0$ in the first bit: a [[cruce-y-mutacion|mutation]] would be needed.'

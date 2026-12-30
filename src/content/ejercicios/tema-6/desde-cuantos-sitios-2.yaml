@@ -1,0 +1,65 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- maximo-local
+- ascenso-de-colinas
+enunciado:
+  es: '¿Cuántos máximos hay, contando el global, y desde cuántos sitios llega el ascenso de colinas al
+    **global**?
+
+
+    Los vecinos de un sitio son el de su izquierda y el de su derecha.'
+  en: 'How many maxima are there, counting the global one, and from how many spots does hill climbing
+    reach the **global** one?
+
+
+    The neighbours of a spot are the one on its left and the one on its right.'
+figura:
+  datos:
+    tipo: barras
+    descripcion:
+      es: 'Valores de los sitios, por orden: 3, 1, 4, 6, 9, 5, 2, 7, 6.'
+      en: 'Values of the spots, in order: 3, 1, 4, 6, 9, 5, 2, 7, 6.'
+    categorias:
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    series:
+    - valores:
+      - 3
+      - 1
+      - 4
+      - 6
+      - 9
+      - 5
+      - 2
+      - 7
+      - 6
+    ejeY:
+      es: valor
+      en: value
+casillas:
+- nombre:
+    es: máximos
+    en: maxima
+  respuesta: 3
+- nombre:
+    es: sitios
+    en: spots
+  respuesta: 5
+pistas:
+- es: Un máximo es más alto que los dos de sus lados.
+  en: A maximum is higher than both sides.
+- es: En un valle se va hacia el vecino **más** alto.
+  en: In a valley it goes to the **higher** neighbour.
+explicacion:
+  es: Los máximos están en $1$, $5$, $8$. Al $5$ se llega desde $2$, $3$, $4$, $5$, $6$ ([[maximo-local|máximo
+    local]]).
+  en: The maxima are at $1$, $5$, $8$. $5$ is reached from $2$, $3$, $4$, $5$, $6$ ([[maximo-local|local
+    maximum]]).

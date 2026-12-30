@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- maximo-local
+- busqueda-local
+enunciado:
+  es: En el problema de las cuatro cámaras hay $256$ colocaciones, y desde $101$ el ascenso de colinas
+    llega a una solución. Solo $2$ colocaciones son solución. ¿Cuántas **veces** más probable es acertar
+    con un ascenso que con una colocación al azar?
+  en: In the four-camera problem there are $256$ arrangements, and from $101$ of them hill climbing reaches
+    a solution. Only $2$ arrangements are solutions. How many **times** more likely is success with a
+    climb than with a random arrangement?
+casillas:
+- respuesta: 50.5
+pistas:
+- es: Compara $\dfrac{101}{256}$ con $\dfrac{2}{256}$.
+  en: Compare $\dfrac{101}{256}$ with $\dfrac{2}{256}$.
+explicacion:
+  es: $\dfrac{101}{2} = 50{,}5$ ([[busqueda-local|búsqueda local]]).
+  en: $\dfrac{101}{2} = 50{,}5$ ([[busqueda-local|local search]]).

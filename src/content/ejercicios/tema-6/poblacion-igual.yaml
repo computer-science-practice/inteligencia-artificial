@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- algoritmo-genetico
+- cruce-y-mutacion
+enunciado:
+  es: Después de cien generaciones, todos los individuos son iguales y no son la mejor solución. ¿Qué
+    ha faltado?
+  en: After a hundred generations, all the individuals are the same and they are not the best solution.
+    What was missing?
+opciones:
+- texto:
+    es: 'Variedad: más mutación o más población'
+    en: 'Variety: more mutation or a larger population'
+  correcta: true
+  porque:
+    es: Cruzar iguales da lo mismo.
+    en: Crossing equals gives the same.
+- texto:
+    es: Más cruces entre los mismos individuos
+    en: More crossovers between the same individuals
+  porque:
+    es: No cambian nada.
+    en: They change nothing.
+- texto:
+    es: Más generaciones sin cambiar nada
+    en: More generations without changing anything
+  porque:
+    es: Seguirían iguales.
+    en: They would stay the same.
+- texto:
+    es: Elegir con más fuerza a los mejores
+    en: Favouring the best more strongly
+  porque:
+    es: Se igualarían todavía antes.
+    en: They would become equal even sooner.
+pistas:
+- es: ¿Qué da el cruce de dos individuos iguales?
+  en: What does crossing two equal individuals give?
+explicacion:
+  es: Es una convergencia prematura, el máximo local de los [[algoritmo-genetico|algoritmos genéticos]].
+  en: It is premature convergence, the local maximum of [[algoritmo-genetico|genetic algorithms]].

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- maximo-local
+enunciado:
+  es: ¿Qué es un máximo local?
+  en: What is a local maximum?
+opciones:
+- texto:
+    es: El estado en el que se empieza a hacer la búsqueda
+    en: The state in which the search is started
+  porque:
+    es: Ese es el inicial.
+    en: That is the initial one.
+- texto:
+    es: Un estado con el mismo valor que todos sus vecinos
+    en: A state with the same value as all its neighbours
+  porque:
+    es: Eso es una meseta.
+    en: That is a plateau.
+- texto:
+    es: Un estado mejor que todos sus vecinos, pero no el mejor
+    en: A state better than all its neighbours, but not the best
+  correcta: true
+  porque:
+    es: Hay otro más alto en otra parte.
+    en: There is a higher one somewhere else.
+- texto:
+    es: El estado con el valor más alto de todo el problema
+    en: The state with the highest value in the whole problem
+  porque:
+    es: Ese es el global.
+    en: That is the global one.
+explicacion:
+  es: Desde ahí, cualquier cambio pequeño empeora ([[maximo-local|máximo local]]).
+  en: From there, any small change makes it worse ([[maximo-local|local maximum]]).

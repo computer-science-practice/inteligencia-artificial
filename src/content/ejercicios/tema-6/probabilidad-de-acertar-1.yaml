@@ -1,0 +1,65 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- reinicio-aleatorio
+- maximo-local
+enunciado:
+  es: 'Se empieza en un sitio al azar, todos con la misma probabilidad, y se sube con ascenso de colinas.
+    ¿Con qué probabilidad se llega al máximo **global**, y cuántos intentos hacen falta de media?
+
+
+    Los vecinos de un sitio son el de su izquierda y el de su derecha.'
+  en: 'It starts at a random spot, all equally likely, and climbs with hill climbing. With what probability
+    does it reach the **global** maximum, and how many attempts does it take on average?
+
+
+    The neighbours of a spot are the one on its left and the one on its right.'
+figura:
+  datos:
+    tipo: barras
+    descripcion:
+      es: 'Valores de los sitios, por orden: 4, 6, 9, 7, 3, 2, 5, 8, 6.'
+      en: 'Values of the spots, in order: 4, 6, 9, 7, 3, 2, 5, 8, 6.'
+    categorias:
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    series:
+    - valores:
+      - 4
+      - 6
+      - 9
+      - 7
+      - 3
+      - 2
+      - 5
+      - 8
+      - 6
+    ejeY:
+      es: valor
+      en: value
+casillas:
+- nombre:
+    es: probabilidad
+    en: probability
+  respuesta: 0.55555556
+- nombre:
+    es: intentos
+    en: attempts
+  respuesta: 1.8
+pistas:
+- es: Mira desde qué sitios se llega.
+  en: See from which spots it is reached.
+- es: Los intentos, de media, son $\dfrac{1}{p}$.
+  en: The attempts, on average, are $\dfrac{1}{p}$.
+explicacion:
+  es: 'Se llega desde $5$ de los $9$ sitios: $p = \dfrac{5}{9}$ y $\dfrac{1}{p} = \dfrac{9}{5}$ ([[reinicio-aleatorio|reinicio
+    aleatorio]]).'
+  en: 'It is reached from $5$ of the $9$ spots: $p = \dfrac{5}{9}$ and $\dfrac{1}{p} = \dfrac{9}{5}$ ([[reinicio-aleatorio|random
+    restart]]).'

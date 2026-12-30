@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cruce-y-mutacion
+enunciado:
+  es: Un individuo es el orden de visita de cinco salas. Se cruzan `ABCDE` y `EDCBA` tras la segunda letra.
+    ¿Qué pasa con el primer hijo?
+  en: An individual is the order in which five rooms are visited. `ABCDE` and `EDCBA` are crossed after
+    the second letter. What happens to the first child?
+opciones:
+- texto:
+    es: 'Es `ABDCE`: mantiene todas las salas'
+    en: 'It is `ABDCE`: it keeps every room'
+  porque:
+    es: El cruce por un punto no reordena.
+    en: One-point crossover does not reorder.
+- texto:
+    es: 'Es `ABCBA`: repite salas y le faltan otras'
+    en: 'It is `ABCBA`: it repeats rooms and lacks others'
+  correcta: true
+  porque:
+    es: No es un orden de visita.
+    en: It is not a visiting order.
+- texto:
+    es: 'Es `EDCDE`: empieza como el segundo padre'
+    en: 'It is `EDCDE`: it starts like the second parent'
+  porque:
+    es: Ese es el segundo hijo.
+    en: That is the second child.
+- texto:
+    es: Es `ABCBA`, y es una ruta válida más corta
+    en: It is `ABCBA`, and it is a shorter valid route
+  porque:
+    es: No pasa por `D` ni por `E`.
+    en: It does not go through `D` or `E`.
+pistas:
+- es: Corta y pega las letras.
+  en: Cut and paste the letters.
+explicacion:
+  es: Con permutaciones hace falta otro cruce, que complete con las que faltan ([[cruce-y-mutacion|cruce]]).
+  en: Permutations need another crossover, one that fills in the missing ones ([[cruce-y-mutacion|crossover]]).

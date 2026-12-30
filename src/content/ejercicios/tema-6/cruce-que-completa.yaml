@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- cruce-y-mutacion
+enunciado:
+  es: 'Para cruzar rutas, el hijo copia las **dos** primeras salas del primer padre y añade las que faltan
+    en el orden del segundo. Padres: `CABED` y `EDCBA`. ¿Qué hijo sale?'
+  en: 'To cross routes, the child copies the first **two** rooms of the first parent and adds the missing
+    ones in the order of the second. Parents: `CABED` and `EDCBA`. Which child is obtained?'
+respuestas:
+  es:
+  - CAEDB
+  en:
+  - CAEDB
+pistas:
+- es: Quita del segundo padre las salas ya copiadas.
+  en: Remove from the second parent the rooms already copied.
+explicacion:
+  es: '`CA` y, de `EDCBA` sin `C` ni `A`, `EDB`: `CAEDB`. Todas aparecen una vez ([[cruce-y-mutacion|cruce]]).'
+  en: '`CA` and, from `EDCBA` without `C` or `A`, `EDB`: `CAEDB`. Each one appears once ([[cruce-y-mutacion|crossover]]).'

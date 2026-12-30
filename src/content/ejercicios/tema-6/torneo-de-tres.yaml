@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- seleccion-por-ruleta
+enunciado:
+  es: Hay $10$ individuos y se hace un torneo entre $3$ distintos cogidos al azar. ¿Con qué probabilidad
+    entra en él el mejor de todos, y por tanto gana?
+  en: There are $10$ individuals and a tournament is held between $3$ different ones picked at random.
+    With what probability is the best of all in it, and therefore wins?
+casillas:
+- respuesta: 0.3
+pistas:
+- es: ¿Qué parte de los $10$ entra en el torneo?
+  en: What share of the $10$ enters the tournament?
+explicacion:
+  es: $\dfrac{3}{10} = 0{,}3$. No depende de lo grande que sea su ventaja, al contrario que en la [[seleccion-por-ruleta|ruleta]].
+  en: $\dfrac{3}{10} = 0{,}3$. It does not depend on how big its advantage is, unlike in the [[seleccion-por-ruleta|roulette
+    wheel]].

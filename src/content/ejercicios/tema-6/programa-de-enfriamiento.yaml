@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- enfriamiento-simulado
+enunciado:
+  es: Este programa busca el **máximo** con enfriamiento simulado. ¿Qué falla?
+  en: This program looks for the **maximum** with simulated annealing. What is wrong?
+figura:
+  codigo:
+    es: "cambio = valor(nuevo) - valor(actual)\nif cambio >= 0:\n    actual = nuevo\nelif random() > exp(cambio\
+      \ / t):\n    actual = nuevo"
+    en: "cambio = valor(nuevo) - valor(actual)   # change, value, new, current\nif cambio >= 0:\n    actual\
+      \ = nuevo\nelif random() > exp(cambio / t):\n    actual = nuevo"
+opciones:
+- texto:
+    es: Le falta cambiar el signo a la diferencia
+    en: The sign of the difference has to be changed
+  porque:
+    es: Al buscar el máximo está bien así.
+    en: When looking for the maximum it is right as it is.
+- texto:
+    es: Tendría que multiplicar por la temperatura
+    en: It should multiply by the temperature
+  porque:
+    es: Se divide.
+    en: You divide.
+- texto:
+    es: Acepta lo malo justo cuando debería rechazarlo
+    en: It accepts the bad exactly when it should reject it
+  correcta: true
+  porque:
+    es: Tendría que ser `random() < exp(...)`.
+    en: It should be `random() < exp(...)`.
+- texto:
+    es: Rechaza cambios que mejoran al estado actual
+    en: It rejects changes that improve the current state
+  porque:
+    es: Los acepta en el primer `if`.
+    en: It accepts them in the first `if`.
+pistas:
+- es: ¿Con qué probabilidad se cumple `random() > p`?
+  en: With what probability does `random() > p` hold?
+explicacion:
+  es: '`random() > p` se cumple con probabilidad $1 - p$ ([[enfriamiento-simulado|enfriamiento simulado]]).'
+  en: '`random() > p` holds with probability $1 - p$ ([[enfriamiento-simulado|simulated annealing]]).'

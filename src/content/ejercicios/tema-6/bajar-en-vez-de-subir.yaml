@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ascenso-de-colinas
+enunciado:
+  es: Se quiere **bajar** el gasto de luz con esta búsqueda. ¿Qué vecino se elige?
+  en: We want to **lower** the electricity bill with this search. Which neighbour is chosen?
+opciones:
+- texto:
+    es: El de menor gasto, si es menor que el actual
+    en: The one with the lowest cost, if lower than the current one
+  correcta: true
+  porque:
+    es: Es el mismo método, cuesta abajo.
+    en: It is the same method, downhill.
+- texto:
+    es: El de mayor gasto, si es mayor que el actual
+    en: The one with the highest cost, if higher than the current one
+  porque:
+    es: Eso subiría la factura.
+    en: That would raise the bill.
+- texto:
+    es: Uno cualquiera, si es distinto del actual
+    en: Any one, if different from the current one
+  porque:
+    es: No mejoraría.
+    en: It would not improve.
+- texto:
+    es: El primero que se mira, aunque gaste más
+    en: The first one looked at, even if it costs more
+  porque:
+    es: Se busca el mejor vecino.
+    en: The best neighbour is looked for.
+explicacion:
+  es: Se para cuando ninguno gasta menos ([[ascenso-de-colinas|ascenso de colinas]]).
+  en: It stops when none costs less ([[ascenso-de-colinas|hill climbing]]).

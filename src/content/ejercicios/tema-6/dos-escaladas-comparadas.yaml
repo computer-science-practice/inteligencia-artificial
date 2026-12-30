@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- reinicio-aleatorio
+enunciado:
+  es: 'Una escalada acierta el $10$ % de las veces y tarda $2$ ms. Otra mira más vecinos: acierta el $60$ %
+    y tarda $15$ ms. Con reinicios, ¿cuántos milisegundos necesita de media la **mejor** de las dos?'
+  en: 'One climb succeeds $10$% of the time and takes $2$ ms. Another looks at more neighbours: it succeeds
+    $60$% of the time and takes $15$ ms. With restarts, how many milliseconds does the **better** of the
+    two need on average?'
+casillas:
+- respuesta: 20
+pistas:
+- es: 'Tiempo medio: lo que tarda un intento entre su probabilidad de acertar.'
+  en: 'Average time: what an attempt takes divided by its probability of success.'
+explicacion:
+  es: $\dfrac{2}{0{,}1} = 20$ y $\dfrac{15}{0{,}6} = 25$. Gana la que falla más ([[reinicio-aleatorio|reinicio
+    aleatorio]]).
+  en: $\dfrac{2}{0{,}1} = 20$ and $\dfrac{15}{0{,}6} = 25$. The one that fails more often wins ([[reinicio-aleatorio|random
+    restart]]).

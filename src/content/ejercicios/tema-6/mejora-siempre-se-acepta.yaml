@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- enfriamiento-simulado
+enunciado:
+  es: En el enfriamiento simulado, el vecino elegido **mejora** al actual. ¿Con qué probabilidad se acepta?
+  en: In simulated annealing, the chosen neighbour is **better** than the current one. With what probability
+    is it accepted?
+casillas:
+- respuesta: 1
+explicacion:
+  es: Las mejoras se aceptan siempre; la fórmula solo se usa al empeorar ([[enfriamiento-simulado|enfriamiento
+    simulado]]).
+  en: Improvements are always accepted; the formula is only used when getting worse ([[enfriamiento-simulado|simulated
+    annealing]]).

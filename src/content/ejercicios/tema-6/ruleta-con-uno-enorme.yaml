@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seleccion-por-ruleta
+enunciado:
+  es: Cuatro individuos tienen aptitudes $1$, $2$, $3$ y $94$. ¿Qué problema da la ruleta?
+  en: Four individuals have fitness $1$, $2$, $3$ and $94$. What problem does the roulette wheel have?
+opciones:
+- texto:
+    es: No se puede usar con aptitudes tan distintas
+    en: It cannot be used with such different values
+  porque:
+    es: Se puede, pero elige mal.
+    en: It can, but it chooses badly.
+- texto:
+    es: Casi todos los padres serán el mismo, y se pierde variedad
+    en: Almost all the parents will be the same, and variety is lost
+  correcta: true
+  porque:
+    es: Sale el $94$ % de las veces.
+    en: It comes up $94$% of the time.
+- texto:
+    es: Los cuatro salen igual, porque hay cuatro
+    en: All four come up equally, because there are four
+  porque:
+    es: La ruleta reparte según la aptitud.
+    en: The wheel shares according to fitness.
+- texto:
+    es: El mejor podría no salir nunca, y se perdería
+    en: The best might never come up, and would be lost
+  porque:
+    es: 'Es muy difícil: sale casi siempre.'
+    en: 'That is very unlikely: it nearly always comes up.'
+pistas:
+- es: Calcula la probabilidad del último.
+  en: Work out the probability of the last one.
+explicacion:
+  es: $\dfrac{94}{100} = 0{,}94$. Un torneo, que solo mira el orden, reparte mejor ([[seleccion-por-ruleta|selección
+    por ruleta]]).
+  en: $\dfrac{94}{100} = 0{,}94$. A tournament, which only looks at the order, shares better ([[seleccion-por-ruleta|roulette-wheel
+    selection]]).

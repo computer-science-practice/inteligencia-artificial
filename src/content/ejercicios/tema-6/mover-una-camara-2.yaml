@@ -1,0 +1,50 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- ascenso-de-colinas
+- busqueda-local
+enunciado:
+  es: 'Se mueve solo la cámara de la columna $1$. ¿Cuántos conflictos quedan con ella en cada fila?
+
+
+    Una cámara por columna. Dos se estorban si están en la misma fila o en la misma diagonal.'
+  en: 'Only the camera in column $1$ is moved. How many conflicts are left with it in each row?
+
+
+    One camera per column. Two are in each other''s way if they are in the same row or on the same diagonal.'
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - .C..
+    - C.CC
+    - '....'
+    - '....'
+    damero: true
+    ejes: true
+columnas:
+- es: Fila de la cámara
+  en: Row of the camera
+- es: Conflictos
+  en: Conflicts
+filas:
+- - '1'
+  - ?3
+- - '2'
+  - '5'
+- - '3'
+  - ?2
+- - '4'
+  - ?3
+casillas:
+- texto
+- num
+titulos: true
+pistas:
+- es: 'Los conflictos entre las otras tres no cambian: cuéntalos una vez.'
+  en: 'The conflicts among the other three do not change: count them once.'
+explicacion:
+  es: Lo mejor es la fila $3$. El ascenso, aquí bajando, mira además las otras tres columnas ([[ascenso-de-colinas|ascenso
+    de colinas]]).
+  en: The best is row $3$. Hill climbing, here going down, also looks at the other three columns ([[ascenso-de-colinas|hill
+    climbing]]).

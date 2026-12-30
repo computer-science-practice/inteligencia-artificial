@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- cruce-y-mutacion
+- algoritmo-genetico
+enunciado:
+  es: La aptitud es el número de unos. Se cruzan `111000` y `000111` con el corte en un sitio al azar,
+    después del bit $1$ al $5$. ¿Cuánto vale, de media, la aptitud del **mejor** de los dos hijos?
+  en: The fitness is the number of ones. `111000` and `000111` are crossed with the cut at a random place,
+    after bit $1$ to $5$. What is, on average, the fitness of the **better** of the two children?
+casillas:
+- respuesta: 4.8
+pistas:
+- es: Haz los cinco cortes.
+  en: Try all five cuts.
+- es: Los dos hijos suman siempre $6$ unos.
+  en: The two children always add up to $6$ ones.
+explicacion:
+  es: 'Los mejores hijos tienen $4$, $5$, $6$, $5$ y $4$ unos: $\dfrac{24}{5} = 4{,}8$, cuando los padres
+    tenían $3$ ([[cruce-y-mutacion|cruce]]).'
+  en: 'The better children have $4$, $5$, $6$, $5$ and $4$ ones: $\dfrac{24}{5} = 4{,}8$, when the parents
+    had $3$ ([[cruce-y-mutacion|crossover]]).'

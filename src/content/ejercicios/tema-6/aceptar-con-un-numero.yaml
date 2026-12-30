@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- enfriamiento-simulado
+enunciado:
+  es: Un cambio empeora en $4$ con temperatura $5$. Se saca al azar $0{,}40$, entre $0$ y $1$. ¿Se acepta?
+  en: A change is worse by $4$ at temperature $5$. The random number $0{,}40$, between $0$ and $1$, is
+    drawn. Is it accepted?
+opciones:
+- texto:
+    es: 'No: un cambio que empeora se rechaza'
+    en: 'No: a change for the worse is rejected'
+  porque:
+    es: Aquí a veces se acepta.
+    en: Here it is sometimes accepted.
+- texto:
+    es: 'Sí: $e^{-0{,}8} ≈ 0{,}45$ es mayor que $0{,}40$'
+    en: 'Yes: $e^{-0{,}8} ≈ 0{,}45$ is greater than $0{,}40$'
+  correcta: true
+  porque:
+    es: Se acepta si el número queda por debajo.
+    en: It is accepted if the number falls below.
+- texto:
+    es: 'Sí: con temperatura $5$ se acepta todo'
+    en: 'Yes: at temperature $5$ everything is accepted'
+  porque:
+    es: Se acepta el $45$ % de las veces.
+    en: It is accepted $45$% of the time.
+- texto:
+    es: 'No: $e^{-0{,}8} ≈ 0{,}45$ es mayor que $0{,}40$'
+    en: 'No: $e^{-0{,}8} ≈ 0{,}45$ is greater than $0{,}40$'
+  porque:
+    es: Eso es justo lo que hace que se acepte.
+    en: That is exactly what makes it accepted.
+pistas:
+- es: Calcula $e^{\Delta / T}$ y compara.
+  en: Work out $e^{\Delta / T}$ and compare.
+explicacion:
+  es: Un número al azar queda por debajo de $0{,}45$ el $45$ % de las veces ([[enfriamiento-simulado|enfriamiento
+    simulado]]).
+  en: A random number falls below $0{,}45$ $45$% of the time ([[enfriamiento-simulado|simulated annealing]]).

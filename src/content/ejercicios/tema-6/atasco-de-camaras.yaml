@@ -1,0 +1,47 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- maximo-local
+- ascenso-de-colinas
+enunciado:
+  es: 'Esta colocación tiene $1$ conflicto. ¿Cuál es el menor número de conflictos entre sus $12$ vecinas,
+    y se atasca aquí el ascenso de colinas?
+
+
+    Una cámara por columna. Dos se estorban si están en la misma fila o en la misma diagonal.'
+  en: 'This arrangement has $1$ conflict. What is the lowest number of conflicts among its $12$ neighbours,
+    and does hill climbing get stuck here?
+
+
+    One camera per column. Two are in each other''s way if they are in the same row or on the same diagonal.'
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - C...
+    - '...C'
+    - .C..
+    - ..C.
+    damero: true
+    ejes: true
+columnas:
+- es: Menor número de conflictos
+  en: Lowest number of conflicts
+- es: Se atasca (sí/no)
+  en: Gets stuck (yes/no)
+filas:
+- - ?1
+  - ?sí|si|yes
+casillas:
+- num
+- texto
+pistas:
+- es: Las dos únicas soluciones son `2413` y `3142`, dando las filas por columnas. ¿Cuántas cámaras hay
+    que mover para llegar a una?
+  en: The only two solutions are `2413` and `3142`, giving the rows by columns. How many cameras have
+    to be moved to reach one?
+explicacion:
+  es: 'Ninguna vecina llega a $0$: el mínimo es $1$, que no mejora. Es un óptimo local ([[maximo-local|máximo
+    local]]).'
+  en: 'No neighbour reaches $0$: the lowest is $1$, which is no improvement. It is a local optimum ([[maximo-local|local
+    maximum]]).'

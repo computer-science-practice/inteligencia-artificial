@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- cruce-y-mutacion
+- algoritmo-genetico
+enunciado:
+  es: Alguien sube la probabilidad de mutar cada bit a $0{,}5$. ¿Qué le pasa al algoritmo genético?
+  en: Someone raises the probability of mutating each bit to $0{,}5$. What happens to the genetic algorithm?
+opciones:
+- texto:
+    es: Se vuelve una búsqueda al azar
+    en: It becomes a random search
+  correcta: true
+  porque:
+    es: Los hijos no se parecen a los padres.
+    en: The children do not resemble the parents.
+- texto:
+    es: Llega antes a la mejor solución
+    en: It reaches the best solution sooner
+  porque:
+    es: Pierde lo que ya era bueno.
+    en: It loses what was already good.
+- texto:
+    es: Deja de hacer falta la aptitud
+    en: Fitness is no longer needed
+  porque:
+    es: Se sigue usando, pero no sirve de nada.
+    en: It is still used, but to no avail.
+- texto:
+    es: Todos acaban siendo iguales
+    en: They all end up the same
+  porque:
+    es: Eso pasa cuando se muta poco.
+    en: That happens when there is little mutation.
+pistas:
+- es: ¿Qué queda de los padres si cada bit se cambia a cara o cruz?
+  en: What is left of the parents if each bit changes on the toss of a coin?
+explicacion:
+  es: Con la mitad de los bits cambiados al azar, el hijo es un individuo cualquiera ([[cruce-y-mutacion|mutación]]).
+  en: With half of the bits changed at random, the child is just any individual ([[cruce-y-mutacion|mutation]]).

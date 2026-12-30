@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- seleccion-por-ruleta
+enunciado:
+  es: Se quiere **minimizar** un coste con un algoritmo genético y ruleta. Los costes son $10$, $20$ y
+    $40$, y como aptitud se usa $\dfrac{1}{\text{coste}}$. ¿Con qué probabilidad se elige el primero?
+  en: We want to **minimise** a cost with a genetic algorithm and a roulette wheel. The costs are $10$,
+    $20$ and $40$, and $\dfrac{1}{\text{cost}}$ is used as the fitness. With what probability is the first
+    one chosen?
+casillas:
+- respuesta: 0.57142857
+pistas:
+- es: Pon las tres aptitudes con el mismo denominador.
+  en: Write the three fitness values with the same denominator.
+explicacion:
+  es: 'Las aptitudes son $\dfrac{4}{40}$, $\dfrac{2}{40}$ y $\dfrac{1}{40}$: $\dfrac{4}{4 + 2 + 1} = \dfrac{4}{7}
+    ≈ 0{,}571$ ([[seleccion-por-ruleta|selección por ruleta]]).'
+  en: 'The fitness values are $\dfrac{4}{40}$, $\dfrac{2}{40}$ and $\dfrac{1}{40}$: $\dfrac{4}{4 + 2 +
+    1} = \dfrac{4}{7} ≈ 0{,}571$ ([[seleccion-por-ruleta|roulette-wheel selection]]).'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-local
+- algoritmo-genetico
+enunciado:
+  es: Tilo necesita la ruta **más corta** entre dos salas de un museo de $50$, y hay que poder asegurar
+    que es la más corta. ¿Qué se usa?
+  en: Tilo needs the **shortest** route between two rooms in a museum with $50$, and we must be able to
+    guarantee that it is the shortest. What do we use?
+opciones:
+- texto:
+    es: A* con una buena heurística
+    en: A* with a good heuristic
+  correcta: true
+  porque:
+    es: Es óptima y con $50$ salas no hay problema de memoria.
+    en: It is optimal, and with $50$ rooms memory is no problem.
+- texto:
+    es: Ascenso de colinas con cien reinicios
+    en: Hill climbing with a hundred restarts
+  porque:
+    es: Podría fallar los cien.
+    en: All hundred might fail.
+- texto:
+    es: Enfriamiento simulado, enfriando despacio
+    en: Simulated annealing, cooling slowly
+  porque:
+    es: Tampoco lo asegura en un tiempo razonable.
+    en: It does not guarantee it in a reasonable time either.
+- texto:
+    es: Un algoritmo genético con mucha población
+    en: A genetic algorithm with a large population
+  porque:
+    es: No asegura la más corta.
+    en: It does not guarantee the shortest.
+pistas:
+- es: Se pide un camino y una garantía.
+  en: A path and a guarantee are required.
+explicacion:
+  es: La [[busqueda-local|búsqueda local]] es para cuando no caben las otras o el camino no importa.
+  en: '[[busqueda-local|Local search]] is for when the others do not fit or the path does not matter.'

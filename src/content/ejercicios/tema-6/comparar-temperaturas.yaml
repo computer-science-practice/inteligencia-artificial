@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- enfriamiento-simulado
+enunciado:
+  es: Con $T = 4$, un cambio que empeora en $2$ se acepta con cierta probabilidad. ¿Qué empeoramiento
+    se acepta con esa **misma** probabilidad cuando $T = 1$?
+  en: With $T = 4$, a change that is worse by $2$ is accepted with a certain probability. What worsening
+    is accepted with that **same** probability when $T = 1$?
+casillas:
+- respuesta: 0.5
+pistas:
+- es: Lo que cuenta es el cociente $\Delta / T$.
+  en: What counts is the ratio $\Delta / T$.
+explicacion:
+  es: $\dfrac{2}{4} = \dfrac{x}{1}$, así que $x = 0{,}5$. Al enfriar, solo se toleran errores pequeños
+    ([[enfriamiento-simulado|enfriamiento simulado]]).
+  en: $\dfrac{2}{4} = \dfrac{x}{1}$, so $x = 0{,}5$. As it cools, only small errors are tolerated ([[enfriamiento-simulado|simulated
+    annealing]]).

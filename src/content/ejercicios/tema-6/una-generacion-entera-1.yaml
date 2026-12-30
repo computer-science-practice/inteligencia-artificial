@@ -1,0 +1,42 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- algoritmo-genetico
+- cruce-y-mutacion
+enunciado:
+  es: 'Una vitrina aguanta $10$ kg. Las piezas: A, 4 kg y vale 7; B, 3 kg y vale 5; C, 2 kg y vale 3;
+    D, 5 kg y vale 9; E, 6 kg y vale 9. La aptitud es el valor, o $0$ si pesa demasiado. Se cruzan `10001`
+    y `01110` tras el bit $1$, y en el **primer** hijo muta el bit $3$. ¿Qué dos hijos quedan y qué aptitud
+    tienen?'
+  en: 'A display case holds $10$ kg. The pieces: A, 4 kg and worth 7; B, 3 kg and worth 5; C, 2 kg and
+    worth 3; D, 5 kg and worth 9; E, 6 kg and worth 9. The fitness is the value, or $0$ if it weighs too
+    much. `10001` and `01110` are crossed after bit $1$, and bit $3$ mutates in the **first** child. Which
+    two children are left and what is their fitness?'
+columnas:
+- es: Hijo
+  en: Child
+- Bits
+- es: Aptitud
+  en: Fitness
+filas:
+- - '1'
+  - ?11010
+  - ?0
+- - '2'
+  - ?00001
+  - ?9
+casillas:
+- texto
+- texto
+- num
+titulos: true
+pistas:
+- es: Primero el cruce, después la mutación y al final la aptitud.
+  en: First the crossover, then the mutation and finally the fitness.
+- es: El primer hijo empieza como el primer padre.
+  en: The first child starts like the first parent.
+explicacion:
+  es: Del cruce salen `11110` y `00001`; el primero muta a `11010`. Pesan $12$ y $6$ kg ([[algoritmo-genetico|algoritmo
+    genético]]).
+  en: The crossover gives `11110` and `00001`; the first mutates to `11010`. They weigh $12$ and $6$ kg
+    ([[algoritmo-genetico|genetic algorithm]]).

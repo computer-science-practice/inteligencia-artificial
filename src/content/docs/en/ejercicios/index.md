@@ -20,3 +20,4 @@ accepted. When there is a tie, the question says what to choose.
 3. [Breadth-first, depth-first and uniform-cost search](tema-3/) · [exam](tema-3/examen/)
 4. [Heuristics: greedy search and A*](tema-4/) · [exam](tema-4/examen/)
 5. [When a heuristic is good](tema-5/) · [exam](tema-5/examen/)
+6. [Local search and genetic algorithms](tema-6/) · [exam](tema-6/examen/)

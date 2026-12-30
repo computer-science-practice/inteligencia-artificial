@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- algoritmo-genetico
+enunciado:
+  es: ¿Qué asegura el elitismo?
+  en: What does elitism guarantee?
+opciones:
+- texto:
+    es: Que no hace falta mutar
+    en: That mutation is not needed
+  porque:
+    es: Sigue haciendo falta variedad.
+    en: Variety is still needed.
+- texto:
+    es: Que se llega a la mejor solución
+    en: That the best solution is reached
+  porque:
+    es: Puede quedarse en una buena.
+    en: It may stay at a good one.
+- texto:
+    es: Que todos los hijos son mejores que sus padres
+    en: That every child is better than its parents
+  porque:
+    es: Muchos son peores.
+    en: Many are worse.
+- texto:
+    es: Que el mejor resultado no empeora nunca
+    en: That the best result never gets worse
+  correcta: true
+  porque:
+    es: El mejor pasa tal cual.
+    en: The best one goes on unchanged.
+explicacion:
+  es: Se copia al mejor de una generación en la siguiente ([[algoritmo-genetico|algoritmo genético]]).
+  en: The best of one generation is copied into the next ([[algoritmo-genetico|genetic algorithm]]).

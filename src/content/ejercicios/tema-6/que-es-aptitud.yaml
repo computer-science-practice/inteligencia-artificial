@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- algoritmo-genetico
+enunciado:
+  es: ¿Qué mide la aptitud de un individuo?
+  en: What does the fitness of an individual measure?
+opciones:
+- texto:
+    es: Los bits que tiene a uno
+    en: The bits it has set to one
+  porque:
+    es: Solo si el problema es ese.
+    en: Only if that is the problem.
+- texto:
+    es: Las generaciones que lleva vivo
+    en: The generations it has been alive
+  porque:
+    es: No se cuenta la edad.
+    en: Age is not counted.
+- texto:
+    es: Lo buena que es la solución que representa
+    en: How good the solution it represents is
+  correcta: true
+  porque:
+    es: Según ella se eligen los padres.
+    en: Parents are chosen according to it.
+- texto:
+    es: La probabilidad de que mute
+    en: The probability of its mutating
+  porque:
+    es: Suele ser la misma para todos.
+    en: It is usually the same for all.
+explicacion:
+  es: La decide quien plantea el problema ([[algoritmo-genetico|algoritmo genético]]).
+  en: It is decided by whoever states the problem ([[algoritmo-genetico|genetic algorithm]]).

@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- seleccion-por-ruleta
+enunciado:
+  es: Las aptitudes de una población son $8$, $20$, $4$, $8$. ¿Con qué probabilidad elige la ruleta al
+    individuo número $4$?
+  en: The fitness values of a population are $8$, $20$, $4$, $8$. With what probability does the roulette
+    wheel choose individual number $4$?
+casillas:
+- respuesta: 0.2
+explicacion:
+  es: $\dfrac{8}{8 + 20 + 4 + 8} = \dfrac{8}{40} = 0{,}2$ ([[seleccion-por-ruleta|selección por ruleta]]).
+  en: $\dfrac{8}{8 + 20 + 4 + 8} = \dfrac{8}{40} = 0{,}2$ ([[seleccion-por-ruleta|roulette-wheel selection]]).

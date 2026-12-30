@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- seleccion-por-ruleta
+enunciado:
+  es: Las aptitudes de una población son $6$, $9$, $5$. ¿Con qué probabilidad elige la ruleta al individuo
+    número $2$?
+  en: The fitness values of a population are $6$, $9$, $5$. With what probability does the roulette wheel
+    choose individual number $2$?
+casillas:
+- respuesta: 0.45
+explicacion:
+  es: $\dfrac{9}{6 + 9 + 5} = \dfrac{9}{20} = 0{,}45$ ([[seleccion-por-ruleta|selección por ruleta]]).
+  en: $\dfrac{9}{6 + 9 + 5} = \dfrac{9}{20} = 0{,}45$ ([[seleccion-por-ruleta|roulette-wheel selection]]).

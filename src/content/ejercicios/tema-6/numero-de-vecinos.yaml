@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- busqueda-local
+enunciado:
+  es: Un estado son $6$ bits, y un vecino sale al cambiar **uno**. ¿Cuántos vecinos tiene cada estado?
+  en: A state is $6$ bits, and a neighbour is obtained by changing **one**. How many neighbours does each
+    state have?
+casillas:
+- respuesta: 6
+explicacion:
+  es: Uno por cada bit ([[busqueda-local|búsqueda local]]).
+  en: One for each bit ([[busqueda-local|local search]]).

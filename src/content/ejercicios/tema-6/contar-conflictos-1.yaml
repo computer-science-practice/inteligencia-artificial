@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- busqueda-local
+enunciado:
+  es: '¿Cuántas **parejas** de cámaras se estorban?
+
+
+    Una cámara por columna. Dos se estorban si están en la misma fila o en la misma diagonal.'
+  en: 'How many **pairs** of cameras are in each other''s way?
+
+
+    One camera per column. Two are in each other''s way if they are in the same row or on the same diagonal.'
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - C.C.
+    - '...C'
+    - .C..
+    - '....'
+    damero: true
+    ejes: true
+casillas:
+- respuesta: 2
+explicacion:
+  es: En filas, 1; en diagonales, 1. Es la función que baja la [[busqueda-local|búsqueda local]].
+  en: In rows, 1; on diagonals, 1. It is the function that [[busqueda-local|local search]] lowers.

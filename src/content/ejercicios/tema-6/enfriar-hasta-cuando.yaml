@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- enfriamiento-simulado
+enunciado:
+  es: La temperatura empieza en $64$ y se divide entre $2$ cada $100$ cambios propuestos. ¿Después de
+    cuántos cambios un empeoramiento de $1$ se acepta con probabilidad $e^{-1}$?
+  en: The temperature starts at $64$ and is halved every $100$ proposed changes. After how many changes
+    is a worsening of $1$ accepted with probability $e^{-1}$?
+casillas:
+- respuesta: 600
+pistas:
+- es: ¿Con qué temperatura pasa eso?
+  en: At what temperature does that happen?
+- es: ¿Cuántas veces hay que dividir $64$ entre $2$?
+  en: How many times must $64$ be halved?
+explicacion:
+  es: 'Hace falta $T = 1$, y $64 = 2^6$: seis veces, $600$ cambios ([[enfriamiento-simulado|enfriamiento
+    simulado]]).'
+  en: '$T = 1$ is needed, and $64 = 2^6$: six times, $600$ changes ([[enfriamiento-simulado|simulated
+    annealing]]).'

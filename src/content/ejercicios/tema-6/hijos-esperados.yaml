@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- seleccion-por-ruleta
+enunciado:
+  es: Una población de $20$ individuos tiene una aptitud **media** de $12$. ¿Cuántas veces sale de media,
+    en $20$ tiradas de la ruleta, un individuo de aptitud $30$?
+  en: A population of $20$ individuals has an **average** fitness of $12$. How many times on average,
+    in $20$ spins of the wheel, does an individual of fitness $30$ come up?
+casillas:
+- respuesta: 2.5
+pistas:
+- es: La suma de aptitudes es $20 · 12$.
+  en: The sum of the fitness values is $20 · 12$.
+explicacion:
+  es: '$20 · \dfrac{30}{240} = 2{,}5$: justo su aptitud dividida entre la media ([[seleccion-por-ruleta|selección
+    por ruleta]]).'
+  en: '$20 · \dfrac{30}{240} = 2{,}5$: exactly its fitness divided by the average ([[seleccion-por-ruleta|roulette-wheel
+    selection]]).'

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-local
+enunciado:
+  es: Hay $8$ cámaras en una sala de $8 × 8$, una por columna, y un vecino sale al mover una dentro de
+    su columna. ¿Cuántos vecinos tiene cada colocación?
+  en: There are $8$ cameras in an $8 × 8$ room, one per column, and a neighbour is obtained by moving
+    one within its column. How many neighbours does each arrangement have?
+casillas:
+- respuesta: 56
+pistas:
+- es: Cada cámara puede ir a otras $7$ filas.
+  en: Each camera can go to $7$ other rows.
+explicacion:
+  es: $8 · 7 = 56$ ([[busqueda-local|búsqueda local]]).
+  en: $8 · 7 = 56$ ([[busqueda-local|local search]]).

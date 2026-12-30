@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- algoritmo-genetico
+enunciado:
+  es: ¿Cuál es el orden de una generación en un algoritmo genético?
+  en: What is the order of a generation in a genetic algorithm?
+opciones:
+- texto:
+    es: Aptitud, selección, cruce y mutación
+    en: Fitness, selection, crossover and mutation
+  correcta: true
+  porque:
+    es: Primero hay que saber quién es bueno.
+    en: First you have to know who is good.
+- texto:
+    es: Mutación, cruce, selección y aptitud
+    en: Mutation, crossover, selection and fitness
+  porque:
+    es: Es justo al revés.
+    en: It is exactly backwards.
+- texto:
+    es: Selección, aptitud, cruce y mutación
+    en: Selection, fitness, crossover and mutation
+  porque:
+    es: Para seleccionar hace falta la aptitud.
+    en: Fitness is needed to select.
+- texto:
+    es: Cruce, aptitud, mutación y selección
+    en: Crossover, fitness, mutation and selection
+  porque:
+    es: Se cruzan los seleccionados.
+    en: The selected ones are crossed.
+explicacion:
+  es: Y vuelta a empezar con los hijos ([[algoritmo-genetico|algoritmo genético]]).
+  en: And start again with the children ([[algoritmo-genetico|genetic algorithm]]).

@@ -18,7 +18,7 @@ Versión condensada de cada tema, pensada para repasar.
 3. [Búsqueda en anchura, en profundidad y de coste uniforme](tema-3/)
 4. [Heurísticas: búsqueda voraz y A*](tema-4/)
 5. [Cuándo es buena una heurística](tema-5/)
-6. Búsqueda local y algoritmos genéticos
+6. [Búsqueda local y algoritmos genéticos](tema-6/)
 7. Juegos: minimax
 8. Poda alfa-beta y juegos con azar
 9. Problemas con restricciones

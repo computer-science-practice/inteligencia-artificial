@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- ascenso-de-colinas
+enunciado:
+  es: Se busca el mínimo de $f(x) = (x - 6)^2 + 3$ con $x$ entero, empezando en $x = 1$. Los vecinos son
+    $x - 1$ y $x + 1$. ¿En qué $x$ se para y cuántos movimientos hace?
+  en: We look for the minimum of $f(x) = (x - 6)^2 + 3$ with $x$ a whole number, starting at $x = 1$.
+    The neighbours are $x - 1$ and $x + 1$. At which $x$ does it stop and how many moves does it make?
+casillas:
+- nombre:
+    es: x
+    en: x
+  respuesta: 6
+- nombre:
+    es: movimientos
+    en: moves
+  respuesta: 5
+pistas:
+- es: Mira hacia qué lado baja $f$.
+  en: See on which side $f$ goes down.
+explicacion:
+  es: $f$ baja de $28$ a $3$ al ir de $1$ a $6$. No hay otros mínimos, así que aquí no se puede atascar
+    ([[ascenso-de-colinas|ascenso de colinas]]).
+  en: $f$ drops from $28$ to $3$ on going from $1$ to $6$. There are no other minima, so here it cannot
+    get stuck ([[ascenso-de-colinas|hill climbing]]).

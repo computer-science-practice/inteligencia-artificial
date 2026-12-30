@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-local
+enunciado:
+  es: ¿Qué guarda, como mínimo, un ascenso de colinas?
+  en: What does hill climbing store, at the least?
+opciones:
+- texto:
+    es: La frontera ordenada por coste
+    en: The frontier sorted by cost
+  porque:
+    es: Eso es coste uniforme.
+    en: That is uniform cost.
+- texto:
+    es: El camino desde el inicio
+    en: The path from the start
+  porque:
+    es: No le importa.
+    en: It does not matter to it.
+- texto:
+    es: El estado actual
+    en: The current state
+  correcta: true
+  porque:
+    es: Ni camino ni frontera.
+    en: Neither path nor frontier.
+- texto:
+    es: Todos los estados explorados
+    en: Every explored state
+  porque:
+    es: No los recuerda.
+    en: It does not remember them.
+explicacion:
+  es: Por eso gasta tan poca memoria ([[busqueda-local|búsqueda local]]).
+  en: That is why it uses so little memory ([[busqueda-local|local search]]).

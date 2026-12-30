@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- seleccion-por-ruleta
+enunciado:
+  es: Las aptitudes de cuatro individuos son $30$, $10$, $40$, $20$. Se saca al azar el número $0{,}35$,
+    entre $0$ y $1$, y se elige el primero cuya probabilidad **acumulada** lo supera. ¿Qué número de individuo
+    sale?
+  en: The fitness values of four individuals are $30$, $10$, $40$, $20$. The random number $0{,}35$, between
+    $0$ and $1$, is drawn, and the first one whose **cumulative** probability exceeds it is chosen. Which
+    individual number comes up?
+casillas:
+- respuesta: 2
+pistas:
+- es: Calcula las cuatro probabilidades y ve sumándolas.
+  en: Work out the four probabilities and add them up as you go.
+explicacion:
+  es: Las acumuladas son $0{,}3$; $0{,}4$; $0{,}8$; $1$. La primera que pasa de $0{,}35$ es la $2$ ([[seleccion-por-ruleta|selección
+    por ruleta]]).
+  en: The cumulative ones are $0{,}3$; $0{,}4$; $0{,}8$; $1$. The first to exceed $0{,}35$ is number $2$
+    ([[seleccion-por-ruleta|roulette-wheel selection]]).

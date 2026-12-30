@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- algoritmo-genetico
+enunciado:
+  es: En la vitrina, en lugar de poner un $0$ si pesa demasiado, se restan $5$ puntos por cada kilo de
+    más. ¿Qué se gana?
+  en: In the display case, instead of giving $0$ if it weighs too much, $5$ points are taken off for each
+    extra kilo. What is gained?
+opciones:
+- texto:
+    es: Que ya no haga falta sumar los kilos de cada vitrina
+    en: That the kilos of each case need not be added up
+  porque:
+    es: Hacen falta para el castigo.
+    en: They are needed for the penalty.
+- texto:
+    es: Que las que pesan demasiado sean ahora soluciones válidas
+    en: That those that weigh too much are now valid solutions
+  porque:
+    es: La vitrina se rompería igual.
+    en: The case would still break.
+- texto:
+    es: Asegurar que se llega a la mejor vitrina posible
+    en: Guaranteeing that the best possible case is reached
+  porque:
+    es: Nada lo asegura.
+    en: Nothing guarantees that.
+- texto:
+    es: Distinguir las que casi cumplen de las que se pasan mucho
+    en: Telling those that almost comply from those that go far over
+  correcta: true
+  porque:
+    es: A partir de una casi buena se llega a una buena.
+    en: A good one can be reached from an almost good one.
+pistas:
+- es: Con el $0$, ¿se nota la diferencia entre pasarse $1$ kg o $10$?
+  en: With $0$, can you tell going over by $1$ kg from going over by $10$?
+explicacion:
+  es: La aptitud tiene que guiar poco a poco. Al final, eso sí, hay que comprobar el peso ([[algoritmo-genetico|algoritmo
+    genético]]).
+  en: The fitness has to guide little by little. At the end, though, the weight must be checked ([[algoritmo-genetico|genetic
+    algorithm]]).

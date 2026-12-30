@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-tabu
+enunciado:
+  es: En una búsqueda tabú, **todos** los vecinos del estado actual están en la lista tabú. ¿Qué arreglo
+    tiene sentido?
+  en: In a tabu search, **all** the neighbours of the current state are in the tabu list. Which fix makes
+    sense?
+opciones:
+- texto:
+    es: Dar por bueno el estado actual
+    en: Take the current state as good
+  porque:
+    es: Puede ser malo; el mejor visto está aparte.
+    en: It may be bad; the best seen is kept separately.
+- texto:
+    es: Terminar y decir que no hay solución
+    en: Stop and say that there is no solution
+  porque:
+    es: Solo se ha encerrado ella sola.
+    en: It has just boxed itself in.
+- texto:
+    es: Dejar pasar al que lleva más tiempo en la lista
+    en: Let through the one that has been in the list longest
+  correcta: true
+  porque:
+    es: Es el que menos riesgo tiene de hacer un ciclo.
+    en: It is the one with least risk of making a cycle.
+- texto:
+    es: Hacer la lista más larga
+    en: Make the list longer
+  porque:
+    es: Habría aún más prohibidos.
+    en: Even more would be forbidden.
+pistas:
+- es: ¿Para qué está la lista?
+  en: What is the list for?
+explicacion:
+  es: La lista es una ayuda para no dar vueltas, no una regla del problema ([[busqueda-tabu|búsqueda tabú]]).
+  en: The list is an aid to avoid going round, not a rule of the problem ([[busqueda-tabu|tabu search]]).
