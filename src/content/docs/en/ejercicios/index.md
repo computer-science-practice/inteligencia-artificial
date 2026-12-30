@@ -29,3 +29,4 @@ accepted. When there is a tie, the question says what to choose.
 ## Representing knowledge
 
 11. [Logic, semantic networks and ontologies](tema-11/) · [exam](tema-11/examen/)
+12. [Rule-based systems](tema-12/) · [exam](tema-12/examen/)

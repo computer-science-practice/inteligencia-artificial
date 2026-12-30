@@ -1,0 +1,69 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- encadenamiento-hacia-atras
+- encadenamiento-hacia-delante
+enunciado:
+  es: 'En la memoria están `d`, `c`, `a`. Añadiendo **un** hecho que ninguna regla concluye se puede demostrar
+    `j`. ¿Cuál es, y cuántos hechos nuevos se deducen en total al añadirlo (sin contarlo a él)?
+
+
+    | Regla | Si | Entonces |
+
+    |---|---|---|
+
+    | R1 | `b`, `g` | `h` |
+
+    | R2 | `f` | `i` |
+
+    | R3 | `c` | `e` |
+
+    | R4 | `d` | `h` |
+
+    | R5 | `d` | `e` |
+
+    | R6 | `f`, `i` | `j` |
+
+    | R7 | `b`, `d` | `e` |
+
+    | R8 | `a`, `b` | `g` |'
+  en: 'Memory contains `d`, `c`, `a`. By adding **one** fact that no rule concludes, `j` can be proved.
+    Which is it, and how many new facts are deduced in all once it is added (not counting it)?
+
+
+    | Rule | If | Then |
+
+    |---|---|---|
+
+    | R1 | `b`, `g` | `h` |
+
+    | R2 | `f` | `i` |
+
+    | R3 | `c` | `e` |
+
+    | R4 | `d` | `h` |
+
+    | R5 | `d` | `e` |
+
+    | R6 | `f`, `i` | `j` |
+
+    | R7 | `b`, `d` | `e` |
+
+    | R8 | `a`, `b` | `g` |'
+columnas:
+- es: Hecho
+  en: Fact
+- es: Se deducen
+  en: Deduced
+filas:
+- - ?f
+  - ?4
+casillas:
+- texto
+- num
+pistas:
+- es: Hacia atrás para encontrarlo; hacia delante para contar.
+  en: Backwards to find it; forwards to count.
+explicacion:
+  es: Con `f` se deducen `i`, `e`, `h`, `j` ([[encadenamiento-hacia-atras|hacia atrás]]).
+  en: With `f` you deduce `i`, `e`, `h`, `j` ([[encadenamiento-hacia-atras|backwards]]).

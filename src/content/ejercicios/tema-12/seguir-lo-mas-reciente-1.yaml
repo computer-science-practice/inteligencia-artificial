@@ -1,0 +1,65 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- conjunto-conflicto
+- encadenamiento-hacia-delante
+enunciado:
+  es: 'En la memoria están, del más antiguo al más nuevo, `b`, `a`, `c`. De las reglas que se pueden usar
+    se elige la que tiene la condición **más reciente**. ¿En qué orden se usan?
+
+
+    | Regla | Si | Entonces |
+
+    |---|---|---|
+
+    | R1 | `c`, `g` | `h` |
+
+    | R2 | `a` | `g` |
+
+    | R3 | `a`, `f` | `g` |
+
+    | R4 | `a`, `c` | `g` |
+
+    | R5 | `h` | `i` |
+
+    | R6 | `b` | `e` |'
+  en: 'Memory contains, from oldest to newest, `b`, `a`, `c`. Among the rules that can be used, the one
+    with the **most recent** condition is chosen. In what order are they used?
+
+
+    | Rule | If | Then |
+
+    |---|---|---|
+
+    | R1 | `c`, `g` | `h` |
+
+    | R2 | `a` | `g` |
+
+    | R3 | `a`, `f` | `g` |
+
+    | R4 | `a`, `c` | `g` |
+
+    | R5 | `h` | `i` |
+
+    | R6 | `b` | `e` |'
+columnas:
+- '1'
+- '2'
+- '3'
+- '4'
+filas:
+- - ?R4
+  - ?R1
+  - ?R5
+  - ?R6
+casillas: texto
+pistas:
+- es: Lo que se acaba de deducir es lo más nuevo.
+  en: What has just been deduced is the newest.
+- es: Compara, de cada regla, su condición más nueva.
+  en: Compare the newest condition of each rule.
+explicacion:
+  es: Se van añadiendo `g`, `h`, `i`, `e`. Con la estrategia de orden sería R2, R1, R5, R6 ([[conjunto-conflicto|conjunto
+    conflicto]]).
+  en: '`g`, `h`, `i`, `e` are added one by one. With the order strategy it would be R2, R1, R5, R6 ([[conjunto-conflicto|conflict
+    set]]).'

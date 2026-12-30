@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- explicacion-de-un-sistema
+enunciado:
+  es: 'Un sistema explica: "te niego el préstamo por R87: si `riesgo_alto`, entonces `no`". ¿Qué falta
+    para que sea una buena explicación?'
+  en: 'A system explains: "I refuse you the loan because of R87: if `high_risk`, then `no`". What is missing
+    for it to be a good explanation?'
+opciones:
+- texto:
+    es: La certeza de la regla R87 con más decimales
+    en: The certainty of rule R87 with more decimals
+  porque:
+    es: No aclara el motivo.
+    en: It does not clarify the reason.
+- texto:
+    es: La lista de todas las reglas que no se han usado
+    en: The list of all the rules that were not used
+  porque:
+    es: No explican este no.
+    en: They do not explain this refusal.
+- texto:
+    es: La cadena que llevó de los datos a `riesgo_alto`
+    en: The chain that led from the data to `high_risk`
+  correcta: true
+  porque:
+    es: Es lo que se podría discutir.
+    en: That is what could be disputed.
+- texto:
+    es: El código fuente del motor de inferencia
+    en: The source code of the inference engine
+  porque:
+    es: No depende del caso.
+    en: It does not depend on the case.
+pistas:
+- es: ¿Qué preguntarías a continuación?
+  en: What would you ask next?
+explicacion:
+  es: Se puede preguntar "¿cómo?" de cada paso hasta llegar a los hechos ([[explicacion-de-un-sistema|explicación]]).
+  en: You can ask "how?" of each step until you reach the facts ([[explicacion-de-un-sistema|explanation]]).

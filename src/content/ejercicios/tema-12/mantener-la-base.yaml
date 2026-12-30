@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sistema-experto
+enunciado:
+  es: Un sistema con $9000$ reglas lleva veinte años en uso. Al corregir una, fallan casos que antes iban
+    bien. ¿Qué ayuda más?
+  en: A system with $9000$ rules has been in use for twenty years. On correcting one, cases that used
+    to work fail. What helps most?
+opciones:
+- texto:
+    es: Subir la certeza de todas las reglas antiguas
+    en: Raising the certainty of all the old rules
+  porque:
+    es: No arregla nada.
+    en: It fixes nothing.
+- texto:
+    es: No volver a cambiar ninguna regla nunca más
+    en: Never changing any rule again
+  porque:
+    es: El mundo cambia.
+    en: The world changes.
+- texto:
+    es: Guardar casos resueltos y repetirlos tras cada cambio
+    en: Keeping solved cases and re-running them after each change
+  correcta: true
+  porque:
+    es: Se ve enseguida lo que se ha roto.
+    en: You see at once what has broken.
+- texto:
+    es: Añadir otra regla que corrija a la corregida
+    en: Adding another rule that corrects the corrected one
+  porque:
+    es: Se hace cada vez más difícil de entender.
+    en: It gets harder and harder to understand.
+pistas:
+- es: ¿Cómo se hace con los programas?
+  en: How is it done with programs?
+explicacion:
+  es: Son las pruebas de regresión de cualquier programa ([[sistema-experto|sistema experto]]).
+  en: They are the regression tests of any program ([[sistema-experto|expert system]]).

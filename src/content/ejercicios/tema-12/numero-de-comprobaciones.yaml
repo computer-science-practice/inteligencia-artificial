@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- conjunto-conflicto
+enunciado:
+  es: Hay $800$ reglas con $3$ condiciones cada una y el sistema da $50$ ciclos. Si en cada ciclo se comprueban
+    todas, ¿cuántas comprobaciones se hacen?
+  en: There are $800$ rules with $3$ conditions each and the system runs $50$ cycles. If all are checked
+    in each cycle, how many checks are made?
+casillas:
+- respuesta: 120000
+pistas:
+- es: Multiplica las tres cantidades.
+  en: Multiply the three figures.
+explicacion:
+  es: $800 · 3 · 50 = 120000$, casi todas repetidas. Es lo que evita Rete ([[conjunto-conflicto|conjunto
+    conflicto]]).
+  en: $800 · 3 · 50 = 120000$, almost all repeated. That is what Rete avoids ([[conjunto-conflicto|conflict
+    set]]).

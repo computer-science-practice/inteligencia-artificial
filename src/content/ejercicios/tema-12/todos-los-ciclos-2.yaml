@@ -1,0 +1,89 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- encadenamiento-hacia-delante
+- conjunto-conflicto
+enunciado:
+  es: 'En la memoria están `a`, `c`, `b`. Completa los cinco ciclos del encadenamiento hacia delante.
+
+
+    En cada ciclo se usa una regla: la de número más bajo de las que se cumplen y añaden algo nuevo.
+
+
+    | Regla | Si | Entonces |
+
+    |---|---|---|
+
+    | R1 | `a`, `b` | `f` |
+
+    | R2 | `c`, `d` | `g` |
+
+    | R3 | `c` | `j` |
+
+    | R4 | `b`, `c` | `e` |
+
+    | R5 | `c` | `f` |
+
+    | R6 | `b` | `i` |
+
+    | R7 | `b` | `h` |'
+  en: 'Memory contains `a`, `c`, `b`. Complete the five cycles of forward chaining.
+
+
+    In each cycle one rule is used: the one with the lowest number among those whose conditions hold and
+    that add something new.
+
+
+    | Rule | If | Then |
+
+    |---|---|---|
+
+    | R1 | `a`, `b` | `f` |
+
+    | R2 | `c`, `d` | `g` |
+
+    | R3 | `c` | `j` |
+
+    | R4 | `b`, `c` | `e` |
+
+    | R5 | `c` | `f` |
+
+    | R6 | `b` | `i` |
+
+    | R7 | `b` | `h` |'
+columnas:
+- es: Se pueden usar
+  en: Usable
+- es: Se usa
+  en: Used
+- es: Hecho nuevo
+  en: New fact
+filas:
+- - ?R1, R3, R4, R5, R6, R7
+  - ?R1
+  - ?f
+- - ?R3, R4, R6, R7
+  - ?R3
+  - ?j
+- - ?R4, R6, R7
+  - ?R4
+  - ?e
+- - ?R6, R7
+  - ?R6
+  - ?i
+- - ?R7
+  - ?R7
+  - ?h
+casillas:
+- conjunto
+- texto
+- texto
+pistas:
+- es: Una regla deja de contar cuando su conclusión ya está, aunque la añadiera otra.
+  en: A rule stops counting once its conclusion is there, even if another rule added it.
+- es: Vuelve a mirar todas en cada ciclo.
+  en: Look at them all again in each cycle.
+explicacion:
+  es: Se usan R1, R3, R4, R6, R7, y la memoria acaba con `a`, `c`, `b`, `f`, `j`, `e`, `i`, `h` ([[encadenamiento-hacia-delante|hacia
+    delante]]).
+  en: R1, R3, R4, R6, R7 are used, and memory ends up with `a`, `c`, `b`, `f`, `j`, `e`, `i`, `h` ([[encadenamiento-hacia-delante|forwards]]).

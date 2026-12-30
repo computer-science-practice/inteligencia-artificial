@@ -1,0 +1,23 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- regla-de-produccion
+enunciado:
+  es: 'R1: si `a`, entonces `b`. R2: si `b`, entonces `c`. R3: si `a`, entonces `c`. R4: si `a` y `c`,
+    entonces `d`. R5: si `b`, entonces `d`. ¿Cuántas reglas se pueden quitar, como mucho, sin que cambie
+    lo que se deduce de ningún conjunto de hechos?'
+  en: 'R1: if `a`, then `b`. R2: if `b`, then `c`. R3: if `a`, then `c`. R4: if `a` and `c`, then `d`.
+    R5: if `b`, then `d`. At most how many rules can be removed without changing what is deduced from
+    any set of facts?'
+casillas:
+- respuesta: 2
+pistas:
+- es: ¿Qué se deduce de `a` sin R3?
+  en: What is deduced from `a` without R3?
+- es: ¿Y sin R4?
+  en: And without R4?
+explicacion:
+  es: R3 sobra (`a` da `b`, y `b` da `c`) y R4 también (`a` da `b`, y `b` da `d`). R1, R2 y R5 hacen falta
+    ([[regla-de-produccion|regla]]).
+  en: R3 is superfluous (`a` gives `b`, and `b` gives `c`) and so is R4 (`a` gives `b`, and `b` gives
+    `d`). R1, R2 and R5 are needed ([[regla-de-produccion|rule]]).

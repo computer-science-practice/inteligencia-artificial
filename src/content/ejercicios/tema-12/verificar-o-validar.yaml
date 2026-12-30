@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-experto
+enunciado:
+  es: Se prueba el sistema con $200$ casos reales y se compara con lo que decidieron las especialistas.
+    ¿Qué se está haciendo?
+  en: The system is tested with $200$ real cases and compared with what the specialists decided. What
+    is being done?
+opciones:
+- texto:
+    es: Explicarlo
+    en: Explaining it
+  porque:
+    es: Nadie ha preguntado cómo.
+    en: Nobody has asked how.
+- texto:
+    es: Encadenarlo
+    en: Chaining it
+  porque:
+    es: Eso es usarlo.
+    en: That is using it.
+- texto:
+    es: Verificarlo
+    en: Verifying it
+  porque:
+    es: Eso es mirar que las reglas estén bien hechas.
+    en: That is checking that the rules are well made.
+- texto:
+    es: Validarlo
+    en: Validating it
+  correcta: true
+  porque:
+    es: Se mira si acierta.
+    en: You look at whether it is right.
+explicacion:
+  es: 'Verificar: bien hecho. Validar: útil y acertado ([[sistema-experto|sistema experto]]).'
+  en: 'Verifying: well made. Validating: useful and right ([[sistema-experto|expert system]]).'

@@ -1,0 +1,59 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- conjunto-conflicto
+- encadenamiento-hacia-delante
+enunciado:
+  es: 'En la memoria están `b`, `a`, `d`. ¿Qué reglas se pueden usar ahora mismo?
+
+
+    | Regla | Si | Entonces |
+
+    |---|---|---|
+
+    | R1 | `a` | `f` |
+
+    | R2 | `b`, `f` | `h` |
+
+    | R3 | `b`, `g` | `h` |
+
+    | R4 | `c`, `d` | `e` |
+
+    | R5 | `a`, `b` | `e` |
+
+    | R6 | `a`, `c` | `h` |
+
+
+    Las condiciones separadas por comas se tienen que cumplir **todas**.'
+  en: 'Memory contains `b`, `a`, `d`. Which rules can be used right now?
+
+
+    | Rule | If | Then |
+
+    |---|---|---|
+
+    | R1 | `a` | `f` |
+
+    | R2 | `b`, `f` | `h` |
+
+    | R3 | `b`, `g` | `h` |
+
+    | R4 | `c`, `d` | `e` |
+
+    | R5 | `a`, `b` | `e` |
+
+    | R6 | `a`, `c` | `h` |
+
+
+    Conditions separated by commas must **all** hold.'
+columnas:
+- es: Reglas
+  en: Rules
+filas:
+- - ?R1, R5
+casillas: conjunto
+explicacion:
+  es: 'Son las que tienen todas sus condiciones en la memoria y una conclusión nueva: el conjunto conflicto
+    ([[conjunto-conflicto|conjunto conflicto]]).'
+  en: 'They are the ones with all their conditions in memory and a new conclusion: the conflict set ([[conjunto-conflicto|conflict
+    set]]).'

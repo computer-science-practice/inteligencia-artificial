@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- encadenamiento-hacia-atras
+enunciado:
+  es: Hacia atrás, la meta ya está en la memoria de trabajo. ¿Qué se hace?
+  en: Going backwards, the goal is already in the working memory. What is done?
+opciones:
+- texto:
+    es: Quitarla de la memoria
+    en: Remove it from memory
+  porque:
+    es: Se perdería un dato.
+    en: A piece of data would be lost.
+- texto:
+    es: Preguntar si es verdad
+    en: Ask whether it is true
+  porque:
+    es: Ya se sabe.
+    en: It is already known.
+- texto:
+    es: Buscar una regla que la concluya
+    en: Look for a rule that concludes it
+  porque:
+    es: No hace falta.
+    en: There is no need.
+- texto:
+    es: 'Nada más: está demostrada'
+    en: 'Nothing more: it is proved'
+  correcta: true
+  porque:
+    es: Es un hecho.
+    en: It is a fact.
+explicacion:
+  es: Primero se mira la memoria ([[encadenamiento-hacia-atras|hacia atrás]]).
+  en: Memory is looked at first ([[encadenamiento-hacia-atras|backwards]]).

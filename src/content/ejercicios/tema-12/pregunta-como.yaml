@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- explicacion-de-un-sistema
+enunciado:
+  es: El sistema recomienda una sala y alguien pregunta "¿**cómo** lo sabes?". ¿Qué enseña?
+  en: The system recommends a room and someone asks "**how** do you know?" What does it show?
+opciones:
+- texto:
+    es: Las reglas que ha usado
+    en: The rules it has used
+  correcta: true
+  porque:
+    es: La cadena hasta la conclusión.
+    en: The chain up to the conclusion.
+- texto:
+    es: La fecha de la base de reglas
+    en: The date of the rule base
+  porque:
+    es: No explica nada.
+    en: It explains nothing.
+- texto:
+    es: La regla que intenta usar
+    en: The rule it is trying to use
+  porque:
+    es: Eso responde a "por qué me preguntas".
+    en: That answers "why do you ask".
+- texto:
+    es: Todas las reglas que tiene
+    en: All the rules it has
+  porque:
+    es: Serían demasiadas.
+    en: They would be too many.
+explicacion:
+  es: '"Cómo" mira hacia lo ya deducido ([[explicacion-de-un-sistema|explicación]]).'
+  en: '"How" looks at what has already been deduced ([[explicacion-de-un-sistema|explanation]]).'

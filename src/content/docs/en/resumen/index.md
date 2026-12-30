@@ -27,7 +27,7 @@ A condensed version of each topic, for revision.
 ## Representing knowledge
 
 11. [Logic, semantic networks and ontologies](tema-11/)
-12. Rule-based systems
+12. [Rule-based systems](tema-12/)
 13. Frames
 14. Reasoning with cases and with models
 

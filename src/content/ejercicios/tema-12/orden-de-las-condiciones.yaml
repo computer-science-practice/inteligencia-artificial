@@ -1,0 +1,25 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-produccion
+enunciado:
+  es: ¿Verdadero o falso? "Si `a` y `b`, entonces `c`" y "si `b` y `a`, entonces `c`" permiten deducir
+    lo mismo.
+  en: True or false? "If `a` and `b`, then `c`" and "if `b` and `a`, then `c`" let you deduce the same.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+explicacion:
+  es: Las dos piden los mismos hechos; el orden solo cambia en cuál se mira primero ([[regla-de-produccion|regla]]).
+  en: Both ask for the same facts; the order only changes which one is looked at first ([[regla-de-produccion|rule]]).

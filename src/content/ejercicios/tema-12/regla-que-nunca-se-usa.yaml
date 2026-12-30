@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistema-experto
+- encadenamiento-hacia-delante
+enunciado:
+  es: Una regla pide el hecho `z`. Ninguna otra lo concluye, y tampoco se pregunta nunca. ¿Qué se puede
+    decir de ella?
+  en: A rule asks for the fact `z`. No other rule concludes it, and it is never asked about either. What
+    can be said about it?
+opciones:
+- texto:
+    es: 'No se usará jamás: falta algo en la base'
+    en: 'It will never be used: something is missing in the base'
+  correcta: true
+  porque:
+    es: O falta la regla o la pregunta.
+    en: Either the rule or the question is missing.
+- texto:
+    es: Es la más específica de todas
+    en: It is the most specific of all
+  porque:
+    es: No tiene que ver.
+    en: That is unrelated.
+- texto:
+    es: Se usará solo hacia atrás
+    en: It will only be used backwards
+  porque:
+    es: 'Tampoco: `z` no se demuestra.'
+    en: 'Not that either: `z` is not proved.'
+- texto:
+    es: Se usará al final, cuando no quede otra
+    en: It will be used at the end, when no other is left
+  porque:
+    es: Su condición no se cumplirá.
+    en: Its condition will not hold.
+pistas:
+- es: ¿De dónde podría salir `z`?
+  en: Where could `z` come from?
+explicacion:
+  es: Es uno de los fallos que busca la verificación ([[sistema-experto|sistema experto]]).
+  en: It is one of the faults verification looks for ([[sistema-experto|expert system]]).

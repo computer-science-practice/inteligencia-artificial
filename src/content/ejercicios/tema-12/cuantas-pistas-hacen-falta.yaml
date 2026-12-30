@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- factor-de-certeza
+enunciado:
+  es: Cada pista, por separado, da una certeza de $0{,}5$ a la misma conclusión. ¿Cuántas hacen falta,
+    como mínimo, para pasar de $0{,}95$?
+  en: Each clue, on its own, gives a certainty of $0{,}5$ to the same conclusion. How many are needed,
+    at least, to exceed $0{,}95$?
+casillas:
+- respuesta: 5
+pistas:
+- es: Con $n$ pistas, lo que falta para $1$ es $0{,}5^n$.
+  en: With $n$ clues, what is missing to reach $1$ is $0{,}5^n$.
+explicacion:
+  es: $1 - 0{,}5^4 = 0{,}9375$ no llega; $1 - 0{,}5^5 = 0{,}96875$, sí ([[factor-de-certeza|factor de
+    certeza]]).
+  en: $1 - 0{,}5^4 = 0{,}9375$ is not enough; $1 - 0{,}5^5 = 0{,}96875$ is ([[factor-de-certeza|certainty
+    factor]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- encadenamiento-hacia-atras
+enunciado:
+  es: 'R1: si `a`, entonces `b`. R2: si `b`, entonces `a`. No hay ningún hecho. ¿Qué le pasa a un encadenamiento
+    hacia atrás sencillo con la meta `b`?'
+  en: 'R1: if `a`, then `b`. R2: if `b`, then `a`. There are no facts. What happens to simple backward
+    chaining with goal `b`?'
+opciones:
+- texto:
+    es: Da vueltas sin parar entre `a` y `b`
+    en: It goes round and round between `a` and `b`
+  correcta: true
+  porque:
+    es: Cada meta lleva a la otra.
+    en: Each goal leads to the other.
+- texto:
+    es: Termina y dice que `b` es falso
+    en: It ends and says that `b` is false
+  porque:
+    es: No llega a terminar.
+    en: It does not get to end.
+- texto:
+    es: Demuestra `b`, porque hay una regla que la concluye
+    en: It proves `b`, because there is a rule that concludes it
+  porque:
+    es: Falta `a`.
+    en: '`a` is missing.'
+- texto:
+    es: Usa R1 una vez y añade `b`
+    en: It uses R1 once and adds `b`
+  porque:
+    es: Su condición no se cumple.
+    en: Its condition does not hold.
+pistas:
+- es: Sigue las metas una por una.
+  en: Follow the goals one by one.
+explicacion:
+  es: Hay que recordar las metas que ya se están intentando ([[encadenamiento-hacia-atras|hacia atrás]]).
+  en: It has to remember the goals already being tried ([[encadenamiento-hacia-atras|backwards]]).

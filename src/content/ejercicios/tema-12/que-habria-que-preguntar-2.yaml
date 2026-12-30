@@ -1,0 +1,59 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- encadenamiento-hacia-atras
+- explicacion-de-un-sistema
+enunciado:
+  es: 'En la memoria están `c`, `a`, y no basta para demostrar `f`. ¿Qué único hecho, de los que ninguna
+    regla concluye, habría que preguntar para conseguirlo?
+
+
+    | Regla | Si | Entonces |
+
+    |---|---|---|
+
+    | R1 | `a` | `i` |
+
+    | R2 | `g` | `h` |
+
+    | R3 | `b` | `d` |
+
+    | R4 | `a`, `b` | `f` |
+
+    | R5 | `d` | `i` |
+
+    | R6 | `d` | `h` |
+
+    | R7 | `c`, `e` | `i` |'
+  en: 'Memory contains `c`, `a`, which is not enough to prove `f`. Which single fact, among those no rule
+    concludes, should be asked about to achieve it?
+
+
+    | Rule | If | Then |
+
+    |---|---|---|
+
+    | R1 | `a` | `i` |
+
+    | R2 | `g` | `h` |
+
+    | R3 | `b` | `d` |
+
+    | R4 | `a`, `b` | `f` |
+
+    | R5 | `d` | `i` |
+
+    | R6 | `d` | `h` |
+
+    | R7 | `c`, `e` | `i` |'
+respuestas:
+  es:
+  - b
+  en:
+  - b
+pistas:
+- es: Ve hacia atrás desde la meta hasta encontrar una condición que no se puede deducir.
+  en: Go backwards from the goal until you find a condition that cannot be deduced.
+explicacion:
+  es: Con `b` se deducen, por orden, `i`, `d`, `f`, `h` ([[encadenamiento-hacia-atras|hacia atrás]]).
+  en: With `b` you deduce, in order, `i`, `d`, `f`, `h` ([[encadenamiento-hacia-atras|backwards]]).

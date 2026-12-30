@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- factor-de-certeza
+enunciado:
+  es: 'R1, con certeza $1$: si `a` y `b`, entonces `c`. R2, con $0{,}6$: si `c` y `d`, entonces `e`. Las
+    certezas son `a`, $0{,}7$; `b`, $0{,}4$; `d`, $0{,}9$. ¿Cuánto valen `c` y `e`?'
+  en: 'R1, with certainty $1$: if `a` and `b`, then `c`. R2, with $0{,}6$: if `c` and `d`, then `e`. The
+    certainties are `a`, $0{,}7$; `b`, $0{,}4$; `d`, $0{,}9$. What are `c` and `e` worth?'
+casillas:
+- nombre:
+    es: c
+    en: c
+  respuesta: 0.4
+- nombre:
+    es: e
+    en: e
+  respuesta: 0.24
+pistas:
+- es: 'En cada regla: la menor de las condiciones, por la de la regla.'
+  en: 'For each rule: the lowest of the conditions, times the rule''s.'
+explicacion:
+  es: '`c`: $0{,}4 · 1 = 0{,}4$. `e`: $0{,}4 · 0{,}6 = 0{,}24$ ([[factor-de-certeza|factor de certeza]]).'
+  en: '`c`: $0{,}4 · 1 = 0{,}4$. `e`: $0{,}4 · 0{,}6 = 0{,}24$ ([[factor-de-certeza|certainty factor]]).'

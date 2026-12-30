@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistema-experto
+enunciado:
+  es: 'La especialista dice: "eso se nota enseguida". ¿Qué conviene hacer para sacar la regla?'
+  en: 'The specialist says: "you can tell right away". What is the best way to get the rule out?'
+opciones:
+- texto:
+    es: Ponerle casos reales y ver en qué se fija
+    en: Show real cases and see what gets noticed
+  correcta: true
+  porque:
+    es: Mucho de lo que sabe no lo dice sola.
+    en: Much of what a specialist knows goes unsaid.
+- texto:
+    es: Inventar una regla que suene razonable
+    en: Make up a rule that sounds reasonable
+  porque:
+    es: No sería lo que sabe ella.
+    en: It would not be what the specialist knows.
+- texto:
+    es: Dejar esa parte sin reglas y seguir
+    en: Leave that part without rules and go on
+  porque:
+    es: Puede ser la más importante.
+    en: It may be the most important.
+- texto:
+    es: Escribir "si se nota, entonces sí"
+    en: Write "if you can tell, then yes"
+  porque:
+    es: El programa no puede "notar".
+    en: The program cannot "tell".
+pistas:
+- es: El saber está en lo que hace más que en lo que cuenta.
+  en: The knowledge is in what is done rather than in what is told.
+explicacion:
+  es: Es el cuello de botella de los sistemas expertos ([[sistema-experto|sistema experto]]).
+  en: It is the bottleneck of expert systems ([[sistema-experto|expert system]]).

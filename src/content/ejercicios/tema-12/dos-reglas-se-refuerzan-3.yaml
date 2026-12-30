@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- factor-de-certeza
+enunciado:
+  es: Dos reglas llegan a la misma conclusión, una con certeza $0{,}4$ y la otra con $0{,}4$. ¿Qué certeza
+    tiene la conclusión?
+  en: Two rules reach the same conclusion, one with certainty $0{,}4$ and the other with $0{,}4$. What
+    is the certainty of the conclusion?
+casillas:
+- respuesta: 0.64
+explicacion:
+  es: $0{,}4 + 0{,}4 · (1 - 0{,}4) = 0{,}64$ ([[factor-de-certeza|factor de certeza]]).
+  en: $0{,}4 + 0{,}4 · (1 - 0{,}4) = 0{,}64$ ([[factor-de-certeza|certainty factor]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- encadenamiento-hacia-atras
+enunciado:
+  es: 'R1: si `x` y `caro`, entonces `z`. Para saber `x` hay que hacer una prueba larga; `caro` ya consta
+    que **no** se cumple. ¿Cómo se evita una prueba inútil?'
+  en: 'R1: if `x` and `expensive`, then `z`. Finding out `x` takes a long test; it is already on record
+    that `expensive` does **not** hold. How is a useless test avoided?'
+opciones:
+- texto:
+    es: Mirando primero las condiciones que ya se conocen
+    en: By looking first at the conditions already known
+  correcta: true
+  porque:
+    es: R1 falla sin preguntar por `x`.
+    en: R1 fails without asking about `x`.
+- texto:
+    es: Quitando `caro` de las condiciones de la regla
+    en: By removing `expensive` from the rule's conditions
+  porque:
+    es: Cambiaría lo que dice.
+    en: It would change what it says.
+- texto:
+    es: Usando siempre el encadenamiento hacia delante
+    en: By always using forward chaining
+  porque:
+    es: También haría falta `x`.
+    en: '`x` would be needed too.'
+- texto:
+    es: Preguntando por `x` dos veces, para asegurarse
+    en: By asking about `x` twice, to be sure
+  porque:
+    es: Sería peor.
+    en: It would be worse.
+pistas:
+- es: ¿Qué condición basta para descartar la regla?
+  en: Which condition is enough to discard the rule?
+explicacion:
+  es: El orden de las condiciones no cambia la respuesta, pero sí el trabajo ([[encadenamiento-hacia-atras|hacia
+    atrás]]).
+  en: The order of the conditions does not change the answer, but it does change the work ([[encadenamiento-hacia-atras|backwards]]).

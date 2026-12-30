@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- factor-de-certeza
+enunciado:
+  es: Tres reglas concluyen lo mismo, con certezas $0{,}5$, $0{,}4$ y $0{,}2$. ¿Qué certeza sale al juntarlas?
+  en: Three rules conclude the same, with certainties $0{,}5$, $0{,}4$ and $0{,}2$. What certainty results
+    from combining them?
+casillas:
+- respuesta: 0.76
+pistas:
+- es: Junta dos y después la tercera.
+  en: Combine two and then the third.
+explicacion:
+  es: $0{,}5 + 0{,}4 · 0{,}5 = 0{,}7$, y $0{,}7 + 0{,}2 · 0{,}3 = 0{,}76$ ([[factor-de-certeza|factor
+    de certeza]]).
+  en: $0{,}5 + 0{,}4 · 0{,}5 = 0{,}7$, and $0{,}7 + 0{,}2 · 0{,}3 = 0{,}76$ ([[factor-de-certeza|certainty
+    factor]]).

@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- factor-de-certeza
+enunciado:
+  es: 'Una regla con certeza $0{,}7$ dice: si `a`, entonces `z`. Las certezas son `a`, $0{,}6$. ¿Qué certeza
+    tiene `z`?'
+  en: 'A rule with certainty $0{,}7$ says: if `a`, then `z`. The certainties are `a`, $0{,}6$. What is
+    the certainty of `z`?'
+casillas:
+- respuesta: 0.42
+explicacion:
+  es: 'La de la condición por la de la regla: $0{,}6 · 0{,}7 = 0{,}42$ ([[factor-de-certeza|factor de
+    certeza]]).'
+  en: 'The condition''s times that of the rule: $0{,}6 · 0{,}7 = 0{,}42$ ([[factor-de-certeza|certainty
+    factor]]).'

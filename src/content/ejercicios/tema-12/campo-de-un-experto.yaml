@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-experto
+enunciado:
+  es: Un sistema experto en antibióticos, ¿sabe curar un esguince?
+  en: Does an expert system on antibiotics know how to treat a sprain?
+opciones:
+- texto:
+    es: No, porque es muy antiguo
+    en: No, because it is very old
+  porque:
+    es: No es por la edad.
+    en: Age is not the reason.
+- texto:
+    es: Sí, si se le pregunta dos veces
+    en: Yes, if it is asked twice
+  porque:
+    es: Repetir no añade saber.
+    en: Repeating adds no knowledge.
+- texto:
+    es: 'No: solo sabe de su campo'
+    en: 'No: it only knows about its field'
+  correcta: true
+  porque:
+    es: Nadie le ha dado esas reglas.
+    en: Nobody has given it those rules.
+- texto:
+    es: 'Sí: es medicina también'
+    en: 'Yes: that is medicine too'
+  porque:
+    es: No tiene reglas de esguinces.
+    en: It has no rules about sprains.
+explicacion:
+  es: Son expertos muy estrechos ([[sistema-experto|sistema experto]]).
+  en: They are very narrow experts ([[sistema-experto|expert system]]).

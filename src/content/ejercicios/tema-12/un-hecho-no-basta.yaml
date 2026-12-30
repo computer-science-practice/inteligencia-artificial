@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-produccion
+enunciado:
+  es: La regla es "si `a` y `b`, entonces `c`". En la memoria solo está `a`. ¿Se añade `c`?
+  en: The rule is "if `a` and `b`, then `c`". Only `a` is in memory. Is `c` added?
+opciones:
+- texto:
+    es: 'No: falta `b`'
+    en: 'No: `b` is missing'
+  correcta: true
+  porque:
+    es: Hacen falta las dos.
+    en: Both are needed.
+- texto:
+    es: 'Sí: se cumple una'
+    en: 'Yes: one holds'
+  porque:
+    es: Con "y" no basta.
+    en: With "and" that is not enough.
+- texto:
+    es: 'No: `c` nunca se añade'
+    en: 'No: `c` is never added'
+  porque:
+    es: Se añadiría si estuviera `b`.
+    en: It would be added if `b` were there.
+- texto:
+    es: Sí, pero con menos fuerza
+    en: Yes, but with less force
+  porque:
+    es: Aquí los hechos están o no están.
+    en: Here facts are there or not.
+explicacion:
+  es: Tienen que cumplirse todas ([[regla-de-produccion|regla]]).
+  en: They must all hold ([[regla-de-produccion|rule]]).

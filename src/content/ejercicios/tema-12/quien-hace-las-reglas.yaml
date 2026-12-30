@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-experto
+enunciado:
+  es: ¿Cómo se llama el trabajo de sacar lo que sabe una especialista y escribirlo en reglas?
+  en: What is the name for the job of getting out what a specialist knows and writing it as rules?
+opciones:
+- texto:
+    es: Aprendizaje automático
+    en: Machine learning
+  porque:
+    es: Ahí se aprende de datos.
+    en: There you learn from data.
+- texto:
+    es: Encadenamiento hacia atrás
+    en: Backward chaining
+  porque:
+    es: Eso es usar las reglas.
+    en: That is using the rules.
+- texto:
+    es: Ingeniería del conocimiento
+    en: Knowledge engineering
+  correcta: true
+  porque:
+    es: Es la parte más difícil.
+    en: It is the hardest part.
+- texto:
+    es: Validación del sistema
+    en: System validation
+  porque:
+    es: Eso es comprobar que acierta.
+    en: That is checking that it is right.
+explicacion:
+  es: Entrevistar, observar, escribir y probar ([[sistema-experto|sistema experto]]).
+  en: Interviewing, observing, writing and testing ([[sistema-experto|expert system]]).

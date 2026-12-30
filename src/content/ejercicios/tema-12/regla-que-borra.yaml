@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conjunto-conflicto
+- encadenamiento-hacia-delante
+enunciado:
+  es: 'En la memoria están `a` y `b`. R1: si `a`, entonces añade `c`. R2: si `b`, entonces **borra** `a`
+    y añade `d`. Cada regla se usa una vez como mucho. ¿Qué pasa con `c`?'
+  en: 'Memory contains `a` and `b`. R1: if `a`, then add `c`. R2: if `b`, then **delete** `a` and add
+    `d`. Each rule is used once at most. What happens to `c`?'
+opciones:
+- texto:
+    es: Aparece o no según cuál se use primero
+    en: It appears or not depending on which is used first
+  correcta: true
+  porque:
+    es: Si va antes R2, R1 ya no puede.
+    en: If R2 goes first, R1 no longer can.
+- texto:
+    es: Aparece y se borra al final, junto con `a`
+    en: It appears and is deleted at the end, along with `a`
+  porque:
+    es: R2 solo borra `a`.
+    en: R2 only deletes `a`.
+- texto:
+    es: No aparece nunca, porque R2 borra `a`
+    en: It never appears, because R2 deletes `a`
+  porque:
+    es: R1 puede ir antes.
+    en: R1 may go first.
+- texto:
+    es: Aparece siempre, porque `a` estaba al principio
+    en: It always appears, because `a` was there at the start
+  porque:
+    es: R2 puede quitar `a` antes.
+    en: R2 may remove `a` first.
+pistas:
+- es: Prueba los dos órdenes.
+  en: Try both orders.
+explicacion:
+  es: Cuando las reglas borran, la estrategia decide el resultado ([[conjunto-conflicto|conjunto conflicto]]).
+  en: When rules delete, the strategy decides the result ([[conjunto-conflicto|conflict set]]).

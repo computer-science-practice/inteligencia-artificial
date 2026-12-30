@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-de-produccion
+enunciado:
+  es: 'Se quiere decir: "si llueve **o** hace frío, entonces interior". ¿Cómo se escribe con reglas que
+    solo admiten "y"?'
+  en: 'We want to say: "if it rains **or** it is cold, then indoors". How is it written with rules that
+    only admit "and"?'
+opciones:
+- texto:
+    es: Con dos reglas, una por cada condición
+    en: With two rules, one per condition
+  correcta: true
+  porque:
+    es: Basta con que se cumpla una.
+    en: It is enough for one to hold.
+- texto:
+    es: Con una regla sin ninguna condición
+    en: With one rule with no conditions
+  porque:
+    es: Se cumpliría siempre.
+    en: It would always hold.
+- texto:
+    es: Con una regla que tenga las dos condiciones
+    en: With one rule that has both conditions
+  porque:
+    es: Pediría las dos a la vez.
+    en: It would ask for both at once.
+- texto:
+    es: No se puede decir con reglas
+    en: It cannot be said with rules
+  porque:
+    es: Es muy fácil.
+    en: It is very easy.
+pistas:
+- es: ¿Cuántas formas hay de llegar a la conclusión?
+  en: How many ways are there to reach the conclusion?
+explicacion:
+  es: '"Si llueve, interior" y "si hace frío, interior" ([[regla-de-produccion|regla]]).'
+  en: '"If it rains, indoors" and "if it is cold, indoors" ([[regla-de-produccion|rule]]).'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- explicacion-de-un-sistema
+enunciado:
+  es: Un banco niega un préstamo y tiene que dar el motivo. ¿Por qué ayuda que el sistema sea de reglas?
+  en: A bank refuses a loan and has to give the reason. Why does it help that the system is rule-based?
+opciones:
+- texto:
+    es: Porque sus decisiones siempre son justas
+    en: Because its decisions are always fair
+  porque:
+    es: Las reglas pueden ser injustas, pero se ven.
+    en: The rules may be unfair, but they can be seen.
+- texto:
+    es: Se pueden enseñar las reglas que llevaron al no
+    en: The rules that led to the refusal can be shown
+  correcta: true
+  porque:
+    es: Se puede revisar y reclamar.
+    en: It can be reviewed and appealed.
+- texto:
+    es: Porque nunca se equivoca con los datos
+    en: Because it never gets the data wrong
+  porque:
+    es: Los datos pueden estar mal.
+    en: The data may be wrong.
+- texto:
+    es: Porque aprende sola de cada caso
+    en: Because it learns from each case on its own
+  porque:
+    es: No aprende sola.
+    en: It does not learn on its own.
+pistas:
+- es: ¿Qué puede enseñar que una red neuronal no puede?
+  en: What can it show that a neural network cannot?
+explicacion:
+  es: Se responde a "¿cómo ha llegado a eso?" ([[explicacion-de-un-sistema|explicación]]).
+  en: It answers "how did it get there?" ([[explicacion-de-un-sistema|explanation]]).

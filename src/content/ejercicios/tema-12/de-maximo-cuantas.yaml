@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- encadenamiento-hacia-delante
+enunciado:
+  es: Hay $40$ reglas, con $25$ conclusiones distintas entre todas, y ninguna está en la memoria. ¿Cuántos
+    ciclos puede dar como mucho el encadenamiento hacia delante, si una regla solo se usa cuando añade
+    algo nuevo?
+  en: There are $40$ rules, with $25$ different conclusions among them, none of them in memory. At most
+    how many cycles can forward chaining run, if a rule is only used when it adds something new?
+casillas:
+- respuesta: 25
+pistas:
+- es: Cada ciclo añade un hecho distinto.
+  en: Each cycle adds a different fact.
+explicacion:
+  es: 'Uno por conclusión distinta: $25$. Por eso siempre termina ([[encadenamiento-hacia-delante|hacia
+    delante]]).'
+  en: 'One per different conclusion: $25$. That is why it always ends ([[encadenamiento-hacia-delante|forwards]]).'

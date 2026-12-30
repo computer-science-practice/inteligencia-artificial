@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- conjunto-conflicto
+enunciado:
+  es: 'R1: si `ave`, entonces la jaula lleva techo. R2: si `ave` y `pingüino`, entonces la jaula lleva
+    piscina. Solo se quiere una respuesta. ¿Qué estrategia da la buena para un pingüino?'
+  en: 'R1: if `bird`, then the cage gets a roof. R2: if `bird` and `penguin`, then the cage gets a pool.
+    Only one answer is wanted. Which strategy gives the right one for a penguin?'
+opciones:
+- texto:
+    es: 'Especificidad: R2 habla de un caso más concreto'
+    en: 'Specificity: R2 talks about a more specific case'
+  correcta: true
+  porque:
+    es: Es como la herencia con excepciones.
+    en: It is like inheritance with exceptions.
+- texto:
+    es: 'Cualquiera: siempre se llega a R2'
+    en: 'Any: R2 is always reached'
+  porque:
+    es: Si se para en la primera, no.
+    en: Not if it stops at the first.
+- texto:
+    es: 'Ninguna: las dos se cumplen y no hay forma de elegir'
+    en: 'None: both hold and there is no way to choose'
+  porque:
+    es: Para eso están las estrategias.
+    en: That is what strategies are for.
+- texto:
+    es: 'Orden: R1 está la primera'
+    en: 'Order: R1 comes first'
+  porque:
+    es: Daría la general.
+    en: It would give the general one.
+pistas:
+- es: ¿Cuál tiene más condiciones?
+  en: Which has more conditions?
+explicacion:
+  es: La regla concreta corrige a la general ([[conjunto-conflicto|conjunto conflicto]]).
+  en: The specific rule corrects the general one ([[conjunto-conflicto|conflict set]]).

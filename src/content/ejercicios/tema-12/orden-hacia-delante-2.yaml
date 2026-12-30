@@ -1,0 +1,67 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- encadenamiento-hacia-delante
+enunciado:
+  es: 'En la memoria están `c`, `a`, `b`. Escribe, por orden, qué reglas se usan hacia delante.
+
+
+    En cada ciclo se usa una regla: la de número más bajo de las que se cumplen y añaden algo nuevo.
+
+
+    | Regla | Si | Entonces |
+
+    |---|---|---|
+
+    | R1 | `d`, `h` | `i` |
+
+    | R2 | `e` | `i` |
+
+    | R3 | `c`, `e` | `h` |
+
+    | R4 | `a`, `e` | `f` |
+
+    | R5 | `b`, `e` | `f` |
+
+    | R6 | `a`, `b` | `e` |'
+  en: 'Memory contains `c`, `a`, `b`. Write, in order, which rules are used forwards.
+
+
+    In each cycle one rule is used: the one with the lowest number among those whose conditions hold and
+    that add something new.
+
+
+    | Rule | If | Then |
+
+    |---|---|---|
+
+    | R1 | `d`, `h` | `i` |
+
+    | R2 | `e` | `i` |
+
+    | R3 | `c`, `e` | `h` |
+
+    | R4 | `a`, `e` | `f` |
+
+    | R5 | `b`, `e` | `f` |
+
+    | R6 | `a`, `b` | `e` |'
+columnas:
+- '1'
+- '2'
+- '3'
+- '4'
+filas:
+- - ?R6
+  - ?R2
+  - ?R3
+  - ?R4
+casillas: texto
+pistas:
+- es: Después de cada regla, vuelve a mirar desde R1.
+  en: After each rule, look again starting from R1.
+- es: Una regla cuya conclusión ya está no se usa.
+  en: A rule whose conclusion is already there is not used.
+explicacion:
+  es: Se añaden, por orden, `e`, `i`, `h`, `f` ([[encadenamiento-hacia-delante|hacia delante]]).
+  en: '`e`, `i`, `h`, `f` are added, in that order ([[encadenamiento-hacia-delante|forwards]]).'

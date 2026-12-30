@@ -29,3 +29,4 @@ tabla, escribes un número o completas un árbol de juego. En los números se ad
 ## Representar lo que se sabe
 
 11. [Lógica, redes semánticas y ontologías](tema-11/) · [examen](tema-11/examen/)
+12. [Sistemas de reglas](tema-12/) · [examen](tema-12/examen/)

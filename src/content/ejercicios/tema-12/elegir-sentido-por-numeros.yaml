@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- encadenamiento-hacia-delante
+- encadenamiento-hacia-atras
+enunciado:
+  es: Una base tiene $5000$ reglas. De los hechos de un caso se deducen unas $900$ conclusiones. Se pregunta
+    por una sola, `z`, que concluyen $2$ reglas, y sus cadenas pasan por unas $15$ reglas. ¿Qué conviene?
+  en: A base has $5000$ rules. About $900$ conclusions are deduced from the facts of a case. You ask about
+    a single one, `z`, concluded by $2$ rules, whose chains go through some $15$ rules. What is best?
+opciones:
+- texto:
+    es: 'Hacia delante: así se tiene ya todo deducido'
+    en: 'Forwards: that way everything is already deduced'
+  porque:
+    es: Sobran casi las $900$.
+    en: Almost all $900$ are superfluous.
+- texto:
+    es: 'Da igual: las dos miran las $5000$ reglas'
+    en: 'No difference: both look at all $5000$ rules'
+  porque:
+    es: Hacia atrás solo mira las que concluyen lo que busca.
+    en: Backwards only looks at those that conclude what it seeks.
+- texto:
+    es: 'Hacia delante: con tantas reglas es más seguro'
+    en: 'Forwards: with so many rules it is safer'
+  porque:
+    es: Las dos dan la misma respuesta.
+    en: Both give the same answer.
+- texto:
+    es: 'Hacia atrás: mira unas $15$ reglas en lugar de cientos'
+    en: 'Backwards: it looks at some $15$ rules instead of hundreds'
+  correcta: true
+  porque:
+    es: Solo lo que lleva a `z`.
+    en: Only what leads to `z`.
+pistas:
+- es: ¿Cuánto trabajo no serviría para nada?
+  en: How much work would be useless?
+explicacion:
+  es: Si se fueran a hacer cientos de preguntas del mismo caso, convendría hacia delante ([[encadenamiento-hacia-atras|hacia
+    atrás]]).
+  en: If hundreds of questions were going to be asked about the same case, forwards would be better ([[encadenamiento-hacia-atras|backwards]]).

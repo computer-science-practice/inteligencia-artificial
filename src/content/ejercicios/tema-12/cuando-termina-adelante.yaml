@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- encadenamiento-hacia-delante
+enunciado:
+  es: ¿Cuándo termina el encadenamiento hacia delante, si no se busca nada concreto?
+  en: When does forward chaining end, if nothing in particular is sought?
+opciones:
+- texto:
+    es: Cuando la memoria se queda vacía
+    en: When memory is left empty
+  porque:
+    es: La memoria crece.
+    en: Memory grows.
+- texto:
+    es: Después de un solo ciclo
+    en: After a single cycle
+  porque:
+    es: Se repite.
+    en: It is repeated.
+- texto:
+    es: Cuando ninguna regla añade algo nuevo
+    en: When no rule adds anything new
+  correcta: true
+  porque:
+    es: Ya se sabe todo lo que se puede saber.
+    en: Everything that can be known is known.
+- texto:
+    es: Cuando se han usado todas las reglas
+    en: When all the rules have been used
+  porque:
+    es: Algunas pueden no usarse nunca.
+    en: Some may never be used.
+explicacion:
+  es: Se para cuando no hay nada que añadir ([[encadenamiento-hacia-delante|hacia delante]]).
+  en: It stops when there is nothing to add ([[encadenamiento-hacia-delante|forwards]]).

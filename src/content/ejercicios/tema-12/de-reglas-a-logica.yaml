@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- regla-de-produccion
+- conjunto-conflicto
+enunciado:
+  es: ¿Qué diferencia hay entre la regla "si `a`, entonces `b`" y la implicación lógica $a → b$?
+  en: What is the difference between the rule "if `a`, then `b`" and the logical implication $a → b$?
+opciones:
+- texto:
+    es: 'Ninguna: los dos deducen siempre exactamente lo mismo'
+    en: 'None: both always deduce exactly the same'
+  porque:
+    es: El motor deduce menos.
+    en: The engine deduces less.
+- texto:
+    es: De $¬b$, la lógica deduce $¬a$; el motor de reglas, no
+    en: From $¬b$, logic deduces $¬a$; the rule engine does not
+  correcta: true
+  porque:
+    es: Solo usa las reglas en un sentido.
+    en: It only uses rules one way.
+- texto:
+    es: La regla se puede usar en los dos sentidos y la implicación, no
+    en: The rule can be used both ways and the implication cannot
+  porque:
+    es: Es más bien al revés.
+    en: It is rather the other way round.
+- texto:
+    es: La implicación solo sirve para enunciados sin variables
+    en: The implication only works for statements without variables
+  porque:
+    es: También vale con variables.
+    en: It works with variables too.
+pistas:
+- es: Piensa en el modus tollens.
+  en: Think of modus tollens.
+explicacion:
+  es: Deducir menos es el precio de ir más deprisa ([[regla-de-produccion|regla]]).
+  en: Deducing less is the price of going faster ([[regla-de-produccion|rule]]).

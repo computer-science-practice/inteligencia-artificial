@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-produccion
+enunciado:
+  es: ¿Qué forma tiene una regla de estos sistemas?
+  en: What form does a rule in these systems have?
+opciones:
+- texto:
+    es: Pregunta y cuatro respuestas
+    en: Question and four answers
+  porque:
+    es: Eso es un test.
+    en: That is a quiz.
+- texto:
+    es: Entrada, pesos y salida
+    en: Input, weights and output
+  porque:
+    es: Eso es una neurona.
+    en: That is a neuron.
+- texto:
+    es: Si condiciones, entonces conclusión
+    en: If conditions, then conclusion
+  correcta: true
+  porque:
+    es: Si se cumplen, la conclusión pasa a ser un hecho.
+    en: If they hold, the conclusion becomes a fact.
+- texto:
+    es: Clase, propiedad y valor
+    en: Class, property and value
+  porque:
+    es: Eso es una tripleta.
+    en: That is a triple.
+explicacion:
+  es: Condiciones y conclusión ([[regla-de-produccion|regla]]).
+  en: Conditions and conclusion ([[regla-de-produccion|rule]]).

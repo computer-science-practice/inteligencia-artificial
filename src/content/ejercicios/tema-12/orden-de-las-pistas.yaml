@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- factor-de-certeza
+enunciado:
+  es: Al juntar dos certezas con $a + b · (1 - a)$, ¿importa cuál se pone primero?
+  en: When combining two certainties with $a + b · (1 - a)$, does it matter which goes first?
+opciones:
+- texto:
+    es: 'No: sale lo mismo'
+    en: 'No: the result is the same'
+  correcta: true
+  porque:
+    es: Es $a + b - a · b$ en los dos casos.
+    en: It is $a + b - a · b$ in both cases.
+- texto:
+    es: No, pero solo si las dos son iguales
+    en: No, but only if both are equal
+  porque:
+    es: Vale para dos cualesquiera.
+    en: It holds for any two.
+- texto:
+    es: 'Sí: conviene empezar por la mayor'
+    en: 'Yes: it is better to start with the highest'
+  porque:
+    es: El resultado es igual.
+    en: The result is the same.
+- texto:
+    es: 'Sí: conviene empezar por la menor'
+    en: 'Yes: it is better to start with the lowest'
+  porque:
+    es: El resultado es igual.
+    en: The result is the same.
+pistas:
+- es: Quita el paréntesis.
+  en: Expand the bracket.
+explicacion:
+  es: $a + b - a · b$ no cambia al intercambiarlas ([[factor-de-certeza|factor de certeza]]).
+  en: $a + b - a · b$ does not change when they are swapped ([[factor-de-certeza|certainty factor]]).

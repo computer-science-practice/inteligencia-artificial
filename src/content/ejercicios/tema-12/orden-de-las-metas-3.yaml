@@ -1,0 +1,79 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- encadenamiento-hacia-atras
+enunciado:
+  es: 'En la memoria están `a`, `b`, `d`. Se demuestra `i` hacia atrás: las reglas se prueban por orden
+    de número y las condiciones, de izquierda a derecha. Si una falla, se prueba la regla siguiente.
+
+
+    | Regla | Si | Entonces |
+
+    |---|---|---|
+
+    | R1 | `f` | `h` |
+
+    | R2 | `h` | `i` |
+
+    | R3 | `a`, `d` | `e` |
+
+    | R4 | `a`, `g` | `h` |
+
+    | R5 | `b` | `e` |
+
+    | R6 | `a`, `d` | `g` |
+
+
+    Escribe en qué orden se **completan** las tres reglas que sirven, y qué hecho hace fallar a otra.'
+  en: 'Memory contains `a`, `b`, `d`. `i` is proved backwards: rules are tried in numerical order and
+    conditions, from left to right. If one fails, the next rule is tried.
+
+
+    | Rule | If | Then |
+
+    |---|---|---|
+
+    | R1 | `f` | `h` |
+
+    | R2 | `h` | `i` |
+
+    | R3 | `a`, `d` | `e` |
+
+    | R4 | `a`, `g` | `h` |
+
+    | R5 | `b` | `e` |
+
+    | R6 | `a`, `d` | `g` |
+
+
+    Write the order in which the three useful rules are **completed**, and which fact makes another one
+    fail.'
+columnas:
+- es: 1.ª
+  en: 1st
+- es: 2.ª
+  en: 2nd
+- es: 3.ª
+  en: 3rd
+- es: Falta
+  en: Missing
+filas:
+- - ?R6
+  - ?R4
+  - ?R2
+  - ?f
+casillas:
+- texto
+- texto
+- texto
+- conjunto
+pistas:
+- es: Una regla se completa cuando se han demostrado todas sus condiciones.
+  en: A rule is completed when all its conditions have been proved.
+- es: Si nadie concluye una condición y no está en la memoria, la regla falla.
+  en: If nobody concludes a condition and it is not in memory, the rule fails.
+explicacion:
+  es: 'Las metas se miran así: `i`, `h`, `f`, `a`, `g`, `d`. `f` no está ni se deduce ([[encadenamiento-hacia-atras|hacia
+    atrás]]).'
+  en: 'The goals are looked at like this: `i`, `h`, `f`, `a`, `g`, `d`. `f` is neither there nor deduced
+    ([[encadenamiento-hacia-atras|backwards]]).'

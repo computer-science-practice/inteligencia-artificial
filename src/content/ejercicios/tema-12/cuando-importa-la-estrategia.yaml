@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- conjunto-conflicto
+enunciado:
+  es: ¿En qué caso puede cambiar la respuesta final según la estrategia elegida?
+  en: In which case can the final answer change depending on the strategy chosen?
+opciones:
+- texto:
+    es: Si las reglas solo añaden y se sigue hasta el final
+    en: If the rules only add and you go on to the end
+  porque:
+    es: Se llega siempre a lo mismo.
+    en: You always end up at the same place.
+- texto:
+    es: Si dos reglas tienen la misma conclusión
+    en: If two rules have the same conclusion
+  porque:
+    es: Basta con una de ellas.
+    en: One of them is enough.
+- texto:
+    es: Si alguna regla borra hechos de la memoria
+    en: If some rule deletes facts from memory
+  correcta: true
+  porque:
+    es: Lo borrado puede impedir otra regla.
+    en: What is deleted may prevent another rule.
+- texto:
+    es: Si hay más de cien reglas en la base
+    en: If there are more than a hundred rules in the base
+  porque:
+    es: El número no importa.
+    en: The number does not matter.
+pistas:
+- es: ¿Cuándo puede una regla estropear lo que otra necesita?
+  en: When can one rule spoil what another needs?
+explicacion:
+  es: También si se para en la primera respuesta ([[conjunto-conflicto|conjunto conflicto]]).
+  en: Also if it stops at the first answer ([[conjunto-conflicto|conflict set]]).

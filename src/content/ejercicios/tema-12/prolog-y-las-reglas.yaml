@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- encadenamiento-hacia-atras
+enunciado:
+  es: ¿Qué encadenamiento usa Prolog para contestar una consulta?
+  en: Which chaining does Prolog use to answer a query?
+opciones:
+- texto:
+    es: Hacia delante si hay pocos hechos
+    en: Forwards if there are few facts
+  porque:
+    es: No cambia de método.
+    en: It does not change method.
+- texto:
+    es: 'Ninguno: consulta una tabla'
+    en: 'Neither: it looks up a table'
+  porque:
+    es: Encadena reglas.
+    en: It chains rules.
+- texto:
+    es: Hacia delante, desde los hechos
+    en: Forwards, from the facts
+  porque:
+    es: No deduce todo de antemano.
+    en: It does not deduce everything in advance.
+- texto:
+    es: Hacia atrás, desde la consulta
+    en: Backwards, from the query
+  correcta: true
+  porque:
+    es: Busca cláusulas que la concluyan.
+    en: It looks for clauses that conclude it.
+pistas:
+- es: ¿Con qué empieza Prolog?
+  en: What does Prolog start with?
+explicacion:
+  es: Y prueba las reglas en el orden en que están escritas ([[encadenamiento-hacia-atras|hacia atrás]]).
+  en: And it tries the rules in the order in which they are written ([[encadenamiento-hacia-atras|backwards]]).

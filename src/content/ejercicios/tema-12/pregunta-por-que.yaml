@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- explicacion-de-un-sistema
+enunciado:
+  es: El sistema pregunta "¿es por la mañana?" y alguien contesta "¿**por qué** lo preguntas?". ¿Qué enseña?
+  en: The system asks "is it morning?" and someone replies "**why** do you ask?" What does it show?
+opciones:
+- texto:
+    es: Las reglas que ya ha usado
+    en: The rules it has already used
+  porque:
+    es: Eso responde a "cómo".
+    en: That answers "how".
+- texto:
+    es: Los hechos de otras personas
+    en: Other people's facts
+  porque:
+    es: No vienen al caso.
+    en: They are beside the point.
+- texto:
+    es: La regla que está intentando usar
+    en: The rule it is trying to use
+  correcta: true
+  porque:
+    es: Necesita esa condición.
+    en: It needs that condition.
+- texto:
+    es: La hora que tiene su reloj
+    en: The time on its clock
+  porque:
+    es: No explica la pregunta.
+    en: It does not explain the question.
+explicacion:
+  es: '"Por qué" mira hacia la meta ([[explicacion-de-un-sistema|explicación]]).'
+  en: '"Why" looks towards the goal ([[explicacion-de-un-sistema|explanation]]).'

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- memoria-de-trabajo
+enunciado:
+  es: Una paciente dice que tiene tos. ¿Dónde se guarda ese dato?
+  en: A patient says they have a cough. Where is that piece of data stored?
+opciones:
+- texto:
+    es: En el conjunto conflicto
+    en: In the conflict set
+  porque:
+    es: Ahí hay reglas, no hechos.
+    en: That holds rules, not facts.
+- texto:
+    es: En la base de reglas
+    en: In the rule base
+  porque:
+    es: Ahí va lo que vale siempre.
+    en: What always holds goes there.
+- texto:
+    es: En la memoria de trabajo
+    en: In the working memory
+  correcta: true
+  porque:
+    es: Es un hecho de este caso.
+    en: It is a fact of this case.
+- texto:
+    es: En el motor de inferencia
+    en: In the inference engine
+  porque:
+    es: El motor no guarda datos.
+    en: The engine stores no data.
+explicacion:
+  es: Con otra paciente, la memoria empieza de nuevo ([[memoria-de-trabajo|memoria de trabajo]]).
+  en: With another patient, memory starts afresh ([[memoria-de-trabajo|working memory]]).

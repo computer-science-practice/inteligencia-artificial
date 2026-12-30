@@ -1,0 +1,23 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- encadenamiento-hacia-delante
+enunciado:
+  es: ¿Cuántas reglas usa este programa antes de parar?
+  en: How many rules does this program use before stopping?
+figura:
+  codigo:
+    es: "reglas = [({\"a\"}, \"c\"), ({\"c\", \"b\"}, \"d\"), ({\"d\"}, \"e\"),\n          ({\"f\"}, \"\
+      g\")]\nh, n = {\"a\", \"b\"}, 0\nwhile True:\n    s = [e for c, e in reglas if c <= h and e not\
+      \ in h]\n    if not s:\n        break\n    h.add(s[0])\n    n += 1"
+    en: "rules = [({\"a\"}, \"c\"), ({\"c\", \"b\"}, \"d\"), ({\"d\"}, \"e\"),\n         ({\"f\"}, \"\
+      g\")]\nh, n = {\"a\", \"b\"}, 0\nwhile True:\n    s = [e for c, e in rules if c <= h and e not in\
+      \ h]\n    if not s:\n        break\n    h.add(s[0])\n    n += 1"
+casillas:
+- respuesta: 3
+pistas:
+- es: '`c <= h` mira si todas las condiciones están en `h`.'
+  en: '`c <= h` checks whether all the conditions are in `h`.'
+explicacion:
+  es: Añade `c`, `d` y `e`. Falta `f` para la última ([[encadenamiento-hacia-delante|hacia delante]]).
+  en: It adds `c`, `d` and `e`. `f` is missing for the last one ([[encadenamiento-hacia-delante|forwards]]).

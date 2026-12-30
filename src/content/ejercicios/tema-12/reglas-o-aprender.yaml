@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sistema-experto
+enunciado:
+  es: ¿Para cuál de estos problemas son una **mala** idea las reglas escritas a mano?
+  en: For which of these problems are hand-written rules a **bad** idea?
+opciones:
+- texto:
+    es: Calcular si alguien puede pedir una beca
+    en: Working out whether someone can apply for a grant
+  porque:
+    es: Las normas ya están escritas.
+    en: The regulations are already written.
+- texto:
+    es: Decidir qué impuestos paga una empresa
+    en: Deciding which taxes a company pays
+  porque:
+    es: Hay que poder justificarlo.
+    en: It has to be justifiable.
+- texto:
+    es: Reconocer si en una foto hay un gato
+    en: Recognising whether there is a cat in a photo
+  correcta: true
+  porque:
+    es: Nadie sabe escribir esas reglas.
+    en: Nobody knows how to write those rules.
+- texto:
+    es: Avisar si una medida se sale de lo permitido
+    en: Warning if a reading goes outside what is allowed
+  porque:
+    es: Son condiciones claras.
+    en: They are clear conditions.
+pistas:
+- es: ¿En cuál no sabría una persona decir en qué se fija?
+  en: In which one could a person not say what they look at?
+explicacion:
+  es: Ahí conviene aprender de ejemplos, desde el tema 18 ([[sistema-experto|sistema experto]]).
+  en: There it is better to learn from examples, from topic 18 on ([[sistema-experto|expert system]]).

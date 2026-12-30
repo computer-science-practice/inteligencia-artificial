@@ -1,0 +1,56 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- encadenamiento-hacia-atras
+enunciado:
+  es: 'En la memoria están `c`, `d`, `a` y se quiere demostrar `i` hacia atrás. ¿Qué tres reglas hacen
+    falta?
+
+
+    | Regla | Si | Entonces |
+
+    |---|---|---|
+
+    | R1 | `c` | `f` |
+
+    | R2 | `a`, `b` | `g` |
+
+    | R3 | `a`, `e` | `h` |
+
+    | R4 | `a`, `h` | `i` |
+
+    | R5 | `h` | `i` |
+
+    | R6 | `d` | `e` |'
+  en: 'Memory contains `c`, `d`, `a` and we want to prove `i` backwards. Which three rules are needed?
+
+
+    | Rule | If | Then |
+
+    |---|---|---|
+
+    | R1 | `c` | `f` |
+
+    | R2 | `a`, `b` | `g` |
+
+    | R3 | `a`, `e` | `h` |
+
+    | R4 | `a`, `h` | `i` |
+
+    | R5 | `h` | `i` |
+
+    | R6 | `d` | `e` |'
+columnas:
+- es: Reglas
+  en: Rules
+filas:
+- - ?R3, R4, R6
+casillas: conjunto
+pistas:
+- es: Empieza por una regla que concluya la meta.
+  en: Start with a rule that concludes the goal.
+- es: Las condiciones que no estén en la memoria son metas nuevas.
+  en: Conditions not in memory are new goals.
+explicacion:
+  es: 'Se empieza por R4. Se completan en este orden: R6, R3, R4 ([[encadenamiento-hacia-atras|hacia atrás]]).'
+  en: 'You start with R4. They are completed in this order: R6, R3, R4 ([[encadenamiento-hacia-atras|backwards]]).'

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- encadenamiento-hacia-delante
+enunciado:
+  es: 'Las mismas reglas: si `a`, entonces `b`; si `b`, entonces `a`. En la memoria está `a`. ¿Cuántos
+    ciclos da el encadenamiento hacia delante?'
+  en: 'The same rules: if `a`, then `b`; if `b`, then `a`. `a` is in memory. How many cycles does forward
+    chaining run?'
+casillas:
+- respuesta: 1
+pistas:
+- es: ¿Añade algo nuevo la segunda regla?
+  en: Does the second rule add anything new?
+explicacion:
+  es: 'Añade `b` y se para: `a` ya estaba ([[encadenamiento-hacia-delante|hacia delante]]).'
+  en: 'It adds `b` and stops: `a` was already there ([[encadenamiento-hacia-delante|forwards]]).'

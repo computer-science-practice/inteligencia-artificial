@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- factor-de-certeza
+enunciado:
+  es: Una regla con certeza $1$ y una condición con certeza $0{,}35$. ¿Qué certeza tiene la conclusión?
+  en: A rule with certainty $1$ and a condition with certainty $0{,}35$. What is the certainty of the
+    conclusion?
+casillas:
+- respuesta: 0.35
+explicacion:
+  es: '$0{,}35 · 1 = 0{,}35$: una regla segura no arregla un dato dudoso ([[factor-de-certeza|factor de
+    certeza]]).'
+  en: '$0{,}35 · 1 = 0{,}35$: a certain rule does not fix doubtful data ([[factor-de-certeza|certainty
+    factor]]).'

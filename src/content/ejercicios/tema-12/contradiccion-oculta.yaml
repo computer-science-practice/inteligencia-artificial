@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sistema-experto
+- regla-de-produccion
+enunciado:
+  es: 'R1: si `socia`, entonces `gratis`. R2: si `grupo`, entonces `paga`. `gratis` y `paga` no pueden
+    darse a la vez. ¿Cuándo aparece el problema?'
+  en: 'R1: if `member`, then `free`. R2: if `group`, then `pays`. `free` and `pays` cannot both hold.
+    When does the problem appear?'
+opciones:
+- texto:
+    es: Cuando una socia viene en un grupo
+    en: When a member comes in a group
+  correcta: true
+  porque:
+    es: Las dos se cumplen.
+    en: Both hold.
+- texto:
+    es: Nunca, porque tienen condiciones distintas
+    en: Never, because they have different conditions
+  porque:
+    es: Se pueden cumplir a la vez.
+    en: They can hold at the same time.
+- texto:
+    es: En todos los casos, y hay que borrar una regla
+    en: In every case, and one rule has to be deleted
+  porque:
+    es: Por separado funcionan bien.
+    en: Separately they work well.
+- texto:
+    es: Solo si se usa el encadenamiento hacia atrás
+    en: Only if backward chaining is used
+  porque:
+    es: También hacia delante.
+    en: Forwards too.
+pistas:
+- es: ¿Hay alguien que cumpla las dos condiciones?
+  en: Is there anyone who meets both conditions?
+explicacion:
+  es: Al verificar se buscan casos en los que se cumplen a la vez reglas incompatibles ([[sistema-experto|sistema
+    experto]]).
+  en: Verification looks for cases in which incompatible rules hold at once ([[sistema-experto|expert
+    system]]).

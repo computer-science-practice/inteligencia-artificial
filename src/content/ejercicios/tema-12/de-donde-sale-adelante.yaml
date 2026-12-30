@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- encadenamiento-hacia-delante
+enunciado:
+  es: ¿De dónde sale el encadenamiento hacia delante?
+  en: Where does forward chaining leave from?
+opciones:
+- texto:
+    es: De la última regla
+    en: From the last rule
+  porque:
+    es: No importa cuál es la última.
+    en: Which is last does not matter.
+- texto:
+    es: De los hechos
+    en: From the facts
+  correcta: true
+  porque:
+    es: Y ve qué se deduce.
+    en: And sees what can be deduced.
+- texto:
+    es: De la explicación
+    en: From the explanation
+  porque:
+    es: Esa se da al final.
+    en: That is given at the end.
+- texto:
+    es: De la pregunta
+    en: From the question
+  porque:
+    es: Eso es hacia atrás.
+    en: That is backwards.
+explicacion:
+  es: De los datos a las conclusiones ([[encadenamiento-hacia-delante|hacia delante]]).
+  en: From the data to the conclusions ([[encadenamiento-hacia-delante|forwards]]).

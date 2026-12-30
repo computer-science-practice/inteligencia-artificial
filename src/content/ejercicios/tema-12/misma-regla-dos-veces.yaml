@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- conjunto-conflicto
+- encadenamiento-hacia-delante
+enunciado:
+  es: Un motor mal hecho no comprueba si la conclusión ya está en la memoria. Las condiciones de R1 se
+    cumplen siempre, y se elige la regla de número más bajo. ¿Qué pasa?
+  en: A badly made engine does not check whether the conclusion is already in memory. R1's conditions
+    always hold, and the rule with the lowest number is chosen. What happens?
+opciones:
+- texto:
+    es: Borra R1 y sigue con R2
+    en: It deletes R1 and goes on to R2
+  porque:
+    es: Las reglas no se borran.
+    en: Rules are not deleted.
+- texto:
+    es: Se para después del primer ciclo
+    en: It stops after the first cycle
+  porque:
+    es: Sigue habiendo una regla que se cumple.
+    en: There is still a rule that holds.
+- texto:
+    es: Usa todas las reglas una sola vez
+    en: It uses every rule just once
+  porque:
+    es: R1 vuelve a ganar en cada ciclo.
+    en: R1 wins again in each cycle.
+- texto:
+    es: Usa R1 una y otra vez, sin parar
+    en: It uses R1 again and again, without stopping
+  correcta: true
+  porque:
+    es: Nunca llega a las demás.
+    en: It never gets to the others.
+pistas:
+- es: ¿Qué regla se cumple en el segundo ciclo?
+  en: Which rule holds in the second cycle?
+explicacion:
+  es: Por eso solo cuentan las que añaden algo nuevo ([[conjunto-conflicto|conjunto conflicto]]).
+  en: That is why only those that add something new count ([[conjunto-conflicto|conflict set]]).

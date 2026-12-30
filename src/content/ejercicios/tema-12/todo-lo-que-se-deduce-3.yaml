@@ -1,0 +1,60 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- encadenamiento-hacia-delante
+- memoria-de-trabajo
+enunciado:
+  es: 'En la memoria están `c`, `d`, `b`. ¿Qué hechos **nuevos** se acaban deduciendo hacia delante?
+
+
+    | Regla | Si | Entonces |
+
+    |---|---|---|
+
+    | R1 | `c`, `e` | `h` |
+
+    | R2 | `f` | `i` |
+
+    | R3 | `a` | `h` |
+
+    | R4 | `c`, `d` | `f` |
+
+    | R5 | `d` | `e` |
+
+    | R6 | `a`, `h` | `i` |
+
+
+    Las condiciones separadas por comas se tienen que cumplir **todas**.'
+  en: 'Memory contains `c`, `d`, `b`. Which **new** facts end up being deduced forwards?
+
+
+    | Rule | If | Then |
+
+    |---|---|---|
+
+    | R1 | `c`, `e` | `h` |
+
+    | R2 | `f` | `i` |
+
+    | R3 | `a` | `h` |
+
+    | R4 | `c`, `d` | `f` |
+
+    | R5 | `d` | `e` |
+
+    | R6 | `a`, `h` | `i` |
+
+
+    Conditions separated by commas must **all** hold.'
+columnas:
+- es: Hechos nuevos
+  en: New facts
+filas:
+- - ?e, f, h, i
+casillas: conjunto
+pistas:
+- es: El orden de las reglas no cambia el resultado final.
+  en: The order of the rules does not change the final result.
+explicacion:
+  es: Con R1, R2, R4 y R5. R3 y R6 no se llegan a usar ([[encadenamiento-hacia-delante|hacia delante]]).
+  en: With R1, R2, R4 and R5. R3 and R6 are never used ([[encadenamiento-hacia-delante|forwards]]).

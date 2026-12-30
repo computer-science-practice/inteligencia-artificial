@@ -1,0 +1,52 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- factor-de-certeza
+enunciado:
+  es: 'Las certezas de los hechos son `a`, $0{,}8$; `b`, $1$. Las de las reglas: R1, $0{,}9$; R2, $0{,}8$;
+    R3, $0{,}5$; R4, $1$. ¿Qué certeza tiene `f`?
+
+
+    | Regla | Si | Entonces |
+
+    |---|---|---|
+
+    | R1 | `a`, `b` | `c` |
+
+    | R2 | `c` | `d` |
+
+    | R3 | `a` | `e` |
+
+    | R4 | `d`, `e` | `f` |
+
+
+    Si dos reglas concluyen lo mismo, se juntan antes de seguir. Cuatro decimales como mucho.'
+  en: 'The certainties of the facts are `a`, $0{,}8$; `b`, $1$. Those of the rules: R1, $0{,}9$; R2, $0{,}8$;
+    R3, $0{,}5$; R4, $1$. What is the certainty of `f`?
+
+
+    | Rule | If | Then |
+
+    |---|---|---|
+
+    | R1 | `a`, `b` | `c` |
+
+    | R2 | `c` | `d` |
+
+    | R3 | `a` | `e` |
+
+    | R4 | `d`, `e` | `f` |
+
+
+    If two rules conclude the same, they are combined before going on. At most four decimals.'
+casillas:
+- respuesta: 0.4
+  tolerancia: 0.001
+pistas:
+- es: Calcula cada hecho en cuanto tengas sus condiciones.
+  en: Work out each fact as soon as you have its conditions.
+- es: '"Y": la menor. Dos reglas con la misma conclusión: $a + b · (1 - a)$.'
+  en: '"And": the lowest. Two rules with the same conclusion: $a + b · (1 - a)$.'
+explicacion:
+  es: '`c`, $0{,}72$; `e`, $0{,}4$; `d`, $0{,}576$; `f`, $0{,}4$ ([[factor-de-certeza|factor de certeza]]).'
+  en: '`c`, $0{,}72$; `e`, $0{,}4$; `d`, $0{,}576$; `f`, $0{,}4$ ([[factor-de-certeza|certainty factor]]).'

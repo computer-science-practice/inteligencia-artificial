@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- encadenamiento-hacia-atras
+enunciado:
+  es: Se quiere saber solo si un coche tiene la batería gastada. ¿Qué encadenamiento encaja mejor?
+  en: You only want to know whether a car's battery is flat. Which chaining fits better?
+opciones:
+- texto:
+    es: 'Ninguno: hay que preguntar a alguien'
+    en: 'Neither: someone has to be asked'
+  porque:
+    es: Para eso están las reglas.
+    en: That is what the rules are for.
+- texto:
+    es: Hacia atrás, desde esa pregunta
+    en: Backwards, from that question
+  correcta: true
+  porque:
+    es: Solo mira lo que hace falta.
+    en: It only looks at what is needed.
+- texto:
+    es: Hacia delante, desde todos los datos
+    en: Forwards, from all the data
+  porque:
+    es: Deduciría muchas cosas que no se han pedido.
+    en: It would deduce many things not asked for.
+- texto:
+    es: Los dos a la vez, siempre
+    en: Both at once, always
+  porque:
+    es: No es necesario.
+    en: It is not necessary.
+explicacion:
+  es: Hay una meta clara ([[encadenamiento-hacia-atras|hacia atrás]]).
+  en: There is a clear goal ([[encadenamiento-hacia-atras|backwards]]).

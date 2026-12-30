@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- encadenamiento-hacia-delante
+enunciado:
+  es: Los sensores de una fábrica envían medidas sin parar y hay que avisar de lo que pase, sea lo que
+    sea. ¿Qué encadenamiento encaja mejor?
+  en: The sensors in a factory send readings non-stop and warnings must be given about whatever happens.
+    Which chaining fits better?
+opciones:
+- texto:
+    es: Ninguno, porque hay demasiadas medidas
+    en: Neither, because there are too many readings
+  porque:
+    es: Es un uso habitual.
+    en: It is a common use.
+- texto:
+    es: Hacia atrás, desde cada avería posible
+    en: Backwards, from each possible fault
+  porque:
+    es: Habría que preguntar por todas, sin parar.
+    en: You would have to ask about all of them, non-stop.
+- texto:
+    es: Hacia delante, al llegar cada medida
+    en: Forwards, as each reading arrives
+  correcta: true
+  porque:
+    es: No se sabe de antemano qué se busca.
+    en: What is sought is not known in advance.
+- texto:
+    es: Hacia atrás, porque es más moderno
+    en: Backwards, because it is more modern
+  porque:
+    es: No lo es.
+    en: It is not.
+explicacion:
+  es: Los datos mandan ([[encadenamiento-hacia-delante|hacia delante]]).
+  en: The data is in charge ([[encadenamiento-hacia-delante|forwards]]).

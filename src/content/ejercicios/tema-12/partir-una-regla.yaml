@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- factor-de-certeza
+enunciado:
+  es: Se compara una regla "si `a` y `b`, entonces `z`" de certeza $0{,}8$ con dos reglas "si `a`, entonces
+    `z`" y "si `b`, entonces `z`" de certeza $0{,}8$. `a` tiene certeza $1$ y `b`, $0{,}1$. ¿Qué da cada
+    opción?
+  en: Compare one rule "if `a` and `b`, then `z`" of certainty $0{,}8$ with two rules "if `a`, then `z`"
+    and "if `b`, then `z`" of certainty $0{,}8$. `a` has certainty $1$ and `b`, $0{,}1$. What does each
+    option give?
+casillas:
+- nombre:
+    es: una
+    en: one
+  respuesta: 0.08
+- nombre:
+    es: dos
+    en: two
+  respuesta: 0.816
+pistas:
+- es: Con "y" manda la peor; con dos reglas se refuerzan.
+  en: With "and" the worst rules; with two rules they reinforce each other.
+explicacion:
+  es: 'Una: $0{,}1 · 0{,}8 = 0{,}08$. Dos: $0{,}8 + 0{,}08 · 0{,}2 = 0{,}816$. "Y" y "o" son cosas muy
+    distintas ([[factor-de-certeza|factor de certeza]]).'
+  en: 'One: $0{,}1 · 0{,}8 = 0{,}08$. Two: $0{,}8 + 0{,}08 · 0{,}2 = 0{,}816$. "And" and "or" are very
+    different things ([[factor-de-certeza|certainty factor]]).'

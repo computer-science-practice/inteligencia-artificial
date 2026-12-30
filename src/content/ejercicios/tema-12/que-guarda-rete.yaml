@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conjunto-conflicto
+enunciado:
+  es: ¿Para qué sirve el algoritmo Rete?
+  en: What is the Rete algorithm for?
+opciones:
+- texto:
+    es: Para no volver a comprobar lo que no ha cambiado
+    en: For not checking again what has not changed
+  correcta: true
+  porque:
+    es: Con miles de reglas se nota mucho.
+    en: With thousands of rules it makes a big difference.
+- texto:
+    es: Para elegir siempre la regla más importante
+    en: For always choosing the most important rule
+  porque:
+    es: Eso es la estrategia.
+    en: That is the strategy.
+- texto:
+    es: Para escribir reglas a partir de ejemplos
+    en: For writing rules from examples
+  porque:
+    es: No aprende.
+    en: It does not learn.
+- texto:
+    es: Para dar una certeza a cada conclusión
+    en: For giving a certainty to each conclusion
+  porque:
+    es: Eso son los factores de certeza.
+    en: That is what certainty factors do.
+explicacion:
+  es: Guarda qué condiciones se cumplían ya ([[conjunto-conflicto|conjunto conflicto]]).
+  en: It stores which conditions already held ([[conjunto-conflicto|conflict set]]).

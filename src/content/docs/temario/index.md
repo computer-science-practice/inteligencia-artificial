@@ -27,7 +27,7 @@ Explicación completa de cada tema de la asignatura.
 ## Representar lo que se sabe
 
 11. [Lógica, redes semánticas y ontologías](tema-11/)
-12. Sistemas de reglas
+12. [Sistemas de reglas](tema-12/)
 13. Marcos
 14. Razonar con casos y con modelos
 

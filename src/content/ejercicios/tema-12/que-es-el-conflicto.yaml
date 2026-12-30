@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conjunto-conflicto
+enunciado:
+  es: En un ciclo se pueden usar R2, R5 y R9. ¿Cómo se llama ese grupo de reglas?
+  en: In one cycle R2, R5 and R9 can be used. What is that group of rules called?
+opciones:
+- texto:
+    es: Memoria de trabajo
+    en: Working memory
+  porque:
+    es: Ahí están los hechos.
+    en: That is where the facts are.
+- texto:
+    es: Factor de certeza
+    en: Certainty factor
+  porque:
+    es: Eso es un número.
+    en: That is a number.
+- texto:
+    es: Base de reglas
+    en: Rule base
+  porque:
+    es: Esa las tiene todas.
+    en: That one has all of them.
+- texto:
+    es: Conjunto conflicto
+    en: Conflict set
+  correcta: true
+  porque:
+    es: La estrategia elige una de ellas.
+    en: The strategy chooses one of them.
+explicacion:
+  es: Compiten por usarse, aunque no se contradigan ([[conjunto-conflicto|conjunto conflicto]]).
+  en: They compete to be used, even if they do not contradict each other ([[conjunto-conflicto|conflict
+    set]]).

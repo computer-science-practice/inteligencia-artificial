@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- factor-de-certeza
+enunciado:
+  es: Tres condiciones unidas con "y" tienen certezas $0{,}9$, $0{,}4$ y $0{,}7$. ¿Qué certeza tienen
+    juntas?
+  en: Three conditions joined by "and" have certainties $0{,}9$, $0{,}4$ and $0{,}7$. What is their joint
+    certainty?
+casillas:
+- respuesta: 0.4
+explicacion:
+  es: 'La menor: una cadena aguanta lo que su eslabón más débil ([[factor-de-certeza|factor de certeza]]).'
+  en: 'The lowest: a chain is as strong as its weakest link ([[factor-de-certeza|certainty factor]]).'

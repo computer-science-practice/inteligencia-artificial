@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-de-produccion
+enunciado:
+  es: La regla dice "si es pingüino, entonces es ave". En la memoria está `ave`. ¿Qué se deduce con ella?
+  en: The rule says "if it is a penguin, then it is a bird". `bird` is in memory. What is deduced with
+    it?
+opciones:
+- texto:
+    es: Que no es un pingüino
+    en: That it is not a penguin
+  porque:
+    es: Podría serlo.
+    en: It might be.
+- texto:
+    es: Que es un pingüino
+    en: That it is a penguin
+  porque:
+    es: Eso es leerla al revés.
+    en: That is reading it backwards.
+- texto:
+    es: Nada nuevo sobre él
+    en: Nothing new about it
+  correcta: true
+  porque:
+    es: Hay aves que no son pingüinos.
+    en: Some birds are not penguins.
+- texto:
+    es: Que es ave dos veces
+    en: That it is a bird twice
+  porque:
+    es: Un hecho está o no está.
+    en: A fact is there or not.
+pistas:
+- es: ¿Qué lado de la regla está en la memoria?
+  en: Which side of the rule is in memory?
+explicacion:
+  es: Hacia atrás se busca **qué demostraría** `ave`, pero no se deduce la condición ([[regla-de-produccion|regla]]).
+  en: Going backwards you look for **what would prove** `bird`, but the condition is not deduced ([[regla-de-produccion|rule]]).

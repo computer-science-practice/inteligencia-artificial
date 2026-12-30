@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- regla-de-produccion
+- mundo-abierto-y-cerrado
+enunciado:
+  es: 'Una regla dice: "si **no** consta `alergia`, entonces dar penicilina". ¿Qué supone esa regla?'
+  en: 'A rule says: "if `allergy` is **not** on record, then give penicillin". What does that rule assume?'
+opciones:
+- texto:
+    es: Que la penicilina es segura para todo el mundo
+    en: That penicillin is safe for everyone
+  porque:
+    es: Justo por eso pregunta por la alergia.
+    en: That is precisely why it asks about the allergy.
+- texto:
+    es: 'Un mundo cerrado: que si hubiera alergia, constaría'
+    en: 'A closed world: that if there were an allergy, it would be on record'
+  correcta: true
+  porque:
+    es: Y puede que nadie lo haya preguntado.
+    en: And perhaps nobody has asked.
+- texto:
+    es: Que todas las reglas tienen certeza $1$
+    en: That all the rules have certainty $1$
+  porque:
+    es: No habla de certezas.
+    en: It does not talk about certainties.
+- texto:
+    es: 'Un mundo abierto: que lo que no consta no se sabe'
+    en: 'An open world: that what is not on record is not known'
+  porque:
+    es: Entonces no se podría usar.
+    en: Then it could not be used.
+pistas:
+- es: ¿Qué diferencia hay entre "no" y "no se sabe"?
+  en: What is the difference between "no" and "not known"?
+explicacion:
+  es: 'Es mejor pedir un hecho que lo diga: `sin_alergias` ([[mundo-abierto-y-cerrado|mundo cerrado]]).'
+  en: 'It is better to ask for a fact that says so: `no_allergies` ([[mundo-abierto-y-cerrado|closed world]]).'

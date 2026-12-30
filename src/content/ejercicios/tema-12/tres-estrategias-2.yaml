@@ -1,0 +1,75 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- conjunto-conflicto
+enunciado:
+  es: 'En la memoria están, del más antiguo al más nuevo, `c`, `b`, `d`. ¿En qué ciclo se deduce `j` con
+    cada estrategia: orden (la de número más bajo), especificidad (la de más condiciones) y actualidad
+    (la de la condición más reciente)?
+
+
+    | Regla | Si | Entonces |
+
+    |---|---|---|
+
+    | R1 | `e`, `g` | `h` |
+
+    | R2 | `c` | `g` |
+
+    | R3 | `c` | `e` |
+
+    | R4 | `b` | `h` |
+
+    | R5 | `e` | `f` |
+
+    | R6 | `b` | `j` |
+
+    | R7 | `c`, `h` | `j` |
+
+
+    Los empates se deshacen con el número más bajo.'
+  en: 'Memory contains, from oldest to newest, `c`, `b`, `d`. In which cycle is `j` deduced with each
+    strategy: order (lowest number), specificity (most conditions) and recency (the one with the most
+    recent condition)?
+
+
+    | Rule | If | Then |
+
+    |---|---|---|
+
+    | R1 | `e`, `g` | `h` |
+
+    | R2 | `c` | `g` |
+
+    | R3 | `c` | `e` |
+
+    | R4 | `b` | `h` |
+
+    | R5 | `e` | `f` |
+
+    | R6 | `b` | `j` |
+
+    | R7 | `c`, `h` | `j` |
+
+
+    Ties are broken with the lowest number.'
+columnas:
+- es: Orden
+  en: Order
+- es: Especificidad
+  en: Specificity
+- es: Actualidad
+  en: Recency
+filas:
+- - ?5
+  - ?4
+  - ?2
+casillas: num
+pistas:
+- es: Haz los tres recorridos por separado.
+  en: Do the three runs separately.
+explicacion:
+  es: 'Orden: R2, R3, R1, R5, R6. Especificidad: R2, R3, R1, R7, R5. Actualidad: R4, R7, R2, R3, R5 ([[conjunto-conflicto|conjunto
+    conflicto]]).'
+  en: 'Order: R2, R3, R1, R5, R6. Specificity: R2, R3, R1, R7, R5. Recency: R4, R7, R2, R3, R5 ([[conjunto-conflicto|conflict
+    set]]).'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistema-experto
+- regla-de-produccion
+enunciado:
+  es: 'R1: si `a`, entonces `d`. R2: si `a` y `b`, entonces `d`. Las dos son seguras. ¿Qué se ve al verificar
+    la base?'
+  en: 'R1: if `a`, then `d`. R2: if `a` and `b`, then `d`. Both are certain. What do you see when verifying
+    the base?'
+opciones:
+- texto:
+    es: 'R2 sobra: siempre que se cumple, ya vale R1'
+    en: 'R2 is superfluous: whenever it holds, R1 is enough'
+  correcta: true
+  porque:
+    es: No añade nada.
+    en: It adds nothing.
+- texto:
+    es: 'Se contradicen: hay que borrar las dos'
+    en: 'They contradict each other: both must be deleted'
+  porque:
+    es: Dicen lo mismo.
+    en: They say the same.
+- texto:
+    es: Forman un ciclo que no termina
+    en: They form a cycle that never ends
+  porque:
+    es: '`d` no lleva a `a`.'
+    en: '`d` does not lead to `a`.'
+- texto:
+    es: 'R1 sobra: R2 es más completa'
+    en: 'R1 is superfluous: R2 is more complete'
+  porque:
+    es: Sin R1, `a` sola no bastaría.
+    en: Without R1, `a` alone would not be enough.
+pistas:
+- es: ¿Hay algún caso en el que se cumpla R2 y no R1?
+  en: Is there any case in which R2 holds and R1 does not?
+explicacion:
+  es: Una regla más concreta con la misma conclusión no aporta nada ([[sistema-experto|sistema experto]]).
+  en: A more specific rule with the same conclusion adds nothing ([[sistema-experto|expert system]]).

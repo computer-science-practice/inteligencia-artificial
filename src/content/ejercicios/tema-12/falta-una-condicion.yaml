@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- explicacion-de-un-sistema
+- encadenamiento-hacia-atras
+enunciado:
+  es: Hacia atrás, el sistema intenta R5 (si `d` y `e`, entonces `f`). Ya ha demostrado `d` y ahora pregunta
+    por `g`, que solo aparece en R2 (si `g`, entonces `e`). Le preguntan "¿por qué?". ¿Cuál es la respuesta
+    completa?
+  en: Going backwards, the system is trying R5 (if `d` and `e`, then `f`). It has already proved `d` and
+    now asks about `g`, which only appears in R2 (if `g`, then `e`). It is asked "why?" What is the complete
+    answer?
+opciones:
+- texto:
+    es: '`g` daría `e` por R2, y con `d` ya tendría `f` por R5'
+    en: '`g` would give `e` through R2, and with `d` it would have `f` through R5'
+  correcta: true
+  porque:
+    es: Sube hasta la meta.
+    en: It goes up to the goal.
+- texto:
+    es: Porque `f` da `e` por R5, y `e` da `g` por R2
+    en: Because `f` gives `e` through R5, and `e` gives `g` through R2
+  porque:
+    es: Lee las reglas al revés.
+    en: It reads the rules backwards.
+- texto:
+    es: Porque R2 es la regla de número más bajo
+    en: Because R2 is the rule with the lowest number
+  porque:
+    es: No es el motivo.
+    en: That is not the reason.
+- texto:
+    es: '`d` ya se ha demostrado y por eso toca `g`'
+    en: '`d` has already been proved, so it is the turn of `g`'
+  porque:
+    es: No dice para qué sirve `g`.
+    en: It does not say what `g` is for.
+pistas:
+- es: Sigue la cadena desde `g` hasta la meta.
+  en: Follow the chain from `g` to the goal.
+explicacion:
+  es: '"Por qué" enseña las reglas que están a medias ([[explicacion-de-un-sistema|explicación]]).'
+  en: '"Why" shows the rules that are half done ([[explicacion-de-un-sistema|explanation]]).'

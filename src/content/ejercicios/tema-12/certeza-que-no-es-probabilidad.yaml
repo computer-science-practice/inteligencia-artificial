@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- factor-de-certeza
+enunciado:
+  es: Se calcula una certeza de $0{,}72$ con las reglas de este tema. ¿Quiere decir que se acierta $72$
+    de cada $100$ veces?
+  en: A certainty of $0{,}72$ is calculated with the rules in this topic. Does it mean being right $72$
+    out of every $100$ times?
+opciones:
+- texto:
+    es: 'No: solo dice cuánto se confía'
+    en: 'No: it only says how much it is trusted'
+  correcta: true
+  porque:
+    es: Las certezas las pone alguien a ojo.
+    en: Someone sets the certainties by eye.
+- texto:
+    es: Sí, si hay más de cien reglas
+    en: Yes, if there are more than a hundred rules
+  porque:
+    es: El número de reglas no importa.
+    en: The number of rules does not matter.
+- texto:
+    es: 'Sí: es una probabilidad'
+    en: 'Yes: it is a probability'
+  porque:
+    es: No se ha contado ningún caso.
+    en: No case has been counted.
+- texto:
+    es: 'No: acierta $28$ de cada $100$'
+    en: 'No: it is right $28$ out of $100$'
+  porque:
+    es: Tampoco mide eso.
+    en: It does not measure that either.
+explicacion:
+  es: Sirve para comparar conclusiones, no para contar aciertos ([[factor-de-certeza|factor de certeza]]).
+  en: It is for comparing conclusions, not for counting successes ([[factor-de-certeza|certainty factor]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- encadenamiento-hacia-delante
+- encadenamiento-hacia-atras
+enunciado:
+  es: Un sistema médico deduce primero unas pocas enfermedades posibles a partir de los síntomas y después
+    pregunta lo que falta para confirmar cada una. ¿Qué usa?
+  en: A medical system first deduces a few possible diseases from the symptoms and then asks what is missing
+    to confirm each one. What does it use?
+opciones:
+- texto:
+    es: Primero hacia delante y después hacia atrás
+    en: First forwards and then backwards
+  correcta: true
+  porque:
+    es: De los datos a las sospechas, y de ahí a las pruebas.
+    en: From the data to the suspicions, and from there to the tests.
+- texto:
+    es: Solo hacia atrás, desde todas las enfermedades
+    en: Only backwards, from all the diseases
+  porque:
+    es: Serían demasiadas preguntas.
+    en: There would be too many questions.
+- texto:
+    es: Primero hacia atrás y después hacia delante
+    en: First backwards and then forwards
+  porque:
+    es: Empieza por los síntomas, que son hechos.
+    en: It starts with the symptoms, which are facts.
+- texto:
+    es: Solo hacia delante, dos veces seguidas
+    en: Only forwards, twice in a row
+  porque:
+    es: Preguntar para confirmar es ir desde una meta.
+    en: Asking to confirm is going from a goal.
+pistas:
+- es: ¿De dónde sale cada parte?
+  en: Where does each part leave from?
+explicacion:
+  es: Se combinan a menudo ([[encadenamiento-hacia-atras|hacia atrás]]).
+  en: They are often combined ([[encadenamiento-hacia-atras|backwards]]).

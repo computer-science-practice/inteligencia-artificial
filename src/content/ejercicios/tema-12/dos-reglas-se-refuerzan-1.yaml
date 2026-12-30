@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- factor-de-certeza
+enunciado:
+  es: Dos reglas llegan a la misma conclusión, una con certeza $0{,}6$ y la otra con $0{,}5$. ¿Qué certeza
+    tiene la conclusión?
+  en: Two rules reach the same conclusion, one with certainty $0{,}6$ and the other with $0{,}5$. What
+    is the certainty of the conclusion?
+casillas:
+- respuesta: 0.8
+explicacion:
+  es: $0{,}6 + 0{,}5 · (1 - 0{,}6) = 0{,}8$ ([[factor-de-certeza|factor de certeza]]).
+  en: $0{,}6 + 0{,}5 · (1 - 0{,}6) = 0{,}8$ ([[factor-de-certeza|certainty factor]]).

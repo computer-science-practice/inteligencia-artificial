@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-produccion
+- memoria-de-trabajo
+enunciado:
+  es: Los martes cierra una sala y nadie lo había tenido en cuenta. ¿Qué parte del sistema se toca?
+  en: One room closes on Tuesdays and nobody had taken it into account. Which part of the system is changed?
+opciones:
+- texto:
+    es: La memoria de trabajo
+    en: The working memory
+  porque:
+    es: Ahí van los hechos de cada caso.
+    en: The facts of each case go there.
+- texto:
+    es: La base de reglas
+    en: The rule base
+  correcta: true
+  porque:
+    es: Es algo que vale siempre.
+    en: It is something that always holds.
+- texto:
+    es: El motor de inferencia
+    en: The inference engine
+  porque:
+    es: No sabe nada de salas.
+    en: It knows nothing about rooms.
+- texto:
+    es: Las tres a la vez
+    en: All three at once
+  porque:
+    es: Están separadas a propósito.
+    en: They are separate on purpose.
+explicacion:
+  es: Se añade o se cambia una regla ([[memoria-de-trabajo|partes de un sistema de reglas]]).
+  en: A rule is added or changed ([[memoria-de-trabajo|parts of a rule-based system]]).

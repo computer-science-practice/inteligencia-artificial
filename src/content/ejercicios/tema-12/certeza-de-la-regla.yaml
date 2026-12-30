@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- factor-de-certeza
+enunciado:
+  es: Con condiciones de certeza $0{,}8$ y $0{,}6$ unidas con "y", la conclusión sale con $0{,}45$. ¿Qué
+    certeza tiene la regla?
+  en: With conditions of certainty $0{,}8$ and $0{,}6$ joined by "and", the conclusion comes out as $0{,}45$.
+    What is the certainty of the rule?
+casillas:
+- respuesta: 0.75
+pistas:
+- es: La menor de las condiciones, por la de la regla, da $0{,}45$.
+  en: The lowest of the conditions, times the rule's, gives $0{,}45$.
+explicacion:
+  es: $0{,}45 / 0{,}6 = 0{,}75$ ([[factor-de-certeza|factor de certeza]]).
+  en: $0{,}45 / 0{,}6 = 0{,}75$ ([[factor-de-certeza|certainty factor]]).

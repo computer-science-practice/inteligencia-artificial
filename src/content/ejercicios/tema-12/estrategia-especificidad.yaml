@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conjunto-conflicto
+enunciado:
+  es: 'Se pueden usar dos reglas: una con tres condiciones y otra con una. ¿Cuál elige la estrategia de
+    especificidad?'
+  en: 'Two rules can be used: one with three conditions and one with one. Which does the specificity strategy
+    choose?'
+opciones:
+- texto:
+    es: Las dos a la vez
+    en: Both at once
+  porque:
+    es: Se usa una por ciclo.
+    en: One is used per cycle.
+- texto:
+    es: La de una condición
+    en: The one with one condition
+  porque:
+    es: Es la más general.
+    en: It is the most general.
+- texto:
+    es: La primera de la lista
+    en: The first in the list
+  porque:
+    es: Eso es la estrategia de orden.
+    en: That is the order strategy.
+- texto:
+    es: La de tres condiciones
+    en: The one with three conditions
+  correcta: true
+  porque:
+    es: Habla de un caso más concreto.
+    en: It talks about a more specific case.
+explicacion:
+  es: Cuantas más condiciones, más específica ([[conjunto-conflicto|conjunto conflicto]]).
+  en: The more conditions, the more specific ([[conjunto-conflicto|conflict set]]).

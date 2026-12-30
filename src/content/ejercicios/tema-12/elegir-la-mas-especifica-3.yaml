@@ -1,0 +1,60 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- conjunto-conflicto
+enunciado:
+  es: 'En la memoria están `a`, `d`, `b`. ¿Qué regla se usa primero con la estrategia de **orden** (la
+    de número más bajo) y cuál con la de **especificidad**?
+
+
+    | Regla | Si | Entonces |
+
+    |---|---|---|
+
+    | R1 | `d` | `e` |
+
+    | R2 | `b` | `e` |
+
+    | R3 | `a`, `f` | `h` |
+
+    | R4 | `e`, `g` | `h` |
+
+    | R5 | `a`, `b` | `e` |
+
+    | R6 | `a` | `f` |'
+  en: 'Memory contains `a`, `d`, `b`. Which rule is used first with the **order** strategy (lowest number)
+    and which with the **specificity** one?
+
+
+    | Rule | If | Then |
+
+    |---|---|---|
+
+    | R1 | `d` | `e` |
+
+    | R2 | `b` | `e` |
+
+    | R3 | `a`, `f` | `h` |
+
+    | R4 | `e`, `g` | `h` |
+
+    | R5 | `a`, `b` | `e` |
+
+    | R6 | `a` | `f` |'
+columnas:
+- es: Orden
+  en: Order
+- es: Especificidad
+  en: Specificity
+filas:
+- - ?R1
+  - ?R5
+casillas: texto
+pistas:
+- es: Primero, el conjunto conflicto.
+  en: First, the conflict set.
+- es: La más específica es la que tiene más condiciones.
+  en: The most specific is the one with most conditions.
+explicacion:
+  es: Se pueden usar R1, R2, R5 y R6; R5 tiene dos condiciones ([[conjunto-conflicto|conjunto conflicto]]).
+  en: R1, R2, R5 and R6 can be used; R5 has two conditions ([[conjunto-conflicto|conflict set]]).

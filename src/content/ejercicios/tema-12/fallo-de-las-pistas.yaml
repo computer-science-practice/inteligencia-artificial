@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- factor-de-certeza
+enunciado:
+  es: 'R1: si el suelo está mojado, ha llovido ($0{,}6$). R2: si hay charcos, ha llovido ($0{,}6$). Alguien
+    ha regado y hay las dos cosas. ¿Qué problema tiene juntar las certezas?'
+  en: 'R1: if the ground is wet, it has rained ($0{,}6$). R2: if there are puddles, it has rained ($0{,}6$).
+    Someone has watered and both are there. What is the problem with combining the certainties?'
+opciones:
+- texto:
+    es: Cuenta dos veces lo que es casi la misma pista
+    en: It counts almost the same clue twice
+  correcta: true
+  porque:
+    es: No son pistas independientes.
+    en: They are not independent clues.
+- texto:
+    es: La suma puede pasar de $1$ y no tendría sentido
+    en: The sum can exceed $1$ and would make no sense
+  porque:
+    es: Con la fórmula nunca pasa de $1$.
+    en: With the formula it never exceeds $1$.
+- texto:
+    es: Hay que quedarse con la menor de las dos
+    en: The lower of the two has to be kept
+  porque:
+    es: Eso es para condiciones con "y".
+    en: That is for conditions with "and".
+- texto:
+    es: Las dos reglas se contradicen y se anulan
+    en: The two rules contradict each other and cancel out
+  porque:
+    es: Dicen lo mismo.
+    en: They say the same.
+pistas:
+- es: ¿Puede haber charcos sin que el suelo esté mojado?
+  en: Can there be puddles without the ground being wet?
+explicacion:
+  es: Las redes bayesianas del tema 15 tratan bien este caso ([[factor-de-certeza|factor de certeza]]).
+  en: The Bayesian networks in topic 15 handle this case well ([[factor-de-certeza|certainty factor]]).
