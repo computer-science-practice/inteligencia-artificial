@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- explorar-y-explotar
+enunciado:
+  es: Una estrategia ε-voraz con $ε = 0{,}3$ tiene $3$ acciones y, al explorar, elige cualquiera por igual.
+    ¿Con qué probabilidad hace la mejor? ¿Y cada una de las otras?
+  en: An ε-greedy strategy with $ε = 0{,}3$ has $3$ actions and, when exploring, chooses any of them equally.
+    With what probability does it do the best one? And each of the others?
+casillas:
+- nombre:
+    es: la mejor
+    en: the best
+  respuesta: 0.8
+- nombre:
+    es: cada otra
+    en: each other
+  respuesta: 0.1
+pistas:
+- es: Al explorar también puede salir la mejor.
+  en: The best one can also come up when exploring.
+explicacion:
+  es: $\frac{0{,}3}{3} = 0{,}1$ para cada una, y la mejor suma además $0{,}7$ ([[explorar-y-explotar|explorar
+    y explotar]]).
+  en: $\frac{0{,}3}{3} = 0{,}1$ for each, and the best one also adds $0{,}7$ ([[explorar-y-explotar|explore
+    and exploit]]).

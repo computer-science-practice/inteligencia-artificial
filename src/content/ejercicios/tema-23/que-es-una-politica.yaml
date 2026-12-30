@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- politica
+enunciado:
+  es: ¿Qué es una **política**?
+  en: What is a **policy**?
+opciones:
+- texto:
+    es: Lo que vale cada recompensa
+    en: How much each reward is worth
+  porque:
+    es: Eso lo fija quien diseña.
+    en: That is set by the designer.
+- texto:
+    es: Qué hacer en cada estado
+    en: What to do in each state
+  correcta: true
+  porque:
+    es: Es el resultado de aprender.
+    en: It is the result of learning.
+- texto:
+    es: La lista de estados posibles
+    en: The list of possible states
+  porque:
+    es: No dice qué hacer.
+    en: It does not say what to do.
+- texto:
+    es: El número de episodios
+    en: The number of episodes
+  porque:
+    es: No tiene que ver.
+    en: It has nothing to do with it.
+explicacion:
+  es: Con la tabla Q, es elegir la mejor de cada fila ([[politica|política]]).
+  en: With the Q-table, it is choosing the best in each row ([[politica|policy]]).

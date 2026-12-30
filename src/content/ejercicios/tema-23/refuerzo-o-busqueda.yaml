@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- aprendizaje-por-refuerzo
+- a-estrella
+enunciado:
+  es: Se conoce el plano completo de un almacén, no cambia, y hay que ir de una puerta a otra por el camino
+    más corto. ¿Qué conviene?
+  en: The complete floor plan of a warehouse is known, it does not change, and you have to go from one
+    door to another by the shortest route. What is best?
+opciones:
+- texto:
+    es: Una red entrenada con fotos del almacén
+    en: A network trained with photos of the warehouse
+  porque:
+    es: No hace falta reconocer nada.
+    en: There is no need to recognise anything.
+- texto:
+    es: Agrupar las puertas con k-medias
+    en: Clustering the doors with k-means
+  porque:
+    es: No da caminos.
+    en: It does not give routes.
+- texto:
+    es: Buscar el camino con A*
+    en: Finding the route with A*
+  correcta: true
+  porque:
+    es: Con el plano, basta calcular.
+    en: With the plan, it is enough to compute.
+- texto:
+    es: Q-learning con miles de episodios
+    en: Q-learning with thousands of episodes
+  porque:
+    es: Aprendería lo que ya se sabe.
+    en: It would learn what is already known.
+pistas:
+- es: ¿Hay algo que descubrir?
+  en: Is there anything to discover?
+explicacion:
+  es: El refuerzo sirve cuando no se sabe qué pasa al actuar, o hay demasiados estados para calcularlo
+    ([[aprendizaje-por-refuerzo|aprendizaje por refuerzo]]).
+  en: Reinforcement is useful when it is not known what happens on acting, or there are too many states
+    to compute it ([[aprendizaje-por-refuerzo|reinforcement learning]]).

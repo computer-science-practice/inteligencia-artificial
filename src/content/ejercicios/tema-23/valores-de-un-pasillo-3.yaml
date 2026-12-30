@@ -1,0 +1,36 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- valor-de-un-estado
+enunciado:
+  es: Entrar en `B` da $100$ y acaba; cada uno de los otros pasos da $-10$. Con $γ = 0{,}9$, ¿cuánto vale
+    cada casilla, de izquierda a derecha?
+  en: Entering `B` gives $100$ and ends; each of the other steps gives $-10$. With $γ = 0{,}9$, what is
+    each square worth, from left to right?
+figura:
+  diagrama:
+    tipo: tablero
+    descripcion: Un pasillo de tres casillas con la meta B a la derecha|A corridor of three squares with
+      the goal B on the right
+    filas:
+    - '...B'
+    lado: 44
+casillas:
+- nombre:
+    es: primera
+    en: first
+  respuesta: 62
+- nombre:
+    es: segunda
+    en: second
+  respuesta: 80
+- nombre:
+    es: tercera
+    en: third
+  respuesta: 100
+pistas:
+- es: Empieza por la casilla que está al lado de `B` y ve hacia atrás.
+  en: Start with the square next to `B` and go backwards.
+explicacion:
+  es: $100$; $-10 + 0{,}9 · 100 = 80$, y $-10 + 0{,}9 · 80 = 62$ ([[valor-de-un-estado|valor de un estado]]).
+  en: $100$; $-10 + 0{,}9 · 100 = 80$, and $-10 + 0{,}9 · 80 = 62$ ([[valor-de-un-estado|value of a state]]).

@@ -44,7 +44,7 @@ Explicación completa de cada tema de la asignatura.
 20. [Perceptrón y máquinas de vectores de soporte](tema-20/)
 21. [Redes neuronales y aprendizaje profundo](tema-21/)
 22. [Agrupamiento](tema-22/)
-23. Aprendizaje por refuerzo
+23. [Aprendizaje por refuerzo](tema-23/)
 
 ## La IA hoy
 

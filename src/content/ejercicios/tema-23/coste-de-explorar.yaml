@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- explorar-y-explotar
+enunciado:
+  es: La mejor acción da $10$ y las otras tres, $2$ cada una. Un agente que ya sabe cuál es la mejor sigue
+    con $ε = 0{,}2$. ¿Cuánto gana de media por paso?
+  en: The best action gives $10$ and the other three, $2$ each. An agent that already knows which is best
+    goes on with $ε = 0{,}2$. How much does it gain per step on average?
+casillas:
+- respuesta: 8.8
+pistas:
+- es: La mejor sale con probabilidad $0{,}8 + 0{,}05$.
+  en: The best comes up with probability $0{,}8 + 0{,}05$.
+explicacion:
+  es: $0{,}85 · 10 + 0{,}15 · 2 = 8{,}8$. Explorar le cuesta $1{,}2$ por paso, y ya no le enseña nada
+    ([[explorar-y-explotar|explorar y explotar]]).
+  en: $0{,}85 · 10 + 0{,}15 · 2 = 8{,}8$. Exploring costs it $1{,}2$ per step, and no longer teaches it
+    anything ([[explorar-y-explotar|explore and exploit]]).

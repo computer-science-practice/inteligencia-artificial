@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- q-learning
+- recompensa-descontada
+- explorar-y-explotar
+enunciado:
+  es: ¿Qué frases son verdad?
+  en: Which statements are true?
+opciones:
+- texto:
+    es: V $γ$ dice cuánto importa lo que vendrá después
+    en: $γ$ says how much what comes later matters
+  correcta: true
+  porque:
+    es: Es el factor de descuento.
+    en: It is the discount factor.
+- texto:
+    es: F $α$ dice con qué frecuencia se actúa al azar
+    en: $α$ says how often it acts at random
+  correcta: true
+  porque:
+    es: Eso es $ε$.
+    en: That is $ε$.
+- texto:
+    es: F Con $γ = 1$ el agente solo mira el paso siguiente
+    en: With $γ = 1$ the agent only looks at the next step
+  correcta: true
+  porque:
+    es: Eso, con $γ = 0$.
+    en: That is with $γ = 0$.
+- texto:
+    es: V $ε$ deja de hacer falta cuando se usa lo aprendido y el mundo no cambia
+    en: $ε$ is no longer needed when what was learnt is used and the world does not change
+  correcta: true
+  porque:
+    es: Entonces solo se explota.
+    en: Then it only exploits.
+pistas:
+- es: 'Son tres letras con tres trabajos: aprender, mirar lejos y explorar.'
+  en: 'They are three letters with three jobs: learning, looking ahead and exploring.'
+explicacion:
+  es: Confundirlas es el error más común ([[q-learning|Q-learning]]).
+  en: Mixing them up is the most common mistake ([[q-learning|Q-learning]]).

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- proceso-de-decision-de-markov
+enunciado:
+  es: Una acción acaba el episodio con $20$ (probabilidad $0{,}5$), $4$ ($0{,}25$) o $-8$ ($0{,}25$).
+    ¿Cuánto vale?
+  en: An action ends the episode with $20$ (probability $0{,}5$), $4$ ($0{,}25$) or $-8$ ($0{,}25$). What
+    is it worth?
+casillas:
+- respuesta: 9
+pistas:
+- es: Multiplica cada resultado por su probabilidad y suma.
+  en: Multiply each result by its probability and add.
+explicacion:
+  es: $10 + 1 - 2 = 9$, aunque nunca salga justo un $9$ ([[proceso-de-decision-de-markov|proceso de decisión
+    de Markov]]).
+  en: $10 + 1 - 2 = 9$, even though exactly $9$ never comes up ([[proceso-de-decision-de-markov|Markov
+    decision process]]).

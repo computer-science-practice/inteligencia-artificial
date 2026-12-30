@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- recompensa-descontada
+enunciado:
+  es: El plan 1 da $10$ ahora. El plan 2 da $0$, $0$ y $18$. Con $γ = 0{,}5$, ¿cuánto vale el plan 2?
+    ¿Y con $γ = 0{,}9$?
+  en: Plan 1 gives $10$ now. Plan 2 gives $0$, $0$ and $18$. With $γ = 0{,}5$, what is plan 2 worth? And
+    with $γ = 0{,}9$?
+casillas:
+- nombre:
+    es: con 0,5
+    en: with 0,5
+  respuesta: 4.5
+- nombre:
+    es: con 0,9
+    en: with 0,9
+  respuesta: 14.58
+pistas:
+- es: El $18$ se multiplica por $γ^2$.
+  en: $18$ is multiplied by $γ^2$.
+explicacion:
+  es: 'Con $0{,}5$ conviene el plan 1, y con $0{,}9$, el 2: $γ$ cambia lo que se decide ([[recompensa-descontada|recompensa
+    descontada]]).'
+  en: 'With $0{,}5$ plan 1 is better, and with $0{,}9$, plan 2: $γ$ changes the decision ([[recompensa-descontada|discounted
+    reward]]).'

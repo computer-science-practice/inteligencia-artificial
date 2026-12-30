@@ -1,0 +1,64 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-q
+- politica
+enunciado:
+  es: 'Esta es una tabla Q. ¿Qué camino sigue el agente desde `1`, si `D` lleva de `1` a `2` y de `2`
+    a la meta, y `A` lleva de `1` a `3` y de `3` a la meta?
+
+
+    | estado | `A` | `D` |
+
+    |---|---|---|
+
+    | 1 | $7$ | $5$ |
+
+    | 2 | $0$ | $9$ |
+
+    | 3 | $8$ | $1$ |'
+  en: 'This is a Q-table. What route does the agent follow from `1`, if `D` leads from `1` to `2` and
+    from `2` to the goal, and `A` leads from `1` to `3` and from `3` to the goal?
+
+
+    | state | `A` | `D` |
+
+    |---|---|---|
+
+    | 1 | $7$ | $5$ |
+
+    | 2 | $0$ | $9$ |
+
+    | 3 | $8$ | $1$ |'
+opciones:
+- texto:
+    es: De `1` a `3`, y de ahí a la meta
+    en: From `1` to `3`, and from there to the goal
+  correcta: true
+  porque:
+    es: '`A` es la mejor en las dos.'
+    en: '`A` is the best in both.'
+- texto:
+    es: De `1` a `2`, porque $5 + 9$ es más que $7 + 8$
+    en: From `1` to `2`, because $5 + 9$ is more than $7 + 8$
+  porque:
+    es: '$Q$ ya incluye el futuro: no se suma.'
+    en: '$Q$ already includes the future: it is not added.'
+- texto:
+    es: Se queda en `1`, porque no sabe a dónde ir
+    en: It stays in `1`, because it does not know where to go
+  porque:
+    es: La fila se lo dice.
+    en: The row tells it.
+- texto:
+    es: De `1` a `2`, porque ahí está el $9$
+    en: From `1` to `2`, because the $9$ is there
+  porque:
+    es: En `1` solo mira su fila.
+    en: In `1` it only looks at its row.
+pistas:
+- es: En cada estado, la acción con el número más alto de su fila.
+  en: In each state, the action with the highest number in its row.
+explicacion:
+  es: 'Quizá ese $9$ costó mucho de alcanzar: $Q(1, D)$ ya lo cuenta ([[funcion-q|función Q]]).'
+  en: 'Perhaps that $9$ was costly to reach: $Q(1, D)$ already counts it ([[funcion-q|Q-function]]).'

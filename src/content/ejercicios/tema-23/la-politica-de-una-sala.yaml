@@ -1,0 +1,55 @@
+tipo: test
+dificultad: media
+conceptos:
+- politica
+- valor-de-un-estado
+enunciado:
+  es: Entrar en `B` da $10$, y cada otro paso, $-1$. Las casillas oscuras son muros. Con $γ = 0{,}9$,
+    ¿cuál es el primer paso de la mejor política desde la casilla marcada?
+  en: Entering `B` gives $10$, and each other step, $-1$. The dark squares are walls. With $γ = 0{,}9$,
+    what is the first step of the best policy from the marked square?
+figura:
+  diagrama:
+    tipo: tablero
+    descripcion: 'Dos filas. Arriba: libre, libre, muro y B. Abajo: muro y tres libres. Está marcada la
+      primera de arriba|Two rows. Top: free, free, wall and B. Bottom: wall and three free. The first
+      one at the top is marked'
+    filas:
+    - ..#B
+    - '#...'
+    lado: 44
+    marcas:
+    - - 0
+      - 0
+opciones:
+- texto:
+    es: A la derecha
+    en: Right
+  correcta: true
+  porque:
+    es: Y después abajo, derecha, derecha y arriba.
+    en: And then down, right, right and up.
+- texto:
+    es: A la izquierda
+    en: Left
+  porque:
+    es: Choca con el borde.
+    en: It bumps into the edge.
+- texto:
+    es: Arriba
+    en: Up
+  porque:
+    es: Choca con el borde.
+    en: It bumps into the edge.
+- texto:
+    es: Abajo
+    en: Down
+  porque:
+    es: Hay un muro.
+    en: There is a wall.
+pistas:
+- es: Busca el camino más corto que rodea el muro.
+  en: Look for the shortest way around the wall.
+explicacion:
+  es: Las otras tres acciones se quedan en el sitio y gastan $1$ ([[politica|política]]).
+  en: The other three actions stay in place and spend $1$ ([[politica|policy]]).

@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- aprendizaje-por-refuerzo
+- tipos-de-aprendizaje
+enunciado:
+  es: ¿Qué problema es de aprendizaje por refuerzo?
+  en: Which problem is one of reinforcement learning?
+opciones:
+- texto:
+    es: Un filtro de correo con mensajes ya marcados
+    en: An email filter with already marked messages
+  porque:
+    es: Es supervisado.
+    en: It is supervised.
+- texto:
+    es: Descubrir tipos de clientes en unas ventas
+    en: Discovering types of customers in some sales
+  porque:
+    es: Es no supervisado.
+    en: It is unsupervised.
+- texto:
+    es: Predecir la lluvia con datos de otros años
+    en: Predicting rain from data of other years
+  porque:
+    es: 'Es supervisado: hay respuestas.'
+    en: 'It is supervised: there are answers.'
+- texto:
+    es: Un brazo robot que aprende a encestar probando
+    en: A robot arm that learns to score baskets by trying
+  correcta: true
+  porque:
+    es: El premio es encestar.
+    en: The reward is scoring.
+explicacion:
+  es: Hay acciones y consecuencias ([[aprendizaje-por-refuerzo|aprendizaje por refuerzo]]).
+  en: There are actions and consequences ([[aprendizaje-por-refuerzo|reinforcement learning]]).

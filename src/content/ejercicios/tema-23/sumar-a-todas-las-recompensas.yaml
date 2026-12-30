@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diseno-de-la-recompensa
+enunciado:
+  es: 'En una sala, cada paso da $-1$ y la meta, $+10$, con $γ = 0{,}9$. Para "animar", alguien suma $3$
+    a **todas** las recompensas: $+2$ por paso y $+13$ en la meta. ¿Qué puede pasar?'
+  en: 'In a room, each step gives $-1$ and the goal, $+10$, with $γ = 0{,}9$. As "encouragement", somebody
+    adds $3$ to **all** the rewards: $+2$ per step and $+13$ at the goal. What can happen?'
+opciones:
+- texto:
+    es: 'Nada: sumar lo mismo a todas nunca cambia la mejor política'
+    en: 'Nothing: adding the same to all never changes the best policy'
+  porque:
+    es: Los episodios largos cobran más veces.
+    en: Long episodes collect more times.
+- texto:
+    es: Que no aprenda, porque ya no hay ningún castigo del que aprender
+    en: That it does not learn, because there is no longer any punishment to learn from
+  porque:
+    es: Se aprende también con premios.
+    en: It learns from rewards too.
+- texto:
+    es: 'Que prefiera pasear para siempre: $\frac{2}{0{,}1} = 20$, más que $13$'
+    en: 'That it prefers wandering forever: $\frac{2}{0{,}1} = 20$, more than $13$'
+  correcta: true
+  porque:
+    es: Llegar acaba con los premios.
+    en: Arriving ends the rewards.
+- texto:
+    es: Que llegue antes a la meta, porque ahora vale $13$ en vez de $10$
+    en: That it reaches the goal sooner, because it is now worth $13$ instead of $10$
+  porque:
+    es: También valen más los paseos.
+    en: Wandering is worth more too.
+pistas:
+- es: ¿Cuánto vale recibir $2$ sin acabar nunca?
+  en: What is it worth to receive $2$ without ever ending?
+explicacion:
+  es: El signo del coste de cada paso importa mucho si el episodio puede alargarse ([[diseno-de-la-recompensa|diseño
+    de la recompensa]]).
+  en: The sign of the cost of each step matters a lot if the episode can be made longer ([[diseno-de-la-recompensa|reward
+    design]]).

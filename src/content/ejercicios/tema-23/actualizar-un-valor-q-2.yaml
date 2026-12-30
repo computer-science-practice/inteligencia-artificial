@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- q-learning
+enunciado:
+  es: $Q(s, a) = 0$. Al hacer $a$ se recibe $r = 5$ y se llega a un estado cuyo mejor $Q$ es $8$. Con
+    $α = 0{,}1$ y $γ = 0{,}5$, ¿cuánto pasa a valer $Q(s, a)$?
+  en: $Q(s, a) = 0$. Doing $a$ gives $r = 5$ and leads to a state whose best $Q$ is $8$. With $α = 0{,}1$
+    and $γ = 0{,}5$, what does $Q(s, a)$ become?
+casillas:
+- respuesta: 0.9
+pistas:
+- es: Calcula primero $r + γ \max Q(s', ·)$, lo que se acaba de ver.
+  en: First work out $r + γ \max Q(s', ·)$, what has just been seen.
+explicacion:
+  es: $0 + 0{,}1 · (5 + 0{,}5 · 8 - 0) = 0 + 0{,}1 · 9 = 0{,}9$ ([[q-learning|Q-learning]]).
+  en: $0 + 0{,}1 · (5 + 0{,}5 · 8 - 0) = 0 + 0{,}1 · 9 = 0{,}9$ ([[q-learning|Q-learning]]).

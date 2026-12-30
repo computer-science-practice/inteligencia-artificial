@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- recompensa-descontada
+enunciado:
+  es: Un camino da $4$ ahora y acaba. Otro da $0$ y después $5$. ¿Con qué $γ$ da lo mismo cuál elegir?
+  en: One route gives $4$ now and ends. Another gives $0$ and then $5$. With which $γ$ does it make no
+    difference which is chosen?
+casillas:
+- respuesta: 0.8
+pistas:
+- es: Iguala $4$ y $5γ$.
+  en: Make $4$ and $5γ$ equal.
+explicacion:
+  es: $γ = \frac{4}{5}$. Con más paciencia, el segundo; con menos, el primero ([[recompensa-descontada|recompensa
+    descontada]]).
+  en: $γ = \frac{4}{5}$. With more patience, the second; with less, the first ([[recompensa-descontada|discounted
+    reward]]).

@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- recompensa-descontada
+enunciado:
+  es: Un episodio da las recompensas $5$, $-10$, $20$, en ese orden. Con $γ = 0{,}1$, ¿cuánto vale la
+    recompensa descontada desde el principio?
+  en: An episode gives the rewards $5$, $-10$, $20$, in that order. With $γ = 0{,}1$, what is the discounted
+    reward from the start?
+casillas:
+- respuesta: 4.2
+explicacion:
+  es: $5 + 0{,}1 · (-10) + 0{,}1^2 · 20 = 4{,}2$ ([[recompensa-descontada|recompensa descontada]]).
+  en: $5 + 0{,}1 · (-10) + 0{,}1^2 · 20 = 4{,}2$ ([[recompensa-descontada|discounted reward]]).

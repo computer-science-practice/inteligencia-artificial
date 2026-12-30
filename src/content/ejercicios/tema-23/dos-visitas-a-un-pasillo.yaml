@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- q-learning
+enunciado:
+  es: Un pasillo tiene las salas `1` y `2` y después la meta, que da $16$ al entrar. El paso de `1` a
+    `2` da $0$. La tabla empieza a $0$, y el agente recorre el pasillo entero **dos** veces. Con $α =
+    0{,}5$ y $γ = 0{,}5$, ¿cuánto vale avanzar en cada sala al final?
+  en: A corridor has rooms `1` and `2` and then the goal, which gives $16$ on entering. The step from
+    `1` to `2` gives $0$. The table starts at $0$, and the agent walks the whole corridor **twice**. With
+    $α = 0{,}5$ and $γ = 0{,}5$, what is moving forward worth in each room at the end?
+casillas:
+- nombre:
+    es: sala 1
+    en: room 1
+  respuesta: 2
+- nombre:
+    es: sala 2
+    en: room 2
+  respuesta: 12
+pistas:
+- es: En la primera vuelta la sala `1` no aprende nada, porque la `2` aún vale $0$.
+  en: On the first walk room `1` learns nothing, because `2` is still worth $0$.
+explicacion:
+  es: 'Vuelta 1: $0$ y $8$. Vuelta 2: $0{,}5 · 0{,}5 · 8 = 2$ y $8 + 0{,}5 · (16 - 8) = 12$ ([[q-learning|Q-learning]]).'
+  en: 'Walk 1: $0$ and $8$. Walk 2: $0{,}5 · 0{,}5 · 8 = 2$ and $8 + 0{,}5 · (16 - 8) = 12$ ([[q-learning|Q-learning]]).'

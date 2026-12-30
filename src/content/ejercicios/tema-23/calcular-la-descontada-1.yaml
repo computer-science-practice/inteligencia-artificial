@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- recompensa-descontada
+enunciado:
+  es: Un episodio da las recompensas $2$, $4$, $8$, en ese orden. Con $γ = 0{,}5$, ¿cuánto vale la recompensa
+    descontada desde el principio?
+  en: An episode gives the rewards $2$, $4$, $8$, in that order. With $γ = 0{,}5$, what is the discounted
+    reward from the start?
+casillas:
+- respuesta: 6
+explicacion:
+  es: $2 + 0{,}5 · 4 + 0{,}5^2 · 8 = 6$ ([[recompensa-descontada|recompensa descontada]]).
+  en: $2 + 0{,}5 · 4 + 0{,}5^2 · 8 = 6$ ([[recompensa-descontada|discounted reward]]).

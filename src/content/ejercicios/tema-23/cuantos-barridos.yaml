@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- valor-de-un-estado
+enunciado:
+  es: En la iteración de valores de esta sala, empezando a $0$, ¿en qué barrido alcanza **todo** su valor
+    definitivo? Entrar en `B` da $10$ y los demás pasos, $0$, con $γ = 0{,}9$.
+  en: In the value iteration for this room, starting at $0$, in which sweep does **everything** reach
+    its final value? Entering `B` gives $10$ and the other steps, $0$, with $γ = 0{,}9$.
+figura:
+  diagrama:
+    tipo: tablero
+    descripcion: 'Tres filas: tres libres; libre, muro y libre; libre, libre y B|Three rows: three free;
+      free, wall and free; free, free and B'
+    filas:
+    - '...'
+    - .#.
+    - ..B
+    lado: 44
+casillas:
+- respuesta: 4
+pistas:
+- es: La casilla más lejana está a cuatro pasos de `B`.
+  en: The farthest square is four steps from `B`.
+explicacion:
+  es: El valor avanza un paso por barrido, y la esquina contraria está a $4$ ([[valor-de-un-estado|valor
+    de un estado]]).
+  en: The value moves one step per sweep, and the opposite corner is $4$ away ([[valor-de-un-estado|value
+    of a state]]).

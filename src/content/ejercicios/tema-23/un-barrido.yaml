@@ -1,0 +1,40 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- valor-de-un-estado
+enunciado:
+  es: Se hace iteración de valores en este pasillo. Entrar en `B` da $10$, los demás pasos, $0$, y $γ
+    = 0{,}5$. Se empieza con todo a $0$ y cada barrido usa solo los valores del anterior. ¿Cuánto valen
+    las tres casillas tras **dos** barridos?
+  en: Value iteration is done in this corridor. Entering `B` gives $10$, the other steps, $0$, and $γ
+    = 0{,}5$. It starts with everything at $0$ and each sweep uses only the values of the previous one.
+    What are the three squares worth after **two** sweeps?
+figura:
+  diagrama:
+    tipo: tablero
+    descripcion: Un pasillo de tres casillas con la meta B a la derecha|A corridor of three squares with
+      the goal B on the right
+    filas:
+    - '...B'
+    lado: 44
+casillas:
+- nombre:
+    es: primera
+    en: first
+  respuesta: 0
+- nombre:
+    es: segunda
+    en: second
+  respuesta: 5
+- nombre:
+    es: tercera
+    en: third
+  respuesta: 10
+pistas:
+- es: Tras el primer barrido solo la tercera deja de ser $0$.
+  en: After the first sweep only the third stops being $0$.
+explicacion:
+  es: La noticia avanza una casilla por barrido; en el tercero, la primera valdrá $2{,}5$ ([[valor-de-un-estado|valor
+    de un estado]]).
+  en: The news moves one square per sweep; in the third, the first will be worth $2{,}5$ ([[valor-de-un-estado|value
+    of a state]]).

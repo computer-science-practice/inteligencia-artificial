@@ -1,0 +1,32 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funcion-q
+enunciado:
+  es: 'La fila de un estado en la tabla Q es:
+
+
+    | ← | → | ↑ | ↓ |
+
+    |---|---|---|---|
+
+    | $-3$ | $-5$ | $-0{,}5$ | $-2$ |
+
+
+    ¿Cuánto vale ese estado, $V(s)$?'
+  en: 'The row of a state in the Q-table is:
+
+
+    | ← | → | ↑ | ↓ |
+
+    |---|---|---|---|
+
+    | $-3$ | $-5$ | $-0{,}5$ | $-2$ |
+
+
+    What is that state worth, $V(s)$?'
+casillas:
+- respuesta: -0.5
+explicacion:
+  es: El máximo de la fila, y la acción es ↑ ([[funcion-q|función Q]]).
+  en: The maximum of the row, and the action is ↑ ([[funcion-q|Q-function]]).

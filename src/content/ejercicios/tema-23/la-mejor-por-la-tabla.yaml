@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- politica
+- funcion-q
+enunciado:
+  es: En una sala, $Q(↑) = 1{,}5$, $Q(↓) = -2$ y $Q(→) = 3$. ¿Qué hace un agente que ya no explora?
+  en: In a room, $Q(↑) = 1{,}5$, $Q(↓) = -2$ and $Q(→) = 3$. What does an agent that no longer explores
+    do?
+opciones:
+- texto:
+    es: Ir hacia abajo
+    en: Go down
+  porque:
+    es: Es la peor de las tres.
+    en: It is the worst of the three.
+- texto:
+    es: Ir hacia arriba
+    en: Go up
+  porque:
+    es: $1{,}5$ es menos que $3$.
+    en: $1{,}5$ is less than $3$.
+- texto:
+    es: Ir a la derecha
+    en: Go right
+  correcta: true
+  porque:
+    es: Tiene el $Q$ más alto.
+    en: It has the highest $Q$.
+- texto:
+    es: Elegir una al azar
+    en: Choose one at random
+  porque:
+    es: Eso sería explorar.
+    en: That would be exploring.
+explicacion:
+  es: 'La política sale de la tabla: el máximo de la fila ([[politica|política]]).'
+  en: 'The policy comes from the table: the maximum of the row ([[politica|policy]]).'

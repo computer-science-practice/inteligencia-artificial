@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funcion-q
+- proceso-de-decision-de-markov
+enunciado:
+  es: Un robot se mueve por $12$ salas. En el estado se mete también la batería (alta, media o baja) y
+    si lleva o no un paquete. Tiene $5$ acciones. ¿Cuántos estados hay? ¿Y números en la tabla Q?
+  en: A robot moves through $12$ rooms. The state also includes the battery (high, medium or low) and
+    whether or not it carries a parcel. It has $5$ actions. How many states are there? And numbers in
+    the Q-table?
+casillas:
+- nombre:
+    es: estados
+    en: states
+  respuesta: 72
+- nombre:
+    es: números
+    en: numbers
+  respuesta: 360
+pistas:
+- es: Cada sala se combina con cada batería y con llevar o no el paquete.
+  en: Each room is combined with each battery level and with carrying the parcel or not.
+explicacion:
+  es: '$12 · 3 · 2 = 72$ y $72 · 5 = 360$: cada dato que se añade multiplica la tabla ([[funcion-q|función
+    Q]]).'
+  en: '$12 · 3 · 2 = 72$ and $72 · 5 = 360$: each piece of data that is added multiplies the table ([[funcion-q|Q-function]]).'

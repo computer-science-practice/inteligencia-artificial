@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- q-learning-profundo
+enunciado:
+  es: En Q-learning profundo se guardan los pasos vividos y se entrena la red con una muestra al azar
+    de ellos. ¿Para qué?
+  en: In deep Q-learning the steps lived are stored and the network is trained with a random sample of
+    them. What for?
+opciones:
+- texto:
+    es: Para que las acciones se elijan al azar más a menudo
+    en: So that actions are chosen at random more often
+  porque:
+    es: Eso lo decide $ε$.
+    en: That is decided by $ε$.
+- texto:
+    es: Para que la red tenga menos pesos que ajustar
+    en: So that the network has fewer weights to adjust
+  porque:
+    es: Los pesos son los mismos.
+    en: The weights are the same.
+- texto:
+    es: Para no tener que recibir recompensas en los pasos nuevos
+    en: So as not to need rewards in the new steps
+  porque:
+    es: Se reciben y se guardan también.
+    en: They are received and stored too.
+- texto:
+    es: Para que no aprenda solo de lo último y olvide lo demás
+    en: So that it does not learn only from the latest and forget the rest
+  correcta: true
+  porque:
+    es: Los pasos seguidos se parecen mucho.
+    en: Consecutive steps are very similar.
+pistas:
+- es: ¿Qué pasaría si el robot pasa una hora entera en la misma sala?
+  en: What would happen if the robot spends a whole hour in the same room?
+explicacion:
+  es: Cada recuerdo, además, sirve varias veces ([[q-learning-profundo|Q-learning profundo]]).
+  en: Besides, each memory is useful several times ([[q-learning-profundo|deep Q-learning]]).

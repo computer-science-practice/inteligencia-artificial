@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- q-learning-profundo
+enunciado:
+  es: ¿Para qué se cambia la tabla Q por una red neuronal?
+  en: Why is the Q-table replaced with a neural network?
+opciones:
+- texto:
+    es: Para que las acciones sean seguras
+    en: So that the actions are safe
+  porque:
+    es: No lo garantiza.
+    en: It does not guarantee that.
+- texto:
+    es: Para no necesitar recompensas
+    en: So as not to need rewards
+  porque:
+    es: Hacen falta igual.
+    en: They are needed all the same.
+- texto:
+    es: Para que no haya que explorar
+    en: So that there is no need to explore
+  porque:
+    es: Hay que explorar también.
+    en: Exploring is needed too.
+- texto:
+    es: Para poder con muchísimos estados
+    en: To cope with a huge number of states
+  correcta: true
+  porque:
+    es: No cabrían en una tabla.
+    en: They would not fit in a table.
+explicacion:
+  es: Y para contestar en estados parecidos a los vistos ([[q-learning-profundo|Q-learning profundo]]).
+  en: And to answer in states similar to those seen ([[q-learning-profundo|deep Q-learning]]).

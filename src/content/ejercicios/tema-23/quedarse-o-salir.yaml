@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- valor-de-un-estado
+- politica
+enunciado:
+  es: En un estado, **quedarse** da $3$ y sigue en el mismo; **salir** da $20$ y acaba. Con $γ = 0{,}8$,
+    ¿cuánto vale quedarse siempre? ¿Y el estado?
+  en: In a state, **staying** gives $3$ and remains there; **leaving** gives $20$ and ends. With $γ =
+    0{,}8$, what is staying forever worth? And the state?
+casillas:
+- nombre:
+    es: quedarse
+    en: staying
+  respuesta: 15
+- nombre:
+    es: estado
+    en: state
+  respuesta: 20
+pistas:
+- es: Si se queda siempre, $G = 3 + 0{,}8 · G$.
+  en: If it stays forever, $G = 3 + 0{,}8 · G$.
+explicacion:
+  es: '$\frac{3}{0{,}2} = 15 < 20$: conviene salir ya. Quedarse un rato tampoco ayuda: $3 + 0{,}8 · 20
+    = 19$ ([[valor-de-un-estado|valor de un estado]]).'
+  en: '$\frac{3}{0{,}2} = 15 < 20$: it is best to leave now. Staying a while does not help either: $3
+    + 0{,}8 · 20 = 19$ ([[valor-de-un-estado|value of a state]]).'

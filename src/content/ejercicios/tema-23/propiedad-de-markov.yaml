@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- proceso-de-decision-de-markov
+enunciado:
+  es: En un proceso de decisión de Markov, ¿de qué depende lo que pasa después?
+  en: In a Markov decision process, what does what happens next depend on?
+opciones:
+- texto:
+    es: De la recompensa anterior
+    en: On the previous reward
+  porque:
+    es: No influye.
+    en: It has no influence.
+- texto:
+    es: Solo del número de pasos
+    en: Only on the number of steps
+  porque:
+    es: No se cuentan.
+    en: They are not counted.
+- texto:
+    es: Del estado y la acción de ahora
+    en: On the current state and action
+  correcta: true
+  porque:
+    es: Da igual cómo se llegó.
+    en: It does not matter how you got there.
+- texto:
+    es: De todo el camino recorrido
+    en: On the whole path travelled
+  porque:
+    es: Justo eso es lo que se descarta.
+    en: That is exactly what is ruled out.
+explicacion:
+  es: Si algo del pasado importa, hay que meterlo en el estado ([[proceso-de-decision-de-markov|proceso
+    de decisión de Markov]]).
+  en: If something from the past matters, it has to be put in the state ([[proceso-de-decision-de-markov|Markov
+    decision process]]).

@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- proceso-de-decision-de-markov
+- valor-de-un-estado
+enunciado:
+  es: En una casilla, avanzar lleva a la meta ($+10$ y fin) con probabilidad $0{,}5$; si no, se queda
+    en el sitio y recibe $0$. Con $γ = 0{,}8$, ¿cuánto vale la casilla? Usa dos decimales.
+  en: In a square, moving forward leads to the goal ($+10$ and end) with probability $0{,}5$; otherwise,
+    it stays put and receives $0$. With $γ = 0{,}8$, what is the square worth? Use two decimals.
+casillas:
+- respuesta: 8.33333333
+pistas:
+- es: 'El valor sale en los dos lados: $V = 0{,}5 · 10 + 0{,}5 · 0{,}8 · V$.'
+  en: 'The value appears on both sides: $V = 0{,}5 · 10 + 0{,}5 · 0{,}8 · V$.'
+explicacion:
+  es: $0{,}6 V = 5$, y $V ≈ 8{,}33$ ([[proceso-de-decision-de-markov|proceso de decisión de Markov]]).
+  en: $0{,}6 V = 5$, and $V ≈ 8{,}33$ ([[proceso-de-decision-de-markov|Markov decision process]]).

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- q-learning
+enunciado:
+  es: $Q(s, a) = 10$, porque siempre daba $10$ y acababa. Un día cambian las cosas, y empieza a dar $2$.
+    Con $α = 0{,}5$, ¿tras cuántas veces baja $Q(s, a)$ por debajo de $3$?
+  en: $Q(s, a) = 10$, because it always gave $10$ and ended. One day things change, and it starts giving
+    $2$. With $α = 0{,}5$, after how many times does $Q(s, a)$ drop below $3$?
+casillas:
+- respuesta: 4
+pistas:
+- es: Cada vez, la distancia a $2$ se parte por la mitad.
+  en: Each time, the distance to $2$ is halved.
+explicacion:
+  es: '$6$, $4$, $3$ y $2{,}5$: con $α$ más pequeña tardaría más en darse cuenta ([[q-learning|Q-learning]]).'
+  en: '$6$, $4$, $3$ and $2{,}5$: with a smaller $α$ it would take longer to notice ([[q-learning|Q-learning]]).'

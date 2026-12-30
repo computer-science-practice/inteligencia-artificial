@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diseno-de-la-recompensa
+enunciado:
+  es: A un robot de limpieza se le da un punto por cada mota que **recoge**. Aprende a tirar la suciedad
+    y recogerla otra vez. ¿Qué falla?
+  en: A cleaning robot gets a point for every speck it **picks up**. It learns to drop the dirt and pick
+    it up again. What is wrong?
+opciones:
+- texto:
+    es: La recompensa
+    en: The reward
+  correcta: true
+  porque:
+    es: Premia recoger, no que esté limpio.
+    en: It rewards picking up, not being clean.
+- texto:
+    es: La tabla Q
+    en: The Q-table
+  porque:
+    es: Dice justo lo que se ha premiado.
+    en: It says exactly what was rewarded.
+- texto:
+    es: El factor de descuento
+    en: The discount factor
+  porque:
+    es: No tiene la culpa.
+    en: It is not to blame.
+- texto:
+    es: La tasa de aprendizaje
+    en: The learning rate
+  porque:
+    es: Ha aprendido muy bien.
+    en: It has learnt very well.
+explicacion:
+  es: Hace lo que se le pide, no lo que se quería ([[diseno-de-la-recompensa|diseño de la recompensa]]).
+  en: It does what it is asked, not what was wanted ([[diseno-de-la-recompensa|reward design]]).

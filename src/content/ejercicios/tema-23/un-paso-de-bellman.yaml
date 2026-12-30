@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- valor-de-un-estado
+enunciado:
+  es: La mejor acción de una casilla da $r = -1$ y lleva a otra que vale $20$. Con $γ = 0{,}9$, ¿cuánto
+    vale la casilla?
+  en: The best action in a square gives $r = -1$ and leads to another worth $20$. With $γ = 0{,}9$, what
+    is the square worth?
+casillas:
+- respuesta: 17
+explicacion:
+  es: $-1 + 0{,}9 · 20 = 17$ ([[valor-de-un-estado|valor de un estado]]).
+  en: $-1 + 0{,}9 · 20 = 17$ ([[valor-de-un-estado|value of a state]]).

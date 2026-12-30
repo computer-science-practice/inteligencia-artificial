@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- q-learning
+enunciado:
+  es: $Q(s, a) = 4$. Al hacer $a$ se recibe $r = 2$ y se llega a un estado cuyo mejor $Q$ es $10$. Con
+    $α = 0{,}5$ y $γ = 0{,}9$, ¿cuánto pasa a valer $Q(s, a)$?
+  en: $Q(s, a) = 4$. Doing $a$ gives $r = 2$ and leads to a state whose best $Q$ is $10$. With $α = 0{,}5$
+    and $γ = 0{,}9$, what does $Q(s, a)$ become?
+casillas:
+- respuesta: 7.5
+pistas:
+- es: Calcula primero $r + γ \max Q(s', ·)$, lo que se acaba de ver.
+  en: First work out $r + γ \max Q(s', ·)$, what has just been seen.
+explicacion:
+  es: $4 + 0{,}5 · (2 + 0{,}9 · 10 - 4) = 4 + 0{,}5 · 7 = 7{,}5$ ([[q-learning|Q-learning]]).
+  en: $4 + 0{,}5 · (2 + 0{,}9 · 10 - 4) = 4 + 0{,}5 · 7 = 7{,}5$ ([[q-learning|Q-learning]]).

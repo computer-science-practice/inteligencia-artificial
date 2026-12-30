@@ -1,0 +1,53 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valor-de-un-estado
+- politica
+enunciado:
+  es: La meta `C` da $4$ y la `L`, $10$. Los demás pasos dan $0$. El agente está en la casilla marcada.
+    ¿A cuál va con $γ = 0{,}5$? ¿Y con $γ = 0{,}9$?
+  en: Goal `C` gives $4$ and `L`, $10$. The other steps give $0$. The agent is in the marked square. Which
+    one does it go to with $γ = 0{,}5$? And with $γ = 0{,}9$?
+figura:
+  diagrama:
+    tipo: tablero
+    descripcion: 'Un pasillo: C, cuatro casillas libres y L. Está marcada la primera libre, junto a C|A
+      corridor: C, four free squares and L. The first free one, next to C, is marked'
+    filas:
+    - C....L
+    lado: 44
+    marcas:
+    - - 1
+      - 0
+opciones:
+- texto:
+    es: Con $0{,}5$, a `C`; con $0{,}9$, a `L`
+    en: With $0{,}5$, to `C`; with $0{,}9$, to `L`
+  correcta: true
+  porque:
+    es: '`L` vale $1{,}25$ o $7{,}29$; `C`, $4$.'
+    en: '`L` is worth $1{,}25$ or $7{,}29$; `C`, $4$.'
+- texto:
+    es: Con las dos, a `C`, que está al lado
+    en: With both, to `C`, which is next to it
+  porque:
+    es: Con $0{,}9$, `L` vale $7{,}29$.
+    en: With $0{,}9$, `L` is worth $7{,}29$.
+- texto:
+    es: Con $0{,}5$, a `L`; con $0{,}9$, a `C`
+    en: With $0{,}5$, to `L`; with $0{,}9$, to `C`
+  porque:
+    es: 'Al revés: más $γ$, más paciencia.'
+    en: 'The other way round: more $γ$, more patience.'
+- texto:
+    es: Con las dos, a `L`, que da más
+    en: With both, to `L`, which gives more
+  porque:
+    es: Con $0{,}5$ queda en $1{,}25$.
+    en: With $0{,}5$ it is only $1{,}25$.
+pistas:
+- es: '`L` está a cuatro pasos: su premio se multiplica por $γ^3$.'
+  en: '`L` is four steps away: its reward is multiplied by $γ^3$.'
+explicacion:
+  es: $0{,}125 · 10 = 1{,}25$ y $0{,}729 · 10 = 7{,}29$ ([[valor-de-un-estado|valor de un estado]]).
+  en: $0{,}125 · 10 = 1{,}25$ and $0{,}729 · 10 = 7{,}29$ ([[valor-de-un-estado|value of a state]]).

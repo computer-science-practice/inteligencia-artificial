@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- proceso-de-decision-de-markov
+- politica
+enunciado:
+  es: 'El atajo son $2$ pasos: el primero da $-1$ y resbala al agua ($-20$ en total, y acaba) con probabilidad
+    $0{,}1$; si no resbala, el segundo da $10$. El rodeo son $4$ pasos seguros: $-1$, $-1$, $-1$ y $10$.
+    Con $γ = 1$, ¿cuánto vale cada uno?'
+  en: 'The shortcut is $2$ steps: the first gives $-1$ and slips into the water ($-20$ in total, and it
+    ends) with probability $0{,}1$; if it does not slip, the second gives $10$. The way around is $4$
+    safe steps: $-1$, $-1$, $-1$ and $10$. With $γ = 1$, what is each worth?'
+casillas:
+- nombre:
+    es: atajo
+    en: shortcut
+  respuesta: 6.1
+- nombre:
+    es: rodeo
+    en: way around
+  respuesta: 7
+pistas:
+- es: 'El atajo es una media: $9$ con probabilidad $0{,}9$ y $-20$ con $0{,}1$.'
+  en: 'The shortcut is an average: $9$ with probability $0{,}9$ and $-20$ with $0{,}1$.'
+explicacion:
+  es: '$8{,}1 - 2 = 6{,}1 < 7$: con ese riesgo conviene el rodeo ([[proceso-de-decision-de-markov|proceso
+    de decisión de Markov]]).'
+  en: '$8{,}1 - 2 = 6{,}1 < 7$: with that risk the way around is better ([[proceso-de-decision-de-markov|Markov
+    decision process]]).'

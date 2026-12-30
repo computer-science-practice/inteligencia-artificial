@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- valor-de-un-estado
+- politica
+enunciado:
+  es: Ir a la izquierda da $3$ y lleva a un estado que vale $0$; ir a la derecha da $0$ y lleva a uno
+    que vale $5$. Con $γ = 0{,}8$, ¿cuál es la mejor?
+  en: Going left gives $3$ and leads to a state worth $0$; going right gives $0$ and leads to one worth
+    $5$. With $γ = 0{,}8$, which is better?
+opciones:
+- texto:
+    es: 'La derecha: vale $5$'
+    en: 'Right: it is worth $5$'
+  porque:
+    es: Falta descontar.
+    en: It still has to be discounted.
+- texto:
+    es: 'La derecha: vale $4$'
+    en: 'Right: it is worth $4$'
+  correcta: true
+  porque:
+    es: $0 + 0{,}8 · 5 = 4$.
+    en: $0 + 0{,}8 · 5 = 4$.
+- texto:
+    es: Son iguales
+    en: They are equal
+  porque:
+    es: $3$ frente a $4$.
+    en: $3$ against $4$.
+- texto:
+    es: 'La izquierda: da más ahora'
+    en: 'Left: it gives more now'
+  porque:
+    es: En total, $3$.
+    en: In total, $3$.
+explicacion:
+  es: Se mira el total, no el paso siguiente ([[politica|política]]).
+  en: You look at the total, not the next step ([[politica|policy]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- explorar-y-explotar
+enunciado:
+  es: ¿Por qué se suele empezar con una $ε$ alta y bajarla después?
+  en: Why does one usually start with a high $ε$ and lower it later?
+opciones:
+- texto:
+    es: Al principio la tabla no vale nada; al final conviene usarla
+    en: At first the table is worthless; in the end it is best to use it
+  correcta: true
+  porque:
+    es: Se explora cuando más falta hace.
+    en: You explore when it is most needed.
+- texto:
+    es: Porque una $ε$ alta gasta más memoria en la tabla Q
+    en: Because a high $ε$ uses more memory in the Q-table
+  porque:
+    es: El tamaño no cambia.
+    en: The size does not change.
+- texto:
+    es: Porque la recompensa baja con el número de episodios
+    en: Because the reward goes down with the number of episodes
+  porque:
+    es: No tiene por qué.
+    en: It does not have to.
+- texto:
+    es: Para que las recompensas lejanas cuenten cada vez menos
+    en: So that distant rewards count less and less
+  porque:
+    es: Eso lo hace $γ$.
+    en: That is what $γ$ does.
+pistas:
+- es: ¿De qué sirve hacer "la mejor" cuando todo vale $0$?
+  en: What is the use of doing "the best" when everything is $0$?
+explicacion:
+  es: Si el mundo puede cambiar, se deja una $ε$ pequeña ([[explorar-y-explotar|explorar y explotar]]).
+  en: If the world can change, a small $ε$ is kept ([[explorar-y-explotar|explore and exploit]]).

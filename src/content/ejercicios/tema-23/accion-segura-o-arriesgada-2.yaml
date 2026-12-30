@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- proceso-de-decision-de-markov
+- politica
+enunciado:
+  es: La acción $a$ da $20$ con probabilidad $0{,}5$ y $-4$ si no. La acción $b$ da siempre $9$. Las dos
+    acaban el episodio. ¿Cuánto vale $a$? ¿Y el estado?
+  en: Action $a$ gives $20$ with probability $0{,}5$ and $-4$ otherwise. Action $b$ always gives $9$.
+    Both end the episode. What is $a$ worth? And the state?
+casillas:
+- nombre:
+    es: a
+    en: a
+  respuesta: 8
+- nombre:
+    es: estado
+    en: state
+  respuesta: 9
+pistas:
+- es: El valor del estado es el de su mejor acción.
+  en: The value of the state is that of its best action.
+explicacion:
+  es: '$0{,}5 · 20 + 0{,}5 · (-4) = 8$: conviene $b$ ([[proceso-de-decision-de-markov|proceso de decisión
+    de Markov]]).'
+  en: '$0{,}5 · 20 + 0{,}5 · (-4) = 8$: $b$ is better ([[proceso-de-decision-de-markov|Markov decision
+    process]]).'

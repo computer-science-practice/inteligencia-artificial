@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- recompensa-descontada
+enunciado:
+  es: Un episodio da las recompensas $0$, $0$, $100$, en ese orden. Con $γ = 0{,}9$, ¿cuánto vale la recompensa
+    descontada desde el principio?
+  en: An episode gives the rewards $0$, $0$, $100$, in that order. With $γ = 0{,}9$, what is the discounted
+    reward from the start?
+casillas:
+- respuesta: 81
+explicacion:
+  es: $0 + 0{,}9 · 0 + 0{,}9^2 · 100 = 81$ ([[recompensa-descontada|recompensa descontada]]).
+  en: $0 + 0{,}9 · 0 + 0{,}9^2 · 100 = 81$ ([[recompensa-descontada|discounted reward]]).

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- aprendizaje-por-refuerzo
+enunciado:
+  es: ¿Qué recibe el agente en el aprendizaje por refuerzo?
+  en: What does the agent receive in reinforcement learning?
+opciones:
+- texto:
+    es: 'Nada: decide siempre al azar'
+    en: 'Nothing: it always decides at random'
+  porque:
+    es: Aprovecha lo aprendido.
+    en: It makes use of what it has learnt.
+- texto:
+    es: Los grupos que tiene que formar
+    en: The groups it has to form
+  porque:
+    es: Eso es agrupar.
+    en: That is clustering.
+- texto:
+    es: Una recompensa por lo que hace
+    en: A reward for what it does
+  correcta: true
+  porque:
+    es: Y con ella aprende qué conviene.
+    en: And from it, it learns what is best.
+- texto:
+    es: La acción correcta en cada caso
+    en: The correct action in each case
+  porque:
+    es: Eso es supervisado.
+    en: That is supervised.
+explicacion:
+  es: Nadie le dice qué tendría que haber hecho ([[aprendizaje-por-refuerzo|aprendizaje por refuerzo]]).
+  en: Nobody tells it what it should have done ([[aprendizaje-por-refuerzo|reinforcement learning]]).

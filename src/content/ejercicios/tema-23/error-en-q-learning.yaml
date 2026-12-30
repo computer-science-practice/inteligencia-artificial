@@ -1,0 +1,55 @@
+tipo: test
+dificultad: alta
+conceptos:
+- q-learning
+enunciado:
+  es: 'Este programa no aprende a llegar a la meta: solo aprende algo la última casilla. ¿Qué está mal?'
+  en: 'This program does not learn to reach the goal: only the last square learns anything. What is wrong?'
+figura:
+  codigo:
+    es: 'nuevo, r, fin = paso(s, a)
+
+      futuro = max(Q[nuevo].values()) if fin else 0
+
+      Q[s][a] += 0.5 * (r + 0.9 * futuro - Q[s][a])
+
+      s = nuevo'
+    en: 'new, r, end = step(s, a)
+
+      future = max(Q[new].values()) if end else 0
+
+      Q[s][a] += 0.5 * (r + 0.9 * future - Q[s][a])
+
+      s = new'
+opciones:
+- texto:
+    es: Falta usar $ε$ dentro de la fórmula, para que también explore
+    en: $ε$ is missing from the formula, so that it also explores
+  porque:
+    es: $ε$ se usa al elegir, no aquí.
+    en: $ε$ is used when choosing, not here.
+- texto:
+    es: Tendría que restar la recompensa en lugar de sumarla
+    en: It should subtract the reward instead of adding it
+  porque:
+    es: Se suma.
+    en: It is added.
+- texto:
+    es: 'La condición del futuro está al revés: tiene que ser $0$ al acabar'
+    en: 'The condition for the future is the wrong way round: it has to be $0$ at the end'
+  correcta: true
+  porque:
+    es: En los demás pasos nunca mira adelante.
+    en: In the other steps it never looks ahead.
+- texto:
+    es: '`s = nuevo` tiene que ir antes de cambiar la tabla'
+    en: '`s = new` has to go before changing the table'
+  porque:
+    es: Entonces cambiaría la fila que no es.
+    en: Then it would change the wrong row.
+pistas:
+- es: ¿Cuánto vale `futuro` en un paso normal?
+  en: What is `future` in a normal step?
+explicacion:
+  es: Sin futuro, el premio no puede viajar hacia atrás ([[q-learning|Q-learning]]).
+  en: Without a future, the reward cannot travel backwards ([[q-learning|Q-learning]]).

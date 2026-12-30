@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- proceso-de-decision-de-markov
+enunciado:
+  es: Un robot reparte cartas. Con el estado "sala en la que está", a veces lo mejor en la misma sala
+    es ir a la derecha y a veces volver. ¿Qué falta en el estado?
+  en: A robot delivers letters. With the state "room it is in", sometimes the best thing in the same room
+    is to go right and sometimes to go back. What is missing from the state?
+opciones:
+- texto:
+    es: El número de estados que hay en total
+    en: The total number of states
+  porque:
+    es: Es siempre el mismo.
+    en: It is always the same.
+- texto:
+    es: La recompensa que recibió en el paso anterior
+    en: The reward it received in the previous step
+  porque:
+    es: No dice qué falta por hacer.
+    en: It does not say what is left to do.
+- texto:
+    es: Si aún lleva cartas que entregar
+    en: Whether it still has letters to deliver
+  correcta: true
+  porque:
+    es: Eso cambia lo que conviene.
+    en: That changes what is best.
+- texto:
+    es: Una lista con todas las salas que ha pisado
+    en: A list of all the rooms it has been in
+  porque:
+    es: Casi siempre sobra.
+    en: It is almost always superfluous.
+pistas:
+- es: ¿Qué dato distingue los dos casos?
+  en: Which piece of data tells the two cases apart?
+explicacion:
+  es: El estado tiene que bastar para decidir ([[proceso-de-decision-de-markov|proceso de decisión de
+    Markov]]).
+  en: The state has to be enough to decide ([[proceso-de-decision-de-markov|Markov decision process]]).

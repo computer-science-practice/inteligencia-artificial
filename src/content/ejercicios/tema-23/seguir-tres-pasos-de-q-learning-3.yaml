@@ -1,0 +1,56 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- q-learning
+enunciado:
+  es: 'La tabla Q empieza a $0$, con estados `1` y `2` y acciones `A` y `B`. Con $α = 0{,}5$ y $γ = 0{,}5$,
+    pasa esto:
+
+
+    | paso | estado | acción | $r$ | llega a |
+
+    |---|---|---|---|---|
+
+    | 1 | 2 | `B` | $4$ | 1 |
+
+    | 2 | 1 | `A` | $8$ | fin |
+
+    | 3 | 2 | `B` | $4$ | 1 |
+
+
+    ¿Cuánto vale la casilla que cambia en cada paso?'
+  en: 'The Q-table starts at $0$, with states `1` and `2` and actions `A` and `B`. With $α = 0{,}5$ and
+    $γ = 0{,}5$, this happens:
+
+
+    | step | state | action | $r$ | reaches |
+
+    |---|---|---|---|---|
+
+    | 1 | 2 | `B` | $4$ | 1 |
+
+    | 2 | 1 | `A` | $8$ | end |
+
+    | 3 | 2 | `B` | $4$ | 1 |
+
+
+    What is the entry that changes in each step worth?'
+casillas:
+- nombre:
+    es: paso 1
+    en: step 1
+  respuesta: 2
+- nombre:
+    es: paso 2
+    en: step 2
+  respuesta: 4
+- nombre:
+    es: paso 3
+    en: step 3
+  respuesta: 4
+pistas:
+- es: En el tercero, el estado al que se llega ya tiene un valor distinto de $0$.
+  en: In the third, the state it reaches already has a value other than $0$.
+explicacion:
+  es: Los dos primeros ven un futuro de $0$. En el tercero, $2 + 0{,}5 · (4 + 0{,}5 · 4 - 2) = 4$ ([[q-learning|Q-learning]]).
+  en: The first two see a future of $0$. In the third, $2 + 0{,}5 · (4 + 0{,}5 · 4 - 2) = 4$ ([[q-learning|Q-learning]]).

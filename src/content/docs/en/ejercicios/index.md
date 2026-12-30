@@ -46,3 +46,4 @@ accepted. When there is a tie, the question says what to choose.
 20. [The perceptron and support vector machines](tema-20/) · [exam](tema-20/examen/)
 21. [Neural networks and deep learning](tema-21/) · [exam](tema-21/examen/)
 22. [Clustering](tema-22/) · [exam](tema-22/examen/)
+23. [Reinforcement learning](tema-23/) · [exam](tema-23/examen/)

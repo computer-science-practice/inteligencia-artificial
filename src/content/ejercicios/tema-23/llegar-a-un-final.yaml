@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- q-learning
+enunciado:
+  es: $Q(s, a) = 2$. Al hacer $a$ se recibe $r = 10$ y se **termina**. Con $α = 0{,}25$ y $γ = 0{,}9$,
+    ¿cuánto pasa a valer?
+  en: $Q(s, a) = 2$. Doing $a$ gives $r = 10$ and it **ends**. With $α = 0{,}25$ and $γ = 0{,}9$, what
+    does it become?
+casillas:
+- respuesta: 4
+pistas:
+- es: En un final, $\max Q(s', ·) = 0$.
+  en: At an end, $\max Q(s', ·) = 0$.
+explicacion:
+  es: $2 + 0{,}25 · (10 + 0 - 2) = 4$ ([[q-learning|Q-learning]]).
+  en: $2 + 0{,}25 · (10 + 0 - 2) = 4$ ([[q-learning|Q-learning]]).

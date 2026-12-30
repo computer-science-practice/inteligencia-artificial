@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- q-learning
+enunciado:
+  es: ¿Qué **no** necesita conocer Q-learning?
+  en: What does Q-learning **not** need to know?
+opciones:
+- texto:
+    es: Qué acciones puede hacer
+    en: What actions it can take
+  porque:
+    es: Son las columnas de la tabla.
+    en: They are the columns of the table.
+- texto:
+    es: A dónde lleva cada acción
+    en: Where each action leads
+  correcta: true
+  porque:
+    es: Lo descubre probando.
+    en: It finds out by trying.
+- texto:
+    es: Qué recompensa ha recibido
+    en: What reward it has received
+  porque:
+    es: Es de lo que aprende.
+    en: That is what it learns from.
+- texto:
+    es: En qué estado está ahora
+    en: Which state it is in now
+  porque:
+    es: Sin eso no sabría qué fila mirar.
+    en: Without that it would not know which row to look at.
+explicacion:
+  es: Aprende sin un modelo del mundo ([[q-learning|Q-learning]]).
+  en: It learns without a model of the world ([[q-learning|Q-learning]]).

@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- diseno-de-la-recompensa
+- recompensa-descontada
+enunciado:
+  es: Un agente recibe $+1$ por cada paso que lo acerca a la meta, $0$ por alejarse y, al llegar, $+5$
+    en total. Está a un paso, con $γ = 0{,}9$. ¿Cuánto consigue si va adelante y atrás para siempre, empezando
+    por alejarse? Usa dos decimales.
+  en: An agent receives $+1$ for each step that brings it closer to the goal, $0$ for moving away and,
+    on arriving, $+5$ in total. It is one step away, with $γ = 0{,}9$. What does it get if it goes back
+    and forth forever, starting by moving away? Use two decimals.
+casillas:
+- respuesta: 4.73684211
+pistas:
+- es: 'Las recompensas son $0$, $1$, $0$, $1$…: $G = 0{,}9 + 0{,}81 · G$.'
+  en: 'The rewards are $0$, $1$, $0$, $1$…: $G = 0{,}9 + 0{,}81 · G$.'
+explicacion:
+  es: $\frac{0{,}9}{0{,}19} ≈ 4{,}74$. Al llegar gana $5$, así que por poco conviene llegar; con un premio
+    de $4$, preferiría dar vueltas ([[diseno-de-la-recompensa|diseño de la recompensa]]).
+  en: $\frac{0{,}9}{0{,}19} ≈ 4{,}74$. On arriving it gains $5$, so arriving is only just better; with
+    a reward of $4$, it would rather go round ([[diseno-de-la-recompensa|reward design]]).

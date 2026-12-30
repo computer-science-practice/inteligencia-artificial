@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- funcion-q
+- valor-de-un-estado
+enunciado:
+  es: Una casilla pegada a la pared de arriba vale $10$. Cada paso normal da, también si se choca, $-1$
+    y $γ = 0{,}9$. ¿Cuánto vale $Q$ de chocar **hacia arriba** desde esa casilla?
+  en: A square next to the top wall is worth $10$. Each normal step gives, even when bumping, $-1$ and
+    $γ = 0{,}9$. What is the $Q$ of bumping **upwards** from that square?
+casillas:
+- respuesta: 8
+pistas:
+- es: Se queda en la misma casilla, y después lo hace lo mejor posible.
+  en: It stays in the same square, and then does as well as possible.
+explicacion:
+  es: '$-1 + 0{,}9 · 10 = 8$. No es negativo: perder un paso solo retrasa el premio ([[funcion-q|función
+    Q]]).'
+  en: '$-1 + 0{,}9 · 10 = 8$. It is not negative: losing a step only delays the reward ([[funcion-q|Q-function]]).'

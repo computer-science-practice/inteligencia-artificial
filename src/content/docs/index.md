@@ -66,7 +66,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 20. [Perceptrón y máquinas de vectores de soporte](temario/tema-20/) · [resumen](resumen/tema-20/) · [ejercicios](ejercicios/tema-20/) · [examen](ejercicios/tema-20/examen/)
 21. [Redes neuronales y aprendizaje profundo](temario/tema-21/) · [resumen](resumen/tema-21/) · [ejercicios](ejercicios/tema-21/) · [examen](ejercicios/tema-21/examen/)
 22. [Agrupamiento](temario/tema-22/) · [resumen](resumen/tema-22/) · [ejercicios](ejercicios/tema-22/) · [examen](ejercicios/tema-22/examen/)
-23. Aprendizaje por refuerzo
+23. [Aprendizaje por refuerzo](temario/tema-23/) · [resumen](resumen/tema-23/) · [ejercicios](ejercicios/tema-23/) · [examen](ejercicios/tema-23/examen/)
 
 ### La IA hoy
 

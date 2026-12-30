@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- q-learning
+enunciado:
+  es: ¿Qué pasa en Q-learning con $α = 0$?
+  en: What happens in Q-learning with $α = 0$?
+opciones:
+- texto:
+    es: Que solo cuenta lo último
+    en: Only the latest counts
+  porque:
+    es: Eso, con $α = 1$.
+    en: That is with $α = 1$.
+- texto:
+    es: Que no cuenta el futuro
+    en: The future does not count
+  porque:
+    es: Eso, con $γ = 0$.
+    en: That is with $γ = 0$.
+- texto:
+    es: Que se explora siempre
+    en: It always explores
+  porque:
+    es: Eso es $ε$.
+    en: That is $ε$.
+- texto:
+    es: Que no se aprende nada
+    en: Nothing is learnt
+  correcta: true
+  porque:
+    es: La tabla no cambia.
+    en: The table does not change.
+explicacion:
+  es: $α$ dice cuánto pesa lo nuevo ([[q-learning|Q-learning]]).
+  en: $α$ says how much the new weighs ([[q-learning|Q-learning]]).

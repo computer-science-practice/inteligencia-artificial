@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- diseno-de-la-recompensa
+enunciado:
+  es: En un juego de carreras de barcos se premian los puntos de unas boyas. El agente aprende a dar vueltas
+    entre tres boyas que reaparecen, y nunca acaba la carrera. ¿Qué se cambia?
+  en: In a boat-racing game, the points from some buoys are rewarded. The agent learns to go round between
+    three buoys that reappear, and never finishes the race. What is changed?
+opciones:
+- texto:
+    es: Se sube $ε$ para que explore otras zonas del circuito
+    en: $ε$ is raised so that it explores other parts of the circuit
+  porque:
+    es: Volvería a las boyas, que dan más.
+    en: It would go back to the buoys, which give more.
+- texto:
+    es: Se le dan más episodios para que entienda la carrera
+    en: It is given more episodes so that it understands the race
+  porque:
+    es: 'Lo haría todavía mejor: dar vueltas.'
+    en: It would do even better at going round.
+- texto:
+    es: Se premia avanzar hacia la meta y acabar la carrera
+    en: Advancing towards the finish and completing the race are rewarded
+  correcta: true
+  porque:
+    es: Es lo que se quería.
+    en: That is what was wanted.
+- texto:
+    es: Se cambia la tabla por una red con más capas
+    en: The table is replaced with a network with more layers
+  porque:
+    es: El objetivo seguiría siendo otro.
+    en: The goal would still be a different one.
+pistas:
+- es: El agente ha encontrado la mejor manera de conseguir... ¿qué?
+  en: The agent has found the best way of getting... what?
+explicacion:
+  es: El fallo no está en cómo aprende, sino en qué se le pide ([[diseno-de-la-recompensa|diseño de la
+    recompensa]]).
+  en: The fault is not in how it learns, but in what it is asked ([[diseno-de-la-recompensa|reward design]]).

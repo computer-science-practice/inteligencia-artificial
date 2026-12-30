@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- diseno-de-la-recompensa
+- politica
+enunciado:
+  es: Un agente encuentra la salida de un laberinto, pero da rodeos. La salida da $+10$, los pasos, $0$,
+    y $γ = 1$. ¿Por qué no aprende el camino corto?
+  en: An agent finds the exit of a maze, but takes detours. The exit gives $+10$, the steps, $0$, and
+    $γ = 1$. Why does it not learn the short route?
+opciones:
+- texto:
+    es: Porque todos los caminos valen lo mismo
+    en: Because all the routes are worth the same
+  correcta: true
+  porque:
+    es: $10$, tarde lo que tarde.
+    en: $10$, however long it takes.
+- texto:
+    es: Porque le falta memoria para guardar el camino
+    en: Because it lacks memory to store the route
+  porque:
+    es: La tabla basta.
+    en: The table is enough.
+- texto:
+    es: Porque el premio de la salida es muy pequeño
+    en: Because the reward at the exit is very small
+  porque:
+    es: Con $1000$ pasaría igual.
+    en: It would be the same with $1000$.
+- texto:
+    es: Porque los laberintos no se pueden aprender
+    en: Because mazes cannot be learnt
+  porque:
+    es: Sí se pueden.
+    en: They can.
+pistas:
+- es: Calcula la recompensa total de un camino de $5$ pasos y de uno de $50$.
+  en: Work out the total reward of a $5$-step route and a $50$-step one.
+explicacion:
+  es: Se arregla con $-1$ por paso o con $γ < 1$ ([[diseno-de-la-recompensa|diseño de la recompensa]]).
+  en: It is fixed with $-1$ per step or with $γ < 1$ ([[diseno-de-la-recompensa|reward design]]).

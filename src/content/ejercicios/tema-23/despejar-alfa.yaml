@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- q-learning
+enunciado:
+  es: $Q(s, a)$ ha pasado de $4$ a $5{,}5$ al ver $r + γ \max Q(s', ·) = 10$. ¿Cuánto vale $α$?
+  en: $Q(s, a)$ has gone from $4$ to $5{,}5$ on seeing $r + γ \max Q(s', ·) = 10$. What is $α$?
+casillas:
+- respuesta: 0.25
+pistas:
+- es: ¿Qué parte de la distancia de $4$ a $10$ se ha recorrido?
+  en: What part of the distance from $4$ to $10$ has been covered?
+explicacion:
+  es: $\frac{1{,}5}{6} = 0{,}25$ ([[q-learning|Q-learning]]).
+  en: $\frac{1{,}5}{6} = 0{,}25$ ([[q-learning|Q-learning]]).

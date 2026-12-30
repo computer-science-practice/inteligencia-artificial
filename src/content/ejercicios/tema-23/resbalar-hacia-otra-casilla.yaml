@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- proceso-de-decision-de-markov
+- valor-de-un-estado
+enunciado:
+  es: Una acción cuesta $-1$ y lleva a una casilla que vale $10$ con probabilidad $0{,}8$, o a una que
+    vale $-5$ con $0{,}2$. Con $γ = 0{,}9$, ¿cuánto vale la acción?
+  en: An action costs $-1$ and leads to a square worth $10$ with probability $0{,}8$, or to one worth
+    $-5$ with $0{,}2$. With $γ = 0{,}9$, what is the action worth?
+casillas:
+- respuesta: 5.3
+pistas:
+- es: Calcula $r + γ V(s')$ en cada caso y haz la media.
+  en: Work out $r + γ V(s')$ in each case and take the average.
+explicacion:
+  es: $0{,}8 · 8 + 0{,}2 · (-5{,}5) = 6{,}4 - 1{,}1 = 5{,}3$ ([[proceso-de-decision-de-markov|proceso
+    de decisión de Markov]]).
+  en: $0{,}8 · 8 + 0{,}2 · (-5{,}5) = 6{,}4 - 1{,}1 = 5{,}3$ ([[proceso-de-decision-de-markov|Markov decision
+    process]]).

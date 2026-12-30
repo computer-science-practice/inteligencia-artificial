@@ -1,0 +1,32 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- valor-de-un-estado
+- politica
+enunciado:
+  es: 'Debajo de cada flecha está el valor de la casilla a la que lleva. Cada paso da $-1$ y $γ = 0{,}9$.
+    ¿Cuánto vale la casilla de Tilo?
+
+
+    | ← | → | ↑ | ↓ |
+
+    |---|---|---|---|
+
+    | $4$ | $10$ | $7$ | $0$ |'
+  en: 'Below each arrow is the value of the square it leads to. Each step gives $-1$ and $γ = 0{,}9$.
+    What is Tilo''s square worth?
+
+
+    | ← | → | ↑ | ↓ |
+
+    |---|---|---|---|
+
+    | $4$ | $10$ | $7$ | $0$ |'
+casillas:
+- respuesta: 8
+pistas:
+- es: Prueba con la acción que lleva al sitio de más valor.
+  en: Try the action that leads to the most valuable place.
+explicacion:
+  es: $-1 + 0{,}9 · 10 = 8$, yendo a la derecha ([[valor-de-un-estado|valor de un estado]]).
+  en: $-1 + 0{,}9 · 10 = 8$, going right ([[valor-de-un-estado|value of a state]]).

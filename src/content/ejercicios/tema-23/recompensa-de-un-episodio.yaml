@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- recompensa-descontada
+enunciado:
+  es: Un robot da $6$ pasos de $-1$ y después entra en la base, que da $+20$. Sin descuento ($γ = 1$),
+    ¿cuánto suma el episodio?
+  en: A robot takes $6$ steps of $-1$ and then enters the base, which gives $+20$. Without a discount
+    ($γ = 1$), what does the episode add up to?
+casillas:
+- respuesta: 14
+explicacion:
+  es: $-6 + 20 = 14$ ([[recompensa-descontada|recompensa descontada]]).
+  en: $-6 + 20 = 14$ ([[recompensa-descontada|discounted reward]]).

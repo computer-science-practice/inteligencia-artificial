@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- aprendizaje-por-refuerzo
+- diseno-de-la-recompensa
+enunciado:
+  es: Un termostato puede subir, bajar o no tocar la temperatura. Se quiere que aprenda solo a gastar
+    poco sin que nadie pase frío. ¿Cuál es una buena **recompensa**?
+  en: A thermostat can raise, lower or leave the temperature alone. It should learn by itself to use little
+    energy without anybody being cold. What is a good **reward**?
+opciones:
+- texto:
+    es: Restar solo la energía que se gasta cada hora
+    en: Subtracting only the energy used each hour
+  porque:
+    es: Aprendería a apagarse.
+    en: It would learn to switch itself off.
+- texto:
+    es: Dar la temperatura que hay en cada momento
+    en: Giving the temperature at each moment
+  porque:
+    es: Aprendería a subirla siempre.
+    en: It would learn to raise it always.
+- texto:
+    es: Restar la energía gastada y restar más si alguien tiene frío
+    en: Subtracting the energy used, and subtracting more if somebody is cold
+  correcta: true
+  porque:
+    es: Recoge las dos cosas que se quieren.
+    en: It covers the two things wanted.
+- texto:
+    es: Sumar un punto cada vez que baja la temperatura
+    en: Adding a point each time it lowers the temperature
+  porque:
+    es: Dejaría a todos helados.
+    en: It would leave everyone freezing.
+pistas:
+- es: Piensa qué haría un agente tramposo con cada una.
+  en: Think what a cheating agent would do with each one.
+explicacion:
+  es: Lo que no está en la recompensa, el agente no lo cuida ([[aprendizaje-por-refuerzo|aprendizaje por
+    refuerzo]]).
+  en: What is not in the reward, the agent does not look after ([[aprendizaje-por-refuerzo|reinforcement
+    learning]]).

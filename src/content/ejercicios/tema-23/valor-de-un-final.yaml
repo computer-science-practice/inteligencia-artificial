@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- valor-de-un-estado
+enunciado:
+  es: ¿Cuánto vale $V(s)$ en un estado **final**?
+  en: What is $V(s)$ in a **final** state?
+casillas:
+- respuesta: 0
+explicacion:
+  es: Ya no se gana nada más. El premio se cobra al **entrar** ([[valor-de-un-estado|valor de un estado]]).
+  en: Nothing more is gained. The reward is collected on **entering** ([[valor-de-un-estado|value of a
+    state]]).

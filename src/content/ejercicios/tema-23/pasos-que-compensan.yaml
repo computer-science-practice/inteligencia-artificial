@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- recompensa-descontada
+- politica
+enunciado:
+  es: La salida da $+20$ y cada paso anterior, $-3$, con $γ = 1$. Rendirse da $0$ y acaba. ¿Cuál es el
+    mayor número de pasos **antes** de la salida con el que seguir es mejor que rendirse?
+  en: The exit gives $+20$ and each earlier step, $-3$, with $γ = 1$. Giving up gives $0$ and ends. What
+    is the largest number of steps **before** the exit with which going on is better than giving up?
+casillas:
+- respuesta: 6
+pistas:
+- es: Busca el mayor $n$ con $20 - 3n > 0$.
+  en: Look for the largest $n$ with $20 - 3n > 0$.
+explicacion:
+  es: Con $6$ pasos quedan $2$; con $7$, $-1$ ([[politica|política]]).
+  en: With $6$ steps, $2$ is left; with $7$, $-1$ ([[politica|policy]]).

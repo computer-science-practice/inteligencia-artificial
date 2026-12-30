@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- q-learning
+enunciado:
+  es: $Q(s, a)$ empieza en $0$, y cada vez que se hace $a$ se recibe $8$ y se termina. Con $α = 0{,}5$,
+    ¿cuánto vale tras **tres** veces?
+  en: $Q(s, a)$ starts at $0$, and each time $a$ is done it gives $8$ and ends. With $α = 0{,}5$, what
+    is it after **three** times?
+casillas:
+- respuesta: 7
+pistas:
+- es: Cada vez se recorre la mitad de lo que falta.
+  en: Each time it covers half of what is left.
+explicacion:
+  es: '$4$, $6$ y $7$: se acerca a $8$ sin pasarse ([[q-learning|Q-learning]]).'
+  en: '$4$, $6$ and $7$: it gets closer to $8$ without overshooting ([[q-learning|Q-learning]]).'

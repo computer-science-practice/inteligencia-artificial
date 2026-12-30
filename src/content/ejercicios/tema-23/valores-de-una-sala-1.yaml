@@ -1,0 +1,49 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- valor-de-un-estado
+enunciado:
+  es: 'Entrar en `B` da $10$ y acaba; cada otro paso da $-1$, y $γ = 0{,}9$. La casilla oscura es un muro.
+
+
+    Escribe el valor de cada casilla: la columna y la fila se cuentan desde $1$, arriba a la izquierda.'
+  en: 'The dark square is a wall.
+
+
+    Write the value of each square: column and row are counted from $1$, at the top left.'
+figura:
+  diagrama:
+    tipo: tablero
+    descripcion: 'Filas de arriba abajo: ..B; ..#|Rows from top to bottom: ..B; ..#'
+    filas:
+    - ..B
+    - ..#
+    lado: 44
+columnas:
+- es: columna
+  en: column
+- es: fila
+  en: row
+- $V$
+filas:
+- - '1'
+  - '1'
+  - ?8
+- - '2'
+  - '1'
+  - ?10
+- - '1'
+  - '2'
+  - ?6,2
+- - '2'
+  - '2'
+  - ?8
+casillas: num
+pistas:
+- es: Cuenta los pasos que faltan hasta `B` y ve hacia atrás desde ella.
+  en: Count the steps left to `B` and go backwards from it.
+explicacion:
+  es: Según los pasos que faltan, los valores son $10$, $8$, $6{,}2$ ([[valor-de-un-estado|valor de un
+    estado]]).
+  en: According to the steps left, the values are $10$, $8$, $6{,}2$ ([[valor-de-un-estado|value of a
+    state]]).

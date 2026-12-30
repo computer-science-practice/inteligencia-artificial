@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- recompensa-descontada
+enunciado:
+  es: Con $γ = 0{,}5$, ¿cuánto cuenta ahora un premio de $40$ que llega en el **tercer** paso?
+  en: With $γ = 0{,}5$, how much does a reward of $40$ that arrives in the **third** step count now?
+casillas:
+- respuesta: 10
+explicacion:
+  es: '$0{,}5^2 · 40 = 10$: el primero no se descuenta ([[recompensa-descontada|recompensa descontada]]).'
+  en: '$0{,}5^2 · 40 = 10$: the first one is not discounted ([[recompensa-descontada|discounted reward]]).'

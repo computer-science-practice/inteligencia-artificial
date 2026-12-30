@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- q-learning-profundo
+- red-neuronal
+enunciado:
+  es: Una red de Q-learning profundo juega con una imagen de $40 × 40$ puntos y puede hacer $5$ acciones.
+    ¿Cuántas entradas y cuántas salidas tiene?
+  en: A deep Q-learning network plays with an image of $40 × 40$ dots and can take $5$ actions. How many
+    inputs and how many outputs does it have?
+casillas:
+- nombre:
+    es: entradas
+    en: inputs
+  respuesta: 1600
+- nombre:
+    es: salidas
+    en: outputs
+  respuesta: 5
+pistas:
+- es: La salida es una fila de la tabla Q.
+  en: The output is a row of the Q-table.
+explicacion:
+  es: 'Da un $Q$ por acción y se elige el mayor. No lleva softmax: no son probabilidades ([[q-learning-profundo|Q-learning
+    profundo]]).'
+  en: 'It gives one $Q$ per action and the largest is chosen. It has no softmax: they are not probabilities
+    ([[q-learning-profundo|deep Q-learning]]).'

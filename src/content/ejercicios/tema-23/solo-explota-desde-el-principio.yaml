@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- explorar-y-explotar
+enunciado:
+  es: Un agente con $ε = 0$ y la tabla a $0$ prueba primero la acción `A`, que da $1$. La `B` daría $100$.
+    ¿Qué pasa?
+  en: An agent with $ε = 0$ and the table at $0$ first tries action `A`, which gives $1$. `B` would give
+    $100$. What happens?
+opciones:
+- texto:
+    es: Prueba `B` enseguida, porque aún no la conoce
+    en: It tries `B` straight away, because it does not know it yet
+  porque:
+    es: Para eso hace falta explorar.
+    en: That takes exploring.
+- texto:
+    es: Descubre `B` cuando $α$ baja lo suficiente
+    en: It discovers `B` when $α$ goes low enough
+  porque:
+    es: $α$ no elige acciones.
+    en: $α$ does not choose actions.
+- texto:
+    es: Repite `A` para siempre y nunca descubre `B`
+    en: It repeats `A` forever and never discovers `B`
+  correcta: true
+  porque:
+    es: $1$ es más que $0$.
+    en: $1$ is more than $0$.
+- texto:
+    es: Alterna las dos hasta saber cuál es mejor
+    en: It alternates between the two until it knows which is better
+  porque:
+    es: Nada le hace alternar.
+    en: Nothing makes it alternate.
+pistas:
+- es: ¿Qué acción tiene el $Q$ más alto después del primer intento?
+  en: Which action has the highest $Q$ after the first attempt?
+explicacion:
+  es: Por eso se explora, sobre todo al principio ([[explorar-y-explotar|explorar y explotar]]).
+  en: That is why there is exploring, especially at the start ([[explorar-y-explotar|explore and exploit]]).

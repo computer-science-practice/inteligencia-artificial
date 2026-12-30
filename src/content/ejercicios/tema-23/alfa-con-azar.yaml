@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- q-learning
+enunciado:
+  es: Una acción da a veces $0$ y a veces $10$, al azar. ¿Qué pasa con $Q$ si $α = 1$?
+  en: An action gives sometimes $0$ and sometimes $10$, at random. What happens to $Q$ if $α = 1$?
+opciones:
+- texto:
+    es: 'Salta entre $0$ y $10$: solo recuerda lo último'
+    en: 'It jumps between $0$ and $10$: it only remembers the latest'
+  correcta: true
+  porque:
+    es: No hace media.
+    en: It does not average.
+- texto:
+    es: Crece sin parar con cada premio
+    en: It grows without stopping with each reward
+  porque:
+    es: Nunca pasa de $10$.
+    en: It never goes over $10$.
+- texto:
+    es: Se queda en $0$ y no aprende nunca
+    en: It stays at $0$ and never learns
+  porque:
+    es: Eso, con $α = 0$.
+    en: That is with $α = 0$.
+- texto:
+    es: Se queda cerca de $5$, que es la media
+    en: It stays near $5$, which is the average
+  porque:
+    es: Eso, con $α$ pequeña.
+    en: That is with a small $α$.
+pistas:
+- es: Sustituye $α = 1$ en la fórmula.
+  en: Substitute $α = 1$ in the formula.
+explicacion:
+  es: Queda $Q = r + γ \max Q(s', ·)$, sin rastro de lo anterior ([[q-learning|Q-learning]]).
+  en: That leaves $Q = r + γ \max Q(s', ·)$, with no trace of the past ([[q-learning|Q-learning]]).

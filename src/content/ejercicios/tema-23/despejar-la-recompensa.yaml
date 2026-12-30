@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- valor-de-un-estado
+enunciado:
+  es: Una casilla vale $11$. Su mejor acción lleva a otra que vale $15$, y $γ = 0{,}8$. ¿Qué recompensa
+    da ese paso?
+  en: A square is worth $11$. Its best action leads to another worth $15$, and $γ = 0{,}8$. What reward
+    does that step give?
+casillas:
+- respuesta: -1
+pistas:
+- es: $V(s) = r + γ V(s')$, y falta $r$.
+  en: $V(s) = r + γ V(s')$, and $r$ is missing.
+explicacion:
+  es: $r = 11 - 0{,}8 · 15 = -1$ ([[valor-de-un-estado|valor de un estado]]).
+  en: $r = 11 - 0{,}8 · 15 = -1$ ([[valor-de-un-estado|value of a state]]).

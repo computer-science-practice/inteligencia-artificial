@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- explorar-y-explotar
+enunciado:
+  es: Con $ε = 0{,}1$, en $500$ pasos, ¿cuántas veces se decide al azar, de media?
+  en: With $ε = 0{,}1$, in $500$ steps, how many times is the choice random, on average?
+casillas:
+- respuesta: 50
+explicacion:
+  es: $0{,}1 · 500 = 50$ ([[explorar-y-explotar|explorar y explotar]]).
+  en: $0{,}1 · 500 = 50$ ([[explorar-y-explotar|explore and exploit]]).

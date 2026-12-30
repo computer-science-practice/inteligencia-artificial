@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- politica
+- recompensa-descontada
+enunciado:
+  es: 'En una sala con $γ = 0{,}9$ se multiplican **todas** las recompensas por $10$: los pasos pasan
+    de $-1$ a $-10$ y la meta, de $10$ a $100$. ¿Qué cambia?'
+  en: 'In a room with $γ = 0{,}9$ **all** the rewards are multiplied by $10$: the steps go from $-1$ to
+    $-10$ and the goal, from $10$ to $100$. What changes?'
+opciones:
+- texto:
+    es: La meta pesa más, así que ahora acepta caminos más largos
+    en: The goal weighs more, so it now accepts longer routes
+  porque:
+    es: Los pasos también cuestan más.
+    en: The steps cost more too.
+- texto:
+    es: Los valores se multiplican por $10$ y la mejor política es la misma
+    en: The values are multiplied by $10$ and the best policy is the same
+  correcta: true
+  porque:
+    es: El orden entre acciones no cambia.
+    en: The order of the actions does not change.
+- texto:
+    es: Los valores son los mismos y la mejor política cambia
+    en: The values are the same and the best policy changes
+  porque:
+    es: Los valores sí crecen.
+    en: The values do grow.
+- texto:
+    es: Los pasos pesan más, así que ahora prefiere caminos más cortos
+    en: The steps weigh more, so it now prefers shorter routes
+  porque:
+    es: La meta también pesa más.
+    en: The goal weighs more too.
+pistas:
+- es: Saca el $10$ factor común en la recompensa descontada.
+  en: Take the $10$ out as a common factor in the discounted reward.
+explicacion:
+  es: Multiplicar no cambia nada; sumar lo mismo a todas, sí puede ([[politica|política]]).
+  en: Multiplying changes nothing; adding the same to all of them can ([[politica|policy]]).

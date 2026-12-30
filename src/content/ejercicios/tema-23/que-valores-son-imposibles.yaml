@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valor-de-un-estado
+enunciado:
+  es: En una sala, entrar en la meta da $10$, los demás pasos dan $0$ y $γ = 0{,}5$. Alguien dice haber
+    calculado los valores definitivos. ¿Cuál **no** puede ser el de ninguna casilla?
+  en: In a room, entering the goal gives $10$, the other steps give $0$ and $γ = 0{,}5$. Somebody claims
+    to have computed the final values. Which one **cannot** be that of any square?
+opciones:
+- texto:
+    es: $0$, si la meta no se puede alcanzar
+    en: $0$, if the goal cannot be reached
+  porque:
+    es: Por ejemplo, detrás de un muro.
+    en: For example, behind a wall.
+- texto:
+    es: $10$, que es lo que da la meta
+    en: $10$, which is what the goal gives
+  porque:
+    es: Es la casilla de al lado.
+    en: It is the square next to it.
+- texto:
+    es: $7{,}5$, que está entre $5$ y $10$
+    en: $7{,}5$, which is between $5$ and $10$
+  correcta: true
+  porque:
+    es: Haría falta medio paso.
+    en: It would take half a step.
+- texto:
+    es: $2{,}5$, que es menos de la mitad
+    en: $2{,}5$, which is less than half
+  porque:
+    es: Está a tres pasos.
+    en: It is three steps away.
+pistas:
+- es: Escribe los valores según los pasos que faltan.
+  en: Write down the values according to the steps left.
+explicacion:
+  es: Solo salen $10$, $5$, $2{,}5$, $1{,}25$… y $0$ ([[valor-de-un-estado|valor de un estado]]).
+  en: Only $10$, $5$, $2{,}5$, $1{,}25$… and $0$ come up ([[valor-de-un-estado|value of a state]]).

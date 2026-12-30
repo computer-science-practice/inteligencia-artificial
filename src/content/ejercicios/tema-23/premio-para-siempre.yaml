@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- recompensa-descontada
+enunciado:
+  es: Un agente recibe $2$ en cada paso, sin acabar nunca, con $γ = 0{,}9$. ¿Cuánto vale la recompensa
+    descontada?
+  en: An agent receives $2$ in each step, without ever ending, with $γ = 0{,}9$. What is the discounted
+    reward?
+casillas:
+- respuesta: 20
+pistas:
+- es: '$G = 2 + 0{,}9 · G$: lo que queda después del primer paso es lo mismo otra vez.'
+  en: '$G = 2 + 0{,}9 · G$: what is left after the first step is the same again.'
+explicacion:
+  es: $0{,}1 · G = 2$, y $G = 20$. Sin descuento sería infinita ([[recompensa-descontada|recompensa descontada]]).
+  en: $0{,}1 · G = 2$, and $G = 20$. Without a discount it would be infinite ([[recompensa-descontada|discounted
+    reward]]).

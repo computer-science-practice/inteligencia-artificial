@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- q-learning-profundo
+- diseno-de-la-recompensa
+enunciado:
+  es: Un coche aprende a la perfección en una simulación donde nunca llueve. En la calle, con lluvia,
+    se sale en las curvas. ¿Qué es lo mejor?
+  en: A car learns perfectly in a simulation where it never rains. On the street, in the rain, it goes
+    off at the bends. What is best?
+opciones:
+- texto:
+    es: Subir el castigo por salirse, sin cambiar la simulación
+    en: Raising the punishment for going off, without changing the simulation
+  porque:
+    es: Ahí casi nunca se sale.
+    en: It hardly ever goes off there.
+- texto:
+    es: Entrenar más horas en la misma simulación, hasta que no falle nunca
+    en: Training more hours in the same simulation, until it never fails
+  porque:
+    es: Ya no falla ahí.
+    en: It no longer fails there.
+- texto:
+    es: Simular también lluvia, hielo y viento, y probar con cuidado fuera
+    en: Simulating rain, ice and wind too, and testing carefully outside
+  correcta: true
+  porque:
+    es: Tiene que ver lo que se encontrará.
+    en: It has to see what it will come across.
+- texto:
+    es: Dejar que aprenda en la calle desde el principio, con $ε$ alta
+    en: Letting it learn on the street from the start, with a high $ε$
+  porque:
+    es: Explorar en la calle es muy peligroso.
+    en: Exploring on the street is very dangerous.
+pistas:
+- es: ¿Qué estados no ha visto nunca?
+  en: Which states has it never seen?
+explicacion:
+  es: 'Es el mismo problema que con los datos: se aprende de lo que se ve ([[q-learning-profundo|Q-learning
+    profundo]]).'
+  en: 'It is the same problem as with data: you learn from what you see ([[q-learning-profundo|deep Q-learning]]).'

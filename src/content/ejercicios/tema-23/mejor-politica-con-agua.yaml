@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- politica
+- proceso-de-decision-de-markov
+enunciado:
+  es: Cada paso lleva a donde se quiere con probabilidad $0{,}8$ y, si no, a uno de los dos lados, con
+    $0{,}1$ cada uno. Tilo está entre un muro (a su izquierda) y el agua (a su derecha), y la base está
+    delante. Quiere llegar **sin mojarse nunca**, sin prisa. ¿Qué acción es segura del todo?
+  en: Each step leads where it is meant to with probability $0{,}8$ and, if not, to one of the two sides,
+    with $0{,}1$ each. Tilo is between a wall (on its left) and the water (on its right), and the base
+    is ahead. It wants to arrive **without ever getting wet**, and is in no hurry. Which action is completely
+    safe?
+opciones:
+- texto:
+    es: 'Ir contra el muro: solo puede quedarse, avanzar o retroceder'
+    en: 'Going against the wall: it can only stay, move forward or move back'
+  correcta: true
+  porque:
+    es: Los lados de "izquierda" son delante y detrás.
+    en: The sides of "left" are ahead and behind.
+- texto:
+    es: 'Ir hacia atrás: así se aleja del agua, que es lo peligroso'
+    en: 'Going back: that way it moves away from the water, which is the danger'
+  porque:
+    es: También resbala al agua con $0{,}1$.
+    en: It also slips into the water with $0{,}1$.
+- texto:
+    es: 'Ir hacia delante: es el camino más corto y casi nunca resbala'
+    en: 'Going ahead: it is the shortest route and it hardly ever slips'
+  porque:
+    es: Cae al agua con $0{,}1$.
+    en: It falls into the water with $0{,}1$.
+- texto:
+    es: 'Ninguna: con este suelo siempre se puede acabar en el agua'
+    en: 'None: with this floor it can always end up in the water'
+  porque:
+    es: Contra el muro, no.
+    en: Against the wall, it cannot.
+pistas:
+- es: Para cada acción, mira cuáles son sus dos lados.
+  en: For each action, see which its two sides are.
+explicacion:
+  es: 'Choca casi siempre, pero con $0{,}1$ avanza sin riesgo: una política puede ser rara y ser la mejor
+    ([[politica|política]]).'
+  en: 'It bumps almost every time, but with $0{,}1$ it moves ahead without risk: a policy can look odd
+    and be the best ([[politica|policy]]).'

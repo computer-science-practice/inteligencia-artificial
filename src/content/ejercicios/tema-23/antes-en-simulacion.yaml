@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- q-learning-profundo
+- aprendizaje-por-refuerzo
+enunciado:
+  es: ¿Por qué se entrena a un robot primero en una **simulación**?
+  en: Why is a robot trained first in a **simulation**?
+opciones:
+- texto:
+    es: Porque es igual que la realidad
+    en: Because it is the same as reality
+  porque:
+    es: Nunca es igual del todo.
+    en: It is never quite the same.
+- texto:
+    es: Porque ahí equivocarse sale gratis
+    en: Because mistakes are free there
+  correcta: true
+  porque:
+    es: Y se pueden hacer millones de intentos.
+    en: And millions of attempts can be made.
+- texto:
+    es: Porque ahí no hacen falta premios
+    en: Because no rewards are needed there
+  porque:
+    es: Hacen falta.
+    en: They are needed.
+- texto:
+    es: Porque así no hay que explorar
+    en: Because then there is no need to explore
+  porque:
+    es: Se explora mucho.
+    en: There is a lot of exploring.
+explicacion:
+  es: Después se ajusta en el mundo real ([[q-learning-profundo|Q-learning profundo]]).
+  en: Then it is adjusted in the real world ([[q-learning-profundo|deep Q-learning]]).

@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- explorar-y-explotar
+enunciado:
+  es: Se prueban tres anuncios. Tras $100$ usos de cada uno, `A` tiene $12$ clics, `B`, $9$ y `C`, $3$.
+    En los próximos $1000$ usos se sigue ε-voraz con $ε = 0{,}3$. ¿Cuántas veces, de media, saldrá `A`,
+    si sigue siendo el mejor?
+  en: Three adverts are tried. After $100$ uses of each, `A` has $12$ clicks, `B`, $9$ and `C`, $3$. In
+    the next $1000$ uses ε-greedy is followed with $ε = 0{,}3$. How many times, on average, will `A` be
+    shown, if it is still the best?
+casillas:
+- respuesta: 800
+pistas:
+- es: $A$ sale siempre que se explota y un tercio de las veces que se explora.
+  en: $A$ is shown whenever it exploits and a third of the times it explores.
+explicacion:
+  es: $700 + \frac{300}{3} = 800$. Los otros dos salen $100$ veces cada uno, por si el $12$ había sido
+    suerte ([[explorar-y-explotar|explorar y explotar]]).
+  en: $700 + \frac{300}{3} = 800$. The other two are shown $100$ times each, in case the $12$ was luck
+    ([[explorar-y-explotar|explore and exploit]]).

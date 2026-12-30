@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funcion-q
+enunciado:
+  es: Hay $25$ estados y $4$ acciones. ¿Cuántos números tiene la tabla Q?
+  en: There are $25$ states and $4$ actions. How many numbers does the Q-table have?
+casillas:
+- respuesta: 100
+explicacion:
+  es: Uno por cada pareja de estado y acción ([[funcion-q|función Q]]).
+  en: One for each pair of state and action ([[funcion-q|Q-function]]).

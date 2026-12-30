@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- q-learning
+enunciado:
+  es: $Q(s, a) = 3$, y tras hacer $a$ se ha visto $r + γ \max Q(s', ·) = 7$. Con $α = 0{,}5$, ¿cuánto
+    pasa a valer $Q(s, a)$?
+  en: $Q(s, a) = 3$, and after doing $a$ we have seen $r + γ \max Q(s', ·) = 7$. With $α = 0{,}5$, what
+    does $Q(s, a)$ become?
+casillas:
+- respuesta: 5
+explicacion:
+  es: '$3 + 0{,}5 · (7 - 3) = 5$: a medio camino ([[q-learning|Q-learning]]).'
+  en: '$3 + 0{,}5 · (7 - 3) = 5$: halfway ([[q-learning|Q-learning]]).'

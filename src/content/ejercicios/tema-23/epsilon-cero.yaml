@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- explorar-y-explotar
+enunciado:
+  es: Con la estrategia ε-voraz y $ε = 0$, ¿qué hace el agente?
+  en: With the ε-greedy strategy and $ε = 0$, what does the agent do?
+opciones:
+- texto:
+    es: La acción que menos ha probado
+    en: The action it has tried least
+  porque:
+    es: No las cuenta.
+    en: It does not count them.
+- texto:
+    es: Siempre una acción al azar
+    en: Always a random action
+  porque:
+    es: Eso, con $ε = 1$.
+    en: That is with $ε = 1$.
+- texto:
+    es: Se queda quieto
+    en: It stays still
+  porque:
+    es: Actúa siempre.
+    en: It always acts.
+- texto:
+    es: Siempre la acción que cree mejor
+    en: Always the action it thinks best
+  correcta: true
+  porque:
+    es: No explora.
+    en: It does not explore.
+explicacion:
+  es: Es lo que se hace cuando ya se ha terminado de aprender ([[explorar-y-explotar|explorar y explotar]]).
+  en: That is what is done once learning is over ([[explorar-y-explotar|explore and exploit]]).

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- proceso-de-decision-de-markov
+enunciado:
+  es: Un atajo da $12$ si sale bien y $-18$ si sale mal. El camino seguro da $6$. ¿Con qué probabilidad
+    de salir bien valen lo mismo?
+  en: A shortcut gives $12$ if it goes well and $-18$ if it goes badly. The safe route gives $6$. With
+    what probability of going well are they worth the same?
+casillas:
+- respuesta: 0.8
+pistas:
+- es: Plantea $12p - 18(1 - p) = 6$.
+  en: Write $12p - 18(1 - p) = 6$.
+explicacion:
+  es: $30p = 24$, y $p = 0{,}8$. Por debajo, el camino seguro ([[proceso-de-decision-de-markov|proceso
+    de decisión de Markov]]).
+  en: $30p = 24$, and $p = 0{,}8$. Below that, the safe route ([[proceso-de-decision-de-markov|Markov
+    decision process]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- diseno-de-la-recompensa
+enunciado:
+  es: Un agente juega partidas de $200$ jugadas y solo recibe $+1$ al ganar. Casi nunca gana. ¿Qué problema
+    hay?
+  en: An agent plays games of $200$ moves and only receives $+1$ when it wins. It almost never wins. What
+    is the problem?
+opciones:
+- texto:
+    es: Las partidas largas no caben en la tabla Q
+    en: Long games do not fit in the Q-table
+  porque:
+    es: La tabla guarda estados, no partidas.
+    en: The table keeps states, not games.
+- texto:
+    es: Tendría que recibir $+1$ también al perder
+    en: It should receive $+1$ when it loses too
+  porque:
+    es: Entonces no distinguiría nada.
+    en: Then it would tell nothing apart.
+- texto:
+    es: Casi nunca recibe una señal de la que aprender
+    en: It almost never receives a signal to learn from
+  correcta: true
+  porque:
+    es: La recompensa es muy escasa.
+    en: The reward is very sparse.
+- texto:
+    es: 'El premio es demasiado pequeño: con $+1000$ aprendería'
+    en: 'The reward is too small: with $+1000$ it would learn'
+  porque:
+    es: Seguiría sin recibirlo.
+    en: It still would not receive it.
+pistas:
+- es: ¿Cuántas veces cambia la tabla si no gana nunca?
+  en: How often does the table change if it never wins?
+explicacion:
+  es: Se pueden añadir premios intermedios, con cuidado de no abrir atajos ([[diseno-de-la-recompensa|diseño
+    de la recompensa]]).
+  en: Intermediate rewards can be added, taking care not to open shortcuts ([[diseno-de-la-recompensa|reward
+    design]]).

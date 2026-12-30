@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- q-learning-profundo
+enunciado:
+  es: ¿En qué problema hace falta una **red** en lugar de una tabla?
+  en: In which problem is a **network** needed instead of a table?
+opciones:
+- texto:
+    es: Un semáforo que mira si hay coches o no
+    en: A traffic light that looks at whether there are cars or not
+  porque:
+    es: Muy pocos estados.
+    en: Very few states.
+- texto:
+    es: Conducir viendo lo que graba una cámara
+    en: Driving by looking at what a camera records
+  correcta: true
+  porque:
+    es: Cada imagen es un estado distinto.
+    en: Each image is a different state.
+- texto:
+    es: Una sala de $20 × 20$ casillas
+    en: A room of $20 × 20$ squares
+  porque:
+    es: $400$ estados.
+    en: $400$ states.
+- texto:
+    es: Un ascensor con $6$ pisos y $4$ botones
+    en: A lift with $6$ floors and $4$ buttons
+  porque:
+    es: Unas decenas de estados.
+    en: A few dozen states.
+pistas:
+- es: ¿Cuántas filas tendría la tabla?
+  en: How many rows would the table have?
+explicacion:
+  es: Dos imágenes casi iguales tienen que dar casi lo mismo, y eso lo hace la red ([[q-learning-profundo|Q-learning
+    profundo]]).
+  en: Two almost identical images have to give almost the same, and that is what the network does ([[q-learning-profundo|deep
+    Q-learning]]).

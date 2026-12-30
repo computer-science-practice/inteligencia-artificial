@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- explorar-y-explotar
+enunciado:
+  es: Siempre comes en el mismo sitio, porque te gusta. Hoy pruebas uno nuevo. ¿Qué estás haciendo?
+  en: You always eat at the same place, because you like it. Today you try a new one. What are you doing?
+opciones:
+- texto:
+    es: Explorar
+    en: Exploring
+  correcta: true
+  porque:
+    es: Quizá sea mejor, o no.
+    en: It may be better, or not.
+- texto:
+    es: Descontar
+    en: Discounting
+  porque:
+    es: Eso es dar menos peso a lo lejano.
+    en: That is giving less weight to what is distant.
+- texto:
+    es: Explotar
+    en: Exploiting
+  porque:
+    es: Eso, volver al de siempre.
+    en: That is going back to the usual one.
+- texto:
+    es: Agrupar
+    en: Clustering
+  porque:
+    es: No hay grupos.
+    en: There are no groups.
+explicacion:
+  es: Sin explorar no sabrías si hay algo mejor ([[explorar-y-explotar|explorar y explotar]]).
+  en: Without exploring you would not know whether there is something better ([[explorar-y-explotar|explore
+    and exploit]]).

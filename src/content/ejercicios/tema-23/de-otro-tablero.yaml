@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- q-learning-profundo
+- q-learning
+enunciado:
+  es: Un agente con tabla Q ha aprendido una sala de $10 × 10$. Se añade una columna a la izquierda y
+    se numera todo otra vez. ¿Qué le pasa?
+  en: An agent with a Q-table has learnt a $10 × 10$ room. A column is added on the left and everything
+    is numbered again. What happens to it?
+opciones:
+- texto:
+    es: 'La tabla ya no sirve: cada número es ahora otra casilla'
+    en: 'The table is no longer any use: each number is now a different square'
+  correcta: true
+  porque:
+    es: La tabla no sabe qué es "parecido".
+    en: The table does not know what "similar" is.
+- texto:
+    es: Solo falla en la columna nueva, y en las demás acierta
+    en: It only fails in the new column, and is right in the others
+  porque:
+    es: Todos los números han cambiado.
+    en: All the numbers have changed.
+- texto:
+    es: Se adapta sola, porque las salas se parecen mucho
+    en: It adapts by itself, because the rooms are very similar
+  porque:
+    es: Eso lo podría hacer una red.
+    en: A network could do that.
+- texto:
+    es: Nada, porque las acciones son las mismas cuatro
+    en: Nothing, because the actions are the same four
+  porque:
+    es: Los estados no lo son.
+    en: The states are not.
+pistas:
+- es: ¿Qué guarda la fila $1$ de la tabla?
+  en: What does row $1$ of the table hold?
+explicacion:
+  es: Una red que recibiera la distancia a la meta podría aprovechar lo aprendido ([[q-learning-profundo|Q-learning
+    profundo]]).
+  en: A network that received the distance to the goal could make use of what was learnt ([[q-learning-profundo|deep
+    Q-learning]]).

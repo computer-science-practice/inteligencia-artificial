@@ -44,7 +44,7 @@ A condensed version of each topic, for revision.
 20. [The perceptron and support vector machines](tema-20/)
 21. [Neural networks and deep learning](tema-21/)
 22. [Clustering](tema-22/)
-23. Reinforcement learning
+23. [Reinforcement learning](tema-23/)
 
 ## AI today
 

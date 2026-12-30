@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- recompensa-descontada
+enunciado:
+  es: Las recompensas de un episodio son $4$, $2$ y $6$, con $γ = 0{,}5$. ¿Cuánto vale la descontada **desde
+    el segundo** paso? ¿Y desde el primero?
+  en: The rewards of an episode are $4$, $2$ and $6$, with $γ = 0{,}5$. What is the discounted reward
+    **from the second** step? And from the first?
+casillas:
+- nombre:
+    es: desde el 2
+    en: from 2
+  respuesta: 5
+- nombre:
+    es: desde el 1
+    en: from 1
+  respuesta: 6.5
+pistas:
+- es: 'La primera se saca de la segunda: $G_1 = r_1 + γ G_2$.'
+  en: 'The first comes from the second: $G_1 = r_1 + γ G_2$.'
+explicacion:
+  es: $2 + 0{,}5 · 6 = 5$ y $4 + 0{,}5 · 5 = 6{,}5$ ([[recompensa-descontada|recompensa descontada]]).
+  en: $2 + 0{,}5 · 6 = 5$ and $4 + 0{,}5 · 5 = 6{,}5$ ([[recompensa-descontada|discounted reward]]).

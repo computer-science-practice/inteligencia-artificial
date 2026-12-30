@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- proceso-de-decision-de-markov
+enunciado:
+  es: Una acción da $10$ con probabilidad $0{,}6$ y $0$ con probabilidad $0{,}4$, y ahí acaba. ¿Cuánto
+    vale?
+  en: An action gives $10$ with probability $0{,}6$ and $0$ with probability $0{,}4$, and it ends there.
+    What is it worth?
+casillas:
+- respuesta: 6
+explicacion:
+  es: 'Es la media: $0{,}6 · 10 + 0{,}4 · 0$ ([[proceso-de-decision-de-markov|proceso de decisión de Markov]]).'
+  en: 'It is the average: $0{,}6 · 10 + 0{,}4 · 0$ ([[proceso-de-decision-de-markov|Markov decision process]]).'

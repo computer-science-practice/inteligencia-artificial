@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- aprendizaje-por-refuerzo
+enunciado:
+  es: Un programa aprende a jugar al tres en raya. ¿Qué es un **estado**?
+  en: A program learns to play noughts and crosses. What is a **state**?
+opciones:
+- texto:
+    es: Una partida entera
+    en: A whole game
+  porque:
+    es: Es un episodio.
+    en: It is an episode.
+- texto:
+    es: Lo que hay en las nueve casillas
+    en: What is in the nine squares
+  correcta: true
+  porque:
+    es: Y a quién le toca.
+    en: And whose turn it is.
+- texto:
+    es: Poner una ficha en una esquina
+    en: Placing a piece in a corner
+  porque:
+    es: Es una acción.
+    en: It is an action.
+- texto:
+    es: Ganar la partida
+    en: Winning the game
+  porque:
+    es: Da la recompensa.
+    en: It gives the reward.
+explicacion:
+  es: Es la situación en la que se decide ([[aprendizaje-por-refuerzo|aprendizaje por refuerzo]]).
+  en: It is the situation in which a decision is made ([[aprendizaje-por-refuerzo|reinforcement learning]]).

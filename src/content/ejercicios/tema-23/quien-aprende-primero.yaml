@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- q-learning
+enunciado:
+  es: Un pasillo tiene $6$ salas antes de la meta, y solo hay premio al llegar. La tabla empieza a $0$
+    y el agente va siempre hacia la meta. ¿Al final de qué episodio deja de ser $0$ el valor de la **primera**
+    sala?
+  en: A corridor has $6$ rooms before the goal, and there is only a reward on arrival. The table starts
+    at $0$ and the agent always goes towards the goal. At the end of which episode does the value of the
+    **first** room stop being $0$?
+casillas:
+- respuesta: 6
+pistas:
+- es: En el primer episodio solo aprende la sala pegada a la meta.
+  en: In the first episode only the room next to the goal learns.
+explicacion:
+  es: El premio viaja hacia atrás una sala por episodio ([[q-learning|Q-learning]]).
+  en: The reward travels backwards one room per episode ([[q-learning|Q-learning]]).

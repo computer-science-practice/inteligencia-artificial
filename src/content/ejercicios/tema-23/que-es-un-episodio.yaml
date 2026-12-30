@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- aprendizaje-por-refuerzo
+enunciado:
+  es: ¿Qué es un **episodio**?
+  en: What is an **episode**?
+opciones:
+- texto:
+    es: Una sola acción con su recompensa
+    en: A single action with its reward
+  porque:
+    es: Eso es un paso.
+    en: That is a step.
+- texto:
+    es: Una acción elegida al azar
+    en: An action chosen at random
+  porque:
+    es: Eso es explorar.
+    en: That is exploring.
+- texto:
+    es: Un intento completo, hasta el final
+    en: A complete attempt, up to the end
+  correcta: true
+  porque:
+    es: Como una partida.
+    en: Like a game.
+- texto:
+    es: Una fila de la tabla Q
+    en: A row of the Q-table
+  porque:
+    es: Eso es un estado.
+    en: That is a state.
+explicacion:
+  es: Se aprende a lo largo de muchos ([[aprendizaje-por-refuerzo|aprendizaje por refuerzo]]).
+  en: Learning takes many of them ([[aprendizaje-por-refuerzo|reinforcement learning]]).

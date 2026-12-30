@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- aprendizaje-por-refuerzo
+- tipos-de-aprendizaje
+enunciado:
+  es: 'Una fábrica quiere: 1, detectar piezas rotas con $9000$ fotos ya revisadas; 2, ajustar una máquina
+    que se puede probar sin peligro y mide su rendimiento; 3, saber qué tipos de avería hay en unos registros
+    sin clasificar. ¿Qué aprendizaje va con cada una?'
+  en: 'A factory wants to: 1, detect broken parts with $9000$ already reviewed photos; 2, tune a machine
+    that can be tried safely and measures its performance; 3, find out what types of fault there are in
+    some unclassified records. Which kind of learning goes with each?'
+opciones:
+- texto:
+    es: 1, supervisado; 2, por refuerzo; 3, no supervisado
+    en: 1, supervised; 2, reinforcement; 3, unsupervised
+  correcta: true
+  porque:
+    es: Respuestas, premios y grupos.
+    en: Answers, rewards and groups.
+- texto:
+    es: 1, no supervisado; 2, por refuerzo; 3, supervisado
+    en: 1, unsupervised; 2, reinforcement; 3, supervised
+  porque:
+    es: En la 3 no hay etiquetas.
+    en: In 3 there are no labels.
+- texto:
+    es: 1, supervisado; 2, no supervisado; 3, por refuerzo
+    en: 1, supervised; 2, unsupervised; 3, reinforcement
+  porque:
+    es: En la 3 no hay acciones.
+    en: In 3 there are no actions.
+- texto:
+    es: 1, por refuerzo; 2, supervisado; 3, no supervisado
+    en: 1, reinforcement; 2, supervised; 3, unsupervised
+  porque:
+    es: En la 1 ya están las respuestas.
+    en: In 1 the answers are already there.
+pistas:
+- es: '¿Qué se tiene en cada caso: respuestas, consecuencias o nada?'
+  en: 'What is there in each case: answers, consequences or nothing?'
+explicacion:
+  es: La clave es qué señal recibe el que aprende ([[aprendizaje-por-refuerzo|aprendizaje por refuerzo]]).
+  en: The key is what signal the learner receives ([[aprendizaje-por-refuerzo|reinforcement learning]]).

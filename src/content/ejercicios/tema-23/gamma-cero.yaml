@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recompensa-descontada
+enunciado:
+  es: ¿Qué tiene en cuenta un agente con $γ = 0$?
+  en: What does an agent with $γ = 0$ take into account?
+opciones:
+- texto:
+    es: Ninguna recompensa
+    en: No reward
+  porque:
+    es: La primera no se descuenta.
+    en: The first is not discounted.
+- texto:
+    es: Todas las recompensas por igual
+    en: All the rewards equally
+  porque:
+    es: Eso sería con $γ = 1$.
+    en: That would be with $γ = 1$.
+- texto:
+    es: Solo la recompensa del paso siguiente
+    en: Only the reward of the next step
+  correcta: true
+  porque:
+    es: Las demás se multiplican por $0$.
+    en: The others are multiplied by $0$.
+- texto:
+    es: Solo la recompensa final
+    en: Only the final reward
+  porque:
+    es: 'La final está lejos: no la ve.'
+    en: 'The final one is far away: it does not see it.'
+explicacion:
+  es: Es muy impaciente ([[recompensa-descontada|recompensa descontada]]).
+  en: It is very impatient ([[recompensa-descontada|discounted reward]]).
