@@ -1,0 +1,9 @@
+nombre: { es: "Política", en: "Policy" }
+tipo: definicion
+definicion:
+  es: "Dice qué acción hacer en cada estado."
+  en: "It says which action to take in each state."
+relacionados: [aprendizaje-por-refuerzo, valor-de-un-estado, funcion-q]
+errores:
+  - es: "Elegir la acción con más recompensa inmediata, sin mirar lo que viene después."
+    en: "Choosing the action with the most immediate reward, without looking at what comes next."

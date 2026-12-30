@@ -1,0 +1,7 @@
+nombre: { es: "Explorar y explotar", en: "Explore and exploit" }
+tipo: definicion
+definicion:
+  es: "Probar acciones para aprender o hacer la mejor que se conoce. La estrategia ε-voraz explora con probabilidad ε."
+  en: "Trying actions in order to learn or doing the best one known. The ε-greedy strategy explores with probability ε."
+alias: { es: ["ε-voraz"], en: ["ε-greedy"] }
+relacionados: [q-learning, busqueda-montecarlo]

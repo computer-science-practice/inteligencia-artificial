@@ -1,0 +1,8 @@
+tipo: tablero
+descripcion: 'La sala nueva: cuatro columnas y dos filas. La base, B, está arriba a la derecha, y el agua,
+  A, justo debajo|The new room: four columns and two rows. The base, B, is at the top right, and the water,
+  A, right below it'
+filas:
+- '...B'
+- '...A'
+lado: 44

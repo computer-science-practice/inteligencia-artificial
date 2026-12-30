@@ -1,0 +1,7 @@
+nombre: { es: "Aprendizaje por refuerzo", en: "Reinforcement learning" }
+tipo: definicion
+definicion:
+  es: "Un agente aprende probando, con las recompensas que recibe por lo que hace."
+  en: "An agent learns by trying, from the rewards it receives for what it does."
+alias: { es: ["Episodio", "recompensa"], en: ["Episode", "reward"] }
+relacionados: [tipos-de-aprendizaje, agente, politica]

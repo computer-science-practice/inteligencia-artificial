@@ -1,0 +1,10 @@
+nombre: { es: "Q-learning", en: "Q-learning" }
+tipo: metodo
+definicion:
+  es: "Aprende la tabla Q probando, sin conocer el mundo: acerca cada valor a lo que acaba de ver."
+  en: "It learns the Q-table by trying, without knowing the world: it moves each value towards what it has just seen."
+formula: "Q(s, a) \\leftarrow Q(s, a) + α (r + γ \\max_{a'} Q(s', a') - Q(s, a))"
+relacionados: [funcion-q, explorar-y-explotar, q-learning-profundo]
+errores:
+  - es: "Usar el Q de la acción que se hará después en vez del máximo."
+    en: "Using the Q of the action that will be taken next instead of the maximum."

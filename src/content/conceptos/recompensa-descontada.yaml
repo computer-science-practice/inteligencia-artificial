@@ -1,0 +1,11 @@
+nombre: { es: "Recompensa descontada", en: "Discounted reward" }
+tipo: definicion
+definicion:
+  es: "La suma de las recompensas, en la que cada paso cuenta γ veces menos que el anterior."
+  en: "The sum of the rewards, in which each step counts γ times what the previous one does."
+formula: "G = r_1 + γ r_2 + γ^2 r_3 + …"
+alias: { es: ["Factor de descuento", "retorno"], en: ["Discount factor", "return"] }
+relacionados: [valor-de-un-estado, aprendizaje-por-refuerzo]
+errores:
+  - es: "Descontar también la primera recompensa."
+    en: "Discounting the first reward too."

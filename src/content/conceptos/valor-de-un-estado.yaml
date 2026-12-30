@@ -1,0 +1,8 @@
+nombre: { es: "Valor de un estado", en: "Value of a state" }
+tipo: definicion
+definicion:
+  es: "La recompensa descontada que se consigue desde él haciéndolo lo mejor posible."
+  en: "The discounted reward obtained from it by doing as well as possible."
+formula: "V(s) = \\max_a (r + γ V(s'))"
+alias: { es: ["Ecuación de Bellman", "iteración de valores"], en: ["Bellman equation", "value iteration"] }
+relacionados: [recompensa-descontada, politica, funcion-q, proceso-de-decision-de-markov]

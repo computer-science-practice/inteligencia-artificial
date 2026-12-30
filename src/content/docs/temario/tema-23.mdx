@@ -1,0 +1,227 @@
+---
+title: 'Tema 23. Aprendizaje por refuerzo'
+description: 'Aprender probando: un agente recibe premios y castigos y descubre qué hacer en cada situación, con Q-learning.'
+sidebar:
+  label: '23. Aprendizaje por refuerzo'
+  order: 23
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+En la sala nueva, Tilo tiene que llegar a su **base** para cargar la batería. No tiene plano, y en un rincón hay **agua**: si la pisa, se estropea. Nadie le va a decir "aquí, a la derecha". Solo sabrá si le ha ido bien cuando llegue a la base, o mal cuando pise el agua.
+
+<Diagrama nombre="tema-23/suelo" />
+
+No hay ejemplos con la respuesta, como en los temas 19 a 21, ni grupos que buscar, como en el 22. Hay que **probar**.
+
+## Premios y castigos
+
+<Explica concepto="aprendizaje-por-refuerzo">
+
+En el **aprendizaje por refuerzo** un agente aprende de las consecuencias de lo que hace. En cada momento está en un **estado** $s$, elige una **acción** $a$, recibe una **recompensa** $r$ (un número, positivo o negativo) y pasa a otro estado $s'$. Un **episodio** es un intento completo, desde el principio hasta que acaba.
+
+</Explica>
+
+En la sala, el estado es la casilla, y las acciones, moverse arriba, abajo, a la izquierda o a la derecha. Chocar con la pared es quedarse. Las recompensas las decidimos nosotros: $+10$ al entrar en la base, $-10$ al pisar el agua y $-1$ por cualquier otro paso, para que no se entretenga.
+
+<Explica concepto="politica">
+
+Una **política** dice qué acción hacer en cada estado. Aprender por refuerzo es buscar la política que consigue más recompensa **en total**, no la que da más en el paso siguiente.
+
+</Explica>
+
+## Lo de después también cuenta
+
+<Explica concepto="recompensa-descontada">
+
+La **recompensa descontada** suma las recompensas de un episodio quitando importancia a las lejanas:
+
+$$
+G = r_1 + γ r_2 + γ^2 r_3 + …
+$$
+
+$γ$ (**gamma**), entre $0$ y $1$, es el **factor de descuento**. Con $γ = 0$ solo cuenta la siguiente; cuanto más cerca de $1$, más se mira a lo lejos.
+
+</Explica>
+
+Tilo está en la esquina de arriba a la izquierda y va tres veces a la derecha: $-1$, $-1$ y $+10$. Con $γ = 0{,}9$:
+
+$$
+G = -1 + 0{,}9 · (-1) + 0{,}81 · 10 = 6{,}2
+$$
+
+
+## Cuánto vale cada casilla
+
+<Explica concepto="valor-de-un-estado">
+
+El **valor** de un estado, $V(s)$, es la recompensa descontada que se consigue desde él **haciéndolo lo mejor posible**. Cumple la **ecuación de Bellman**, que aquí, donde cada acción lleva a un sitio seguro, es:
+
+$$
+V(s) = \max_a \left( r + γ V(s') \right)
+$$
+
+El valor de un estado final es $0$: ya no queda nada que ganar.
+
+</Explica>
+
+La ecuación dice que lo que vale una casilla es lo que se gana en el mejor paso, más lo que vale (descontado) el sitio al que lleva. Se calcula hacia atrás desde la base:
+
+- la casilla pegada a la base vale $10$;
+- la de su izquierda, $-1 + 0{,}9 · 10 = 8$;
+- la siguiente, $-1 + 0{,}9 · 8 = 6{,}2$.
+
+<Diagrama nombre="tema-23/valores" />
+
+
+Con las flechas ya hay política. En dos casillas de abajo daría igual ir primero a la derecha.
+
+La **iteración de valores** lo hace sin pensar en el orden: empieza con todo a $0$ y aplica la ecuación a todas las casillas, una vez tras otra, hasta que nada cambia.
+
+<Explica concepto="proceso-de-decision-de-markov">
+
+Si una acción puede acabar en sitios distintos, cada uno con su probabilidad, se tiene un **proceso de decisión de Markov**: estados, acciones, recompensas y probabilidades $P(s' \mid s, a)$ que dependen solo del estado y la acción de ahora, no de cómo se llegó. El valor se calcula con la media:
+
+$$
+V(s) = \max_a \sum_{s'} P(s' \mid s, a) \left( r + γ V(s') \right)
+$$
+
+</Explica>
+
+Por ejemplo, en un suelo encerado ir a la derecha lleva a la base ($+10$) con probabilidad $0{,}8$ y deja a Tilo resbalando hasta el agua ($-10$) con $0{,}2$: vale $0{,}8 · 10 + 0{,}2 · (-10) = 6$. Es la misma media que en los juegos con azar del tema 8.
+
+## Y si no se conoce el mundo
+
+Todo lo anterior usa el **plano**: a dónde lleva cada paso y qué premio da. Tilo no lo tiene. Lo que puede hacer es apuntar qué tal le va con **cada acción en cada casilla**.
+
+<Explica concepto="funcion-q">
+
+$Q(s, a)$ es la recompensa descontada que se consigue haciendo $a$ en $s$ y después lo mejor posible. Se guarda en una **tabla Q**, con una fila por estado y una columna por acción. La mejor acción de un estado es la de $Q$ más alta, y $V(s) = \max_a Q(s, a)$.
+
+</Explica>
+
+Con $Q$ no hace falta plano para decidir: basta mirar la fila.
+
+<Explica concepto="q-learning">
+
+**Q-learning** aprende la tabla probando. Empieza con todo a $0$ y, después de cada paso, mueve la casilla $Q(s, a)$ hacia lo que acaba de ver:
+
+$$
+Q(s, a) \leftarrow Q(s, a) + α \left( r + γ \max_{a'} Q(s', a') - Q(s, a) \right)
+$$
+
+$α$ (**alfa**), entre $0$ y $1$, es la **tasa de aprendizaje**. Si $s'$ es final, el máximo vale $0$.
+
+</Explica>
+
+El paréntesis es la **sorpresa**: lo que ha pasado menos lo que se esperaba. Con $α = 0$ no se aprende, y con $α = 1$ se olvida lo de antes.
+
+Míralo en un pasillo de tres salas con la base al final. Solo hay premio al llegar, $10$; los otros pasos dan $0$. Tilo va siempre a la derecha, con $α = 0{,}5$ y $γ = 0{,}9$:
+
+<Recorrido nombre="tema-23/pasillo" />
+
+
+En el primer episodio solo aprende la última sala. En el segundo, la noticia llega a la de en medio, y en el tercero, a la primera. El premio **viaja hacia atrás**, una sala por episodio.
+
+## Probar cosas nuevas o ir a lo seguro
+
+Si Tilo hiciera siempre lo que mejor le ha ido, repetiría el primer camino que funcionó, aunque hubiera otro más corto. Si probara siempre al azar, no aprovecharía lo aprendido.
+
+<Explica concepto="explorar-y-explotar">
+
+**Explorar** es probar acciones para aprender; **explotar**, hacer la mejor que se conoce. La estrategia **ε-voraz** (épsilon) explora con probabilidad $ε$, eligiendo cualquier acción al azar, y explota el resto de las veces.
+
+</Explica>
+
+Con $ε = 0{,}2$ y cuatro acciones, la mejor se hace con probabilidad $0{,}8 + \dfrac{0{,}2}{4} = 0{,}85$, porque al azar también puede salir. Lo habitual es empezar con una $ε$ alta y bajarla poco a poco.
+
+Q-learning tiene una ventaja: aunque Tilo haga tonterías mientras explora, la tabla aprende lo que vale **hacerlo bien**, porque la fórmula usa el máximo. Está demostrado que acaba acertando si prueba todas las acciones muchas veces y $α$ va bajando.
+
+```python
+import random
+
+random.seed(4)
+filas = ["...B", "...A"]
+mueve = {"arriba": (0, -1), "derecha": (1, 0),
+         "abajo": (0, 1), "izquierda": (-1, 0)}
+
+def paso(s, a):
+    c, f = s[0] + mueve[a][0], s[1] + mueve[a][1]
+    if not (0 <= c < 4 and 0 <= f < 2):
+        return s, -1, False
+    if filas[f][c] == ".":
+        return (c, f), -1, False
+    return (c, f), 10 if filas[f][c] == "B" else -10, True
+
+Q = {(c, f): dict.fromkeys(mueve, 0)
+     for c in range(3) for f in range(2)}
+
+for episodio in range(2000):
+    s, fin = (0, 0), False
+    while not fin:
+        if random.random() < 0.2:
+            a = random.choice(list(mueve))
+        else:
+            a = max(Q[s], key=Q[s].get)
+        nuevo, r, fin = paso(s, a)
+        futuro = 0 if fin else max(Q[nuevo].values())
+        Q[s][a] += 0.5 * (r + 0.9 * futuro - Q[s][a])
+        s = nuevo
+
+for s in sorted(Q):
+    mejor = max(Q[s], key=Q[s].get)
+    print(s, mejor, round(Q[s][mejor], 2))
+```
+
+```text
+(0, 0) derecha 6.2
+(0, 1) derecha 4.58
+(1, 0) derecha 8.0
+(1, 1) derecha 6.2
+(2, 0) derecha 10.0
+(2, 1) arriba 8.0
+```
+
+Son los mismos números que habíamos calculado con el plano, y el programa que aprende no lo ha usado para decidir: solo ha visto a dónde le llevaba cada paso.
+
+## Elegir bien el premio
+
+<Explica concepto="diseno-de-la-recompensa">
+
+El agente busca **exactamente** lo que se premia, no lo que se quería decir. Si la recompensa deja un atajo, lo encontrará. Diseñarla bien es la parte más delicada del aprendizaje por refuerzo.
+
+</Explica>
+
+Si a Tilo le diéramos $+1$ cada vez que se acerca a la base, y nada por alejarse, aprendería a ir adelante y atrás sin llegar nunca. Y si el agua costara solo $-2$ y cada paso $-12$, desde la casilla de al lado preferiría pisarla y acabar cuanto antes.
+
+
+## Cuando no cabe en una tabla
+
+En la sala hay $6$ casillas y $4$ acciones: $24$ números. En el ajedrez hay más posiciones de las que se podrían guardar nunca.
+
+<Explica concepto="q-learning-profundo">
+
+El **Q-learning profundo** cambia la tabla por una **red neuronal**: recibe el estado y da un $Q$ para cada acción. Así puede contestar en estados que no ha visto, por parecido con otros. Se entrena con la misma sorpresa de antes como error.
+
+</Explica>
+
+Los pasos seguidos se parecen mucho entre sí. Para que la red no aprenda solo de lo último, se guardan los pasos vividos y se entrena con una muestra al azar de ellos.
+
+Con esta idea, en 2013 un programa aprendió a jugar a videojuegos viendo solo los píxeles y los puntos. En 2016, AlphaGo, que unía redes, refuerzo y la búsqueda Montecarlo del tema 8, ganó a Lee Sedol, uno de los mejores jugadores de go del mundo.
+
+A cambio, hacen falta muchísimos intentos. En un videojuego son gratis; con un robot de verdad, cada caída cuesta. Por eso se suele entrenar primero en una **simulación**.
+
+## Tilo ya sabe volver
+
+Después de entrenar en una copia de la sala en el ordenador, Tilo tiene su tabla: esté donde esté, mira la fila y sigue la acción de $Q$ más alta. Si mañana cambian el agua de sitio, con una $ε$ pequeña seguirá probando y la tabla se irá corrigiendo sola.
+
+Con esto acaban las maneras de aprender de los datos: con respuestas, sin ellas y probando. Los modelos que hoy escriben y dibujan usan las tres, como veremos en el tema siguiente.
+
+## Para practicar
+
+- Calcula los valores de las casillas con $γ = 0{,}5$. ¿Cambia la política?
+- Sigue el pasillo un episodio más, con $α = 0{,}5$. ¿A qué valores se acercan los tres números?
+- En el programa, cambia el castigo de cada paso de $-1$ a $-20$. ¿Qué hace Tilo junto al agua?
+- Inventa una recompensa para un robot que limpia el suelo. ¿Cómo podría hacer trampa?

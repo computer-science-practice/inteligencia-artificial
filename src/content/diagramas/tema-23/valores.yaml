@@ -1,0 +1,15 @@
+tipo: tablero
+descripcion: 'El valor de cada casilla y la mejor acción. Arriba: 6,2; 8 y 10, siempre a la derecha. Abajo:
+  4,58; 6,2 y 8, siempre hacia arriba|The value of each square and the best action. Top: 6.2; 8 and 10,
+  always to the right. Bottom: 4.58; 6.2 and 8, always up'
+filas:
+- →→→B
+- ↑↑↑A
+lado: 62
+notas:
+  0,0: 6,2
+  1,0: '8'
+  2,0: '10'
+  0,1: 4,58
+  1,1: 6,2
+  2,1: '8'

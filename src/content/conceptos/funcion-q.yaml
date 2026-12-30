@@ -1,0 +1,8 @@
+nombre: { es: "Función Q", en: "Q-function" }
+tipo: definicion
+definicion:
+  es: "Lo que se consigue haciendo una acción en un estado y después lo mejor posible."
+  en: "What is obtained by taking an action in a state and then doing as well as possible."
+formula: "V(s) = \\max_a Q(s, a)"
+alias: { es: ["Tabla Q"], en: ["Q-table"] }
+relacionados: [q-learning, politica, valor-de-un-estado]

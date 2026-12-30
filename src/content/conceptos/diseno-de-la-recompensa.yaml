@@ -1,0 +1,9 @@
+nombre: { es: "Diseño de la recompensa", en: "Reward design" }
+tipo: definicion
+definicion:
+  es: "Elegir los premios para que el agente aprenda lo que se quiere, sin atajos."
+  en: "Choosing the rewards so that the agent learns what is wanted, without shortcuts."
+relacionados: [aprendizaje-por-refuerzo, politica, funcion-de-utilidad]
+errores:
+  - es: "Premiar una señal del éxito en vez del éxito."
+    en: "Rewarding a sign of success instead of success."

@@ -1,0 +1,7 @@
+nombre: { es: "Q-learning profundo", en: "Deep Q-learning" }
+tipo: metodo
+definicion:
+  es: "Una red neuronal da los valores Q cuando hay demasiados estados para una tabla."
+  en: "A neural network gives the Q values when there are too many states for a table."
+alias: { es: ["DQN"], en: ["DQN"] }
+relacionados: [q-learning, red-neuronal, aprendizaje-profundo]

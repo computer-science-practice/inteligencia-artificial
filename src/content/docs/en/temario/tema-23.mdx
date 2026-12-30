@@ -1,0 +1,223 @@
+---
+title: 'Topic 23. Reinforcement learning'
+description: 'Learning by trying: an agent receives rewards and punishments and finds out what to do in each situation, with Q-learning.'
+sidebar:
+  label: '23. Reinforcement learning'
+  order: 23
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+In the new room, Tilo has to reach its **base** to charge its battery. It has no floor plan, and in one corner there is **water**: if Tilo steps in it, it breaks down. Nobody is going to say "here, go right". Tilo will only know that things went well on reaching the base, or badly on stepping in the water.
+
+<Diagrama nombre="tema-23/suelo" />
+
+There are no examples with the answer, as in topics 19 to 21, or groups to look for, as in topic 22. You have to **try**.
+
+## Rewards and punishments
+
+<Explica concepto="aprendizaje-por-refuerzo">
+
+In **reinforcement learning** an agent learns from the consequences of what it does. At each moment it is in a **state** $s$, chooses an **action** $a$, receives a **reward** $r$ (a number, positive or negative) and moves to another state $s'$. An **episode** is a complete attempt, from the start until it ends.
+
+</Explica>
+
+In the room, the state is the square, and the actions, moving up, down, left or right. Bumping into the wall means staying put. We decide the rewards: $+10$ for entering the base, $-10$ for stepping in the water and $-1$ for any other step, so that it does not dawdle.
+
+<Explica concepto="politica">
+
+A **policy** says which action to take in each state. Reinforcement learning is looking for the policy that gets the most reward **in total**, not the one that gives the most in the next step.
+
+</Explica>
+
+## What comes later counts too
+
+<Explica concepto="recompensa-descontada">
+
+The **discounted reward** adds up the rewards of an episode, giving less importance to distant ones:
+
+$$
+G = r_1 + γ r_2 + γ^2 r_3 + …
+$$
+
+$γ$ (**gamma**), between $0$ and $1$, is the **discount factor**. With $γ = 0$ only the next one counts; the closer to $1$, the farther ahead it looks.
+
+</Explica>
+
+Tilo is in the top left corner and goes right three times: $-1$, $-1$ and $+10$. With $γ = 0{,}9$:
+
+$$
+G = -1 + 0{,}9 · (-1) + 0{,}81 · 10 = 6{,}2
+$$
+
+## How much each square is worth
+
+<Explica concepto="valor-de-un-estado">
+
+The **value** of a state, $V(s)$, is the discounted reward obtained from it **by doing as well as possible**. It satisfies the **Bellman equation**, which here, where each action leads to a certain place, is:
+
+$$
+V(s) = \max_a \left( r + γ V(s') \right)
+$$
+
+The value of a final state is $0$: there is nothing left to gain.
+
+</Explica>
+
+The equation says that what a square is worth is what is gained in the best step, plus what the place it leads to is worth (discounted). It is worked out backwards from the base:
+
+- the square next to the base is worth $10$;
+- the one to its left, $-1 + 0{,}9 · 10 = 8$;
+- the next one, $-1 + 0{,}9 · 8 = 6{,}2$.
+
+<Diagrama nombre="tema-23/valores" />
+
+With the arrows we already have a policy. In two of the bottom squares it would make no difference to go right first.
+
+**Value iteration** does it without thinking about the order: it starts with everything at $0$ and applies the equation to all the squares, again and again, until nothing changes.
+
+<Explica concepto="proceso-de-decision-de-markov">
+
+If an action can end up in different places, each with its probability, we have a **Markov decision process**: states, actions, rewards and probabilities $P(s' \mid s, a)$ that depend only on the current state and action, not on how you got there. The value is worked out with the average:
+
+$$
+V(s) = \max_a \sum_{s'} P(s' \mid s, a) \left( r + γ V(s') \right)
+$$
+
+</Explica>
+
+For example, on a waxed floor going right leads to the base ($+10$) with probability $0{,}8$ and leaves Tilo sliding into the water ($-10$) with $0{,}2$: it is worth $0{,}8 · 10 + 0{,}2 · (-10) = 6$. It is the same average as in the games of chance of topic 8.
+
+## What if the world is unknown
+
+Everything above uses the **floor plan**: where each step leads and what reward it gives. Tilo does not have it. What it can do is note down how it gets on with **each action in each square**.
+
+<Explica concepto="funcion-q">
+
+$Q(s, a)$ is the discounted reward obtained by doing $a$ in $s$ and then doing as well as possible. It is kept in a **Q-table**, with one row per state and one column per action. The best action in a state is the one with the highest $Q$, and $V(s) = \max_a Q(s, a)$.
+
+</Explica>
+
+With $Q$ no floor plan is needed to decide: it is enough to look at the row.
+
+<Explica concepto="q-learning">
+
+**Q-learning** learns the table by trying. It starts with everything at $0$ and, after each step, moves the entry $Q(s, a)$ towards what it has just seen:
+
+$$
+Q(s, a) \leftarrow Q(s, a) + α \left( r + γ \max_{a'} Q(s', a') - Q(s, a) \right)
+$$
+
+$α$ (**alpha**), between $0$ and $1$, is the **learning rate**. If $s'$ is final, the maximum is $0$.
+
+</Explica>
+
+The bracket is the **surprise**: what happened minus what was expected. With $α = 0$ nothing is learnt, and with $α = 1$ what came before is forgotten.
+
+See it in a corridor of three rooms with the base at the end. There is only a reward on arrival, $10$; the other steps give $0$. Tilo always goes right, with $α = 0{,}5$ and $γ = 0{,}9$:
+
+<Recorrido nombre="tema-23/pasillo" />
+
+In the first episode only the last room learns. In the second, the news reaches the middle one, and in the third, the first one. The reward **travels backwards**, one room per episode.
+
+## Trying new things or playing safe
+
+If Tilo always did what has worked best so far, it would repeat the first route that worked, even if there were a shorter one. If it always tried at random, it would not make use of what it has learnt.
+
+<Explica concepto="explorar-y-explotar">
+
+**Exploring** is trying actions in order to learn; **exploiting**, doing the best one known. The **ε-greedy** (epsilon) strategy explores with probability $ε$, choosing any action at random, and exploits the rest of the time.
+
+</Explica>
+
+With $ε = 0{,}2$ and four actions, the best one is done with probability $0{,}8 + \dfrac{0{,}2}{4} = 0{,}85$, because it can also come up at random. The usual thing is to start with a high $ε$ and lower it little by little.
+
+Q-learning has one advantage: even if Tilo does silly things while exploring, the table learns what it is worth to **do it well**, because the formula uses the maximum. It has been proved that it ends up being right if it tries all the actions many times and $α$ goes down.
+
+```python
+import random
+
+random.seed(4)
+rows = ["...B", "...A"]
+moves = {"up": (0, -1), "right": (1, 0),
+         "down": (0, 1), "left": (-1, 0)}
+
+def step(s, a):
+    c, f = s[0] + moves[a][0], s[1] + moves[a][1]
+    if not (0 <= c < 4 and 0 <= f < 2):
+        return s, -1, False
+    if rows[f][c] == ".":
+        return (c, f), -1, False
+    return (c, f), 10 if rows[f][c] == "B" else -10, True
+
+Q = {(c, f): dict.fromkeys(moves, 0)
+     for c in range(3) for f in range(2)}
+
+for episode in range(2000):
+    s, end = (0, 0), False
+    while not end:
+        if random.random() < 0.2:
+            a = random.choice(list(moves))
+        else:
+            a = max(Q[s], key=Q[s].get)
+        new, r, end = step(s, a)
+        future = 0 if end else max(Q[new].values())
+        Q[s][a] += 0.5 * (r + 0.9 * future - Q[s][a])
+        s = new
+
+for s in sorted(Q):
+    best = max(Q[s], key=Q[s].get)
+    print(s, best, round(Q[s][best], 2))
+```
+
+```text
+(0, 0) right 6.2
+(0, 1) right 4.58
+(1, 0) right 8.0
+(1, 1) right 6.2
+(2, 0) right 10.0
+(2, 1) up 8.0
+```
+
+They are the same numbers we had worked out with the floor plan, and the program that learns has not used it to decide: it has only seen where each step took it.
+
+## Choosing the reward well
+
+<Explica concepto="diseno-de-la-recompensa">
+
+The agent seeks **exactly** what is rewarded, not what was meant. If the reward leaves a shortcut, it will find it. Designing it well is the most delicate part of reinforcement learning.
+
+</Explica>
+
+If we gave Tilo $+1$ every time it got closer to the base, and nothing for moving away, it would learn to go back and forth without ever arriving. And if the water cost only $-2$ and each step $-12$, from the square next to it Tilo would rather step in it and finish as soon as possible.
+
+## When it does not fit in a table
+
+In the room there are $6$ squares and $4$ actions: $24$ numbers. In chess there are more positions than could ever be stored.
+
+<Explica concepto="q-learning-profundo">
+
+**Deep Q-learning** replaces the table with a **neural network**: it receives the state and gives a $Q$ for each action. That way it can answer in states it has not seen, by similarity with others. It is trained with the same surprise as before as its error.
+
+</Explica>
+
+Consecutive steps are very similar to each other. So that the network does not learn only from the latest, the steps lived are stored and it is trained with a random sample of them.
+
+With this idea, in 2013 a program learnt to play video games seeing only the pixels and the points. In 2016, AlphaGo, which combined networks, reinforcement and the Monte Carlo search of topic 8, beat Lee Sedol, one of the best go players in the world.
+
+In exchange, a huge number of attempts is needed. In a video game they are free; with a real robot, every fall is expensive. That is why training is usually done first in a **simulation**.
+
+## Tilo now knows the way back
+
+After training in a copy of the room on the computer, Tilo has its table: wherever it is, it looks at the row and follows the action with the highest $Q$. If the water is moved tomorrow, with a small $ε$ it will go on trying and the table will correct itself.
+
+This completes the ways of learning from data: with answers, without them and by trying. The models that write and draw today use all three, as we will see in the next topic.
+
+## To practise
+
+- Work out the values of the squares with $γ = 0{,}5$. Does the policy change?
+- Follow the corridor for one more episode, with $α = 0{,}5$. Which values do the three numbers get closer to?
+- In the program, change the punishment for each step from $-1$ to $-20$. What does Tilo do next to the water?
+- Make up a reward for a robot that cleans the floor. How could it cheat?

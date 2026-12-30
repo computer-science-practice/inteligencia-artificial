@@ -1,0 +1,8 @@
+nombre: { es: "Proceso de decisión de Markov", en: "Markov decision process" }
+tipo: definicion
+definicion:
+  es: "Estados, acciones, recompensas y probabilidades que solo dependen del estado y la acción de ahora."
+  en: "States, actions, rewards and probabilities that depend only on the current state and action."
+formula: "V(s) = \\max_a \\sum_{s'} P(s' \\mid s, a)(r + γ V(s'))"
+alias: { es: ["MDP"], en: ["MDP"] }
+relacionados: [valor-de-un-estado, expectiminimax]
