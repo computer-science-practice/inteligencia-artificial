@@ -1,0 +1,10 @@
+nombre: { es: "Reglamento de IA", en: "AI Act" }
+tipo: definicion
+definicion:
+  es: "Norma europea que pone más obligaciones cuanto mayor es el riesgo del uso: inaceptable, alto, de transparencia o mínimo."
+  en: "A European law that sets more obligations the greater the risk of the use: unacceptable, high, transparency or minimal."
+alias: { es: ["Reglamento (UE) 2024/1689", "proveedor", "responsable del despliegue"], en: ["Regulation (EU) 2024/1689", "provider", "deployer"] }
+relacionados: [practicas-prohibidas, ia-de-alto-riesgo, obligacion-de-transparencia]
+errores:
+  - es: "Clasificar por la técnica en vez de por el uso."
+    en: "Classifying by technique instead of by use."

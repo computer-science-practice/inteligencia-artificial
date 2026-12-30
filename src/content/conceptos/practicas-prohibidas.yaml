@@ -1,0 +1,6 @@
+nombre: { es: "Prácticas prohibidas", en: "Prohibited practices" }
+tipo: definicion
+definicion:
+  es: "Usos que no se permiten, como manipular para hacer daño, puntuar a las personas o reconocer emociones en el trabajo o en clase."
+  en: "Uses that are not allowed, such as manipulating to cause harm, scoring people or recognising emotions at work or in class."
+relacionados: [reglamento-de-ia]

@@ -1,0 +1,7 @@
+nombre: { es: "Explicar un modelo", en: "Explaining a model" }
+tipo: definicion
+definicion:
+  es: "Usar uno que se lea solo o decir desde fuera qué datos han pesado y qué cambiaría la respuesta."
+  en: "Using one that can be read by itself or saying from outside which data weighed most and what would change the answer."
+alias: { es: ["Caja negra", "explicabilidad"], en: ["Black box", "explainability"] }
+relacionados: [supervision-humana, arbol-de-decision, explicacion-de-un-sistema]

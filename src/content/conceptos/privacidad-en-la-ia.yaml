@@ -1,0 +1,10 @@
+nombre: { es: "Privacidad en la IA", en: "Privacy in AI" }
+tipo: definicion
+definicion:
+  es: "Recoger solo los datos que hacen falta, para un fin claro y el tiempo justo."
+  en: "Collecting only the data that is needed, for a clear purpose and for just long enough."
+alias: { es: ["RGPD"], en: ["GDPR"] }
+relacionados: [decision-automatizada]
+errores:
+  - es: "Creer que quitar el nombre hace anónimos unos datos."
+    en: "Believing that removing the name makes data anonymous."

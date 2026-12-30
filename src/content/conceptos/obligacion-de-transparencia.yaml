@@ -1,0 +1,6 @@
+nombre: { es: "Obligación de transparencia", en: "Transparency obligation" }
+tipo: definicion
+definicion:
+  es: "Avisar de que se habla con una IA, decir que una ultrafalsificación lo es y marcar lo generado."
+  en: "Telling people that they are talking to an AI, saying that a deepfake is one and marking what is generated."
+relacionados: [reglamento-de-ia, contenido-sintetico]

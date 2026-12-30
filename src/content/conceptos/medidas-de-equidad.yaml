@@ -1,0 +1,9 @@
+nombre: { es: "Medidas de equidad", en: "Fairness measures" }
+tipo: regla
+definicion:
+  es: "Paridad: misma proporción elegida. Igualdad de oportunidades: misma sensibilidad. O misma precisión. Se comparan por grupos."
+  en: "Parity: same proportion chosen. Equal opportunity: same recall. Or same precision. They are compared by groups."
+relacionados: [sesgo-de-un-modelo, precision-y-sensibilidad]
+errores:
+  - es: "Pedir que se cumplan todas cuando los grupos parten de sitios distintos."
+    en: "Asking for all of them to be met when the groups start from different places."

@@ -1,0 +1,10 @@
+nombre: { es: "Variable indirecta", en: "Proxy variable" }
+tipo: definicion
+definicion:
+  es: "Un dato que deja adivinar otro que se ha quitado, como el código postal con el barrio."
+  en: "A piece of data that gives away another that has been removed, such as the postcode with the neighbourhood."
+alias: { es: ["Proxy"], en: ["Proxy"] }
+relacionados: [sesgo-de-un-modelo]
+errores:
+  - es: "Creer que quitando una columna desaparece el sesgo."
+    en: "Believing that removing a column makes the bias disappear."

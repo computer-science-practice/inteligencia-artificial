@@ -1,0 +1,6 @@
+nombre: { es: "Impacto de la IA", en: "Impact of AI" }
+tipo: definicion
+definicion:
+  es: "Cambia tareas y trabajos, gasta electricidad y agua y concentra poder en pocas empresas."
+  en: "It changes tasks and jobs, consumes electricity and water and concentrates power in a few companies."
+relacionados: [inteligencia-artificial]

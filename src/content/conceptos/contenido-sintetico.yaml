@@ -1,0 +1,6 @@
+nombre: { es: "Ultrafalsificación", en: "Deepfake" }
+tipo: definicion
+definicion:
+  es: "Imagen, audio o vídeo hecho o cambiado con IA que parece real."
+  en: "An image, audio or video made or changed with AI that looks real."
+relacionados: [ia-generativa, obligacion-de-transparencia]

@@ -1,0 +1,10 @@
+nombre: { es: "Supervisión humana", en: "Human oversight" }
+tipo: definicion
+definicion:
+  es: "Una persona con tiempo, formación y poder para entender, corregir y parar el sistema."
+  en: "A person with the time, training and power to understand, correct and stop the system."
+alias: { es: ["Sesgo de automatización"], en: ["Automation bias"] }
+relacionados: [explicar-un-modelo, decision-automatizada, ia-de-alto-riesgo]
+errores:
+  - es: "Creer que basta con que alguien pulse \"aceptar\"."
+    en: "Believing that it is enough for someone to press \"accept\"."

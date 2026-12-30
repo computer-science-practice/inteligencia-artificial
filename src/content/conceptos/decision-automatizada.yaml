@@ -1,0 +1,6 @@
+nombre: { es: "Decisión automatizada", en: "Automated decision" }
+tipo: definicion
+definicion:
+  es: "El RGPD da derecho a que una decisión importante no la tome solo una máquina, con excepciones."
+  en: "The GDPR gives the right for an important decision not to be made by a machine alone, with exceptions."
+relacionados: [privacidad-en-la-ia, supervision-humana]

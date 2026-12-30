@@ -1,0 +1,32 @@
+tipo: conceptos
+descripcion: 'Un círculo: las decisiones del pasado pasan a ser datos, los datos entrenan el modelo, el
+  modelo toma decisiones nuevas y estas vuelven a ser datos|A circle: the decisions of the past become
+  data, the data train the model, the model makes new decisions and these become data again'
+columna: 170
+fila: 85
+nodos:
+  decisiones:
+    en:
+    - 0
+    - 0
+    nombre: decisiones|decisions
+  datos:
+    en:
+    - 1
+    - 0
+    nombre: datos|data
+  modelo:
+    en:
+    - 1
+    - 1
+    nombre: modelo|model
+  nuevas:
+    en:
+    - 0
+    - 1
+    nombre: decisiones nuevas|new decisions
+arcos:
+- decisiones -> datos
+- 'datos -> modelo: entrenan|train'
+- modelo -> nuevas
+- 'nuevas -> decisiones: se suman|add up'

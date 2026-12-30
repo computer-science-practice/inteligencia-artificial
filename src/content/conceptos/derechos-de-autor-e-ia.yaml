@@ -1,0 +1,6 @@
+nombre: { es: "Derechos de autor e IA", en: "Copyright and AI" }
+tipo: definicion
+definicion:
+  es: "Los titulares de una obra pueden reservarse su uso para entrenar, y en España solo una persona puede ser autora."
+  en: "The owners of a work can reserve its use for training, and in Spain only a person can be an author."
+relacionados: [ia-generativa]

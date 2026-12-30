@@ -1,0 +1,9 @@
+nombre: { es: "Sesgo de un modelo", en: "Bias of a model" }
+tipo: definicion
+definicion:
+  es: "Se equivoca más, o en peor sentido, con un grupo de personas. Suele venir de los datos o de decisiones pasadas."
+  en: "It makes more mistakes, or worse ones, with a group of people. It usually comes from the data or from past decisions."
+relacionados: [variable-indirecta, medidas-de-equidad, matriz-de-confusion]
+errores:
+  - es: "Mirar solo el porcentaje total de aciertos, que lo esconde."
+    en: "Looking only at the overall percentage of right answers, which hides it."

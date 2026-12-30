@@ -1,0 +1,6 @@
+nombre: { es: "IA de alto riesgo", en: "High-risk AI" }
+tipo: definicion
+definicion:
+  es: "Usos que pueden cambiar la vida de alguien, como contratar o dar un crédito. Se permiten con muchas condiciones."
+  en: "Uses that can change somebody's life, such as hiring or granting a loan. They are allowed with many conditions."
+relacionados: [reglamento-de-ia, supervision-humana]

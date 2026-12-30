@@ -1,0 +1,237 @@
+---
+title: 'Tema 25. Sesgos, ética y leyes'
+description: 'Cuando un programa decide sobre personas: de dónde salen los sesgos, cómo se miden, qué cuidar y qué pide la ley europea.'
+sidebar:
+  label: '25. Sesgos, ética y leyes'
+  order: 25
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+*Última revisión: 30 de diciembre de 2026. Las leyes cambian: antes de aplicar algo, mira el texto vigente. Esto es una introducción, no un consejo legal.*
+
+La dirección del museo está encantada con todo lo que hemos hecho y trae cinco ideas nuevas:
+
+1. que un programa elija a quién se da una plaza en el curso de guías;
+2. que las cámaras reconozcan la cara de cada visitante;
+3. que otra cámara mida si el personal está contento;
+4. que el asistente del tema 24 conteste en la web;
+5. que Tilo recomiende un recorrido.
+
+Las cinco se pueden programar. La pregunta de este tema es otra: ¿cuáles se **deben** hacer, y con qué cuidados?
+
+## Un programa que trata peor a un barrio
+
+El programa de las plazas ha aprendido de las decisiones de otros años. Acierta el $80 \%$ con quienes vienen del barrio Norte y el $76 \%$ con quienes vienen del Sur. Parece justo. Miramos mejor, con $100$ solicitudes de cada barrio:
+
+| Barrio | aptas elegidas | aptas no elegidas | no aptas elegidas | no aptas no elegidas |
+|---|---|---|---|---|
+| Norte | $45$ | $15$ | $5$ | $35$ |
+| Sur | $20$ | $20$ | $4$ | $56$ |
+
+De las $60$ personas aptas del Norte elige a $45$; de las $40$ del Sur, solo a $20$. Quien vale tiene menos oportunidades si vive en el Sur.
+
+<Explica concepto="sesgo-de-un-modelo">
+
+Un modelo tiene un **sesgo** cuando se equivoca más, o en peor sentido, con un grupo de personas. Suele venir de:
+
+- los **datos**: hay pocos ejemplos de un grupo;
+- las **respuestas** de las que aprende: copian decisiones injustas del pasado;
+- lo que se **mide**: se usa un dato fácil en lugar del que importa;
+- el **uso**: se aplica a personas o para cosas distintas de las previstas.
+
+</Explica>
+
+No hace falta mala intención. Y puede ir a más, porque las decisiones de hoy son los datos de mañana:
+
+<Diagrama nombre="tema-25/vuelta" />
+
+<Explica concepto="variable-indirecta">
+
+Quitar el barrio de los datos no basta. Una **variable indirecta** (*proxy*) es otra que lo deja adivinar: el código postal, el colegio, la línea de autobús. El modelo la usará igual.
+
+</Explica>
+
+## Medir si es justo
+
+<Explica concepto="medidas-de-equidad">
+
+Hay varias **medidas de equidad**. Se calculan para cada grupo y se comparan:
+
+- **Paridad**: se elige a la misma proporción de cada grupo.
+- **Igualdad de oportunidades**: de las personas **aptas** de cada grupo se elige a la misma proporción (la misma sensibilidad, del tema 18).
+- **Misma precisión**: de las **elegidas** de cada grupo, es apta la misma proporción.
+
+</Explica>
+
+| | Norte | Sur |
+|---|---|---|
+| Aciertos | $\frac{80}{100} = 0{,}8$ | $\frac{76}{100} = 0{,}76$ |
+| Elegidas (paridad) | $\frac{50}{100} = 0{,}5$ | $\frac{24}{100} = 0{,}24$ |
+| Aptas elegidas (oportunidades) | $\frac{45}{60} = 0{,}75$ | $\frac{20}{40} = 0{,}5$ |
+| Elegidas que son aptas (precisión) | $\frac{45}{50} = 0{,}9$ | $\frac{20}{24} ≈ 0{,}833$ |
+
+
+```python
+# sí y no: aptas, no aptas
+grupos = {"norte": (45, 15, 5, 35), "sur": (20, 20, 4, 56)}
+
+for nombre, (a, b, c, d) in grupos.items():
+    total = a + b + c + d
+    elegidos = (a + c) / total
+    aptos = a / (a + b)
+    bien = (a + d) / total
+    print(nombre, bien, elegidos, aptos)
+```
+
+```text
+norte 0.8 0.5 0.75
+sur 0.76 0.24 0.5
+```
+
+**No se pueden cumplir todas a la vez** si los grupos parten de sitios distintos. Un programa perfecto, que nunca fallara, elegiría a $60$ del Norte y a $40$ del Sur: cumple la igualdad de oportunidades, pero no la paridad. Qué medida importa no lo decide el programa: es una decisión de las personas, y hay que explicarla.
+
+
+Se puede mejorar en tres momentos: **antes**, con más ejemplos del grupo que falta y mejores respuestas; **durante**, penalizando las diferencias al entrenar; y **después**, revisando los umbrales y las decisiones. Y siempre hay que medir por grupos, no solo el total.
+
+## Que alguien pueda entenderlo y pararlo
+
+<Explica concepto="explicar-un-modelo">
+
+Una **caja negra** es un modelo que da un resultado sin que se vea por qué, como una red profunda. Hay dos caminos:
+
+- usar un modelo que se **lee** solo: un árbol pequeño o unas reglas;
+- explicarlo **desde fuera**: qué datos han pesado más, o qué tendría que cambiar para que la respuesta fuera otra ("con un curso más, habrías entrado").
+
+</Explica>
+
+Si dos modelos aciertan casi lo mismo, para decidir sobre personas conviene el que se entiende. Una explicación desde fuera es una aproximación: también puede fallar.
+
+<Explica concepto="supervision-humana">
+
+Con **supervisión humana**, una persona puede entender el resultado, no seguirlo, corregirlo y parar el sistema. Solo sirve si tiene tiempo, formación y poder para llevar la contraria.
+
+El peligro es el **sesgo de automatización**: fiarse de la máquina aunque haya señales de que se equivoca.
+
+</Explica>
+
+Pulsar "aceptar" $300$ veces por hora no es supervisar.
+
+## Datos, copias y engaños
+
+<Explica concepto="privacidad-en-la-ia">
+
+La **privacidad** se cuida recogiendo **solo los datos que hacen falta**, para un fin claro y durante el tiempo justo. En Europa lo pide el **RGPD**. Los datos de salud o la cara usada para identificar a alguien tienen una protección especial.
+
+Quitar el nombre no siempre basta: el código postal, la fecha de nacimiento y el sexo, juntos, señalan a menudo a una sola persona.
+
+</Explica>
+
+Para saber cuánta gente hay en una sala basta con un contador en la puerta. No hace falta saber quién es. Y lo que se pega en un asistente de internet sale del museo: ahí no van datos de nadie.
+
+<Explica concepto="derechos-de-autor-e-ia">
+
+Los modelos generativos se entrenan con obras de otras personas. En la Unión Europea se pueden analizar textos e imágenes a los que se accede legalmente, salvo que sus titulares se hayan **reservado** ese derecho. En España solo una **persona** puede ser autora, así que una imagen hecha sin aportación creativa humana no tiene una autoría que proteger.
+
+</Explica>
+
+Muchos casos están en los tribunales. Lo prudente: mirar la licencia de la herramienta, no pedir copias de una obra protegida y decir qué se ha hecho con IA.
+
+<Explica concepto="contenido-sintetico">
+
+Una **ultrafalsificación** (*deepfake*) es una imagen, un audio o un vídeo hecho o cambiado con IA que parece real: alguien diciendo algo que nunca dijo. Contra ellas ayudan las **marcas** que dicen de dónde sale un archivo, comprobar la fuente y, si piden dinero o prisa, llamar por otro medio.
+
+</Explica>
+
+## Lo que cuesta
+
+<Explica concepto="impacto-de-la-ia">
+
+La IA cambia **trabajos**: suele hacer algunas tareas de un oficio, no el oficio entero, y crea otras. Entrenar y usar modelos grandes gasta mucha **electricidad y agua**. Y pocas empresas tienen los datos y los ordenadores para hacerlos. Todo eso también se decide: a menudo basta un modelo pequeño, o ninguno.
+
+</Explica>
+
+## Lo que dice la ley
+
+<Explica concepto="reglamento-de-ia">
+
+El **Reglamento de Inteligencia Artificial** de la Unión Europea (Reglamento 2024/1689) pone más obligaciones cuanto mayor es el **riesgo** del uso, no de la técnica:
+
+- **inaceptable**: está prohibido;
+- **alto**: se permite con muchas condiciones;
+- **de transparencia**: hay que avisar;
+- **mínimo**: no añade obligaciones.
+
+</Explica>
+
+La misma red neuronal puede ser de riesgo mínimo si recomienda música y de riesgo alto si elige a quién se contrata.
+
+<Explica concepto="practicas-prohibidas">
+
+Están **prohibidos**, entre otros:
+
+- manipular o aprovecharse de la edad, una discapacidad o la pobreza para causar daño;
+- puntuar a las personas por su comportamiento y tratarlas mal por ello;
+- predecir que alguien cometerá un delito solo por su perfil;
+- hacer bases de caras cogiéndolas en masa de internet o de cámaras;
+- reconocer **emociones en el trabajo o en clase**, salvo por salud o seguridad;
+- que la policía identifique caras en directo en la calle, salvo casos muy graves y con permiso;
+- desde diciembre de 2026, crear imágenes íntimas de alguien sin su permiso.
+
+</Explica>
+
+<Explica concepto="ia-de-alto-riesgo">
+
+Son de **alto riesgo** los usos que pueden cambiar la vida de alguien: **contratar**, evaluar a estudiantes, dar un crédito o una ayuda, la justicia, las fronteras, la biometría, las infraestructuras críticas y los productos con normas de seguridad, como un aparato médico.
+
+Se les pide gestionar los riesgos, datos de calidad, documentación, un registro de lo que hacen, información clara, supervisión humana, y precisión y seguridad comprobadas.
+
+</Explica>
+
+<Explica concepto="obligacion-de-transparencia">
+
+Por **transparencia** hay que:
+
+- avisar de que se habla con una IA, si no es evidente;
+- decir que una ultrafalsificación lo es;
+- poner en lo generado una marca que pueda leer una máquina.
+
+</Explica>
+
+El reglamento distingue a quien **hace** el sistema (el **proveedor**) de quien lo **usa** en su trabajo (el **responsable del despliegue**). Los dos tienen obligaciones. Los grandes modelos generales, como los del tema 24, tienen además las suyas: documentarlos y publicar un resumen de con qué se han entrenado.
+
+| Desde | Se aplica |
+|---|---|
+| febrero de 2025 | prohibiciones y formación de quien usa la IA |
+| agosto de 2025 | modelos generales |
+| agosto de 2026 | transparencia |
+| diciembre de 2027 | alto riesgo por su uso (contratar, evaluar…) |
+| agosto de 2028 | alto riesgo dentro de productos |
+
+Las dos últimas fechas se retrasaron en 2026. Las multas por usar algo prohibido llegan a $35$ millones de euros o al $7 \%$ de lo que factura la empresa en el mundo, lo que sea **mayor**; en las pequeñas, lo que sea menor. En España vigila sobre todo la **AESIA**, la agencia de supervisión de la IA, y hay una ley propia en trámite.
+
+<Explica concepto="decision-automatizada">
+
+El RGPD da ya un derecho: que una decisión importante sobre ti **no la tome solo una máquina**. Hay excepciones (un contrato que lo necesita, una ley, tu permiso), pero incluso con un contrato o tu permiso puedes pedir que intervenga una **persona**, dar tu opinión y reclamar.
+
+</Explica>
+
+## Las cinco ideas del museo
+
+| Idea | Qué se hace |
+|---|---|
+| Elegir a quién va al curso | **Alto riesgo.** El programa solo ordena las solicitudes; decide una persona, se mide por barrios y se puede reclamar. |
+| Reconocer la cara de cada visitante | **No.** Son datos muy protegidos y no hacen falta: se ponen contadores en las puertas. |
+| Medir si el personal está contento | **Prohibido.** Se pregunta, que además funciona mejor. |
+| El asistente en la web | **Transparencia.** "Soy un programa y puedo equivocarme." |
+| Tilo recomienda un recorrido | **Riesgo mínimo.** Adelante. |
+
+Empezamos la asignatura preguntando si una máquina puede pensar. La acabamos con una pregunta más útil: qué queremos que haga, y quién responde si se equivoca.
+
+## Para practicar
+
+- Con los datos del curso de guías, ¿a cuántas personas aptas más del Sur habría que elegir para igualar las oportunidades?
+- Busca una variable indirecta de la edad en los datos de una tienda en línea.
+- Piensa en un programa que uses cada día. ¿En qué nivel de riesgo estaría?
+- Un centro médico quiere que una IA ordene las urgencias. Escribe tres cosas que le pedirías.

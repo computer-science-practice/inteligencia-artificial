@@ -1,0 +1,235 @@
+---
+title: 'Topic 25. Bias, ethics and law'
+description: 'When a program decides about people: where bias comes from, how it is measured, what to look after and what European law requires.'
+sidebar:
+  label: '25. Bias, ethics and law'
+  order: 25
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+*Last reviewed: 30 December 2026. Laws change: before applying anything, look at the text in force. This is an introduction, not legal advice.*
+
+The museum's management is delighted with everything we have done and brings five new ideas:
+
+1. a program that chooses who gets a place on the guides' course;
+2. cameras that recognise each visitor's face;
+3. another camera that measures whether the staff are happy;
+4. the assistant of topic 24 answering on the website;
+5. Tilo recommending a route.
+
+All five can be programmed. This topic asks something else: which ones **should** be done, and with what care?
+
+## A program that treats a neighbourhood worse
+
+The program for the places has learnt from the decisions of other years. It is right $80 \%$ of the time with those who come from the North neighbourhood and $76 \%$ with those from the South. It looks fair. We take a closer look, with $100$ applications from each neighbourhood:
+
+| Neighbourhood | suitable, chosen | suitable, not chosen | unsuitable, chosen | unsuitable, not chosen |
+|---|---|---|---|---|
+| North | $45$ | $15$ | $5$ | $35$ |
+| South | $20$ | $20$ | $4$ | $56$ |
+
+Of the $60$ suitable people from the North it chooses $45$; of the $40$ from the South, only $20$. Someone who is good enough has fewer opportunities if they live in the South.
+
+<Explica concepto="sesgo-de-un-modelo">
+
+A model has a **bias** when it makes more mistakes, or worse ones, with a group of people. It usually comes from:
+
+- the **data**: there are few examples of a group;
+- the **answers** it learns from: they copy unfair decisions of the past;
+- what is **measured**: an easy piece of data is used instead of the one that matters;
+- the **use**: it is applied to people or for things other than those intended.
+
+</Explica>
+
+No bad intention is needed. And it can get worse, because today's decisions are tomorrow's data:
+
+<Diagrama nombre="tema-25/vuelta" />
+
+<Explica concepto="variable-indirecta">
+
+Removing the neighbourhood from the data is not enough. A **proxy variable** is another one that gives it away: the postcode, the school, the bus line. The model will use it just the same.
+
+</Explica>
+
+## Measuring whether it is fair
+
+<Explica concepto="medidas-de-equidad">
+
+There are several **fairness measures**. They are calculated for each group and compared:
+
+- **Parity**: the same proportion of each group is chosen.
+- **Equal opportunity**: of the **suitable** people in each group, the same proportion is chosen (the same recall, from topic 18).
+- **Same precision**: of those **chosen** in each group, the same proportion is suitable.
+
+</Explica>
+
+| | North | South |
+|---|---|---|
+| Right answers | $\frac{80}{100} = 0{,}8$ | $\frac{76}{100} = 0{,}76$ |
+| Chosen (parity) | $\frac{50}{100} = 0{,}5$ | $\frac{24}{100} = 0{,}24$ |
+| Suitable, chosen (opportunity) | $\frac{45}{60} = 0{,}75$ | $\frac{20}{40} = 0{,}5$ |
+| Chosen, suitable (precision) | $\frac{45}{50} = 0{,}9$ | $\frac{20}{24} ≈ 0{,}833$ |
+
+```python
+# yes and no: suitable, unsuitable
+groups = {"north": (45, 15, 5, 35), "south": (20, 20, 4, 56)}
+
+for name, (a, b, c, d) in groups.items():
+    total = a + b + c + d
+    chosen = (a + c) / total
+    suitable = a / (a + b)
+    right = (a + d) / total
+    print(name, right, chosen, suitable)
+```
+
+```text
+north 0.8 0.5 0.75
+south 0.76 0.24 0.5
+```
+
+**They cannot all be met at once** if the groups start from different places. A perfect program, one that never failed, would choose $60$ from the North and $40$ from the South: it meets equal opportunity, but not parity. The program does not decide which measure matters: that is a decision for people, and it has to be explained.
+
+Things can be improved at three moments: **before**, with more examples of the group that is missing and better answers; **during**, by penalising the differences in training; and **after**, by reviewing the thresholds and the decisions. And you always have to measure by groups, not only the total.
+
+## Making sure someone can understand it and stop it
+
+<Explica concepto="explicar-un-modelo">
+
+A **black box** is a model that gives a result without showing why, like a deep network. There are two ways forward:
+
+- using a model that can be **read** by itself: a small tree or a few rules;
+- explaining it **from outside**: which data weighed most, or what would have to change for the answer to be different ("with one more course, you would have got in").
+
+</Explica>
+
+If two models are right almost equally often, the one that can be understood is better for deciding about people. An explanation from outside is an approximation: it can fail too.
+
+<Explica concepto="supervision-humana">
+
+With **human oversight**, a person can understand the result, not follow it, correct it and stop the system. It is only useful if they have the time, training and power to disagree.
+
+The danger is **automation bias**: trusting the machine even when there are signs that it is wrong.
+
+</Explica>
+
+Pressing "accept" $300$ times an hour is not oversight.
+
+## Data, copies and deception
+
+<Explica concepto="privacidad-en-la-ia">
+
+**Privacy** is looked after by collecting **only the data that is needed**, for a clear purpose and for just long enough. In Europe the **GDPR** requires it. Health data, or a face used to identify someone, has special protection.
+
+Removing the name is not always enough: the postcode, the date of birth and the sex, together, often point to a single person.
+
+</Explica>
+
+To know how many people are in a room, a counter at the door is enough. There is no need to know who they are. And what is pasted into an assistant on the internet leaves the museum: nobody's data goes there.
+
+<Explica concepto="derechos-de-autor-e-ia">
+
+Generative models are trained with other people's works. In the European Union, texts and images that are accessed lawfully can be analysed, unless their owners have **reserved** that right. In Spain only a **person** can be an author, so an image made without any human creative contribution has no authorship to protect.
+
+</Explica>
+
+Many cases are in the courts. The prudent thing: look at the tool's licence, do not ask for copies of a protected work and say what was made with AI.
+
+<Explica concepto="contenido-sintetico">
+
+A **deepfake** is an image, audio or video made or changed with AI that looks real: somebody saying something they never said. What helps against them: **marks** that say where a file comes from, checking the source and, if they ask for money or haste, calling by another means.
+
+</Explica>
+
+## What it costs
+
+<Explica concepto="impacto-de-la-ia">
+
+AI changes **jobs**: it usually does some of the tasks of a trade, not the whole trade, and it creates others. Training and using large models consumes a lot of **electricity and water**. And few companies have the data and the computers to make them. All of that is a decision too: often a small model is enough, or none.
+
+</Explica>
+
+## What the law says
+
+<Explica concepto="reglamento-de-ia">
+
+The European Union's **Artificial Intelligence Act** (Regulation 2024/1689) sets more obligations the greater the **risk** of the use, not of the technique:
+
+- **unacceptable**: it is prohibited;
+- **high**: it is allowed with many conditions;
+- **transparency**: people have to be told;
+- **minimal**: it adds no obligations.
+
+</Explica>
+
+The same neural network can be of minimal risk if it recommends music and of high risk if it chooses who is hired.
+
+<Explica concepto="practicas-prohibidas">
+
+Among others, these are **prohibited**:
+
+- manipulating people or taking advantage of age, disability or poverty to cause harm;
+- scoring people for their behaviour and treating them badly because of it;
+- predicting that somebody will commit a crime only from their profile;
+- building databases of faces by collecting them in bulk from the internet or cameras;
+- recognising **emotions at work or in class**, except for health or safety;
+- the police identifying faces live in the street, except in very serious cases and with permission;
+- since December 2026, creating intimate images of someone without their permission.
+
+</Explica>
+
+<Explica concepto="ia-de-alto-riesgo">
+
+Uses that can change somebody's life are **high risk**: **hiring**, assessing students, granting a loan or a benefit, justice, borders, biometrics, critical infrastructure and products with safety rules, such as a medical device.
+
+They are required to manage the risks, have good-quality data, documentation, a record of what they do, clear information, human oversight, and proven accuracy and security.
+
+</Explica>
+
+<Explica concepto="obligacion-de-transparencia">
+
+**Transparency** means you have to:
+
+- tell people that they are talking to an AI, if it is not obvious;
+- say that a deepfake is one;
+- put a mark that a machine can read in what is generated.
+
+</Explica>
+
+The act distinguishes whoever **makes** the system (the **provider**) from whoever **uses** it in their work (the **deployer**). Both have obligations. Large general-purpose models, such as those of topic 24, also have their own: documenting them and publishing a summary of what they were trained with.
+
+| From | What applies |
+|---|---|
+| February 2025 | prohibitions and training of those who use AI |
+| August 2025 | general-purpose models |
+| August 2026 | transparency |
+| December 2027 | high risk because of its use (hiring, assessing…) |
+| August 2028 | high risk inside products |
+
+The last two dates were postponed in 2026. Fines for using something prohibited go up to $35$ million euros or $7 \%$ of the company's worldwide turnover, whichever is **higher**; for small ones, whichever is lower. In Spain the main supervisor is **AESIA**, the AI supervision agency, and a national law is going through parliament.
+
+<Explica concepto="decision-automatizada">
+
+The GDPR already gives a right: that an important decision about you **is not made by a machine alone**. There are exceptions (a contract that needs it, a law, your permission), but even with a contract or your permission you can ask for a **person** to step in, give your opinion and complain.
+
+</Explica>
+
+## The museum's five ideas
+
+| Idea | What is done |
+|---|---|
+| Choosing who goes on the course | **High risk.** The program only sorts the applications; a person decides, it is measured by neighbourhood and people can complain. |
+| Recognising each visitor's face | **No.** It is highly protected data and it is not needed: counters are put on the doors. |
+| Measuring whether the staff are happy | **Prohibited.** People are asked, which also works better. |
+| The assistant on the website | **Transparency.** "I am a program and I can make mistakes." |
+| Tilo recommends a route | **Minimal risk.** Go ahead. |
+
+We started the subject by asking whether a machine can think. We end it with a more useful question: what we want it to do, and who answers for it if it goes wrong.
+
+## To practise
+
+- With the data of the guides' course, how many more suitable people from the South would have to be chosen to equalise opportunity?
+- Find a proxy variable for age in the data of an online shop.
+- Think of a program you use every day. What level of risk would it be at?
+- A medical centre wants an AI to sort emergencies. Write three things you would ask of it.
