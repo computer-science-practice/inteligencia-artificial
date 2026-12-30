@@ -1,0 +1,247 @@
+---
+title: 'Tema 24. IA generativa y modelos de lenguaje'
+description: 'Cómo escribe una máquina: adivinar la palabra siguiente, la atención y los transformadores, por qué se inventa cosas y cómo se le ayuda a no hacerlo.'
+sidebar:
+  label: '24. IA generativa y modelos de lenguaje'
+  order: 24
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+El museo prueba un asistente nuevo. Vera le pregunta quién pintó `Niebla` y contesta enseguida: "`Niebla` la pintó Tomás Arce en 1931, durante un viaje a la costa". Suena muy bien. Pero en la ficha del museo ese dato está en blanco, y nadie ha oído hablar de Tomás Arce.
+
+El programa no miente: hace justo lo que ha aprendido a hacer. Para entenderlo hay que ver **cómo escribe**.
+
+## Máquinas que crean
+
+<Explica concepto="ia-generativa">
+
+La **IA generativa** aprende cómo son unos ejemplos (textos, imágenes, sonidos, programas) y crea otros **nuevos** que se les parecen. Un clasificador dice si una foto es de un gato; un modelo generativo dibuja un gato que no existe.
+
+</Explica>
+
+Empezamos por el texto.
+
+## Adivinar la palabra siguiente
+
+<Explica concepto="modelo-de-lenguaje">
+
+Un **modelo de lenguaje** da una probabilidad a cada palabra que puede venir **a continuación** de un texto. Para escribir, elige una, la añade al final y vuelve a empezar con el texto un poco más largo.
+
+</Explica>
+
+El más sencillo se hace contando. Estas son las notas de una guía del museo: "la sala está abierta. la sala está cerrada. la tienda está abierta". Después de "la" viene dos veces "sala" y una "tienda":
+
+<Diagrama nombre="tema-24/siguiente" />
+
+La probabilidad de una frase es el **producto** de las de sus pasos. Empezando por "la":
+
+$$
+P(\text{la tienda está cerrada}) = \frac{1}{3} · 1 · \frac{1}{3} = \frac{1}{9}
+$$
+
+
+Esa frase no está en las notas. El modelo la ha creado juntando trozos, y es correcta en español. Pero, ¿está cerrada la tienda? El modelo **no lo sabe**: solo sabe que la frase es probable.
+
+```python
+from collections import Counter
+
+texto = ("la sala está abierta . "
+         "la sala está cerrada . "
+         "la tienda está abierta .")
+palabras = texto.split()
+sigue = {}
+for a, b in zip(palabras, palabras[1:]):
+    sigue.setdefault(a, Counter())[b] += 1
+
+frase = "la tienda está cerrada".split()
+p = 1
+for a, b in zip(frase, frase[1:]):
+    cuentas = sigue[a]
+    p *= cuentas[b] / sum(cuentas.values())
+print(dict(sigue["la"]))
+print(round(p, 3))
+```
+
+```text
+{'sala': 2, 'tienda': 1}
+0.111
+```
+
+Mirar solo la palabra anterior es poco. En "abrí el paraguas porque empezaba a…", lo que da la pista es "paraguas", que está lejos. Y contar trozos largos no sirve: casi ninguno se repite. Hace falta una **red neuronal**, y para eso hay que convertir las palabras en números.
+
+## De palabras a números
+
+<Explica concepto="token">
+
+Un **token** es cada trozo en que se corta el texto: una palabra corta, una parte de una larga o un signo. "Inexplicable", por ejemplo, podría quedar en "in", "explic" y "able". El modelo solo conoce una lista fija de tokens, y con trozos puede formar palabras que no ha visto nunca.
+
+</Explica>
+
+Por eso a estos modelos les cuesta contar las letras de una palabra: no ven letras, ven trozos.
+
+<Explica concepto="vector-de-una-palabra">
+
+Cada token se convierte en un **vector** (*embedding*): una lista de números que se **aprende** al entrenar. Los que salen en frases parecidas acaban con vectores parecidos. El parecido se mide con el **coseno** del ángulo que forman:
+
+$$
+\cos(a, b) = \frac{a_1 b_1 + a_2 b_2 + …}{\lvert a \rvert \, \lvert b \rvert}
+$$
+
+Vale $1$ si apuntan al mismo sitio y $0$ si no tienen nada que ver.
+
+</Explica>
+
+Los de verdad tienen cientos o miles de números. Con dos: cuadro $(4; 3)$, escultura $(3; 4)$ y lluvia $(-3; 4)$, todos de longitud $5$.
+
+- Cuadro y escultura: $\frac{4 · 3 + 3 · 4}{5 · 5} = \frac{24}{25} = 0{,}96$. Muy parecidas.
+- Cuadro y lluvia: $\frac{4 · (-3) + 3 · 4}{25} = 0$.
+
+
+## Fijarse en lo que importa
+
+"El cartel tapa la puerta porque es enorme." ¿Qué es enorme? El cartel. Para entender "enorme" hay que mirar a otra palabra, y no a la de al lado.
+
+<Explica concepto="atencion">
+
+Con la **atención**, cada token mira a los demás y se queda con más información de los que le importan:
+
+1. cada token tiene tres vectores: una **pregunta** $q$ (qué busca), una **clave** $k$ (qué ofrece) y un **valor** $v$ (lo que aporta);
+2. se multiplica la pregunta por cada clave: sale una nota alta si encajan;
+3. **softmax** convierte las notas en pesos que suman $1$;
+4. el resultado es la media de los valores con esos pesos.
+
+</Explica>
+
+La pregunta de "enorme" es $q = (2; 1)$:
+
+| Token | $k$ | $v$ | nota $q · k$ | peso |
+|---|---|---|---|---|
+| cartel | $(1; 0)$ | $(4; 0)$ | $2$ | $0{,}665$ |
+| tapa | $(-1; 2)$ | $(0; 0)$ | $0$ | $0{,}09$ |
+| puerta | $(0; 1)$ | $(0; 4)$ | $1$ | $0{,}245$ |
+
+
+El resultado es aproximadamente $(2{,}66; 0{,}98)$: sobre todo cartel, con algo de puerta. Los números de $q$, $k$ y $v$ no los pone nadie; los aprende la red. En la práctica las notas se dividen antes por la raíz del número de componentes de $k$, para que no se disparen.
+
+
+<Explica concepto="transformador">
+
+Un **transformador** (*transformer*, 2017) es una red profunda hecha de bloques iguales. Cada bloque tiene **atención**, que mezcla información entre los tokens, y una **red neuronal** normal, que trabaja con cada token por separado. Mira todos los tokens **a la vez**, así que se añade a cada vector su **posición** para no perder el orden.
+
+</Explica>
+
+<Diagrama nombre="tema-24/transformador" />
+
+Las redes recurrentes del tema 21 leían palabra a palabra y olvidaban el principio. El transformador lo ve todo de golpe, y eso se reparte muy bien entre muchos procesadores. Los **grandes modelos de lenguaje** (LLM) son transformadores con miles de millones de pesos, entrenados con una cantidad enorme de texto.
+
+<Explica concepto="ventana-de-contexto">
+
+La **ventana de contexto** es el máximo de tokens que el modelo puede tener delante a la vez: las instrucciones, la conversación, los documentos y lo que va escribiendo. Lo que queda fuera, para él no existe.
+
+</Explica>
+
+## Las tres maneras de aprender, juntas
+
+<Explica concepto="entrenar-un-modelo-de-lenguaje">
+
+Un asistente se entrena por fases:
+
+1. **Preentrenamiento**: adivina el token siguiente en muchísimo texto. No hace falta que nadie etiquete nada: la respuesta es el propio texto. Se llama aprendizaje **autosupervisado**.
+2. **Ajuste** (*fine-tuning*): ve ejemplos de preguntas con buenas respuestas. Es aprendizaje supervisado.
+3. **Preferencias**: escribe varias respuestas y se premian las que prefieren las personas. Es aprendizaje por refuerzo (RLHF).
+
+</Explica>
+
+En la primera fase, la pérdida es la entropía cruzada del tema 21: si daba $0{,}5$ al token que venía de verdad, $-\ln 0{,}5 ≈ 0{,}693$; si le daba $0{,}01$, $4{,}605$.
+
+
+Solo con la primera fase, a la pregunta "¿A qué hora cierra el museo?" podría contestar con otra pregunta, porque en internet las preguntas suelen ir en listas. Las otras dos le enseñan a **ayudar**.
+
+## Elegir con más o menos azar
+
+La red da una nota $z$ a cada token. ¿Se coge siempre el de más probabilidad? Los textos salen correctos y aburridos.
+
+<Explica concepto="temperatura">
+
+La **temperatura** $T$ divide las notas antes de softmax:
+
+$$
+p_i = \frac{e^{z_i / T}}{\sum_j e^{z_j / T}}
+$$
+
+Con $T$ **baja**, casi siempre sale el más probable. Con $T$ **alta**, las probabilidades se igualan y hay más variedad y más errores.
+
+</Explica>
+
+Con las notas $2$, $1$ y $0$:
+
+| $T$ | primero | segundo | tercero |
+|---|---|---|---|
+| $0{,}5$ | $0{,}867$ | $0{,}117$ | $0{,}016$ |
+| $1$ | $0{,}665$ | $0{,}245$ | $0{,}09$ |
+| $2$ | $0{,}506$ | $0{,}307$ | $0{,}186$ |
+
+
+Para sacar un dato de un documento conviene una temperatura baja; para buscar ideas de nombres, una más alta. El orden entre los tokens no cambia nunca, solo la distancia. Y como se elige al azar, la misma pregunta puede tener respuestas distintas.
+
+## Por qué se inventa cosas
+
+<Explica concepto="alucinacion">
+
+Una **alucinación** es una respuesta que suena bien y es falsa: un dato, una cita o un enlace que no existen. El modelo busca lo **probable**, no lo **verdadero**, y escribe con la misma seguridad lo que sabe y lo que no.
+
+</Explica>
+
+Es lo que le ha pasado con `Niebla`. Después de "la pintó" suele venir un nombre, y ha puesto uno que quedaba bien. Bajar la temperatura no lo arregla: el nombre más probable puede ser igual de falso.
+
+Hay más señales de peligro: datos muy concretos sin fuente, temas de los que hay poco escrito, cosas que han pasado **después** de entrenarlo y cuentas largas.
+
+## Ayudarle a acertar
+
+<Explica concepto="instrucciones-a-un-modelo">
+
+Lo que se le escribe al modelo se llama **instrucción** (*prompt*). Funciona mejor si dice qué se quiere, para quién y en qué formato, da los datos necesarios, pone uno o dos **ejemplos** y permite contestar "no lo sé".
+
+</Explica>
+
+Los ejemplos de la instrucción no cambian los pesos de la red: solo sirven en esa conversación.
+
+<Explica concepto="buscar-antes-de-responder">
+
+Con la **generación aumentada con búsqueda** (RAG), antes de contestar se **buscan** los documentos que tratan de la pregunta y se ponen en la instrucción. El modelo responde a partir de ellos y dice de dónde lo ha sacado:
+
+1. los documentos se cortan en trozos y se calcula el vector de cada uno;
+2. se calcula el vector de la pregunta;
+3. se cogen los trozos con el coseno más alto;
+4. se le dan al modelo junto con la pregunta.
+
+</Explica>
+
+Para cambiar un dato basta con cambiar el documento, sin volver a entrenar. Pero si la búsqueda trae el trozo que no es, la respuesta también saldrá mal.
+
+Un modelo también puede **usar herramientas**: pedir una cuenta a una calculadora, una consulta a una base de datos o una búsqueda. Un programa las ejecuta y le devuelve el resultado. Con herramientas y un objetivo, vuelve a ser un **agente**, como los del tema 1: percibe, decide y actúa.
+
+## Dibujar quitando ruido
+
+<Explica concepto="difusion">
+
+Un modelo de **difusión** aprende a **quitar ruido**. Para entrenarlo se cogen imágenes, se les añade ruido poco a poco y la red aprende a adivinar qué ruido se ha añadido. Para crear una imagen se empieza con **ruido puro** y se va limpiando en muchos pasos, guiado por la descripción escrita.
+
+</Explica>
+
+Como empieza con un ruido distinto, cada vez sale una imagen distinta. Antes se usaron mucho las **redes antagónicas** (GAN): una red crea imágenes, otra intenta descubrir cuáles son falsas, y las dos mejoran compitiendo.
+
+## El asistente aprende a decir "no lo sé"
+
+El museo le da al asistente sus fichas, con una búsqueda, y una instrucción: "Contesta solo con lo que diga la ficha. Si no lo dice, dilo". Vera repite la pregunta. "En la ficha de `Niebla` no consta quién la pintó. Es una acuarela y admite $50$ lux."
+
+La respuesta es menos bonita que la de Tomás Arce, y mucho mejor. Alguien del museo sigue mirando de vez en cuando lo que contesta: las fichas ayudan, pero no lo garantizan.
+
+## Para practicar
+
+- Con las notas de la guía, calcula la probabilidad de "la sala está cerrada" empezando por "la".
+- Escribe tres frases cortas tuyas, cuenta qué palabra sigue a cuál e inventa una frase nueva con ese modelo.
+- Pide a un asistente que te hable de alguien que no existe. ¿Lo reconoce o se lo inventa?
+- ¿Qué temperatura pondrías para resumir un contrato? ¿Y para inventar el nombre de una exposición?

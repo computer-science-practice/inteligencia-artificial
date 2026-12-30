@@ -1,0 +1,6 @@
+nombre: { es: "Alucinación", en: "Hallucination" }
+tipo: definicion
+definicion:
+  es: "Una respuesta que suena bien y es falsa: el modelo busca lo probable, no lo verdadero."
+  en: "An answer that sounds good and is false: the model looks for what is likely, not what is true."
+relacionados: [modelo-de-lenguaje, buscar-antes-de-responder, instrucciones-a-un-modelo]

@@ -1,0 +1,6 @@
+nombre: { es: "Ventana de contexto", en: "Context window" }
+tipo: definicion
+definicion:
+  es: "El máximo de tokens que el modelo puede tener delante a la vez, contando lo que escribe."
+  en: "The maximum number of tokens the model can have in front of it at once, counting what it writes."
+relacionados: [token, instrucciones-a-un-modelo]

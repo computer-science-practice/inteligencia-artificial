@@ -1,0 +1,51 @@
+tipo: conceptos
+descripcion: 'La palabra que sigue a cada una, con su probabilidad: de la, a sala dos tercios y a tienda
+  un tercio; de sala y de tienda, siempre a está; de está, a abierta dos tercios y a cerrada un tercio|The
+  word that follows each one, with its probability: from the, to room two thirds and to shop one third;
+  from room and from shop, always to is; from is, to open two thirds and to closed one third'
+columna: 140
+fila: 80
+nodos:
+  la:
+    en:
+    - 0
+    - 0.5
+    nombre: la|the
+    forma: ovalo
+  sala:
+    en:
+    - 1
+    - 0
+    nombre: sala|room
+    forma: ovalo
+  tienda:
+    en:
+    - 1
+    - 1
+    nombre: tienda|shop
+    forma: ovalo
+  esta:
+    en:
+    - 2
+    - 0.5
+    nombre: está|is
+    forma: ovalo
+  abierta:
+    en:
+    - 3
+    - 0
+    nombre: abierta|open
+    forma: ovalo
+  cerrada:
+    en:
+    - 3
+    - 1
+    nombre: cerrada|closed
+    forma: ovalo
+arcos:
+- 'la -> sala: 2/3'
+- 'la -> tienda: 1/3'
+- 'sala -> esta: 1'
+- 'tienda -> esta: 1'
+- 'esta -> abierta: 2/3'
+- 'esta -> cerrada: 1/3'

@@ -1,0 +1,11 @@
+nombre: { es: "Vector de una palabra", en: "Word vector" }
+tipo: definicion
+definicion:
+  es: "Lista de números que se aprende; las palabras que se usan de forma parecida tienen vectores parecidos."
+  en: "A list of numbers that is learnt; words used in a similar way have similar vectors."
+formula: "\\cos(a, b) = \\dfrac{a · b}{\\lvert a \\rvert \\, \\lvert b \\rvert}"
+alias: { es: ["Embedding", "coseno"], en: ["Embedding", "cosine"] }
+relacionados: [token, atencion, buscar-antes-de-responder]
+errores:
+  - es: "Olvidar dividir entre las longitudes de los dos vectores."
+    en: "Forgetting to divide by the lengths of the two vectors."

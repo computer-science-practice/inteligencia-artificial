@@ -1,0 +1,46 @@
+tipo: conceptos
+descripcion: El texto se corta en tokens, que pasan a vectores con su posición; siguen muchos bloques
+  de atención y red neuronal, y al final softmax da la probabilidad de cada token siguiente, que se añade
+  al texto|The text is cut into tokens, which become vectors with their position; many blocks of attention
+  and neural network follow, and at the end softmax gives the probability of each next token, which is
+  added to the text
+columna: 150
+fila: 85
+nodos:
+  texto:
+    en:
+    - 0
+    - 0
+    nombre: tokens
+  vectores:
+    en:
+    - 1
+    - 0
+    nombre: vectores|vectors
+  atencion:
+    en:
+    - 2
+    - 0
+    nombre: atención|attention
+  red:
+    en:
+    - 2
+    - 1
+    nombre: red neuronal|neural network
+  softmax:
+    en:
+    - 1
+    - 1
+    nombre: softmax
+  siguiente:
+    en:
+    - 0
+    - 1
+    nombre: token siguiente|next token
+arcos:
+- texto -> vectores
+- vectores -> atencion
+- 'atencion -> red: bloque × N|block × N'
+- red -> softmax
+- softmax -> siguiente
+- 'siguiente -> texto: se añade|added'

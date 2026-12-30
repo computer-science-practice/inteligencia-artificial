@@ -1,0 +1,6 @@
+nombre: { es: "Token", en: "Token" }
+tipo: definicion
+definicion:
+  es: "Cada trozo en que se corta el texto: una palabra, una parte de una palabra o un signo."
+  en: "Each piece the text is cut into: a word, part of a word or a punctuation mark."
+relacionados: [vector-de-una-palabra, ventana-de-contexto, modelo-de-lenguaje]

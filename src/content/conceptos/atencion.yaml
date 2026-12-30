@@ -1,0 +1,8 @@
+nombre: { es: "Atención", en: "Attention" }
+tipo: metodo
+definicion:
+  es: "Cada token mezcla información de los demás, con más peso para los que encajan con lo que busca."
+  en: "Each token mixes information from the others, with more weight for those that fit what it is looking for."
+formula: "\\text{peso}_i = \\text{softmax}(q · k_i) || \\text{weight}_i = \\text{softmax}(q · k_i)"
+alias: { es: ["Pregunta, clave y valor"], en: ["Query, key and value"] }
+relacionados: [transformador, softmax, vector-de-una-palabra]

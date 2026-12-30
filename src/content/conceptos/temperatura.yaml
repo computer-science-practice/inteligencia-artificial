@@ -1,0 +1,10 @@
+nombre: { es: "Temperatura", en: "Temperature" }
+tipo: definicion
+definicion:
+  es: "Regula el azar al elegir el token: baja, casi siempre el más probable; alta, más variedad."
+  en: "It sets how random the choice of token is: low, almost always the most likely one; high, more variety."
+formula: "p_i = \\dfrac{e^{z_i / T}}{\\sum_j e^{z_j / T}}"
+relacionados: [modelo-de-lenguaje, softmax, alucinacion]
+errores:
+  - es: "Creer que con una temperatura baja no se inventa nada."
+    en: "Believing that with a low temperature nothing is made up."

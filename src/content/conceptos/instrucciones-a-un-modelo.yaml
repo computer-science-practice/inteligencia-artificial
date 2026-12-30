@@ -1,0 +1,10 @@
+nombre: { es: "Instrucciones a un modelo", en: "Prompting a model" }
+tipo: definicion
+definicion:
+  es: "Lo que se le escribe: qué se quiere, para quién, con qué datos y ejemplos, y qué hacer si no lo sabe."
+  en: "What is written to it: what is wanted, for whom, with what data and examples, and what to do if it does not know."
+alias: { es: ["Prompt"], en: ["Prompt"] }
+relacionados: [ventana-de-contexto, alucinacion]
+errores:
+  - es: "Creer que los ejemplos de una conversación cambian los pesos del modelo."
+    en: "Believing that the examples in a conversation change the weights of the model."

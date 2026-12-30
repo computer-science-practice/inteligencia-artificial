@@ -1,0 +1,9 @@
+nombre: { es: "Modelo de lenguaje", en: "Language model" }
+tipo: definicion
+definicion:
+  es: "Da una probabilidad a cada palabra que puede venir a continuación de un texto."
+  en: "It gives a probability to each word that may come next in a text."
+relacionados: [token, transformador, temperatura, entrenar-un-modelo-de-lenguaje]
+errores:
+  - es: "Creer que consulta una base de datos: escribe lo que es probable."
+    en: "Believing that it looks things up in a database: it writes what is likely."

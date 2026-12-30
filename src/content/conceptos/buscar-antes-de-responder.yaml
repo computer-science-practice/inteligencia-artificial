@@ -1,0 +1,6 @@
+nombre: { es: "Buscar antes de responder (RAG)", en: "Retrieval-augmented generation (RAG)" }
+tipo: metodo
+definicion:
+  es: "Buscar los documentos que tratan de la pregunta y dárselos al modelo para que responda con ellos."
+  en: "Finding the documents about the question and giving them to the model so that it answers from them."
+relacionados: [alucinacion, vector-de-una-palabra, ventana-de-contexto]

@@ -1,0 +1,7 @@
+nombre: { es: "Transformador", en: "Transformer" }
+tipo: definicion
+definicion:
+  es: "Red profunda de bloques con atención y una red neuronal, que mira todos los tokens a la vez."
+  en: "A deep network of blocks with attention and a neural network, which looks at all the tokens at once."
+alias: { es: ["Transformer", "gran modelo de lenguaje (LLM)"], en: ["Large language model (LLM)"] }
+relacionados: [atencion, modelo-de-lenguaje, aprendizaje-profundo]

@@ -1,0 +1,6 @@
+nombre: { es: "IA generativa", en: "Generative AI" }
+tipo: definicion
+definicion:
+  es: "Aprende cómo son unos ejemplos y crea otros nuevos que se les parecen."
+  en: "It learns what some examples are like and creates new ones that resemble them."
+relacionados: [modelo-de-lenguaje, difusion]

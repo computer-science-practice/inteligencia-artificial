@@ -1,0 +1,7 @@
+nombre: { es: "Difusión", en: "Diffusion" }
+tipo: metodo
+definicion:
+  es: "Crea una imagen empezando con ruido puro y quitándolo paso a paso, guiada por una descripción."
+  en: "It creates an image starting with pure noise and removing it step by step, guided by a description."
+alias: { es: ["Redes antagónicas (GAN)"], en: ["Adversarial networks (GANs)"] }
+relacionados: [ia-generativa]

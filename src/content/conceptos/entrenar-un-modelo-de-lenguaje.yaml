@@ -1,0 +1,7 @@
+nombre: { es: "Entrenar un modelo de lenguaje", en: "Training a language model" }
+tipo: metodo
+definicion:
+  es: "Preentrenar adivinando el token siguiente, ajustar con buenas respuestas y premiar las que se prefieren."
+  en: "Pre-training by guessing the next token, fine-tuning with good answers and rewarding the preferred ones."
+alias: { es: ["Preentrenamiento", "ajuste fino", "RLHF"], en: ["Pre-training", "fine-tuning", "RLHF"] }
+relacionados: [modelo-de-lenguaje, tipos-de-aprendizaje, aprendizaje-por-refuerzo]

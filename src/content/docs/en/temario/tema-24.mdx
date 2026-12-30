@@ -1,0 +1,241 @@
+---
+title: 'Topic 24. Generative AI and language models'
+description: 'How a machine writes: guessing the next word, attention and transformers, why it makes things up and how to help it not to.'
+sidebar:
+  label: '24. Generative AI and language models'
+  order: 24
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+The museum is trying out a new assistant. Vera asks it who painted `Niebla` and it answers straight away: "`Niebla` was painted by Tomás Arce in 1931, during a trip to the coast". It sounds very good. But that piece of data is blank on the museum's card, and nobody has heard of Tomás Arce.
+
+The program is not lying: it does exactly what it has learnt to do. To understand it, we have to see **how it writes**.
+
+## Machines that create
+
+<Explica concepto="ia-generativa">
+
+**Generative AI** learns what some examples are like (texts, images, sounds, programs) and creates **new** ones that resemble them. A classifier says whether a photo shows a cat; a generative model draws a cat that does not exist.
+
+</Explica>
+
+We start with text.
+
+## Guessing the next word
+
+<Explica concepto="modelo-de-lenguaje">
+
+A **language model** gives a probability to each word that may come **next** in a text. To write, it chooses one, adds it at the end and starts again with a slightly longer text.
+
+</Explica>
+
+The simplest one is made by counting. These are the notes of one of the museum's guides: "the room is open. the room is closed. the shop is open". After "the" comes "room" twice and "shop" once:
+
+<Diagrama nombre="tema-24/siguiente" />
+
+The probability of a sentence is the **product** of those of its steps. Starting from "the":
+
+$$
+P(\text{the shop is closed}) = \frac{1}{3} · 1 · \frac{1}{3} = \frac{1}{9}
+$$
+
+That sentence is not in the notes. The model has created it by joining pieces, and it is correct English. But is the shop closed? The model **does not know**: it only knows that the sentence is likely.
+
+```python
+from collections import Counter
+
+text = ("the room is open . "
+         "the room is closed . "
+         "the shop is open .")
+words = text.split()
+follows = {}
+for a, b in zip(words, words[1:]):
+    follows.setdefault(a, Counter())[b] += 1
+
+sentence = "the shop is closed".split()
+p = 1
+for a, b in zip(sentence, sentence[1:]):
+    counts = follows[a]
+    p *= counts[b] / sum(counts.values())
+print(dict(follows["the"]))
+print(round(p, 3))
+```
+
+```text
+{'room': 2, 'shop': 1}
+0.111
+```
+
+Looking only at the previous word is not much. In "I opened my umbrella because it was starting to…", the clue is "umbrella", which is far away. And counting long pieces is no use: hardly any of them is ever repeated. A **neural network** is needed, and for that words have to be turned into numbers.
+
+## From words to numbers
+
+<Explica concepto="token">
+
+A **token** is each of the pieces the text is cut into: a short word, part of a long one or a punctuation mark. "Unexplainable", for example, could become "un", "explain" and "able". The model only knows a fixed list of tokens, and with pieces it can form words it has never seen.
+
+</Explica>
+
+That is why these models find it hard to count the letters of a word: they do not see letters, they see pieces.
+
+<Explica concepto="vector-de-una-palabra">
+
+Each token is turned into a **vector** (an *embedding*): a list of numbers that is **learnt** during training. Those that appear in similar sentences end up with similar vectors. The similarity is measured with the **cosine** of the angle between them:
+
+$$
+\cos(a, b) = \frac{a_1 b_1 + a_2 b_2 + …}{\lvert a \rvert \, \lvert b \rvert}
+$$
+
+It is $1$ if they point the same way and $0$ if they have nothing to do with each other.
+
+</Explica>
+
+The real ones have hundreds or thousands of numbers. With two: picture $(4; 3)$, sculpture $(3; 4)$ and rain $(-3; 4)$, all of length $5$.
+
+- Picture and sculpture: $\frac{4 · 3 + 3 · 4}{5 · 5} = \frac{24}{25} = 0,96$. Very similar.
+- Picture and rain: $\frac{4 · (-3) + 3 · 4}{25} = 0$.
+
+## Paying attention to what matters
+
+"The sign covers the door because it is huge." What is huge? The sign. To understand "huge" you have to look at another word, and not at the one next to it.
+
+<Explica concepto="atencion">
+
+With **attention**, each token looks at the others and takes more information from those that matter to it:
+
+1. each token has three vectors: a **query** $q$ (what it is looking for), a **key** $k$ (what it offers) and a **value** $v$ (what it contributes);
+2. the query is multiplied by each key: the score is high if they fit;
+3. **softmax** turns the scores into weights that add up to $1$;
+4. the result is the average of the values with those weights.
+
+</Explica>
+
+The query of "huge" is $q = (2; 1)$:
+
+| Token | $k$ | $v$ | score $q · k$ | weight |
+|---|---|---|---|---|
+| sign | $(1; 0)$ | $(4; 0)$ | $2$ | $0,665$ |
+| covers | $(-1; 2)$ | $(0; 0)$ | $0$ | $0,09$ |
+| door | $(0; 1)$ | $(0; 4)$ | $1$ | $0,245$ |
+
+The result is approximately $(2,66; 0,98)$: mostly sign, with a little door. Nobody sets the numbers in $q$, $k$ and $v$; the network learns them. In practice the scores are first divided by the square root of the number of components of $k$, so that they do not shoot up.
+
+<Explica concepto="transformador">
+
+A **transformer** (2017) is a deep network made of identical blocks. Each block has **attention**, which mixes information between tokens, and an ordinary **neural network**, which works on each token separately. It looks at all the tokens **at once**, so its **position** is added to each vector in order not to lose the order.
+
+</Explica>
+
+<Diagrama nombre="tema-24/transformador" />
+
+The recurrent networks of topic 21 read word by word and forgot the beginning. The transformer sees everything at once, and that is easy to share out among many processors. **Large language models** (LLMs) are transformers with billions of weights, trained on an enormous amount of text.
+
+<Explica concepto="ventana-de-contexto">
+
+The **context window** is the maximum number of tokens the model can have in front of it at once: the instructions, the conversation, the documents and what it is writing. What is left out does not exist for it.
+
+</Explica>
+
+## The three ways of learning, together
+
+<Explica concepto="entrenar-un-modelo-de-lenguaje">
+
+An assistant is trained in stages:
+
+1. **Pre-training**: it guesses the next token in a huge amount of text. Nobody needs to label anything: the answer is the text itself. It is called **self-supervised** learning.
+2. **Fine-tuning**: it sees examples of questions with good answers. It is supervised learning.
+3. **Preferences**: it writes several answers and those people prefer are rewarded. It is reinforcement learning (RLHF).
+
+</Explica>
+
+In the first stage, the loss is the cross-entropy of topic 21: if it gave $0,5$ to the token that really came next, $-\ln 0,5 ≈ 0,693$; if it gave it $0,01$, $4,605$.
+
+With only the first stage, it might answer the question "What time does the museum close?" with another question, because on the internet questions often come in lists. The other two teach it to **help**.
+
+## Choosing with more or less chance
+
+The network gives a score $z$ to each token. Is the most likely one always chosen? The texts come out correct and boring.
+
+<Explica concepto="temperatura">
+
+The **temperature** $T$ divides the scores before softmax:
+
+$$
+p_i = \frac{e^{z_i / T}}{\sum_j e^{z_j / T}}
+$$
+
+With a **low** $T$, the most likely one almost always comes out. With a **high** $T$, the probabilities even out and there is more variety and more mistakes.
+
+</Explica>
+
+With the scores $2$, $1$ and $0$:
+
+| $T$ | first | second | third |
+|---|---|---|---|
+| $0{,}5$ | $0{,}867$ | $0{,}117$ | $0{,}016$ |
+| $1$ | $0{,}665$ | $0{,}245$ | $0{,}09$ |
+| $2$ | $0{,}506$ | $0{,}307$ | $0{,}186$ |
+
+To get a piece of data out of a document a low temperature is best; to look for ideas for names, a higher one. The order of the tokens never changes, only the distance. And since the choice is random, the same question can have different answers.
+
+## Why it makes things up
+
+<Explica concepto="alucinacion">
+
+A **hallucination** is an answer that sounds good and is false: a fact, a quotation or a link that does not exist. The model looks for what is **likely**, not what is **true**, and it writes what it knows and what it does not with the same confidence.
+
+</Explica>
+
+That is what happened with `Niebla`. After "was painted by" there is usually a name, and it put one that fitted. Lowering the temperature does not fix it: the most likely name can be just as false.
+
+There are more warning signs: very specific facts without a source, subjects on which little has been written, things that happened **after** it was trained and long calculations.
+
+## Helping it to be right
+
+<Explica concepto="instrucciones-a-un-modelo">
+
+What you write to the model is called a **prompt**. It works better if it says what is wanted, for whom and in what format, gives the necessary data, includes one or two **examples** and allows the answer "I do not know".
+
+</Explica>
+
+The examples in the prompt do not change the weights of the network: they only work in that conversation.
+
+<Explica concepto="buscar-antes-de-responder">
+
+With **retrieval-augmented generation** (RAG), before answering, the documents about the question are **searched for** and put in the prompt. The model answers from them and says where it got it from:
+
+1. the documents are cut into pieces and the vector of each one is computed;
+2. the vector of the question is computed;
+3. the pieces with the highest cosine are taken;
+4. they are given to the model together with the question.
+
+</Explica>
+
+To change a piece of data it is enough to change the document, without training again. But if the search brings the wrong piece, the answer will be wrong too.
+
+A model can also **use tools**: ask a calculator for a sum, a database for a query, or run a search. A program runs them and gives it back the result. With tools and a goal, it is an **agent** again, like those of topic 1: it perceives, decides and acts.
+
+## Drawing by removing noise
+
+<Explica concepto="difusion">
+
+A **diffusion** model learns to **remove noise**. To train it, images are taken, noise is added to them little by little and the network learns to guess what noise was added. To create an image, it starts with **pure noise** and cleans it in many steps, guided by the written description.
+
+</Explica>
+
+Since it starts with different noise, a different image comes out each time. Before that, **adversarial networks** (GANs) were widely used: one network creates images, another tries to find out which are fake, and both improve by competing.
+
+## The assistant learns to say "I do not know"
+
+The museum gives the assistant its cards, with a search, and a prompt: "Answer only with what the card says. If it does not say it, say so". Vera repeats the question. "The card for `Niebla` does not state who painted it. It is a watercolour and can take $50$ lux."
+
+The answer is less beautiful than the one about Tomás Arce, and much better. Someone at the museum still looks at its answers from time to time: the cards help, but they are no guarantee.
+
+## To practise
+
+- With the guide's notes, work out the probability of "the room is closed" starting from "the".
+- Write three short sentences of your own, count which word follows which and invent a new sentence with that model.
+- Ask an assistant to tell you about somebody who does not exist. Does it admit it or make it up?
+- What temperature would you use to summarise a contract? And to invent the name of an exhibition?
