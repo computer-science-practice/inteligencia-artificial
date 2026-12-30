@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica-consistente
+- heuristica-admisible
+enunciado:
+  es: ¿Verdadero o falso? Toda heurística admisible es consistente.
+  en: True or false? Every admissible heuristic is consistent.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+explicacion:
+  es: Puede no pasarse nunca y, aun así, bajar de golpe entre dos estados vecinos ([[heuristica-consistente|heurística
+    consistente]]).
+  en: It may never overshoot and still drop suddenly between two neighbouring states ([[heuristica-consistente|consistent
+    heuristic]]).

@@ -1,0 +1,60 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- heuristica-dominante
+- heuristica-admisible
+enunciado:
+  es: La tabla da el coste real, $h^*$, y tres heurísticas en los cuatro estados de un problema; el óptimo
+    cuesta $10$. ¿Cuál conviene más a A*?
+  en: The table gives the real cost, $h^*$, and three heuristics in the four states of a problem; the
+    optimum costs $10$. Which is best for A*?
+columnas:
+- es: Heurística
+  en: Heuristic
+- S
+- A
+- B
+- G
+- es: Admisible (sí/no)
+  en: Admissible (yes/no)
+- es: La mejor (sí/no)
+  en: The best (yes/no)
+filas:
+- - h*
+  - '10'
+  - '7'
+  - '4'
+  - '0'
+  - '-'
+  - '-'
+- - h1
+  - '6'
+  - '5'
+  - '2'
+  - '0'
+  - ?sí|si|yes
+  - ?no
+- - h2
+  - '8'
+  - '7'
+  - '3'
+  - '0'
+  - ?sí|si|yes
+  - ?sí|si|yes
+- - h3
+  - '9'
+  - '8'
+  - '4'
+  - '0'
+  - ?no
+  - ?no
+casillas: texto
+titulos: true
+pistas:
+- es: Tacha primero las que se pasan en algún estado.
+  en: First cross out those that overshoot in some state.
+- es: Entre las que quedan, mira cuál domina.
+  en: Among those left, see which one dominates.
+explicacion:
+  es: '$h_3$ se pasa en un estado. De las otras dos, $h_2$ es mayor o igual en todos: [[heuristica-dominante|domina]].'
+  en: '$h_3$ overshoots in one state. Of the other two, $h_2$ is greater than or equal in all: it [[heuristica-dominante|dominates]].'

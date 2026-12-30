@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- a-estrella-con-peso
+enunciado:
+  es: En $f = g + w · h$, ¿qué sale con $w = 0$ y a qué se parece con $w$ enorme?
+  en: In $f = g + w · h$, what do you get with $w = 0$ and what is it like with a huge $w$?
+opciones:
+- texto:
+    es: Coste uniforme; voraz
+    en: Uniform cost; greedy
+  correcta: true
+  porque:
+    es: Sin $h$ queda $g$; con mucha $h$, $g$ no se nota.
+    en: Without $h$, $g$ is left; with a lot of $h$, $g$ goes unnoticed.
+- texto:
+    es: Coste uniforme; A*
+    en: Uniform cost; A*
+  porque:
+    es: A* es con $w = 1$, no con uno enorme.
+    en: A* is with $w = 1$, not a huge one.
+- texto:
+    es: A*; voraz
+    en: A*; greedy
+  porque:
+    es: A* es con $w = 1$.
+    en: A* is with $w = 1$.
+- texto:
+    es: Voraz; coste uniforme
+    en: Greedy; uniform cost
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+pistas:
+- es: Sustituye $w$ por $0$ y por un millón.
+  en: Replace $w$ with $0$ and with a million.
+explicacion:
+  es: El peso va de una búsqueda a otra ([[a-estrella-con-peso|A* con peso]]).
+  en: The weight goes from one search to the other ([[a-estrella-con-peso|weighted A*]]).

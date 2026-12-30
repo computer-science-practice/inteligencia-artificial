@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- heuristica-admisible
+- heuristica-consistente
+enunciado:
+  es: En el museo se abre un pasillo nuevo, más corto que los de antes. La heurística era admisible con
+    los pasillos viejos. ¿Qué hay que hacer?
+  en: A new corridor opens in the museum, shorter than the earlier ones. The heuristic was admissible
+    with the old corridors. What has to be done?
+opciones:
+- texto:
+    es: Sumarle lo que mide el pasillo nuevo
+    en: Add the length of the new corridor to it
+  porque:
+    es: Eso la haría pasarse más.
+    en: That would make it overshoot more.
+- texto:
+    es: 'Nada: con más pasillos se queda más corta'
+    en: 'Nothing: with more corridors it falls shorter'
+  porque:
+    es: 'Es al revés: baja el coste real, no la pista.'
+    en: 'It is the other way round: the real cost drops, not the hint.'
+- texto:
+    es: 'Nada: una heurística admisible lo es siempre'
+    en: 'Nothing: an admissible heuristic always is'
+  porque:
+    es: Depende de los costes del problema.
+    en: It depends on the costs of the problem.
+- texto:
+    es: 'Volver a comprobarla: ahora puede pasarse'
+    en: 'Check it again: now it may overshoot'
+  correcta: true
+  porque:
+    es: Los costes reales pueden haber bajado.
+    en: The real costs may have dropped.
+pistas:
+- es: ¿Qué le pasa a $h^*$ si aparece un atajo?
+  en: What happens to $h^*$ if a shortcut appears?
+explicacion:
+  es: $h^*$ puede bajar por debajo de $h$. Si un pasillo se **cierra**, en cambio, no hay peligro ([[heuristica-admisible|heurística
+    admisible]]).
+  en: $h^*$ may drop below $h$. If a corridor **closes**, on the other hand, there is no danger ([[heuristica-admisible|admissible
+    heuristic]]).

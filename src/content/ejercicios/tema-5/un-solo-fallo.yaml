@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica-admisible
+enunciado:
+  es: Una heurística se pasa en un solo estado de un millón. ¿Es admisible?
+  en: A heuristic overshoots in just one state out of a million. Is it admissible?
+opciones:
+- texto:
+    es: 'No'
+    en: 'No'
+  correcta: true
+  porque:
+    es: Tiene que cumplirse en todos.
+    en: It has to hold in all of them.
+- texto:
+    es: Depende del coste de las acciones
+    en: It depends on the cost of the actions
+  porque:
+    es: Ya se sabe que se pasa.
+    en: We already know it overshoots.
+- texto:
+    es: Sí, si ese estado no es la meta
+    en: Yes, if that state is not the goal
+  porque:
+    es: Da igual cuál sea.
+    en: It does not matter which one it is.
+- texto:
+    es: Sí, porque es casi perfecta
+    en: Yes, because it is nearly perfect
+  porque:
+    es: Ese estado puede estar en el camino óptimo.
+    en: That state may be on the optimal path.
+explicacion:
+  es: Un solo estado puede esconder el mejor camino ([[heuristica-admisible|heurística admisible]]).
+  en: A single state can hide the best path ([[heuristica-admisible|admissible heuristic]]).

@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- ida-estrella
+enunciado:
+  es: 'En una vuelta de IDA* con límite $20$ aparecen nodos con estas $f$: $20$, $27$, $23$, $18$, $31$.
+    No se encuentra la meta. ¿Cuál es el límite siguiente?'
+  en: 'In a round of IDA* with limit $20$, nodes with these $f$ values appear: $20$, $27$, $23$, $18$,
+    $31$. The goal is not found. What is the next limit?'
+casillas:
+- respuesta: 23
+explicacion:
+  es: 'La menor $f$ que se ha pasado de $20$: $23$ ([[ida-estrella|IDA*]]).'
+  en: 'The lowest $f$ that went over $20$: $23$ ([[ida-estrella|IDA*]]).'

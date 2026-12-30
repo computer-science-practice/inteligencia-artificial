@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- heuristica-dominante
+enunciado:
+  es: $h_2$ domina a $h_1$. Con $h_1$, A* mira $8000$ nodos a $5$ microsegundos; con $h_2$, $1000$ nodos
+    a $50$ microsegundos. ¿Cuál acaba antes?
+  en: $h_2$ dominates $h_1$. With $h_1$, A* looks at $8000$ nodes at $5$ microseconds; with $h_2$, $1000$
+    nodes at $50$ microseconds. Which finishes first?
+opciones:
+- texto:
+    es: 'Con $h_2$: la que domina siempre es más rápida'
+    en: 'With $h_2$: the dominant one is always faster'
+  porque:
+    es: Domina en nodos, no en tiempo.
+    en: It dominates in nodes, not in time.
+- texto:
+    es: 'Con $h_1$: tarda $40$ milisegundos frente a $50$'
+    en: 'With $h_1$: it takes $40$ milliseconds against $50$'
+  correcta: true
+  porque:
+    es: Mira más nodos, pero mucho más deprisa.
+    en: It looks at more nodes, but much faster.
+- texto:
+    es: Igual, porque las dos son admisibles
+    en: The same, because both are admissible
+  porque:
+    es: Eso asegura el coste del camino, no el tiempo.
+    en: That guarantees the cost of the path, not the time.
+- texto:
+    es: 'Con $h_2$: mira ocho veces menos nodos'
+    en: 'With $h_2$: it looks at eight times fewer nodes'
+  porque:
+    es: Cada uno le cuesta diez veces más.
+    en: Each one costs it ten times more.
+pistas:
+- es: Multiplica nodos por tiempo.
+  en: Multiply nodes by time.
+explicacion:
+  es: $8000 · 5 = 40000$ y $1000 · 50 = 50000$ microsegundos ([[heuristica-dominante|heurística dominante]]).
+  en: $8000 · 5 = 40000$ and $1000 · 50 = 50000$ microseconds ([[heuristica-dominante|dominant heuristic]]).

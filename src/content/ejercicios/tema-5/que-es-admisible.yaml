@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica-admisible
+enunciado:
+  es: ¿Cuándo es admisible una heurística?
+  en: When is a heuristic admissible?
+opciones:
+- texto:
+    es: Cuando nunca se pasa del coste que falta
+    en: When it never exceeds the cost left
+  correcta: true
+  porque:
+    es: Es optimista en todos los estados.
+    en: It is optimistic in every state.
+- texto:
+    es: Cuando nunca se queda corta
+    en: When it never falls short
+  porque:
+    es: Es justo al revés.
+    en: It is exactly the opposite.
+- texto:
+    es: Cuando siempre acierta el coste que falta
+    en: When it always gets the cost left right
+  porque:
+    es: Esa sería perfecta, pero no hace falta tanto.
+    en: That would be perfect, but it is not required.
+- texto:
+    es: Cuando se calcula muy deprisa
+    en: When it is computed very quickly
+  porque:
+    es: Conviene, pero no tiene que ver.
+    en: It helps, but is unrelated.
+explicacion:
+  es: $h(n) ≤ h^*(n)$ en todos los estados ([[heuristica-admisible|heurística admisible]]).
+  en: $h(n) ≤ h^*(n)$ in every state ([[heuristica-admisible|admissible heuristic]]).

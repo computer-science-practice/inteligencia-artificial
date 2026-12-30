@@ -1,0 +1,77 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- ida-estrella
+enunciado:
+  es: 'Se busca `G` desde `S` con IDA*. ¿Cuáles son los límites, por orden, hasta que la encuentra?
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: '`G` is searched for from `S` with IDA*. What are the limits, in order, until it finds it?
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 0
+      E:
+      - 2
+      - 1
+      F:
+      - 2
+      - 2
+      G:
+      - 3
+      - 1
+    aristas: A-E:6 B-C:1 B-F:6 C-F:8 D-E:5 D-G:6 E-F:2 E-G:6 F-G:3 S-A:9 S-B:9 S-C:7
+    heuristica:
+      S: 14
+      A: 6
+      B: 9
+      C: 9
+      D: 4
+      E: 1
+      F: 3
+      G: 0
+columnas:
+- es: Vuelta
+  en: Round
+- es: Límite
+  en: Limit
+filas:
+- - '1'
+  - ?14
+- - '2'
+  - ?15
+- - '3'
+  - ?16
+- - '4'
+  - ?17
+casillas:
+- texto
+- num
+titulos: true
+pistas:
+- es: El primero es $h(S)$.
+  en: The first one is $h(S)$.
+- es: El siguiente es la menor $f$ que se pasó del anterior.
+  en: The next is the lowest $f$ that went over the previous one.
+explicacion:
+  es: Acaba cuando el límite llega al coste óptimo, $17$, por `S-C-B-F-G` ([[ida-estrella|IDA*]]).
+  en: It ends when the limit reaches the optimal cost, $17$, along `S-C-B-F-G` ([[ida-estrella|IDA*]]).

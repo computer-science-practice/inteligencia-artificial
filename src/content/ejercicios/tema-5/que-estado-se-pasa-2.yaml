@@ -1,0 +1,64 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- heuristica-admisible
+enunciado:
+  es: 'Esta heurística **no** es admisible por culpa de un solo estado. ¿Cuál?
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: 'This heuristic is **not** admissible because of a single state. Which one?
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 0.65
+      A:
+      - 1.2
+      - 0
+      B:
+      - 2.4
+      - 0
+      C:
+      - 1.2
+      - 1.3
+      D:
+      - 2.4
+      - 1.3
+      E:
+      - 3.6
+      - 1.3
+      F:
+      - 3.6
+      - 0
+      G:
+      - 4.8
+      - 0.65
+    aristas: B-C:2 B-D:7 B-F:3 C-D:5 D-E:2 D-F:9 E-G:8 F-G:5 S-A:4 S-C:1
+    heuristica:
+      S: 6
+      A: 10
+      B: 9
+      C: 7
+      D: 6
+      E: 5
+      F: 4
+      G: 0
+respuestas:
+  es:
+  - B
+  en:
+  - B
+pistas:
+- es: Calcula el camino más barato de cada estado a `G`.
+  en: Work out the cheapest path from each state to `G`.
+- es: Compáralo con el número de debajo de la letra.
+  en: Compare it with the number under the letter.
+explicacion:
+  es: En `B`, $h = 9$, pero solo faltan $8$, por `B-F-G` ([[heuristica-admisible|heurística admisible]]).
+  en: At `B`, $h = 9$, but only $8$ are left, along `B-F-G` ([[heuristica-admisible|admissible heuristic]]).

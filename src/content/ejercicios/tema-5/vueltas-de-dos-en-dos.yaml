@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- ida-estrella
+- distancia-de-manhattan
+enunciado:
+  es: En el puzle con la distancia de Manhattan, cada movimiento cambia $h$ en $1$. $h$ vale $13$ en el
+    inicio y la solución tiene $21$ movimientos. ¿Cuántas vueltas da IDA* como **mucho**?
+  en: In the puzzle with the Manhattan distance, each move changes $h$ by $1$. $h$ is $13$ at the start
+    and the solution has $21$ moves. How many rounds does IDA* take at **most**?
+casillas:
+- respuesta: 5
+pistas:
+- es: 'Al mover, $g$ sube $1$ y $h$ sube o baja $1$: ¿cuánto cambia $f$?'
+  en: 'On moving, $g$ rises by $1$ and $h$ rises or drops by $1$: how much does $f$ change?'
+explicacion:
+  es: '$f$ se queda igual o sube $2$. Los límites son $13, 15, 17, 19, 21$: cinco vueltas ([[ida-estrella|IDA*]]).'
+  en: '$f$ stays the same or rises by $2$. The limits are $13, 15, 17, 19, 21$: five rounds ([[ida-estrella|IDA*]]).'

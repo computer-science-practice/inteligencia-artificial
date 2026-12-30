@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- a-estrella-con-peso
+enunciado:
+  es: Un nodo tiene $g = 6$ y $h = 5$. ¿Cuánto vale $f$ en A* con peso $w = 2$?
+  en: A node has $g = 6$ and $h = 5$. What is $f$ in weighted A* with $w = 2$?
+casillas:
+- respuesta: 16
+explicacion:
+  es: $f = g + w · h = 6 + 2 · 5 = 16$ ([[a-estrella-con-peso|A* con peso]]).
+  en: $f = g + w · h = 6 + 2 · 5 = 16$ ([[a-estrella-con-peso|weighted A*]]).

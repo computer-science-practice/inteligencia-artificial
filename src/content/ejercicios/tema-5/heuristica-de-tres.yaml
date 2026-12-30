@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- heuristica-dominante
+enunciado:
+  es: $h_1$, $h_2$ y $h_3$ son admisibles. Con A*, miran $900$, $400$ y $650$ nodos, y calcularlas cuesta
+    $1$, $4$ y $2$ microsegundos por nodo. El resto del trabajo es $2$ microsegundos por nodo. ¿Cuántos
+    microsegundos tarda la **más rápida**?
+  en: $h_1$, $h_2$ and $h_3$ are admissible. With A*, they look at $900$, $400$ and $650$ nodes, and computing
+    them takes $1$, $4$ and $2$ microseconds per node. The rest of the work is $2$ microseconds per node.
+    How many microseconds does the **fastest** take?
+casillas:
+- respuesta: 2400
+pistas:
+- es: Suma a cada nodo los $2$ microsegundos fijos.
+  en: Add the fixed $2$ microseconds to each node.
+explicacion:
+  es: $900 · 3 = 2700$, $400 · 6 = 2400$ y $650 · 4 = 2600$ ([[heuristica-dominante|heurística dominante]]).
+  en: $900 · 3 = 2700$, $400 · 6 = 2400$ and $650 · 4 = 2600$ ([[heuristica-dominante|dominant heuristic]]).

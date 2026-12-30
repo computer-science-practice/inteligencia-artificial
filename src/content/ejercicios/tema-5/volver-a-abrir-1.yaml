@@ -1,0 +1,57 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- heuristica-consistente
+- a-estrella
+enunciado:
+  es: 'La heurística es admisible, pero no consistente. ¿Qué coste da A* si **no** vuelve a abrir los
+    explorados, y cuál si los vuelve a abrir cuando llega un camino más barato?
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: 'The heuristic is admissible but not consistent. What cost does A* give if it does **not** reopen
+    explored states, and what does it give if it reopens them when a cheaper path arrives?
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1.4
+      - 0
+      B:
+      - 1.4
+      - 2
+      G:
+      - 2.8
+      - 0
+    aristas: S-A:5 S-B:2 A-B:1 A-G:7
+    heuristica:
+      S: 9
+      A: 1
+      B: 8
+      G: 0
+casillas:
+- nombre:
+    es: sin abrir
+    en: without reopening
+  respuesta: 12
+- nombre:
+    es: abriendo
+    en: reopening
+  respuesta: 10
+pistas:
+- es: Busca un estado que salga antes de que llegue su mejor camino.
+  en: Look for a state that comes out before its best path arrives.
+- es: Al volver a abrirlo cambia su $g$ y vuelve a la frontera.
+  en: On reopening it, its $g$ changes and it returns to the frontier.
+explicacion:
+  es: 'Sin abrir salen `S`, `A`, `B`, `G`. Abriendo, `S`, `A`, `B`, `A`, `G`: uno sale dos veces, la segunda
+    por el camino bueno ([[heuristica-consistente|heurística consistente]]).'
+  en: 'Without reopening, `S`, `A`, `B`, `G` come out. Reopening, `S`, `A`, `B`, `A`, `G`: one comes out
+    twice, the second time along the good path ([[heuristica-consistente|consistent heuristic]]).'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- problema-relajado
+enunciado:
+  es: En el puzle, se permite que una pieza salte al **hueco** desde cualquier sitio, aunque no esté al
+    lado. ¿Qué se sabe del coste óptimo de ese problema?
+  en: In the puzzle, a tile is allowed to jump into the **gap** from anywhere, even if it is not next
+    to it. What do we know about the optimal cost of that problem?
+opciones:
+- texto:
+    es: Que es la suma de distancias de Manhattan
+    en: That it is the sum of Manhattan distances
+  porque:
+    es: Esa sale al quitar que la casilla esté vacía.
+    en: That comes from removing that the square is empty.
+- texto:
+    es: Que es mayor que el del original
+    en: That it is higher than that of the original
+  porque:
+    es: Todo lo que valía antes sigue valiendo.
+    en: Everything that was allowed still is.
+- texto:
+    es: Que no se puede calcular
+    en: That it cannot be computed
+  porque:
+    es: 'Se puede: basta con intercambiar piezas con el hueco.'
+    en: 'It can: just swap tiles with the gap.'
+- texto:
+    es: Que es una heurística admisible para el original
+    en: That it is an admissible heuristic for the original
+  correcta: true
+  porque:
+    es: Se ha quitado una condición.
+    en: One condition has been removed.
+pistas:
+- es: ¿Se han quitado o añadido condiciones?
+  en: Have conditions been removed or added?
+explicacion:
+  es: Quitar una condición da una pista admisible, y distinta de las dos conocidas ([[problema-relajado|problema
+    relajado]]).
+  en: Removing one condition gives an admissible hint, different from the two well-known ones ([[problema-relajado|relaxed
+    problem]]).

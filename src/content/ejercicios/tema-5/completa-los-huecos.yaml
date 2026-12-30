@@ -1,0 +1,33 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- heuristica-consistente
+enunciado:
+  es: En esta fila de salas, `A-B-C-G`, los tramos cuestan $5$, $2$ y $4$. Da la **mayor** heurística
+    consistente posible en cada una.
+  en: In this row of rooms, `A-B-C-G`, the legs cost $5$, $2$ and $4$. Give the **largest** possible consistent
+    heuristic in each.
+columnas:
+- es: Sala
+  en: Room
+- h
+filas:
+- - A
+  - ?11
+- - B
+  - ?6
+- - C
+  - ?4
+- - G
+  - ?0
+casillas:
+- texto
+- num
+pistas:
+- es: 'En la meta es $0$. Ve hacia atrás: $h(n) ≤ c + h(n'')$.'
+  en: 'At the goal it is $0$. Work backwards: $h(n) ≤ c + h(n'')$.'
+explicacion:
+  es: 'La mayor es el propio coste que falta: $4$, $2 + 4 = 6$ y $5 + 6 = 11$ ([[heuristica-consistente|heurística
+    consistente]]).'
+  en: 'The largest is the very cost left: $4$, $2 + 4 = 6$ and $5 + 6 = 11$ ([[heuristica-consistente|consistent
+    heuristic]]).'

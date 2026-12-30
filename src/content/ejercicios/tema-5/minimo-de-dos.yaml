@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- heuristica-dominante
+- heuristica-admisible
+enunciado:
+  es: $h_1$ es admisible y $h_2$ **no**. ¿Qué se puede asegurar de $\min(h_1, h_2)$?
+  en: $h_1$ is admissible and $h_2$ is **not**. What can be guaranteed about $\min(h_1, h_2)$?
+opciones:
+- texto:
+    es: Nada, depende del mapa
+    en: Nothing, it depends on the map
+  porque:
+    es: Se cumple en cualquier mapa.
+    en: It holds on any map.
+- texto:
+    es: Que es admisible, y no mejor que $h_1$
+    en: That it is admissible, and no better than $h_1$
+  correcta: true
+  porque:
+    es: Nunca pasa de $h_1$.
+    en: It never exceeds $h_1$.
+- texto:
+    es: Que no es admisible
+    en: That it is not admissible
+  porque:
+    es: El mínimo no pasa de $h_1$, que no se pasa.
+    en: The minimum does not exceed $h_1$, which does not overshoot.
+- texto:
+    es: Que es admisible, y mejor que las dos
+    en: That it is admissible, and better than both
+  porque:
+    es: 'Es menor o igual que $h_1$: informa menos.'
+    en: 'It is at most $h_1$: it tells less.'
+pistas:
+- es: Compara el mínimo con $h_1$ y $h_1$ con el coste real.
+  en: Compare the minimum with $h_1$, and $h_1$ with the real cost.
+explicacion:
+  es: '$\min(h_1, h_2) ≤ h_1 ≤ h^*$: seguro, pero inútil si ya se tiene $h_1$ ([[heuristica-admisible|heurística
+    admisible]]).'
+  en: '$\min(h_1, h_2) ≤ h_1 ≤ h^*$: safe, but useless if you already have $h_1$ ([[heuristica-admisible|admissible
+    heuristic]]).'

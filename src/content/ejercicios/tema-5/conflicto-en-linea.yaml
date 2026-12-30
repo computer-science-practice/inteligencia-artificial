@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- heuristica-dominante
+- distancia-de-manhattan
+enunciado:
+  es: En la primera fila están $2$, $1$ y $3$, y el resto en su sitio. Para cruzarse, una de las dos piezas
+    tiene que salir de la fila y volver. ¿Qué pista admisible sale al sumar eso a la de Manhattan?
+  en: The first row has $2$, $1$ and $3$, and the rest are in place. To pass each other, one of the two
+    tiles has to leave the row and come back. What admissible hint do you get by adding that to Manhattan?
+casillas:
+- respuesta: 4
+pistas:
+- es: Salir y volver son dos movimientos que Manhattan no cuenta.
+  en: Leaving and coming back are two moves that Manhattan does not count.
+explicacion:
+  es: 'Manhattan da $1 + 1 = 2$, y hacen falta al menos $2$ más: $4$. Es una pista mejor que Manhattan
+    y sigue sin pasarse ([[heuristica-dominante|domina]]).'
+  en: 'Manhattan gives $1 + 1 = 2$, and at least $2$ more are needed: $4$. It is a better hint than Manhattan
+    and still does not overshoot ([[heuristica-dominante|dominates]]).'

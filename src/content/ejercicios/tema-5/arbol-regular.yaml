@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- factor-de-ramificacion-efectivo
+enunciado:
+  es: Una búsqueda mira $N = 62$ nodos y encuentra la solución en el nivel $5$. ¿Cuál es el factor de
+    ramificación efectivo, $b^*$?
+  en: A search looks at $N = 62$ nodes and finds the solution at level $5$. What is the effective branching
+    factor, $b^*$?
+casillas:
+- respuesta: 2
+pistas:
+- es: $N + 1 = 63$. Prueba con números enteros.
+  en: $N + 1 = 63$. Try whole numbers.
+explicacion:
+  es: '$1 + 2 + 4 + 8 + 16 + 32 = 63$: $b^* = 2$ ([[factor-de-ramificacion-efectivo|factor de ramificación
+    efectivo]]).'
+  en: '$1 + 2 + 4 + 8 + 16 + 32 = 63$: $b^* = 2$ ([[factor-de-ramificacion-efectivo|effective branching
+    factor]]).'

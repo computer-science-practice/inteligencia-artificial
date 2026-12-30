@@ -1,0 +1,34 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- heuristica-admisible
+enunciado:
+  es: En `A`, `C`, `E` se da la heurística, $h$, y el coste real que falta, $h^*$. ¿Se pasa?
+  en: For each of `A`, `C`, `E`, the heuristic, $h$, and the real cost left, $h^*$, are given. Does it
+    overshoot?
+columnas:
+- es: Estado
+  en: State
+- h
+- h*
+- es: Se pasa (sí/no)
+  en: Overshoots (yes/no)
+filas:
+- - A
+  - '12'
+  - '12'
+  - ?no
+- - C
+  - '5'
+  - '4'
+  - ?sí|si|yes
+- - E
+  - '8'
+  - '7'
+  - ?sí|si|yes
+casillas: texto
+titulos: true
+explicacion:
+  es: Se pasa si $h > h^*$; si son iguales, no. Con un solo estado que se pase, ya no es [[heuristica-admisible|admisible]].
+  en: It overshoots if $h > h^*$; if they are equal, it does not. With a single state that overshoots,
+    it is no longer [[heuristica-admisible|admissible]].

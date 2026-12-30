@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- heuristica-dominante
+enunciado:
+  es: $h_1$ vale $5, 2, 7$ en tres estados y $h_2$ vale $3, 6, 7$. Las dos son admisibles. ¿Qué conviene
+    usar?
+  en: $h_1$ is $5, 2, 7$ in three states and $h_2$ is $3, 6, 7$. Both are admissible. What is best to
+    use?
+opciones:
+- texto:
+    es: 'La suma en cada estado: $8, 8, 14$'
+    en: 'The sum in each state: $8, 8, 14$'
+  porque:
+    es: Puede pasarse.
+    en: It may overshoot.
+- texto:
+    es: 'El máximo en cada estado: $5, 6, 7$'
+    en: 'The maximum in each state: $5, 6, 7$'
+  correcta: true
+  porque:
+    es: Admisible y domina a las dos.
+    en: Admissible, and it dominates both.
+- texto:
+    es: 'La media en cada estado: $4, 4, 7$'
+    en: 'The average in each state: $4, 4, 7$'
+  porque:
+    es: Admisible, pero peor que el máximo.
+    en: Admissible, but worse than the maximum.
+- texto:
+    es: 'Solo $h_2$, porque suma más: $16$'
+    en: 'Only $h_2$, because it adds up to more: $16$'
+  porque:
+    es: En el primer estado, $h_1$ informa mejor.
+    en: In the first state, $h_1$ tells more.
+pistas:
+- es: Ninguna de las dos gana en todos los estados.
+  en: Neither wins in every state.
+explicacion:
+  es: $\max(h_1, h_2)$ aprovecha lo mejor de cada una ([[heuristica-dominante|heurística dominante]]).
+  en: $\max(h_1, h_2)$ takes the best of each ([[heuristica-dominante|dominant heuristic]]).

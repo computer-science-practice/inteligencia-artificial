@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- a-estrella-con-peso
+- heuristica-admisible
+enunciado:
+  es: Un buscador usa $w = 3$ para responder al momento y, mientras el usuario mira la ruta, repite con
+    $w = 2$ y con $w = 1$. La heurística es consistente. Da rutas de $90$, $70$ y $66$ minutos. ¿Qué se
+    sabía del óptimo justo **después** de la primera respuesta?
+  en: A route finder uses $w = 3$ to reply at once and, while the user looks at the route, repeats with
+    $w = 2$ and with $w = 1$. The heuristic is consistent. It gives routes of $90$, $70$ and $66$ minutes.
+    What was known about the optimum right **after** the first reply?
+opciones:
+- texto:
+    es: Que estaba entre $30$ y $90$ minutos
+    en: That it was between $30$ and $90$ minutes
+  correcta: true
+  porque:
+    es: $90$ es como mucho el triple del óptimo.
+    en: $90$ is at most three times the optimum.
+- texto:
+    es: Nada, hasta repetir con $w = 1$
+    en: Nothing, until repeating with $w = 1$
+  porque:
+    es: La garantía del peso ya dice algo.
+    en: The weight guarantee already says something.
+- texto:
+    es: Que era de $90$ minutos
+    en: That it was $90$ minutes
+  porque:
+    es: Con peso no se asegura el óptimo.
+    en: With a weight the optimum is not guaranteed.
+- texto:
+    es: Que estaba entre $90$ y $270$ minutos
+    en: That it was between $90$ and $270$ minutes
+  porque:
+    es: El óptimo no puede ser peor que una ruta que ya existe.
+    en: The optimum cannot be worse than a route that already exists.
+pistas:
+- es: El óptimo no es mayor que lo encontrado, y lo encontrado no pasa de $3$ veces el óptimo.
+  en: The optimum is no higher than what was found, and what was found is no more than $3$ times the optimum.
+explicacion:
+  es: $C^* ≤ 90$ y $90 ≤ 3 · C^*$, es decir, $C^* ≥ 30$. Con $w = 1$ se sabe que es $66$ ([[a-estrella-con-peso|A*
+    con peso]]).
+  en: $C^* ≤ 90$ and $90 ≤ 3 · C^*$, that is, $C^* ≥ 30$. With $w = 1$ we know that it is $66$ ([[a-estrella-con-peso|weighted
+    A*]]).

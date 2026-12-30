@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- problema-relajado
+- heuristica-dominante
+enunciado:
+  es: 'Un problema se relaja de dos maneras: quitando **una** condición, o quitando esa **y otra más**.
+    ¿Qué heurística es mejor, sin contar lo que tarde en calcularse?'
+  en: 'A problem is relaxed in two ways: removing **one** condition, or removing that one **and another**.
+    Which heuristic is better, leaving aside the time to compute it?'
+opciones:
+- texto:
+    es: 'La que quita dos: vale lo mismo o más'
+    en: 'The one that removes two: it is the same or higher'
+  porque:
+    es: Con más libertad, el coste no sube.
+    en: With more freedom, the cost does not rise.
+- texto:
+    es: 'La que quita una: vale lo mismo o más'
+    en: 'The one that removes one: it is the same or higher'
+  correcta: true
+  porque:
+    es: Al quitar más, el coste solo puede bajar.
+    en: Removing more can only lower the cost.
+- texto:
+    es: 'La que quita dos: es la única admisible'
+    en: 'The one that removes two: it is the only admissible one'
+  porque:
+    es: Las dos lo son.
+    en: Both are.
+- texto:
+    es: 'Ninguna: pueden no tener relación'
+    en: 'Neither: they may be unrelated'
+  porque:
+    es: La segunda relaja a la primera.
+    en: The second relaxes the first.
+pistas:
+- es: ¿Cuál de los dos problemas se parece más al original?
+  en: Which of the two problems is more like the original?
+explicacion:
+  es: Cuanto menos se relaja, más cerca del coste real, pero suele ser más difícil de calcular ([[heuristica-dominante|domina]]).
+  en: The less you relax, the closer to the real cost, but it is usually harder to compute ([[heuristica-dominante|dominates]]).

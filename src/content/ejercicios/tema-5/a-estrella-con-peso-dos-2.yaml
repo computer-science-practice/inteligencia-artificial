@@ -1,0 +1,70 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- a-estrella-con-peso
+enunciado:
+  es: '¿Qué coste da A* con peso $w = 2$, y cuál es el óptimo?
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: 'What cost does weighted A* give with $w = 2$, and what is the optimum?
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 0.65
+      A:
+      - 1.2
+      - 0
+      B:
+      - 2.4
+      - 0
+      C:
+      - 1.2
+      - 1.3
+      D:
+      - 2.4
+      - 1.3
+      E:
+      - 3.6
+      - 1.3
+      F:
+      - 3.6
+      - 0
+      G:
+      - 4.8
+      - 0.65
+    aristas: A-B:4 B-C:3 B-D:4 B-F:8 D-E:3 D-F:5 E-G:9 F-G:6 S-A:8 S-C:2
+    heuristica:
+      S: 14
+      A: 13
+      B: 11
+      C: 12
+      D: 8
+      E: 5
+      F: 6
+      G: 0
+casillas:
+- nombre:
+    es: con peso
+    en: weighted
+  respuesta: 21
+- nombre:
+    es: óptimo
+    en: optimum
+  respuesta: 19
+pistas:
+- es: $f = g + 2h$ en cada estado.
+  en: $f = g + 2h$ in each state.
+- es: Cuando sale la meta, se acaba, aunque queden otros.
+  en: When the goal comes out it ends, even if others are left.
+explicacion:
+  es: Salen `S`, `C`, `B`, `D`, `E`, `G` y el camino es `S-C-B-D-E-G`. El óptimo es `S-C-B-F-G` ([[a-estrella-con-peso|A*
+    con peso]]).
+  en: '`S`, `C`, `B`, `D`, `E`, `G` come out and the path is `S-C-B-D-E-G`. The optimal one is `S-C-B-F-G`
+    ([[a-estrella-con-peso|weighted A*]]).'

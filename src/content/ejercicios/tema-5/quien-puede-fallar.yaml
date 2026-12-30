@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- heuristica-admisible
+- heuristica-consistente
+- a-estrella
+enunciado:
+  es: Con nuestra norma (los explorados **no** se vuelven a abrir), ¿con cuál de estas heurísticas podría
+    A* **no** dar el óptimo?
+  en: With our rule (explored states are **not** reopened), with which of these heuristics might A* **not**
+    give the optimum?
+opciones:
+- texto:
+    es: Una admisible que baja $5$ en un tramo de coste $2$
+    en: An admissible one that drops $5$ on a leg of cost $2$
+  correcta: true
+  porque:
+    es: No es consistente.
+    en: It is not consistent.
+- texto:
+    es: El coste exacto que falta
+    en: The exact cost left
+  porque:
+    es: 'Es consistente: al dar un paso baja como mucho lo que cuesta.'
+    en: 'It is consistent: on taking a step it drops at most by its cost.'
+- texto:
+    es: Una que vale $0$ en todos los estados
+    en: One that is $0$ in every state
+  porque:
+    es: 'Es consistente: coste uniforme.'
+    en: 'It is consistent: uniform cost.'
+- texto:
+    es: La distancia de Manhattan en un laberinto
+    en: The Manhattan distance in a maze
+  porque:
+    es: Es consistente.
+    en: It is consistent.
+pistas:
+- es: ¿Cuál no cumple $h(n) ≤ c + h(n')$?
+  en: Which one does not satisfy $h(n) ≤ c + h(n')$?
+explicacion:
+  es: Sin reabrir hace falta que sea [[heuristica-consistente|consistente]].
+  en: Without reopening, it has to be [[heuristica-consistente|consistent]].

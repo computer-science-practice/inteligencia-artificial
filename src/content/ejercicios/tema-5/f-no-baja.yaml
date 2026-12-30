@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica-consistente
+enunciado:
+  es: Con una heurística consistente, ¿qué le pasa a $f$ a lo largo de un camino?
+  en: With a consistent heuristic, what happens to $f$ along a path?
+opciones:
+- texto:
+    es: Acaba en $0$
+    en: It ends at $0$
+  porque:
+    es: En la meta es $0$ la $h$, no la $f$.
+    en: At the goal it is $h$ that is $0$, not $f$.
+- texto:
+    es: Es siempre igual
+    en: It is always the same
+  porque:
+    es: Solo si la heurística es perfecta.
+    en: Only if the heuristic is perfect.
+- texto:
+    es: No baja nunca
+    en: It never drops
+  correcta: true
+  porque:
+    es: Lo que baja $h$ no pasa de lo que sube $g$.
+    en: What $h$ drops is no more than what $g$ rises.
+- texto:
+    es: No sube nunca
+    en: It never rises
+  porque:
+    es: Sube cuando el paso desvía de la meta.
+    en: It rises when the step strays from the goal.
+explicacion:
+  es: Por eso también se llama monótona ([[heuristica-consistente|heurística consistente]]).
+  en: That is why it is also called monotone ([[heuristica-consistente|consistent heuristic]]).

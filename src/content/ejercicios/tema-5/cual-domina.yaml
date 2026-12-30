@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica-dominante
+enunciado:
+  es: $h_1$ y $h_2$ son admisibles y $h_2(n) ≥ h_1(n)$ en todos los estados. ¿Cuál conviene, si cuestan
+    lo mismo de calcular?
+  en: $h_1$ and $h_2$ are admissible and $h_2(n) ≥ h_1(n)$ in every state. Which is better, if they take
+    the same time to compute?
+opciones:
+- texto:
+    es: $h_1$
+    en: $h_1$
+  porque:
+    es: Informa menos.
+    en: It tells less.
+- texto:
+    es: $h_1 + h_2$
+    en: $h_1 + h_2$
+  porque:
+    es: La suma puede pasarse.
+    en: The sum may overshoot.
+- texto:
+    es: Da igual
+    en: It makes no difference
+  porque:
+    es: Con $h_2$ se miran menos nodos o los mismos.
+    en: With $h_2$ the same nodes or fewer are looked at.
+- texto:
+    es: $h_2$
+    en: $h_2$
+  correcta: true
+  porque:
+    es: Está más cerca del coste real.
+    en: It is closer to the real cost.
+explicacion:
+  es: $h_2$ [[heuristica-dominante|domina]] a $h_1$.
+  en: $h_2$ [[heuristica-dominante|dominates]] $h_1$.

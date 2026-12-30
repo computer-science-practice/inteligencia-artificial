@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-relajado
+enunciado:
+  es: ¿Qué se hace para relajar un problema?
+  en: What do you do to relax a problem?
+opciones:
+- texto:
+    es: Quitar restricciones
+    en: Remove restrictions
+  correcta: true
+  porque:
+    es: Así hay más caminos posibles, no menos.
+    en: That way there are more possible paths, not fewer.
+- texto:
+    es: Añadir restricciones
+    en: Add restrictions
+  porque:
+    es: El coste subiría.
+    en: The cost would rise.
+- texto:
+    es: Cambiar la meta por otra más lejana
+    en: Change the goal for a more distant one
+  porque:
+    es: Sería otro problema.
+    en: It would be another problem.
+- texto:
+    es: Subir los costes
+    en: Raise the costs
+  porque:
+    es: La pista se pasaría.
+    en: The hint would overshoot.
+explicacion:
+  es: La mejor solución del [[problema-relajado|problema relajado]] nunca cuesta más que la del original.
+  en: The best solution of the [[problema-relajado|relaxed problem]] never costs more than that of the
+    original.

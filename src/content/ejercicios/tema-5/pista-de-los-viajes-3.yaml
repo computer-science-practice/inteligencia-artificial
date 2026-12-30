@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- problema-relajado
+- heuristica-admisible
+enunciado:
+  es: Tilo tiene que subir $31$ sillas a otra planta. En el ascensor caben $8$, y cada viaje de ida dura
+    $4$ minutos, igual que cada vuelta. Está abajo, y al acabar puede quedarse arriba. ¿Cuántos minutos
+    le faltan como mínimo?
+  en: Tilo has to take $31$ chairs up to another floor. The lift holds $8$, and each trip up takes $4$
+    minutes, the same as each trip down. It is downstairs, and may stay upstairs when it finishes. How
+    many minutes are left at least?
+casillas:
+- respuesta: 28
+pistas:
+- es: ¿Cuántas veces tiene que subir?
+  en: How many times does it have to go up?
+- es: Entre dos subidas hay una bajada.
+  en: Between two trips up there is one trip down.
+explicacion:
+  es: 'Hay $4$ subidas y $3$ bajadas: $7 · 4 = 28$. Se relaja todo lo demás: cargar, esperar, los choques
+    ([[problema-relajado|problema relajado]]).'
+  en: 'There are $4$ trips up and $3$ down: $7 · 4 = 28$. Everything else is relaxed: loading, waiting,
+    collisions ([[problema-relajado|relaxed problem]]).'

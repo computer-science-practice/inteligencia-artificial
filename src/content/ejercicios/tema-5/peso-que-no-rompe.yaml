@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- a-estrella-con-peso
+- heuristica-admisible
+enunciado:
+  es: $h$ cumple en todos los estados $h(n) ≤ 0{,}4 · h^*(n)$. ¿Cuál es el mayor peso $w$ con el que A*
+    con peso sigue teniendo una heurística admisible **seguro**?
+  en: $h$ satisfies $h(n) ≤ 0{,}4 · h^*(n)$ in every state. What is the largest weight $w$ for which weighted
+    A* **certainly** still has an admissible heuristic?
+casillas:
+- respuesta: 2.5
+pistas:
+- es: $w · h ≤ w · 0{,}4 · h^*$. ¿Cuándo no pasa de $h^*$?
+  en: $w · h ≤ w · 0{,}4 · h^*$. When does it not exceed $h^*$?
+explicacion:
+  es: $w · 0{,}4 ≤ 1$, es decir, $w ≤ \dfrac{1}{0{,}4} = 2{,}5$. Si la pista era muy floja, un peso la
+    mejora sin riesgo ([[a-estrella-con-peso|A* con peso]]).
+  en: $w · 0{,}4 ≤ 1$, that is, $w ≤ \dfrac{1}{0{,}4} = 2{,}5$. If the hint was very weak, a weight improves
+    it without risk ([[a-estrella-con-peso|weighted A*]]).

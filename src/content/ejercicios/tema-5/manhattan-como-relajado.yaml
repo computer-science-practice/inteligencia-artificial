@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-relajado
+enunciado:
+  es: ¿Qué restricción se quita de un laberinto para que la distancia de Manhattan sea el coste exacto?
+  en: Which restriction is removed from a maze so that the Manhattan distance is the exact cost?
+opciones:
+- texto:
+    es: Que no se puede ir en diagonal
+    en: That you cannot move diagonally
+  porque:
+    es: Al quitarla saldrían aún menos pasos.
+    en: Removing it would give even fewer steps.
+- texto:
+    es: Que hay que llegar a la meta
+    en: That the goal has to be reached
+  porque:
+    es: Sin meta, el coste es cero.
+    en: Without a goal, the cost is zero.
+- texto:
+    es: Que no se pueden atravesar los muros
+    en: That walls cannot be crossed
+  correcta: true
+  porque:
+    es: Sin muros, se va por filas y columnas.
+    en: Without walls, you go along rows and columns.
+- texto:
+    es: Que cada paso cuesta uno
+    en: That each step costs one
+  porque:
+    es: Eso es el coste, no una restricción.
+    en: That is the cost, not a restriction.
+explicacion:
+  es: El laberinto sin muros es un [[problema-relajado|problema relajado]].
+  en: The maze without walls is a [[problema-relajado|relaxed problem]].

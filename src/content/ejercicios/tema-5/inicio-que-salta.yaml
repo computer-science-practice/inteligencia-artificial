@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- heuristica-consistente
+- heuristica-admisible
+enunciado:
+  es: $h(A) = 9$, $h(B) = 3$, de `A` a `B` cuesta $4$ y de `B` a la meta, $5$. No hay más caminos. ¿Cómo
+    es la heurística en este mapa?
+  en: $h(A) = 9$, $h(B) = 3$, from `A` to `B` costs $4$ and from `B` to the goal, $5$. There are no other
+    paths. What is the heuristic like on this map?
+opciones:
+- texto:
+    es: Admisible, pero no consistente
+    en: Admissible, but not consistent
+  correcta: true
+  porque:
+    es: No se pasa, pero baja $6$ en un paso de $4$.
+    en: It does not overshoot, but drops $6$ on a step of $4$.
+- texto:
+    es: Ni admisible ni consistente
+    en: Neither admissible nor consistent
+  porque:
+    es: 'Desde `A` faltan $9$ y desde `B`, $5$: no se pasa.'
+    en: 'From `A` $9$ are left and from `B`, $5$: it does not overshoot.'
+- texto:
+    es: Consistente, pero no admisible
+    en: Consistent, but not admissible
+  porque:
+    es: Eso no puede pasar.
+    en: That cannot happen.
+- texto:
+    es: Admisible y consistente
+    en: Admissible and consistent
+  porque:
+    es: $9 > 4 + 3$.
+    en: $9 > 4 + 3$.
+pistas:
+- es: Compara cada $h$ con lo que falta y después mira el paso.
+  en: Compare each $h$ with what is left and then look at the step.
+explicacion:
+  es: $h^*(A) = 9$ y $h^*(B) = 5$; pero $9 > 4 + 3 = 7$ ([[heuristica-consistente|heurística consistente]]).
+  en: $h^*(A) = 9$ and $h^*(B) = 5$; but $9 > 4 + 3 = 7$ ([[heuristica-consistente|consistent heuristic]]).

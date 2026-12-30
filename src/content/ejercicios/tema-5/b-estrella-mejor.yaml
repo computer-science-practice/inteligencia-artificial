@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- factor-de-ramificacion-efectivo
+enunciado:
+  es: Tres heurísticas dan factores de ramificación efectivos de $2{,}4$, $1{,}3$ y $1{,}8$ en los mismos
+    problemas. ¿Cuál es el de la **mejor**?
+  en: Three heuristics give effective branching factors of $2{,}4$, $1{,}3$ and $1{,}8$ on the same problems.
+    Which one belongs to the **best**?
+casillas:
+- respuesta: 1.3
+explicacion:
+  es: 'El más cercano a $1$: se desvía menos ([[factor-de-ramificacion-efectivo|factor de ramificación
+    efectivo]]).'
+  en: 'The one closest to $1$: it strays less ([[factor-de-ramificacion-efectivo|effective branching factor]]).'

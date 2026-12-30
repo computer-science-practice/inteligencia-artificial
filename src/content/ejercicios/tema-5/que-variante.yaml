@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- ida-estrella
+- a-estrella-con-peso
+enunciado:
+  es: A* resuelve bien un puzle grande, pero se queda sin memoria. Hace falta la solución **óptima** y
+    sobra tiempo. ¿Qué se usa?
+  en: A* solves a large puzzle well, but runs out of memory. The **optimal** solution is needed and there
+    is plenty of time. What do we use?
+opciones:
+- texto:
+    es: Voraz, con la misma heurística
+    en: Greedy, with the same heuristic
+  porque:
+    es: No asegura el óptimo.
+    en: It does not guarantee the optimum.
+- texto:
+    es: A* con peso, con $w = 5$
+    en: Weighted A*, with $w = 5$
+  porque:
+    es: No asegura el óptimo.
+    en: It does not guarantee the optimum.
+- texto:
+    es: Coste uniforme, sin heurística
+    en: Uniform cost, without a heuristic
+  porque:
+    es: Gasta todavía más memoria.
+    en: It uses even more memory.
+- texto:
+    es: IDA*, con la misma heurística
+    en: IDA*, with the same heuristic
+  correcta: true
+  porque:
+    es: Óptima y con muy poca memoria.
+    en: Optimal and with very little memory.
+pistas:
+- es: Se puede perder tiempo, pero no calidad.
+  en: Time can be given up, but not quality.
+explicacion:
+  es: Cambia memoria por tiempo ([[ida-estrella|IDA*]]).
+  en: It trades time for memory ([[ida-estrella|IDA*]]).

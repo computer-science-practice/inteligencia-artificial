@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- problema-relajado
+- heuristica-admisible
+enunciado:
+  es: 'Una furgoneta reparte $9$ paquetes en $9$ casas distintas. Cada trayecto entre casas dura al menos
+    $4$ minutos, y ya está en la primera. Se relaja el problema: todos los trayectos duran $4$. ¿Qué pista
+    en minutos da, sin contar las entregas?'
+  en: 'A van delivers $9$ parcels to $9$ different houses. Each trip between houses takes at least $4$
+    minutes, and it is already at the first one. The problem is relaxed: every trip takes $4$. What hint
+    in minutes does it give, not counting the deliveries?'
+casillas:
+- respuesta: 32
+pistas:
+- es: ¿Cuántos trayectos hay entre $9$ casas?
+  en: How many trips are there between $9$ houses?
+explicacion:
+  es: $8 · 4 = 32$. Nunca se pasa, porque ningún trayecto real es más corto ([[problema-relajado|problema
+    relajado]]).
+  en: $8 · 4 = 32$. It never overshoots, because no real trip is shorter ([[problema-relajado|relaxed
+    problem]]).

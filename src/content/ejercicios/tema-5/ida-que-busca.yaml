@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ida-estrella
+enunciado:
+  es: ¿Cómo recorre IDA* el árbol en cada vuelta?
+  en: How does IDA* go through the tree in each round?
+opciones:
+- texto:
+    es: En profundidad, y corta si $f$ pasa del límite
+    en: Depth-first, cutting off if $f$ goes over the limit
+  correcta: true
+  porque:
+    es: Por eso guarda tan poco.
+    en: That is why it stores so little.
+- texto:
+    es: En profundidad, y corta si el nivel pasa del límite
+    en: Depth-first, cutting off if the level goes over the limit
+  porque:
+    es: Eso es la iterativa del tema 3.
+    en: That is the iterative deepening of topic 3.
+- texto:
+    es: Saca siempre el nodo de menor $f$
+    en: It always takes out the node with the lowest $f$
+  porque:
+    es: Eso es A*.
+    en: That is A*.
+- texto:
+    es: En anchura, y corta si $f$ pasa del límite
+    en: Breadth-first, cutting off if $f$ goes over the limit
+  porque:
+    es: Guardaría capas enteras.
+    en: It would store whole layers.
+explicacion:
+  es: Es la profundidad iterativa con $f$ en lugar del nivel ([[ida-estrella|IDA*]]).
+  en: It is iterative deepening with $f$ instead of the level ([[ida-estrella|IDA*]]).

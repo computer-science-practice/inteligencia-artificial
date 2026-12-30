@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica-consistente
+- heuristica-admisible
+enunciado:
+  es: ¿Verdadero o falso? Toda heurística consistente es admisible.
+  en: True or false? Every consistent heuristic is admissible.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+explicacion:
+  es: Si en cada paso no baja más de lo que cuesta y en la meta vale $0$, no puede pasarse ([[heuristica-consistente|heurística
+    consistente]]).
+  en: If at each step it does not drop by more than the cost and it is $0$ at the goal, it cannot overshoot
+    ([[heuristica-consistente|consistent heuristic]]).

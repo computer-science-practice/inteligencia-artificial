@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ida-estrella
+enunciado:
+  es: En un mapa, los costes son números con muchos decimales y casi todas las $f$ son distintas. ¿Qué
+    le pasa a IDA*?
+  en: On a map, the costs are numbers with many decimals and almost all the $f$ values are different.
+    What happens to IDA*?
+opciones:
+- texto:
+    es: Deja de encontrar la solución óptima
+    en: It stops finding the optimal solution
+  porque:
+    es: El límite pasa por todos los valores.
+    en: The limit goes through every value.
+- texto:
+    es: 'Nada: tarda lo mismo que con costes enteros'
+    en: 'Nothing: it takes the same as with whole costs'
+  porque:
+    es: Con enteros, muchas $f$ coinciden.
+    en: With whole numbers, many $f$ values match.
+- texto:
+    es: 'Repite muchísimo: cada vuelta añade pocos nodos'
+    en: 'It repeats a great deal: each round adds few nodes'
+  correcta: true
+  porque:
+    es: El límite sube al siguiente valor, que está muy cerca.
+    en: The limit rises to the next value, which is very close.
+- texto:
+    es: Gasta tanta memoria como A*
+    en: It uses as much memory as A*
+  porque:
+    es: Sigue guardando un camino.
+    en: It still stores one path.
+pistas:
+- es: ¿Cuántos nodos nuevos entran en cada vuelta?
+  en: How many new nodes come in with each round?
+explicacion:
+  es: Con $k$ valores distintos de $f$ puede haber $k$ vueltas. Va bien en puzles, donde $f$ sube de dos
+    en dos ([[ida-estrella|IDA*]]).
+  en: With $k$ different $f$ values there may be $k$ rounds. It works well in puzzles, where $f$ rises
+    two at a time ([[ida-estrella|IDA*]]).

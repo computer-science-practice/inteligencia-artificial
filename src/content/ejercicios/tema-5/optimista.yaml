@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica-admisible
+enunciado:
+  es: Una persona calcula siempre que tardará **menos** de lo que tarda. ¿A qué se parece su cálculo?
+  en: A person always reckons they will take **less** time than they do. What is their reckoning like?
+opciones:
+- texto:
+    es: A una heurística admisible
+    en: An admissible heuristic
+  correcta: true
+  porque:
+    es: Se queda corta, nunca se pasa.
+    en: It falls short, never overshoots.
+- texto:
+    es: Al coste desde el inicio
+    en: The cost from the start
+  porque:
+    es: Ese es exacto.
+    en: That is exact.
+- texto:
+    es: A una heurística que no es admisible
+    en: A heuristic that is not admissible
+  porque:
+    es: Esa se pasaría alguna vez.
+    en: That one would overshoot sometimes.
+- texto:
+    es: A un problema con más restricciones
+    en: A problem with more restrictions
+  porque:
+    es: Daría cálculos más altos.
+    en: It would give higher estimates.
+explicacion:
+  es: Admisible quiere decir optimista ([[heuristica-admisible|heurística admisible]]).
+  en: Admissible means optimistic ([[heuristica-admisible|admissible heuristic]]).

@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- a-estrella-con-peso
+enunciado:
+  es: Un nodo tiene $g = 9$ y $h = 4$. ¿Cuánto vale $f$ en A* con peso $w = 3$?
+  en: A node has $g = 9$ and $h = 4$. What is $f$ in weighted A* with $w = 3$?
+casillas:
+- respuesta: 21
+explicacion:
+  es: $f = g + w · h = 9 + 3 · 4 = 21$ ([[a-estrella-con-peso|A* con peso]]).
+  en: $f = g + w · h = 9 + 3 · 4 = 21$ ([[a-estrella-con-peso|weighted A*]]).

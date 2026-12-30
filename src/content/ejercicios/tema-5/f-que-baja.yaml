@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- heuristica-consistente
+enunciado:
+  es: 'En un camino, A* ve estas $f$: $10, 12, 9, 13$. ¿Qué se sabe de la heurística?'
+  en: 'Along a path, A* sees these $f$ values: $10, 12, 9, 13$. What do we know about the heuristic?'
+opciones:
+- texto:
+    es: Que no es consistente
+    en: That it is not consistent
+  correcta: true
+  porque:
+    es: Con una consistente, $f$ no baja.
+    en: With a consistent one, $f$ does not drop.
+- texto:
+    es: Que es perfecta
+    en: That it is perfect
+  porque:
+    es: Entonces $f$ sería constante en el camino óptimo.
+    en: Then $f$ would be constant on the optimal path.
+- texto:
+    es: Que algún coste es negativo
+    en: That some cost is negative
+  porque:
+    es: 'No hace falta: basta con que $h$ baje mucho.'
+    en: 'Not needed: it is enough for $h$ to drop a lot.'
+- texto:
+    es: Que no es admisible
+    en: That it is not admissible
+  porque:
+    es: 'Puede serlo: quizá la $h$ del tercero es muy baja.'
+    en: 'It may be: perhaps the $h$ of the third is very low.'
+pistas:
+- es: Mira el paso de $12$ a $9$.
+  en: Look at the step from $12$ to $9$.
+explicacion:
+  es: Para que $f$ baje, $h$ tiene que bajar más de lo que cuesta el paso ([[heuristica-consistente|heurística
+    consistente]]).
+  en: For $f$ to drop, $h$ has to drop by more than the step costs ([[heuristica-consistente|consistent
+    heuristic]]).

@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- ida-estrella
+enunciado:
+  es: A* guarda $2 · 10^7$ nodos de $50$ bytes. IDA* guarda solo los $40$ de su camino actual, de $50$
+    bytes también. ¿Cuántos **megabytes** (de un millón de bytes) gasta A* y cuántos **bytes** gasta IDA*?
+  en: A* stores $2 · 10^7$ nodes of $50$ bytes. IDA* stores only the $40$ on its current path, also of
+    $50$ bytes. How many **megabytes** (of one million bytes) does A* use and how many **bytes** does
+    IDA* use?
+casillas:
+- nombre:
+    es: A* (MB)
+    en: A* (MB)
+  respuesta: 1000
+- nombre:
+    es: IDA* (B)
+    en: IDA* (B)
+  respuesta: 2000
+pistas:
+- es: Multiplica nodos por bytes.
+  en: Multiply nodes by bytes.
+explicacion:
+  es: $2 · 10^7 · 50 = 10^9$ bytes son $1000$ MB; $40 · 50 = 2000$ bytes ([[ida-estrella|IDA*]]).
+  en: $2 · 10^7 · 50 = 10^9$ bytes is $1000$ MB; $40 · 50 = 2000$ bytes ([[ida-estrella|IDA*]]).

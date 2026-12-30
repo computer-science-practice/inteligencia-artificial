@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- ida-estrella
+enunciado:
+  es: En IDA*, $h$ del estado inicial vale $17$. ¿Cuál es el primer límite?
+  en: In IDA*, the $h$ of the initial state is $17$. What is the first limit?
+casillas:
+- respuesta: 17
+explicacion:
+  es: En el inicio, $g = 0$ y $f = h = 17$ ([[ida-estrella|IDA*]]).
+  en: At the start, $g = 0$ and $f = h = 17$ ([[ida-estrella|IDA*]]).

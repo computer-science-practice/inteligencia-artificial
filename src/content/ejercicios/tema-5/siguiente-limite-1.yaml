@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- ida-estrella
+enunciado:
+  es: 'En una vuelta de IDA* con límite $12$ aparecen nodos con estas $f$: $11$, $12$, $15$, $19$, $14$.
+    No se encuentra la meta. ¿Cuál es el límite siguiente?'
+  en: 'In a round of IDA* with limit $12$, nodes with these $f$ values appear: $11$, $12$, $15$, $19$,
+    $14$. The goal is not found. What is the next limit?'
+casillas:
+- respuesta: 14
+explicacion:
+  es: 'La menor $f$ que se ha pasado de $12$: $14$ ([[ida-estrella|IDA*]]).'
+  en: 'The lowest $f$ that went over $12$: $14$ ([[ida-estrella|IDA*]]).'

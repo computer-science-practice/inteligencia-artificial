@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- a-estrella-con-peso
+- heuristica-admisible
+enunciado:
+  es: $h$ es admisible y $w = 2$. En `n`, $h(n) = 6$ y faltan de verdad $9$. ¿Se puede asegurar que $2h$
+    **no** es admisible en general?
+  en: $h$ is admissible and $w = 2$. At `n`, $h(n) = 6$ and $9$ are really left. Can we be sure that $2h$
+    is **not** admissible?
+opciones:
+- texto:
+    es: 'Sí: ninguna heurística por dos es admisible'
+    en: 'Yes: no heuristic times two is admissible'
+  porque:
+    es: Si $h$ es muy baja, puede serlo.
+    en: If $h$ is very low, it may be.
+- texto:
+    es: 'No: habría que mirar los demás estados'
+    en: 'No: the other states would have to be checked'
+  porque:
+    es: Para negarlo basta con uno.
+    en: To disprove it, one is enough.
+- texto:
+    es: 'No: al multiplicar por dos no cambia nada'
+    en: 'No: multiplying by two changes nothing'
+  porque:
+    es: Cambian los valores.
+    en: The values change.
+- texto:
+    es: 'Sí: en ese estado vale $12$, más que $9$'
+    en: 'Yes: in that state it is $12$, more than $9$'
+  correcta: true
+  porque:
+    es: Un estado basta.
+    en: One state is enough.
+pistas:
+- es: Calcula $2 · 6$.
+  en: Work out $2 · 6$.
+explicacion:
+  es: Por eso A* con peso pierde la garantía del óptimo y se queda con la de $w$ veces ([[a-estrella-con-peso|A*
+    con peso]]).
+  en: That is why weighted A* loses the guarantee of the optimum and keeps that of $w$ times ([[a-estrella-con-peso|weighted
+    A*]]).

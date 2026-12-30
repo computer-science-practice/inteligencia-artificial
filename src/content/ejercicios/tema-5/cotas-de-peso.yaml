@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- a-estrella-con-peso
+enunciado:
+  es: A* con peso $w = 1{,}5$ y una heurística consistente da un camino de coste $45$. ¿Cuál es el menor
+    valor que puede tener el óptimo?
+  en: Weighted A* with $w = 1{,}5$ and a consistent heuristic gives a path of cost $45$. What is the lowest
+    value the optimum can have?
+casillas:
+- respuesta: 30
+pistas:
+- es: El camino cuesta como mucho $w$ veces el óptimo.
+  en: The path costs at most $w$ times the optimum.
+explicacion:
+  es: $45 ≤ 1{,}5 · C^*$, así que $C^* ≥ \dfrac{45}{1{,}5} = 30$ ([[a-estrella-con-peso|A* con peso]]).
+  en: $45 ≤ 1{,}5 · C^*$, so $C^* ≥ \dfrac{45}{1{,}5} = 30$ ([[a-estrella-con-peso|weighted A*]]).

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- a-estrella
+- heuristica-admisible
+enunciado:
+  es: En A* hay muchos nodos con la **misma** $f$, igual al coste óptimo. ¿Qué desempate suele llegar
+    antes a la meta?
+  en: In A* there are many nodes with the **same** $f$, equal to the optimal cost. Which tie-break usually
+    gets to the goal sooner?
+opciones:
+- texto:
+    es: El de menor $h$
+    en: The one with the lowest $h$
+  correcta: true
+  porque:
+    es: Es el que está más cerca de la meta.
+    en: It is the one closest to the goal.
+- texto:
+    es: El que lleva más tiempo
+    en: The one that has been there longest
+  porque:
+    es: Suele estar lejos de la meta.
+    en: It is usually far from the goal.
+- texto:
+    es: El de mayor $h$
+    en: The one with the highest $h$
+  porque:
+    es: Es el que parece más lejos.
+    en: It is the one that looks farthest.
+- texto:
+    es: El de menor $g$
+    en: The one with the lowest $g$
+  porque:
+    es: Es el que acaba de empezar.
+    en: It is the one that has just started.
+pistas:
+- es: Con la misma $f$, menos $h$ quiere decir más camino hecho.
+  en: With the same $f$, a lower $h$ means more of the path is done.
+explicacion:
+  es: 'Si $f$ empata, el de menor $h$ tiene la mayor $g$: le falta menos. El coste que da es el mismo
+    ([[a-estrella|A*]]).'
+  en: 'If $f$ ties, the one with the lowest $h$ has the highest $g$: less is left. The cost given is the
+    same ([[a-estrella|A*]]).'

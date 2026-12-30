@@ -1,0 +1,74 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- heuristica-consistente
+enunciado:
+  es: 'Esta heurística es admisible, pero **no** consistente: falla en un solo tramo. Escribe los dos
+    estados que une, como en `S-A`.
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: 'This heuristic is admissible but **not** consistent: it fails on a single leg. Write the two states
+    it joins, as in `S-A`.
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 0.65
+      A:
+      - 1.2
+      - 0
+      B:
+      - 2.4
+      - 0
+      C:
+      - 1.2
+      - 1.3
+      D:
+      - 2.4
+      - 1.3
+      E:
+      - 3.6
+      - 1.3
+      F:
+      - 3.6
+      - 0
+      G:
+      - 4.8
+      - 0.65
+    aristas: A-B:5 A-C:8 B-D:4 B-F:2 C-D:4 D-F:3 E-F:5 F-G:2 S-A:9 S-C:6
+    heuristica:
+      S: 10
+      A: 7
+      B: 1
+      C: 5
+      D: 3
+      E: 7
+      F: 2
+      G: 0
+respuestas:
+  es:
+  - A-B
+  - B-A
+  - AB
+  - BA
+  en:
+  - A-B
+  - B-A
+  - AB
+  - BA
+pistas:
+- es: En cada tramo, resta las dos $h$ y compara con lo que cuesta.
+  en: On each leg, subtract the two $h$ values and compare with its cost.
+- es: No puede bajar más de lo que cuesta el tramo.
+  en: It cannot drop by more than the leg costs.
+explicacion:
+  es: 'De `A` a `B` se paga $5$, pero $h$ baja de $7$ a $1$: $6$ ([[heuristica-consistente|heurística
+    consistente]]).'
+  en: 'From `A` to `B` you pay $5$, but $h$ drops from $7$ to $1$: $6$ ([[heuristica-consistente|consistent
+    heuristic]]).'

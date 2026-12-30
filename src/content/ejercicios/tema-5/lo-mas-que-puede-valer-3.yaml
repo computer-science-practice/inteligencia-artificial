@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- heuristica-consistente
+enunciado:
+  es: De `A` se va a `B` con coste $7$, y $h(B) = 5$. Para que la heurística sea consistente en ese paso,
+    ¿cuánto puede valer $h(A)$ como mucho?
+  en: From `A` you go to `B` with cost $7$, and $h(B) = 5$. For the heuristic to be consistent on that
+    step, what is the most $h(A)$ can be?
+casillas:
+- respuesta: 12
+explicacion:
+  es: $h(A) ≤ c + h(B) = 7 + 5 = 12$ ([[heuristica-consistente|heurística consistente]]).
+  en: $h(A) ≤ c + h(B) = 7 + 5 = 12$ ([[heuristica-consistente|consistent heuristic]]).

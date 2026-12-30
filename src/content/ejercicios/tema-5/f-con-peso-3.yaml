@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- a-estrella-con-peso
+enunciado:
+  es: Un nodo tiene $g = 3$ y $h = 8$. ¿Cuánto vale $f$ en A* con peso $w = 1{,}5$?
+  en: A node has $g = 3$ and $h = 8$. What is $f$ in weighted A* with $w = 1{,}5$?
+casillas:
+- respuesta: 15
+explicacion:
+  es: $f = g + w · h = 3 + 1{,}5 · 8 = 15$ ([[a-estrella-con-peso|A* con peso]]).
+  en: $f = g + w · h = 3 + 1{,}5 · 8 = 15$ ([[a-estrella-con-peso|weighted A*]]).

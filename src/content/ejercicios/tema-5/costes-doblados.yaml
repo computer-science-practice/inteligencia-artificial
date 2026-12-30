@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- heuristica-admisible
+enunciado:
+  es: $h$ es admisible. Todos los costes del mapa se multiplican por $2$ y $h$ se deja igual. ¿Qué pasa?
+  en: $h$ is admissible. All the costs on the map are multiplied by $2$ and $h$ is left as it is. What
+    happens?
+opciones:
+- texto:
+    es: Sigue siendo admisible, pero orienta menos
+    en: It is still admissible, but guides less
+  correcta: true
+  porque:
+    es: Está más lejos del coste real.
+    en: It is farther from the real cost.
+- texto:
+    es: Sigue igual, porque el mapa es el mismo
+    en: It stays the same, because the map is the same
+  porque:
+    es: $g$ pesa ahora el doble.
+    en: $g$ now weighs double.
+- texto:
+    es: Sigue siendo admisible y orienta más
+    en: It is still admissible and guides more
+  porque:
+    es: Se queda más corta que antes.
+    en: It falls shorter than before.
+- texto:
+    es: Deja de ser admisible, porque se pasa
+    en: It stops being admissible, because it overshoots
+  porque:
+    es: 'El coste real sube: hay más margen.'
+    en: 'The real cost rises: there is more room.'
+pistas:
+- es: ¿Cómo cambia $h^*$?
+  en: How does $h^*$ change?
+explicacion:
+  es: $h ≤ h^* ≤ 2h^*$. Para que oriente igual, habría que usar $2h$ ([[heuristica-admisible|heurística
+    admisible]]).
+  en: $h ≤ h^* ≤ 2h^*$. To guide just as well, $2h$ should be used ([[heuristica-admisible|admissible
+    heuristic]]).

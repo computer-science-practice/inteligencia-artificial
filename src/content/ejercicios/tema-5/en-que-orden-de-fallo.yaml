@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- heuristica-admisible
+enunciado:
+  es: Una heurística se pasa **solo** en salas que no están en ningún camino óptimo. ¿Puede A* dejar de
+    dar el óptimo, si vuelve a abrir los explorados?
+  en: A heuristic overshoots **only** in rooms that are not on any optimal path. Can A* fail to give the
+    optimum, if it reopens explored states?
+opciones:
+- texto:
+    es: 'No: el camino óptimo sigue con buenas pistas'
+    en: 'No: the optimal path still has good hints'
+  correcta: true
+  porque:
+    es: Las salas malas salen más tarde, y no hacen falta.
+    en: The bad rooms come out later, and are not needed.
+- texto:
+    es: 'Sí: una heurística no admisible siempre falla'
+    en: 'Yes: a non-admissible heuristic always fails'
+  porque:
+    es: Puede acertar; no se puede asegurar en general.
+    en: It may be right; in general it cannot be guaranteed.
+- texto:
+    es: 'Sí: esas salas salen antes de tiempo'
+    en: 'Yes: those rooms come out too soon'
+  porque:
+    es: Salen más tarde, no antes.
+    en: They come out later, not sooner.
+- texto:
+    es: 'No: pero dará el camino con más pasos'
+    en: 'No: but it will give the path with more steps'
+  porque:
+    es: Da el de menor coste, tenga los pasos que tenga.
+    en: It gives the lowest-cost one, however many steps it has.
+pistas:
+- es: Repasa por qué una buena pista en el camino óptimo impide que gane otro.
+  en: Go over why a good hint on the optimal path stops another one from winning.
+explicacion:
+  es: Siempre queda en la frontera un nodo del camino óptimo con $f$ como mucho igual al óptimo. Con eso
+    basta ([[heuristica-admisible|heurística admisible]]).
+  en: There is always a node on the optimal path in the frontier with $f$ at most equal to the optimum.
+    That is enough ([[heuristica-admisible|admissible heuristic]]).

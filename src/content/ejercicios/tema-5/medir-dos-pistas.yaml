@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- factor-de-ramificacion-efectivo
+- heuristica-dominante
+enunciado:
+  es: La solución está en el nivel $3$. Con $h_1$ se miran $39$ nodos y con $h_2$, $14$. ¿Cuánto vale
+    $b^*$ en cada caso?
+  en: The solution is at level $3$. With $h_1$, $39$ nodes are looked at and with $h_2$, $14$. What is
+    $b^*$ in each case?
+casillas:
+- nombre:
+    es: h1
+    en: h1
+  respuesta: 3
+- nombre:
+    es: h2
+    en: h2
+  respuesta: 2
+pistas:
+- es: Busca $b$ con $1 + b + b^2 + b^3 = N + 1$.
+  en: Look for $b$ with $1 + b + b^2 + b^3 = N + 1$.
+explicacion:
+  es: $1 + 3 + 9 + 27 = 40$ y $1 + 2 + 4 + 8 = 15$. Es mejor $h_2$ ([[factor-de-ramificacion-efectivo|factor
+    de ramificación efectivo]]).
+  en: $1 + 3 + 9 + 27 = 40$ and $1 + 2 + 4 + 8 = 15$. $h_2$ is better ([[factor-de-ramificacion-efectivo|effective
+    branching factor]]).

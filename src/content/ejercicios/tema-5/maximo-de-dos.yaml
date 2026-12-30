@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- heuristica-dominante
+enunciado:
+  es: En un estado, dos heurísticas admisibles valen $8$ y $5$. ¿Cuánto vale ahí su máximo, que también
+    es admisible?
+  en: In a state, two admissible heuristics are $8$ and $5$. What is their maximum there, which is also
+    admissible?
+casillas:
+- respuesta: 8
+explicacion:
+  es: $\max(8, 5) = 8$ ([[heuristica-dominante|heurística dominante]]).
+  en: $\max(8, 5) = 8$ ([[heuristica-dominante|dominant heuristic]]).

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- heuristica-consistente
+enunciado:
+  es: $h(A) = 10$ y es admisible. De `A` se va a `B` con coste $3$, y $h(B) = 2$. Si $h$ solo puede **subir**
+    y sin perder que sea admisible, ¿cuánto conviene que valga $h(B)$?
+  en: $h(A) = 10$ and it is admissible. From `A` you go to `B` with cost $3$, and $h(B) = 2$. If $h$ can
+    only go **up** and must remain admissible, what should $h(B)$ be?
+casillas:
+- respuesta: 7
+pistas:
+- es: Si desde `A` faltan al menos $10$, ¿cuánto falta como mínimo desde `B`?
+  en: If at least $10$ are left from `A`, what is the least that is left from `B`?
+explicacion:
+  es: 'Desde `B` faltan al menos $10 - 3 = 7$: si faltara menos, desde `A` faltaría menos de $10$. Así
+    el paso queda consistente ([[heuristica-consistente|heurística consistente]]).'
+  en: 'From `B` at least $10 - 3 = 7$ are left: if less were left, less than $10$ would be left from `A`.
+    The step is now consistent ([[heuristica-consistente|consistent heuristic]]).'

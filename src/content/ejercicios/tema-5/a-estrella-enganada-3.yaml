@@ -1,0 +1,70 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- heuristica-admisible
+enunciado:
+  es: 'Un estado tiene una pista que se pasa. ¿Qué coste da A* y cuál es el óptimo?
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: 'One state has a hint that overshoots. What cost does A* give and what is the optimum?
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 0
+      E:
+      - 2
+      - 1
+      F:
+      - 2
+      - 2
+      G:
+      - 3
+      - 1
+    aristas: A-B:6 A-E:1 B-C:2 B-E:7 B-F:9 C-F:2 D-E:8 E-F:4 E-G:2 S-A:2 S-B:5 S-C:7
+    heuristica:
+      S: 0
+      A: 12
+      B: 5
+      C: 5
+      D: 8
+      E: 1
+      F: 4
+      G: 0
+casillas:
+- nombre:
+    es: da
+    en: gives
+  respuesta: 14
+- nombre:
+    es: óptimo
+    en: optimum
+  respuesta: 5
+pistas:
+- es: Haz A* sin corregir la pista.
+  en: Run A* without correcting the hint.
+- es: El estado que se pasa sale demasiado tarde.
+  en: The state that overshoots comes out too late.
+explicacion:
+  es: A* saca `S`, `B`, `C`, `E`, `F`, `A`, `G` y da `S-B-E-G`. El óptimo, `S-A-E-G`, pasa por `A`, que
+    decía $12$ cuando faltaban $3$ ([[heuristica-admisible|heurística admisible]]).
+  en: A* takes out `S`, `B`, `C`, `E`, `F`, `A`, `G` and gives `S-B-E-G`. The optimum, `S-A-E-G`, goes
+    through `A`, which said $12$ when $3$ were left ([[heuristica-admisible|admissible heuristic]]).

@@ -19,3 +19,4 @@ tabla, escribes un número o completas un árbol de juego. En los números se ad
 2. [Formular un problema: estados y acciones](tema-2/) · [examen](tema-2/examen/)
 3. [Búsqueda en anchura, en profundidad y de coste uniforme](tema-3/) · [examen](tema-3/examen/)
 4. [Heurísticas: búsqueda voraz y A*](tema-4/) · [examen](tema-4/examen/)
+5. [Cuándo es buena una heurística](tema-5/) · [examen](tema-5/examen/)

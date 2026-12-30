@@ -1,0 +1,72 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- ida-estrella
+enunciado:
+  es: 'Se busca `G` desde `S` con IDA*. Los vecinos, por orden alfabético, y sin repetir los del camino
+    actual. ¿Con qué límite la encuentra y a cuántos estados llega en esa **última** vuelta, contando
+    `S` y `G` y sin contar los que se pasan del límite?
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: '`G` is searched for from `S` with IDA*. Neighbours in alphabetical order, without repeating those
+    on the current path. With what limit does it find it, and how many states does it reach in that **last**
+    round, counting `S` and `G` and not counting those that go over the limit?
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 1
+      C:
+      - 1
+      - 2
+      D:
+      - 2
+      - 0
+      E:
+      - 2
+      - 1
+      F:
+      - 2
+      - 2
+      G:
+      - 3
+      - 1
+    aristas: A-B:7 A-E:3 B-C:2 B-E:2 B-F:3 C-F:4 D-E:7 E-F:6 E-G:4 F-G:5 S-A:4 S-B:2
+    heuristica:
+      S: 4
+      A: 6
+      B: 4
+      C: 4
+      D: 8
+      E: 3
+      F: 2
+      G: 0
+casillas:
+- nombre:
+    es: límite
+    en: limit
+  respuesta: 8
+- nombre:
+    es: estados
+    en: states
+  respuesta: 5
+pistas:
+- es: El último límite es el coste óptimo.
+  en: The last limit is the optimal cost.
+- es: Baja en profundidad y corta en cuanto $g + h$ pase del límite.
+  en: Go depth-first and cut off as soon as $g + h$ goes over the limit.
+explicacion:
+  es: Los límites son $4$, $6$, $7$, $8$. En la última vuelta llega a `S`, `B`, `C`, `E`, `G` ([[ida-estrella|IDA*]]).
+  en: The limits are $4$, $6$, $7$, $8$. In the last round it reaches `S`, `B`, `C`, `E`, `G` ([[ida-estrella|IDA*]]).

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica-admisible
+enunciado:
+  es: Si ningún coste es negativo, ¿es admisible la heurística que vale $0$ en todos los estados?
+  en: If no cost is negative, is the heuristic that is $0$ in every state admissible?
+opciones:
+- texto:
+    es: Sí, y es la mejor de todas
+    en: Yes, and it is the best of all
+  porque:
+    es: 'Es la peor: no dice nada.'
+    en: 'It is the worst: it says nothing.'
+- texto:
+    es: Sí, pero no ayuda nada
+    en: Yes, but it does not help at all
+  correcta: true
+  porque:
+    es: A* se queda en coste uniforme.
+    en: A* becomes uniform cost.
+- texto:
+    es: No, porque no depende del estado
+    en: No, because it does not depend on the state
+  porque:
+    es: No hace falta para ser admisible.
+    en: That is not needed to be admissible.
+- texto:
+    es: No, porque se queda corta
+    en: No, because it falls short
+  porque:
+    es: Quedarse corta está permitido.
+    en: Falling short is allowed.
+explicacion:
+  es: $0 ≤ h^*(n)$ siempre ([[heuristica-admisible|heurística admisible]]).
+  en: $0 ≤ h^*(n)$ always ([[heuristica-admisible|admissible heuristic]]).

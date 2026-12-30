@@ -1,0 +1,68 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- ida-estrella
+enunciado:
+  es: 'Se busca `G` desde `S` con IDA*. Los vecinos, por orden alfabético, y sin repetir los del camino
+    actual. ¿Con qué límite la encuentra y a cuántos estados llega en esa **última** vuelta, contando
+    `S` y `G` y sin contar los que se pasan del límite?
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: '`G` is searched for from `S` with IDA*. Neighbours in alphabetical order, without repeating those
+    on the current path. With what limit does it find it, and how many states does it reach in that **last**
+    round, counting `S` and `G` and not counting those that go over the limit?
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 1
+      D:
+      - 3
+      - 0
+      E:
+      - 3
+      - 2
+      G:
+      - 4
+      - 1
+    aristas: A-D:2 B-C:4 B-E:3 C-E:7 C-G:5 D-G:3 E-G:1 S-B:8 S-C:6
+    heuristica:
+      S: 7
+      A: 1
+      B: 2
+      C: 2
+      D: 3
+      E: 1
+      G: 0
+casillas:
+- nombre:
+    es: límite
+    en: limit
+  respuesta: 11
+- nombre:
+    es: estados
+    en: states
+  respuesta: 4
+pistas:
+- es: El último límite es el coste óptimo.
+  en: The last limit is the optimal cost.
+- es: Baja en profundidad y corta en cuanto $g + h$ pase del límite.
+  en: Go depth-first and cut off as soon as $g + h$ goes over the limit.
+explicacion:
+  es: Los límites son $7$, $8$, $10$, $11$. En la última vuelta llega a `S`, `B`, `C`, `G` ([[ida-estrella|IDA*]]).
+  en: The limits are $7$, $8$, $10$, $11$. In the last round it reaches `S`, `B`, `C`, `G` ([[ida-estrella|IDA*]]).

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- a-estrella-con-peso
+enunciado:
+  es: ¿Qué se suele ganar con A* con peso, con $w > 1$?
+  en: What do you usually gain with weighted A*, with $w > 1$?
+opciones:
+- texto:
+    es: Tiempo
+    en: Time
+  correcta: true
+  porque:
+    es: Se fía más de la pista y va más directa.
+    en: It trusts the hint more and goes more directly.
+- texto:
+    es: Una heurística admisible
+    en: An admissible heuristic
+  porque:
+    es: $w · h$ puede pasarse.
+    en: $w · h$ may overshoot.
+- texto:
+    es: Soluciones más baratas
+    en: Cheaper solutions
+  porque:
+    es: Pueden salir más caras.
+    en: They may be dearer.
+- texto:
+    es: Que no haya que calcular $g$
+    en: Not having to compute $g$
+  porque:
+    es: Se sigue sumando.
+    en: It is still added.
+explicacion:
+  es: A cambio, el camino puede costar hasta $w$ veces el óptimo ([[a-estrella-con-peso|A* con peso]]).
+  en: In exchange, the path may cost up to $w$ times the optimum ([[a-estrella-con-peso|weighted A*]]).

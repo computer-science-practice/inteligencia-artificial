@@ -1,0 +1,95 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- heuristica-admisible
+enunciado:
+  es: 'Calcula el coste **real** que falta hasta `G` desde cada estado y di si la heurística se pasa ahí.
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: 'Work out the **real** cost left to `G` from each state and say whether the heuristic overshoots
+    there.
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 1
+      D:
+      - 3
+      - 0
+      E:
+      - 3
+      - 2
+      G:
+      - 4
+      - 1
+    aristas: A-D:2 B-C:8 B-E:3 C-D:9 C-E:9 C-G:4 D-G:1 S-B:4 S-C:3
+    heuristica:
+      S: 7
+      A: 2
+      B: 9
+      C: 4
+      D: 0
+      E: 11
+      G: 0
+columnas:
+- es: Estado
+  en: State
+- h
+- es: Coste real
+  en: Real cost
+- es: Se pasa (sí/no)
+  en: Overshoots (yes/no)
+filas:
+- - S
+  - '7'
+  - ?7
+  - ?no
+- - A
+  - '2'
+  - ?3
+  - ?no
+- - B
+  - '9'
+  - ?11
+  - ?no
+- - C
+  - '4'
+  - ?4
+  - ?no
+- - D
+  - '0'
+  - ?1
+  - ?no
+- - E
+  - '11'
+  - ?13
+  - ?no
+casillas:
+- texto
+- num
+- num
+- texto
+titulos: true
+pistas:
+- es: Empieza por los vecinos de `G` y ve hacia atrás.
+  en: Start with the neighbours of `G` and work backwards.
+- es: El camino más barato puede no ser el directo.
+  en: The cheapest path may not be the direct one.
+explicacion:
+  es: 'En ninguno se pasa: es [[heuristica-admisible|admisible]].'
+  en: 'It does not overshoot in any of them: it is [[heuristica-admisible|admissible]].'

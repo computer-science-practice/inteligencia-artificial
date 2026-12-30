@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- problema-relajado
+- heuristica-admisible
+enunciado:
+  es: En el puzle, $h_1$ cuenta solo los movimientos de las piezas $1$ a $4$ que hacen falta para colocarlas,
+    y $h_2$, solo los de las piezas $5$ a $8$. ¿Es admisible $h_1 + h_2$?
+  en: In the puzzle, $h_1$ counts only the moves of tiles $1$ to $4$ needed to place them, and $h_2$,
+    only those of tiles $5$ to $8$. Is $h_1 + h_2$ admissible?
+opciones:
+- texto:
+    es: 'Sí: la suma de dos admisibles siempre lo es'
+    en: 'Yes: the sum of two admissible ones always is'
+  porque:
+    es: En general puede pasarse.
+    en: In general it may overshoot.
+- texto:
+    es: 'Sí: ningún movimiento se cuenta dos veces'
+    en: 'Yes: no move is counted twice'
+  correcta: true
+  porque:
+    es: Cada movimiento es de una sola pieza.
+    en: Each move belongs to a single tile.
+- texto:
+    es: 'No: haría falta contar también el hueco'
+    en: 'No: the gap would have to be counted too'
+  porque:
+    es: El hueco no se cuenta en ninguna.
+    en: The gap is never counted.
+- texto:
+    es: 'No: la suma de dos admisibles nunca lo es'
+    en: 'No: the sum of two admissible ones never is'
+  porque:
+    es: A veces sí, como aquí.
+    en: Sometimes it is, as here.
+pistas:
+- es: ¿Puede un movimiento sumar en las dos?
+  en: Can one move add to both?
+explicacion:
+  es: 'Es la excepción: se puede sumar si reparten el trabajo sin repetirlo. Manhattan hace lo mismo pieza
+    a pieza ([[problema-relajado|problema relajado]]).'
+  en: 'This is the exception: they can be added if they split the work without repeating it. Manhattan
+    does the same tile by tile ([[problema-relajado|relaxed problem]]).'

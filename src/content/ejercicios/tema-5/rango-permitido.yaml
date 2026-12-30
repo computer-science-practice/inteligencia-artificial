@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- heuristica-consistente
+enunciado:
+  es: '`B` está entre `A` y `C`. De `A` a `B` cuesta $4$; de `B` a `C`, $3$, en los dos sentidos. $h(A)
+    = 12$ y $h(C) = 6$. ¿Entre qué valores tiene que estar $h(B)$ para que sea consistente?'
+  en: '`B` is between `A` and `C`. From `A` to `B` costs $4$; from `B` to `C`, $3$, both ways. $h(A) =
+    12$ and $h(C) = 6$. Between which values must $h(B)$ be for it to be consistent?'
+casillas:
+- nombre:
+    es: mínimo
+    en: minimum
+  respuesta: 8
+- nombre:
+    es: máximo
+    en: maximum
+  respuesta: 9
+pistas:
+- es: En los dos sentidos, dos estados vecinos no pueden diferir más que el coste.
+  en: Both ways, two neighbouring states cannot differ by more than the cost.
+- es: De `A` salen los valores de $8$ a $16$; de `C`, los de $3$ a $9$.
+  en: '`A` gives values from $8$ to $16$; `C`, from $3$ to $9$.'
+explicacion:
+  es: 'Lo que cumplen los dos: de $8$ a $9$ ([[heuristica-consistente|heurística consistente]]).'
+  en: 'What satisfies both: from $8$ to $9$ ([[heuristica-consistente|consistent heuristic]]).'

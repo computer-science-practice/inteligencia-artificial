@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ida-estrella
+enunciado:
+  es: ¿Qué se gana con IDA* frente a A*?
+  en: What do you gain with IDA* compared with A*?
+opciones:
+- texto:
+    es: Memoria
+    en: Memory
+  correcta: true
+  porque:
+    es: Solo guarda el camino actual.
+    en: It only stores the current path.
+- texto:
+    es: Menos nodos mirados
+    en: Fewer nodes looked at
+  porque:
+    es: Mira más, porque repite.
+    en: It looks at more, because it repeats.
+- texto:
+    es: Soluciones más baratas
+    en: Cheaper solutions
+  porque:
+    es: A* ya da la óptima.
+    en: A* already gives the optimal one.
+- texto:
+    es: No necesitar heurística
+    en: No need for a heuristic
+  porque:
+    es: La usa para cortar.
+    en: It uses it to cut off.
+explicacion:
+  es: Busca en profundidad, con un límite para $f$ ([[ida-estrella|IDA*]]).
+  en: It searches depth-first, with a limit on $f$ ([[ida-estrella|IDA*]]).

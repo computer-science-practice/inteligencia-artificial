@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- factor-de-ramificacion-efectivo
+enunciado:
+  es: Una heurística tiene $b^* = 1{,}5$. Con solución en el nivel $4$, ¿cuántos nodos mira, más o menos?
+  en: A heuristic has $b^* = 1{,}5$. With the solution at level $4$, how many nodes does it look at, roughly?
+casillas:
+- respuesta: 12.1875
+  tolerancia: 0.2
+pistas:
+- es: $N = b^* + (b^*)^2 + (b^*)^3 + (b^*)^4$.
+  en: $N = b^* + (b^*)^2 + (b^*)^3 + (b^*)^4$.
+explicacion:
+  es: $1{,}5 + 2{,}25 + 3{,}375 + 5{,}0625 = 12{,}1875$, unos $12$ ([[factor-de-ramificacion-efectivo|factor
+    de ramificación efectivo]]).
+  en: $1{,}5 + 2{,}25 + 3{,}375 + 5{,}0625 = 12{,}1875$, about $12$ ([[factor-de-ramificacion-efectivo|effective
+    branching factor]]).

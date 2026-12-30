@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- heuristica-consistente
+- a-estrella
+enunciado:
+  es: 'Un programa de A* usa una heurística admisible y no guarda los explorados: mete siempre todos los
+    sucesores. ¿Qué se puede asegurar, si todos los costes son positivos?'
+  en: 'An A* program uses an admissible heuristic and does not store explored states: it always adds every
+    successor. What can be guaranteed, if all costs are positive?'
+opciones:
+- texto:
+    es: Puede no acabar aunque haya solución
+    en: It may never end even if there is a solution
+  porque:
+    es: $g$ crece y al final sale la meta.
+    en: $g$ grows and in the end the goal comes out.
+- texto:
+    es: Da siempre el camino con menos pasos
+    en: It always gives the path with fewest steps
+  porque:
+    es: Mira costes, no pasos.
+    en: It looks at costs, not steps.
+- texto:
+    es: Da el óptimo, pero puede repetir muchos estados
+    en: It gives the optimum, but may repeat many states
+  correcta: true
+  porque:
+    es: Es como volver a abrir siempre.
+    en: It is like always reopening.
+- texto:
+    es: Da el óptimo solo si la heurística es consistente
+    en: It gives the optimum only if the heuristic is consistent
+  porque:
+    es: Eso hace falta si no se vuelve a abrir.
+    en: That is needed if nothing is reopened.
+pistas:
+- es: ¿Se pierde algún camino mejor si no se descarta nada?
+  en: Is any better path lost if nothing is discarded?
+explicacion:
+  es: Lo que fallaba era tirar el camino bueno a un explorado. Sin explorados, no se tira ([[heuristica-consistente|heurística
+    consistente]]).
+  en: What failed was dropping the good path to an explored state. Without explored states, nothing is
+    dropped ([[heuristica-consistente|consistent heuristic]]).

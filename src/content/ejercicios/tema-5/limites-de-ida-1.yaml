@@ -1,0 +1,73 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- ida-estrella
+enunciado:
+  es: 'Se busca `G` desde `S` con IDA*. ¿Cuáles son los límites, por orden, hasta que la encuentra?
+
+
+    Debajo de cada letra, la heurística de ese estado.'
+  en: '`G` is searched for from `S` with IDA*. What are the limits, in order, until it finds it?
+
+
+    Under each letter, the heuristic of that state.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      S:
+      - 0
+      - 1
+      A:
+      - 1
+      - 0
+      B:
+      - 1
+      - 2
+      C:
+      - 2
+      - 1
+      D:
+      - 3
+      - 0
+      E:
+      - 3
+      - 2
+      G:
+      - 4
+      - 1
+    aristas: B-C:5 C-D:2 C-E:6 C-G:5 D-G:4 E-G:9 S-A:6 S-B:3 S-C:6
+    heuristica:
+      S: 8
+      A: 14
+      B: 8
+      C: 3
+      D: 2
+      E: 4
+      G: 0
+columnas:
+- es: Vuelta
+  en: Round
+- es: Límite
+  en: Limit
+filas:
+- - '1'
+  - ?8
+- - '2'
+  - ?9
+- - '3'
+  - ?10
+- - '4'
+  - ?11
+casillas:
+- texto
+- num
+titulos: true
+pistas:
+- es: El primero es $h(S)$.
+  en: The first one is $h(S)$.
+- es: El siguiente es la menor $f$ que se pasó del anterior.
+  en: The next is the lowest $f$ that went over the previous one.
+explicacion:
+  es: Acaba cuando el límite llega al coste óptimo, $11$, por `S-C-G` ([[ida-estrella|IDA*]]).
+  en: It ends when the limit reaches the optimal cost, $11$, along `S-C-G` ([[ida-estrella|IDA*]]).

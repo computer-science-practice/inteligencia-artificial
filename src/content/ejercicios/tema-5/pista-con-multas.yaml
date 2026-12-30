@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- heuristica-admisible
+enunciado:
+  es: Una heurística admisible vale $14$ en `S`. Se descubre un camino completo de `S` a `G` que cuesta
+    $14$. ¿Qué se sabe?
+  en: An admissible heuristic is $14$ at `S`. A complete path from `S` to `G` costing $14$ is found. What
+    do we know?
+opciones:
+- texto:
+    es: Que la heurística es consistente
+    en: That the heuristic is consistent
+  porque:
+    es: De un estado no se deduce.
+    en: It cannot be deduced from one state.
+- texto:
+    es: Que la heurística se pasa
+    en: That the heuristic overshoots
+  porque:
+    es: Ahí acierta de lleno.
+    en: There it is spot on.
+- texto:
+    es: Que puede haber otro más barato
+    en: That there may be a cheaper one
+  porque:
+    es: La pista asegura que faltan $14$ o más.
+    en: The hint guarantees that $14$ or more are left.
+- texto:
+    es: Que ese camino es óptimo
+    en: That the path is optimal
+  correcta: true
+  porque:
+    es: No puede haber uno por debajo de $14$.
+    en: There cannot be one below $14$.
+pistas:
+- es: ¿Qué asegura una pista admisible sobre todos los caminos?
+  en: What does an admissible hint guarantee about every path?
+explicacion:
+  es: '$h(S) ≤ h^*(S) ≤ 14$: los tres valen $14$ ([[heuristica-admisible|heurística admisible]]).'
+  en: '$h(S) ≤ h^*(S) ≤ 14$: all three are $14$ ([[heuristica-admisible|admissible heuristic]]).'

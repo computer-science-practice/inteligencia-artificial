@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- a-estrella-con-peso
+enunciado:
+  es: El camino óptimo cuesta $30$. Con una heurística consistente y $w = 1{,}2$, ¿cuánto puede costar
+    como mucho el que da A* con peso?
+  en: The optimal path costs $30$. With a consistent heuristic and $w = 1{,}2$, what is the most that
+    the path given by weighted A* can cost?
+casillas:
+- respuesta: 36
+explicacion:
+  es: $1{,}2 · 30 = 36$ ([[a-estrella-con-peso|A* con peso]]).
+  en: $1{,}2 · 30 = 36$ ([[a-estrella-con-peso|weighted A*]]).

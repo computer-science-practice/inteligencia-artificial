@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristica-admisible
+enunciado:
+  es: Una heurística vale $3$ en la meta. ¿Puede ser admisible?
+  en: A heuristic is $3$ at the goal. Can it be admissible?
+opciones:
+- texto:
+    es: 'Sí: si se queda corta en las demás'
+    en: 'Yes: if it falls short in the others'
+  porque:
+    es: Tiene que cumplirse también en la meta.
+    en: It has to hold at the goal too.
+- texto:
+    es: 'No: en la meta faltan $0$'
+    en: 'No: at the goal $0$ are left'
+  correcta: true
+  porque:
+    es: '$3 > 0$: se pasa.'
+    en: '$3 > 0$: it overshoots.'
+- texto:
+    es: Solo si el óptimo cuesta más de $3$
+    en: Only if the optimum costs more than $3$
+  porque:
+    es: Lo que cuenta es lo que falta desde la meta.
+    en: What counts is what is left from the goal.
+- texto:
+    es: 'Sí: la meta no cuenta'
+    en: 'Yes: the goal does not count'
+  porque:
+    es: Es un estado como los demás.
+    en: It is a state like any other.
+explicacion:
+  es: $h^*$ en la meta es $0$, así que $h$ tiene que ser $0$ ([[heuristica-admisible|heurística admisible]]).
+  en: $h^*$ at the goal is $0$, so $h$ has to be $0$ ([[heuristica-admisible|admissible heuristic]]).

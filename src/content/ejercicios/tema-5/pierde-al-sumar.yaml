@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- heuristica-admisible
+- heuristica-dominante
+enunciado:
+  es: En un puzle, las piezas descolocadas dan $3$ y la suma de Manhattan, $5$. Faltan $5$ movimientos.
+    ¿Es admisible en este tablero la **suma** de las dos?
+  en: In a puzzle, the misplaced tiles give $3$ and the Manhattan sum, $5$. There are $5$ moves left.
+    Is the **sum** of both admissible on this board?
+opciones:
+- texto:
+    es: 'Sí: la suma de admisibles es admisible'
+    en: 'Yes: the sum of admissible ones is admissible'
+  porque:
+    es: Eso vale para el máximo.
+    en: That holds for the maximum.
+- texto:
+    es: 'Sí: las dos se quedan cortas o aciertan'
+    en: 'Yes: both fall short or are right'
+  porque:
+    es: Juntas pueden pasarse.
+    en: Together they may overshoot.
+- texto:
+    es: 'No: Manhattan ya se pasaba'
+    en: 'No: Manhattan already overshot'
+  porque:
+    es: Da $5$, que es justo lo que falta.
+    en: It gives $5$, exactly what is left.
+- texto:
+    es: 'No: daría $8$ y faltan $5$'
+    en: 'No: it would give $8$ and $5$ are left'
+  correcta: true
+  porque:
+    es: Cuenta dos veces los mismos movimientos.
+    en: It counts the same moves twice.
+pistas:
+- es: Compara $3 + 5$ con lo que falta.
+  en: Compare $3 + 5$ with what is left.
+explicacion:
+  es: $8 > 5$. Lo seguro es el máximo, $5$ ([[heuristica-dominante|heurística dominante]]).
+  en: $8 > 5$. The safe choice is the maximum, $5$ ([[heuristica-dominante|dominant heuristic]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- heuristica-admisible
+enunciado:
+  es: Un navegador busca la ruta **más rápida**. Divide la línea recta entre $50$ km/h, la velocidad **media**
+    de las carreteras. ¿Es admisible?
+  en: A navigation app looks for the **fastest** route. It divides the straight line by $50$ km/h, the
+    **average** speed on the roads. Is it admissible?
+opciones:
+- texto:
+    es: 'Sí: la velocidad media es la más justa'
+    en: 'Yes: the average speed is the fairest'
+  porque:
+    es: Justa no quiere decir optimista.
+    en: Fair does not mean optimistic.
+- texto:
+    es: 'No: por una autopista se puede tardar menos'
+    en: 'No: on a motorway it may take less'
+  correcta: true
+  porque:
+    es: Ahí la pista se pasa.
+    en: There the hint overshoots.
+- texto:
+    es: 'No: habría que dividir entre la mínima'
+    en: 'No: it should be divided by the minimum'
+  porque:
+    es: Se pasaría todavía más.
+    en: It would overshoot even more.
+- texto:
+    es: 'Sí: la línea recta nunca se pasa'
+    en: 'Yes: the straight line never overshoots'
+  porque:
+    es: No se pasa en kilómetros, pero sí en minutos.
+    en: Not in kilometres, but it may in minutes.
+pistas:
+- es: Busca un viaje que tarde menos de lo que dice la pista.
+  en: Look for a trip that takes less than the hint says.
+explicacion:
+  es: Hay que dividir entre la velocidad **máxima** posible ([[heuristica-admisible|heurística admisible]]).
+  en: It should be divided by the **maximum** possible speed ([[heuristica-admisible|admissible heuristic]]).

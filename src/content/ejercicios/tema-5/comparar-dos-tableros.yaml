@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- heuristica-dominante
+- distancia-de-manhattan
+enunciado:
+  es: En este puzle, el objetivo es $1$ a $8$ en orden, con el hueco al final. ¿Cuánto da el **máximo**
+    de las piezas descolocadas y la suma de Manhattan?
+  en: In this puzzle, the target is $1$ to $8$ in order, with the gap at the end. What is the **maximum**
+    of the misplaced tiles and the Manhattan sum?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - '283'
+    - '416'
+    - '75.'
+casillas:
+- respuesta: 6
+pistas:
+- es: Manhattan domina, así que basta con calcularla.
+  en: Manhattan dominates, so computing it is enough.
+explicacion:
+  es: 'Descolocadas: la $2$, la $8$, la $1$ y la $5$, es decir, $4$. Manhattan: $1 + 2 + 2 + 1 = 6$ ([[heuristica-dominante|heurística
+    dominante]]).'
+  en: 'Misplaced: $2$, $8$, $1$ and $5$, that is, $4$. Manhattan: $1 + 2 + 2 + 1 = 6$ ([[heuristica-dominante|dominant
+    heuristic]]).'

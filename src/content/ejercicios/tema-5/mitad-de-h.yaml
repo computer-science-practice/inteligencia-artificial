@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- heuristica-admisible
+- heuristica-dominante
+enunciado:
+  es: Con $h$ admisible, alguien usa $h' = \dfrac{h}{2}$ "para ir sobre seguro". ¿Qué consigue?
+  en: With an admissible $h$, someone uses $h' = \dfrac{h}{2}$ "to be on the safe side". What do they
+    get?
+opciones:
+- texto:
+    es: Es admisible y mirará menos nodos
+    en: It is admissible and will look at fewer nodes
+  porque:
+    es: Al bajar la pista, orienta menos.
+    en: Lowering the hint makes it guide less.
+- texto:
+    es: No cambia nada
+    en: Nothing changes
+  porque:
+    es: Cambia el peso de $g$ frente a $h$.
+    en: The weight of $g$ against $h$ changes.
+- texto:
+    es: Es admisible, pero mirará más nodos
+    en: It is admissible, but will look at more nodes
+  correcta: true
+  porque:
+    es: $h$ domina a $h'$.
+    en: $h$ dominates $h'$.
+- texto:
+    es: Deja de ser admisible
+    en: It stops being admissible
+  porque:
+    es: Si $h$ no se pasa, su mitad tampoco.
+    en: If $h$ does not overshoot, neither does its half.
+pistas:
+- es: ¿Cuál de las dos está más cerca del coste real?
+  en: Which of the two is closer to the real cost?
+explicacion:
+  es: Con $h$ ya se iba sobre seguro ([[heuristica-dominante|heurística dominante]]).
+  en: $h$ was already safe ([[heuristica-dominante|dominant heuristic]]).

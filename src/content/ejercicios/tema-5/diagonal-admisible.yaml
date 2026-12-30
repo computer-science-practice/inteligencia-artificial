@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- heuristica-admisible
+- distancia-de-manhattan
+enunciado:
+  es: Un robot puede ir en las **ocho** direcciones, y cada paso cuesta $1$. La meta está $6$ columnas
+    y $2$ filas más allá. ¿Cuál es la mayor pista admisible sin mirar los muros?
+  en: A robot can move in all **eight** directions, and each step costs $1$. The goal is $6$ columns and
+    $2$ rows away. What is the largest admissible hint that ignores walls?
+casillas:
+- respuesta: 6
+pistas:
+- es: Cada paso en diagonal avanza una columna y una fila.
+  en: Each diagonal step moves one column and one row.
+explicacion:
+  es: 'Con $2$ pasos en diagonal y $4$ rectos, llega: $\max(6, 2) = 6$. Manhattan daría $8$ y se pasaría
+    ([[heuristica-admisible|heurística admisible]]).'
+  en: 'With $2$ diagonal steps and $4$ straight ones it gets there: $\max(6, 2) = 6$. Manhattan would
+    give $8$ and overshoot ([[heuristica-admisible|admissible heuristic]]).'
