@@ -1,0 +1,11 @@
+nombre: { es: "Enfriamiento simulado", en: "Simulated annealing" }
+tipo: metodo
+definicion:
+  es: "Elige un vecino al azar: si mejora, lo acepta; si empeora, lo acepta con una probabilidad que baja con la temperatura."
+  en: "It chooses a random neighbour: if it is better, it accepts it; if it is worse, it accepts it with a probability that drops with the temperature."
+formula: "P = e^{\\Delta / T}"
+alias: { es: ["recocido simulado", "temple simulado"], en: ["SA"] }
+relacionados: [busqueda-local, maximo-local]
+errores:
+  - es: "Rechazar siempre los cambios que empeoran: entonces es una escalada al azar."
+    en: "Always rejecting changes for the worse: then it is a random climb."

@@ -1,0 +1,282 @@
+---
+title: 'Tema 6. Búsqueda local y algoritmos genéticos'
+description: 'Cuando solo importa la solución y no el camino: ascenso de colinas, enfriamiento simulado y algoritmos genéticos.'
+sidebar:
+  label: '6. Búsqueda local y algoritmos genéticos'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+
+El museo va a poner el cargador de Tilo en la galería principal. Hay doce sitios posibles, en fila. Para cada uno se ha contado cuántas salas quedan cerca:
+
+<Datos tipo="barras"
+	descripcion="Barras con las salas cercanas a cada uno de los doce sitios: 3, 5, 6, 4, 2, 3, 5, 8, 9, 7, 4 y 1."
+	categorias={['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12']}
+	series={[{ valores: [3, 5, 6, 4, 2, 3, 5, 8, 9, 7, 4, 1] }]}
+	ejeY="salas cercanas"
+/>
+
+El mejor es el $9$. Con doce sitios se ve de un vistazo, pero con millones de combinaciones no se pueden mirar todas. Y hay otra diferencia con los temas anteriores: aquí **no importa el camino**. Da igual en qué orden se prueben los sitios; solo cuenta cuál se elige.
+
+## Mejorar lo que ya se tiene
+
+<Explica concepto="busqueda-local">
+
+La **búsqueda local** guarda **un solo estado** (o unos pocos) y lo va cambiando por alguno de sus **vecinos**, los que salen con un cambio pequeño. No guarda caminos ni frontera, así que gasta muy poca memoria.
+
+Una **función objetivo** dice cómo de bueno es cada estado. Se busca el que la hace **máxima** (un beneficio) o **mínima** (un coste).
+
+</Explica>
+
+Sirve para problemas en los que la solución es una **configuración**: un horario, el reparto de unas tareas, dónde poner unas antenas. A cambio, no asegura que lo encontrado sea lo mejor.
+
+## Subir siempre
+
+<Explica concepto="ascenso-de-colinas">
+
+El **ascenso de colinas** pasa siempre al **mejor** vecino, y se para cuando ninguno mejora al estado actual. Si se busca un mínimo, se hace igual, pero bajando.
+
+</Explica>
+
+En la galería, los vecinos de un sitio son el de su izquierda y el de su derecha. Si se empieza en el $6$ (valor $3$), se sube por $7$ ($5$), $8$ ($8$) y $9$ ($9$). Ahí se para, y es el mejor.
+
+Pero si se empieza en el $1$, se sube por $2$ y $3$, que vale $6$. Sus vecinos valen $5$ y $4$: ninguno mejora. Se para ahí, y el mejor estaba en otra parte.
+
+
+<Explica concepto="maximo-local">
+
+Un **máximo local** es un estado mejor que todos sus vecinos, pero no el mejor de todos. El mejor de todos es el **máximo global**.
+
+El ascenso de colinas también se atasca en una **meseta**: una zona llana, en la que todos los vecinos valen lo mismo.
+
+</Explica>
+
+Es como subir una montaña con niebla: si solo miras a tus pies, puedes acabar en la cima de una loma. La solución más sencilla es volver a intentarlo.
+
+<Explica concepto="reinicio-aleatorio">
+
+El **reinicio aleatorio** repite la búsqueda desde varios estados al azar y se queda con el mejor resultado. Si cada intento acierta con probabilidad $p$, hacen falta $\dfrac{1}{p}$ intentos de media.
+
+</Explica>
+
+En la galería, desde los sitios $1$ a $5$ se acaba en el $3$, y desde los otros siete, en el $9$. Se acierta con probabilidad $\dfrac{7}{12}$: $\dfrac{12}{7} ≈ 1{,}71$ intentos de media.
+
+
+```python
+import random
+
+galeria = [3, 5, 6, 4, 2, 3, 5, 8, 9, 7, 4, 1]
+
+def visibles(sitio):
+    return galeria[sitio - 1]
+
+def vecinos(sitio):
+    return [s for s in (sitio - 1, sitio + 1) if 1 <= s <= 12]
+
+def sube(sitio):
+    while True:
+        mejor = max(vecinos(sitio), key=visibles)
+        if visibles(mejor) <= visibles(sitio):
+            return sitio
+        sitio = mejor
+
+print([sube(sitio) for sitio in range(1, 13)])
+```
+
+```text
+[3, 3, 3, 3, 3, 9, 9, 9, 9, 9, 9, 9]
+```
+
+## Cuatro cámaras en una sala
+
+Otro encargo: en una sala de $4 × 4$ baldosas hay que colgar cuatro cámaras, **una en cada columna**. Dos cámaras se estorban si están en la misma fila o en la misma diagonal. Hay $4^4 = 256$ colocaciones.
+
+La función que hay que **bajar** es el número de **parejas** que se estorban. Un vecino sale al mover una cámara a otra fila de su columna: cada colocación tiene $4 · 3 = 12$ vecinas.
+
+<Recorrido nombre="tema-6/camaras" />
+
+En dos pasos no se estorba ninguna. Es el problema clásico de las reinas de ajedrez, en pequeño. Desde $101$ de las $256$ colocaciones se llega a una solución, alrededor del $39$ %; las demás se atascan. Con ocho reinas en un tablero normal, solo acierta más o menos el $14$ %, pero cada intento es tan rápido que basta con repetir unas siete veces.
+
+
+## Empeorar a veces
+
+<Explica concepto="enfriamiento-simulado">
+
+El **enfriamiento simulado** elige un vecino **al azar**:
+
+- si mejora, pasa a él siempre;
+- si empeora, pasa a él con una probabilidad que depende de cuánto empeora, $\Delta < 0$, y de la **temperatura**, $T$:
+
+$$
+P = e^{\Delta / T}
+$$
+
+La temperatura empieza alta y baja poco a poco. Al principio acepta casi todo y explora; al final solo acepta mejoras.
+
+</Explica>
+
+El nombre viene del metal: si se enfría despacio, sus átomos se colocan mejor. Para un cambio que empeora en $2$ ($\Delta = -2$):
+
+| Temperatura | $e^{\Delta / T}$ | Se acepta |
+|---|---|---|
+| $10$ | $e^{-0{,}2} ≈ 0{,}82$ | casi siempre |
+| $2$ | $e^{-1} ≈ 0{,}37$ | una de cada tres veces |
+| $0{,}5$ | $e^{-4} ≈ 0{,}02$ | casi nunca |
+
+
+Si lo que se busca es un **mínimo**, empeorar es subir, y $\Delta$ se toma con el signo cambiado para que siga siendo negativo.
+
+```python
+import math
+
+def enfria(sitio, ritmo):
+    t = 10                  # la temperatura
+    while t > 0.1:
+        nuevo = random.choice(vecinos(sitio))
+        cambio = visibles(nuevo) - visibles(sitio)
+        # a veces acepta empeorar
+        if cambio >= 0 or random.random() < math.exp(cambio / t):
+            sitio = nuevo
+        t *= ritmo
+    return sitio
+
+random.seed(5)
+for ritmo in 0.95, 0.999:
+    print([enfria(1, ritmo) for i in range(10)])
+```
+
+```text
+[9, 3, 3, 3, 3, 3, 3, 9, 9, 3]
+[9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+```
+
+Se ha empezado diez veces en el sitio $1$, desde donde el ascenso de colinas siempre acababa en el $3$. En la primera fila la temperatura baja deprisa (un $5$ % en cada paso) y se escapa solo a veces. En la segunda baja despacio (un $0{,}1$ %) y llega casi siempre al mejor. Cuanto más despacio se enfría, más probable es acertar, y más se tarda.
+
+<Explica concepto="busqueda-tabu">
+
+La **búsqueda tabú** pasa siempre al mejor vecino, **aunque empeore**, y apunta los últimos estados (o cambios) en una **lista tabú** para no volver a ellos durante un tiempo. Así sale de un máximo local sin dar vueltas alrededor. Guarda aparte el mejor estado que ha visto.
+
+</Explica>
+
+## Algoritmos genéticos
+
+En lugar de un estado, se puede tener una **población** entera y mezclar los mejores, como en la evolución.
+
+<Explica concepto="algoritmo-genetico">
+
+Un **algoritmo genético** trabaja con una **población** de soluciones, los **individuos**, escritas como una fila de símbolos (muchas veces, bits). En cada **generación**:
+
+1. se calcula la **aptitud** de cada uno: cómo de bueno es;
+2. se **seleccionan** los padres, con más probabilidad cuanto mejores son;
+3. se **cruzan** de dos en dos para dar hijos;
+4. algunos hijos sufren una **mutación**, un cambio pequeño al azar.
+
+Los hijos forman la nueva población, y se repite.
+
+</Explica>
+
+El museo quiere llenar una vitrina que aguanta $10$ kg y elegir las piezas de más valor:
+
+| Pieza | A | B | C | D | E |
+|---|---|---|---|---|---|
+| Kilos | $4$ | $3$ | $2$ | $5$ | $6$ |
+| Valor | $7$ | $5$ | $3$ | $9$ | $9$ |
+
+Un individuo son cinco bits, uno por pieza: `10100` quiere decir "A y C". La aptitud es la suma de valores, o $0$ si se pasa de $10$ kg: `10100` pesa $6$ kg y vale $10$.
+
+
+<Explica concepto="seleccion-por-ruleta">
+
+En la **selección por ruleta**, la probabilidad de elegir a cada individuo es su aptitud dividida entre la suma de todas:
+
+$$
+p_i = \frac{a_i}{a_1 + a_2 + \cdots + a_n}
+$$
+
+Otra forma es el **torneo**: se cogen unos cuantos al azar y gana el mejor.
+
+</Explica>
+
+Con esta población:
+
+| Individuo | Kilos | Aptitud | Probabilidad |
+|---|---|---|---|
+| `01001` | $9$ | $14$ | $0{,}28$ |
+| `00110` | $7$ | $12$ | $0{,}24$ |
+| `11100` | $9$ | $15$ | $0{,}3$ |
+| `00001` | $6$ | $9$ | $0{,}18$ |
+
+
+<Explica concepto="cruce-y-mutacion">
+
+En el **cruce por un punto** se cortan los dos padres por el mismo sitio y se intercambian los finales: salen dos hijos.
+
+La **mutación** cambia algún bit con una probabilidad pequeña. Sin ella, si todos tienen el mismo bit en un sitio, no cambiaría nunca.
+
+</Explica>
+
+Se cruzan `01001` y `00110`, cortando después del segundo bit:
+
+- `01` + `110` da `01110`: B, C y D, $10$ kg y valor $17$;
+- `00` + `001` da `00001`: solo E, valor $9$.
+
+El primer hijo es mejor que todos sus antepasados. De hecho, es la mejor vitrina posible.
+
+
+```python
+piezas = [(4, 7), (3, 5), (2, 3), (5, 9), (6, 9)]
+
+def aptitud(bits):
+    elegidas = [p for b, p in zip(bits, piezas) if b == "1"]
+    kilos = sum(k for k, v in elegidas)
+    return sum(v for k, v in elegidas) if kilos <= 10 else 0
+
+def cruza(a, b):
+    # corta en un sitio al azar
+    corte = random.randint(1, 4)
+    return a[:corte] + b[corte:], b[:corte] + a[corte:]
+
+def muta(bits):
+    # cambia algún bit, a veces
+    return "".join(random.choice("01")
+                   if random.random() < 0.1 else b for b in bits)
+
+def genetico(poblacion):
+    for i in range(20):
+        pesos = [aptitud(bits) + 0.01 for bits in poblacion]
+        hijos = []
+        while len(hijos) < len(poblacion):
+            padres = random.choices(poblacion, pesos, k=2)
+            hijos += [muta(h) for h in cruza(*padres)]
+        # el mejor de siempre no se pierde
+        mejor = max(poblacion, key=aptitud)
+        poblacion = [mejor] + hijos[1:]
+    return max(poblacion, key=aptitud)
+
+random.seed(3)
+mejor = genetico(["01001", "00110", "11100", "00001"])
+print(mejor, aptitud(mejor))
+```
+
+```text
+01110 17
+```
+
+Guardar al mejor de cada generación, como hace el programa, se llama **elitismo**: el resultado nunca empeora.
+
+Lo difícil es elegir bien la **representación**. El cruce solo ayuda si los trozos de una buena solución siguen siendo buenos en otra. Y si la aptitud está mal pensada, el algoritmo optimizará justo lo que no quieres.
+
+## El cargador de Tilo
+
+Para el cargador, con doce sitios, se miran los doce y se elige el $9$. El museo tiene otro problema mayor: repartir $30$ obras entre $30$ paredes. Son más de $10^{32}$ repartos. Ahí se empieza con uno cualquiera, se intercambian dos obras, se mira si mejora y se repite. No se sabrá si es el mejor, pero será bueno, y estará antes de que abra el museo.
+
+
+## Para practicar
+
+- ¿Desde qué sitios de la galería acabaría en el $9$ un ascenso que solo mirara a la derecha?
+- Dibuja una colocación de cuatro cámaras con un solo conflicto que no se pueda mejorar con un cambio.
+- ¿Qué pasa en el enfriamiento simulado si la temperatura no baja nunca? ¿Y si empieza en casi $0$?
+- Escribe como una fila de símbolos una colocación de ocho reinas. ¿Qué cruce tendría sentido?

@@ -1,0 +1,10 @@
+nombre: { es: "Algoritmo genético", en: "Genetic algorithm" }
+tipo: metodo
+definicion:
+  es: "Mejora una población de soluciones: selecciona a las mejores, las cruza y cambia algunas al azar, generación tras generación."
+  en: "It improves a population of solutions: it selects the best ones, crosses them and changes some at random, generation after generation."
+alias: { es: ["aptitud", "población", "generación", "elitismo"], en: ["fitness", "population", "generation", "elitism"] }
+relacionados: [seleccion-por-ruleta, cruce-y-mutacion, busqueda-local]
+errores:
+  - es: "Creer que asegura la mejor solución: solo suele dar una buena."
+    en: "Believing that it guarantees the best solution: it usually just gives a good one."

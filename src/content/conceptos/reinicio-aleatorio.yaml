@@ -1,0 +1,10 @@
+nombre: { es: "Reinicio aleatorio", en: "Random restart" }
+tipo: metodo
+definicion:
+  es: "Repite la búsqueda local desde varios estados al azar y se queda con el mejor resultado."
+  en: "It repeats local search from several random states and keeps the best result."
+formula: "\\frac{1}{p}"
+ejemplo:
+  es: "Si cada intento acierta con probabilidad 0,2, hacen falta 5 de media."
+  en: "If each attempt succeeds with probability 0,2, it takes 5 on average."
+relacionados: [ascenso-de-colinas, maximo-local]

@@ -1,0 +1,9 @@
+nombre: { es: "Cruce y mutación", en: "Crossover and mutation" }
+tipo: metodo
+definicion:
+  es: "En el cruce por un punto, dos padres se cortan por el mismo sitio e intercambian los finales. La mutación cambia algún símbolo al azar."
+  en: "In one-point crossover, two parents are cut at the same place and swap their ends. Mutation changes a symbol at random."
+ejemplo:
+  es: "11000 y 00111, cortados después del segundo bit, dan 11111 y 00000."
+  en: "11000 and 00111, cut after the second bit, give 11111 and 00000."
+relacionados: [algoritmo-genetico, seleccion-por-ruleta]

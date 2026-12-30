@@ -1,0 +1,8 @@
+nombre: { es: "Selección por ruleta", en: "Roulette-wheel selection" }
+tipo: regla
+definicion:
+  es: "Cada individuo se elige con una probabilidad igual a su aptitud dividida entre la suma de todas."
+  en: "Each individual is chosen with a probability equal to its fitness divided by the sum of them all."
+formula: "p_i = \\frac{a_i}{a_1 + a_2 + \\cdots + a_n}"
+alias: { es: ["selección proporcional", "torneo"], en: ["proportional selection", "tournament"] }
+relacionados: [algoritmo-genetico, cruce-y-mutacion]

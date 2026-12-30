@@ -1,0 +1,13 @@
+nombre: { es: "Búsqueda local", en: "Local search" }
+tipo: metodo
+definicion:
+  es: "Guarda un solo estado y lo cambia por alguno de sus vecinos para mejorar una función objetivo. No le importa el camino y gasta poca memoria."
+  en: "It keeps a single state and replaces it with one of its neighbours to improve an objective function. The path does not matter to it and it uses little memory."
+ejemplo:
+  es: "Un horario de clases que se mejora intercambiando dos horas."
+  en: "A class timetable improved by swapping two hours."
+alias: { es: ["función objetivo", "vecino"], en: ["objective function", "neighbour"] }
+relacionados: [ascenso-de-colinas, enfriamiento-simulado, busqueda-tabu, algoritmo-genetico]
+errores:
+  - es: "Usarla cuando hace falta saber el camino hasta la meta."
+    en: "Using it when the path to the goal is needed."

@@ -1,0 +1,274 @@
+---
+title: 'Topic 6. Local search and genetic algorithms'
+description: 'When only the solution matters, not the path: hill climbing, simulated annealing and genetic algorithms.'
+sidebar:
+  label: '6. Local search and genetic algorithms'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+
+The museum is going to put Tilo's charger in the main gallery. There are twelve possible spots, in a row. For each one, the nearby rooms have been counted:
+
+<Datos tipo="barras"
+	descripcion="Bars with the rooms near each of the twelve spots: 3, 5, 6, 4, 2, 3, 5, 8, 9, 7, 4 and 1."
+	categorias={['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12']}
+	series={[{ valores: [3, 5, 6, 4, 2, 3, 5, 8, 9, 7, 4, 1] }]}
+	ejeY="nearby rooms"
+/>
+
+The best one is $9$. With twelve spots you can see it at a glance, but with millions of combinations you cannot look at them all. And there is another difference from the earlier topics: here **the path does not matter**. It makes no difference in what order the spots are tried; all that counts is which one is chosen.
+
+## Improving what you already have
+
+<Explica concepto="busqueda-local">
+
+**Local search** keeps **a single state** (or a few) and keeps replacing it with one of its **neighbours**, those obtained with a small change. It stores neither paths nor a frontier, so it uses very little memory.
+
+An **objective function** says how good each state is. We look for the one that makes it **highest** (a benefit) or **lowest** (a cost).
+
+</Explica>
+
+It suits problems in which the solution is a **configuration**: a timetable, how some tasks are shared out, where to put some antennas. In exchange, it does not guarantee that what it finds is the best.
+
+## Always uphill
+
+<Explica concepto="ascenso-de-colinas">
+
+**Hill climbing** always moves to the **best** neighbour, and stops when none improves on the current state. If a minimum is wanted, it is done in the same way, but going down.
+
+</Explica>
+
+In the gallery, the neighbours of a spot are the one on its left and the one on its right. Starting at $6$ (value $3$), it climbs through $7$ ($5$), $8$ ($8$) and $9$ ($9$). It stops there, and that is the best one.
+
+But starting at $1$, it climbs through $2$ and $3$, whose value is $6$. Its neighbours are $5$ and $4$: neither improves on it. It stops there, and the best one was somewhere else.
+
+<Explica concepto="maximo-local">
+
+A **local maximum** is a state that is better than all its neighbours, but not the best of all. The best of all is the **global maximum**.
+
+Hill climbing also gets stuck on a **plateau**: a flat area, where all the neighbours have the same value.
+
+</Explica>
+
+It is like climbing a mountain in fog: if you only look at your feet, you may end up on top of a hillock. The simplest solution is to try again.
+
+<Explica concepto="reinicio-aleatorio">
+
+**Random restart** repeats the search from several random states and keeps the best result. If each attempt succeeds with probability $p$, it takes $\dfrac{1}{p}$ attempts on average.
+
+</Explica>
+
+In the gallery, spots $1$ to $5$ lead to $3$, and the other seven, to $9$. The probability of success is $\dfrac{7}{12}$: $\dfrac{12}{7} ≈ 1{,}71$ attempts on average.
+
+```python
+import random
+
+gallery = [3, 5, 6, 4, 2, 3, 5, 8, 9, 7, 4, 1]
+
+def visible(spot):
+    return gallery[spot - 1]
+
+def neighbours(spot):
+    return [s for s in (spot - 1, spot + 1) if 1 <= s <= 12]
+
+def climb(spot):
+    while True:
+        best = max(neighbours(spot), key=visible)
+        if visible(best) <= visible(spot):
+            return spot
+        spot = best
+
+print([climb(spot) for spot in range(1, 13)])
+```
+
+```text
+[3, 3, 3, 3, 3, 9, 9, 9, 9, 9, 9, 9]
+```
+
+## Four cameras in a room
+
+Another task: in a room of $4 × 4$ tiles, four cameras have to be hung, **one in each column**. Two cameras get in each other's way if they are in the same row or on the same diagonal. There are $4^4 = 256$ arrangements.
+
+The function to **lower** is the number of **pairs** in each other's way. A neighbour is obtained by moving one camera to another row of its column: each arrangement has $4 · 3 = 12$ neighbours.
+
+<Recorrido nombre="tema-6/camaras" />
+
+In two steps none of them is in another's way. It is the classic problem of the chess queens, on a small scale. A solution is reached from $101$ of the $256$ arrangements, about $39$ %; the others get stuck. With eight queens on a normal board, only about $14$ % succeed, but each attempt is so quick that repeating some seven times is enough.
+
+## Getting worse now and then
+
+<Explica concepto="enfriamiento-simulado">
+
+**Simulated annealing** chooses a neighbour **at random**:
+
+- if it is better, it always moves to it;
+- if it is worse, it moves to it with a probability that depends on how much worse it is, $\Delta < 0$, and on the **temperature**, $T$:
+
+$$
+P = e^{\Delta / T}
+$$
+
+The temperature starts high and drops little by little. At first it accepts almost anything and explores; at the end it only accepts improvements.
+
+</Explica>
+
+The name comes from metal: if it cools slowly, its atoms settle into a better arrangement. For a change that is worse by $2$ ($\Delta = -2$):
+
+| Temperature | $e^{\Delta / T}$ | It is accepted |
+|---|---|---|
+| $10$ | $e^{-0,2} ≈ 0,82$ | almost always |
+| $2$ | $e^{-1} ≈ 0,37$ | one time in three |
+| $0,5$ | $e^{-4} ≈ 0,02$ | almost never |
+
+If a **minimum** is wanted, getting worse means going up, and the sign of $\Delta$ is changed so that it is still negative.
+
+```python
+import math
+
+def anneal(spot, rate):
+    t = 10                  # the temperature
+    while t > 0.1:
+        new = random.choice(neighbours(spot))
+        change = visible(new) - visible(spot)
+        # sometimes it accepts getting worse
+        if change >= 0 or random.random() < math.exp(change / t):
+            spot = new
+        t *= rate
+    return spot
+
+random.seed(5)
+for rate in 0.95, 0.999:
+    print([anneal(1, rate) for i in range(10)])
+```
+
+```text
+[9, 3, 3, 3, 3, 3, 3, 9, 9, 3]
+[9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+```
+
+It has started ten times at spot $1$, from which hill climbing always ended at $3$. In the first row the temperature drops quickly ($5$\,\% at each step) and it only escapes sometimes. In the second it drops slowly ($0,1$\,\%) and it nearly always reaches the best one. The slower it cools, the more likely it is to succeed, and the longer it takes.
+
+<Explica concepto="busqueda-tabu">
+
+**Tabu search** always moves to the best neighbour, **even if it is worse**, and writes down the latest states (or changes) in a **tabu list** so as not to return to them for a while. That way it leaves a local maximum without going round and round it. It keeps the best state seen so far separately.
+
+</Explica>
+
+## Genetic algorithms
+
+Instead of one state, you can have a whole **population** and mix the best ones, as in evolution.
+
+<Explica concepto="algoritmo-genetico">
+
+A **genetic algorithm** works with a **population** of solutions, the **individuals**, written as a row of symbols (often bits). In each **generation**:
+
+1. the **fitness** of each one is computed: how good it is;
+2. the parents are **selected**, with higher probability the better they are;
+3. they are **crossed** in pairs to give children;
+4. some children undergo a **mutation**, a small random change.
+
+The children form the new population, and the process is repeated.
+
+</Explica>
+
+The museum wants to fill a display case that holds $10$ kg and choose the most valuable pieces:
+
+| Piece | A | B | C | D | E |
+|---|---|---|---|---|---|
+| Kilos | $4$ | $3$ | $2$ | $5$ | $6$ |
+| Value | $7$ | $5$ | $3$ | $9$ | $9$ |
+
+An individual is five bits, one per piece: `10100` means "A and C". The fitness is the sum of the values, or $0$ if it goes over $10$ kg: `10100` weighs $6$ kg and is worth $10$.
+
+<Explica concepto="seleccion-por-ruleta">
+
+In **roulette-wheel selection**, the probability of choosing each individual is its fitness divided by the sum of them all:
+
+$$
+p_i = \frac{a_i}{a_1 + a_2 + \cdots + a_n}
+$$
+
+Another way is the **tournament**: a few are picked at random and the best one wins.
+
+</Explica>
+
+With this population:
+
+| Individual | Kilos | Fitness | Probability |
+|---|---|---|---|
+| `01001` | $9$ | $14$ | $0{,}28$ |
+| `00110` | $7$ | $12$ | $0{,}24$ |
+| `11100` | $9$ | $15$ | $0{,}3$ |
+| `00001` | $6$ | $9$ | $0{,}18$ |
+
+<Explica concepto="cruce-y-mutacion">
+
+In **one-point crossover**, both parents are cut at the same place and their ends are swapped: two children are obtained.
+
+**Mutation** changes a bit with a small probability. Without it, if they all have the same bit in one place, it would never change.
+
+</Explica>
+
+`01001` and `00110` are crossed, cutting after the second bit:
+
+- `01` + `110` gives `01110`: B, C and D, $10$ kg and value $17$;
+- `00` + `001` gives `00001`: only E, value $9$.
+
+The first child is better than all its ancestors. In fact, it is the best possible display case.
+
+```python
+piezas = [(4, 7), (3, 5), (2, 3), (5, 9), (6, 9)]
+
+def fitness(bits):
+    chosen = [p for b, p in zip(bits, piezas) if b == "1"]
+    kilos = sum(k for k, v in chosen)
+    return sum(v for k, v in chosen) if kilos <= 10 else 0
+
+def cross(a, b):
+    # cut at a random place
+    cut = random.randint(1, 4)
+    return a[:cut] + b[cut:], b[:cut] + a[cut:]
+
+def mutate(bits):
+    # change a bit, now and then
+    return "".join(random.choice("01")
+                   if random.random() < 0.1 else b for b in bits)
+
+def genetic(population):
+    for i in range(20):
+        weights = [fitness(bits) + 0.01 for bits in population]
+        children = []
+        while len(children) < len(population):
+            parents = random.choices(population, weights, k=2)
+            children += [mutate(h) for h in cross(*parents)]
+        # el best de siempre no se pierde
+        best = max(population, key=fitness)
+        population = [best] + children[1:]
+    return max(population, key=fitness)
+
+random.seed(3)
+best = genetic(["01001", "00110", "11100", "00001"])
+print(best, fitness(best))
+```
+
+```text
+01110 17
+```
+
+Keeping the best of each generation, as the program does, is called **elitism**: the result never gets worse.
+
+The hard part is choosing the **representation** well. Crossover only helps if the pieces of a good solution are still good in another one. And if the fitness is badly thought out, the algorithm will optimise exactly what you do not want.
+
+## Tilo's charger
+
+For the charger, with twelve spots, all twelve are looked at and $9$ is chosen. The museum has another, bigger problem: assigning $30$ works to $30$ walls. That is more than $10^{32}$ assignments. There you start with any one, swap two works, see whether it improves and repeat. Nobody will know whether it is the best, but it will be a good one, and it will be ready before the museum opens.
+
+## To practise
+
+- From which spots in the gallery would a climb that only looked to the right end at $9$?
+- Draw an arrangement of four cameras with a single conflict that cannot be improved with one change.
+- What happens in simulated annealing if the temperature never drops? And if it starts at almost $0$?
+- Write an arrangement of eight queens as a row of symbols. What crossover would make sense?

@@ -1,0 +1,7 @@
+nombre: { es: "Búsqueda tabú", en: "Tabu search" }
+tipo: metodo
+definicion:
+  es: "Pasa siempre al mejor vecino, aunque empeore, y apunta los últimos estados en una lista para no volver a ellos durante un tiempo."
+  en: "It always moves to the best neighbour, even if it is worse, and writes down the latest states in a list so as not to return to them for a while."
+alias: { es: ["lista tabú"], en: ["tabu list"] }
+relacionados: [busqueda-local, ascenso-de-colinas, maximo-local]

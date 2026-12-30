@@ -1,0 +1,53 @@
+tipo: recorrido
+descripcion: 'Cuatro cámaras: se baja de cinco conflictos a ninguno|Four cameras: from five conflicts
+  down to none'
+columnas:
+- Paso|Step
+- Filas|Rows
+- Conflictos|Conflicts
+pasos:
+- figura:
+    tipo: tablero
+    filas:
+    - .C..
+    - C.C.
+    - '...C'
+    - '....'
+    damero: true
+    ejes: true
+  fila:
+  - 0
+  - 2, 1, 2, 3
+  - 5
+  texto: Se empieza con una colocación cualquiera.|It starts with any arrangement.
+- figura:
+    tipo: tablero
+    filas:
+    - '....'
+    - C.C.
+    - '...C'
+    - .C..
+    damero: true
+    ejes: true
+  fila:
+  - 1
+  - 2, 4, 2, 3
+  - 2
+  texto: 'La cámara de la columna 2 pasa a la fila 4: es el cambio que más baja.|The camera in column
+    2 moves to row 4: it is the change that lowers it most.'
+- figura:
+    tipo: tablero
+    filas:
+    - ..C.
+    - C...
+    - '...C'
+    - .C..
+    damero: true
+    ejes: true
+  fila:
+  - 2
+  - 2, 4, 1, 3
+  - 0
+  texto: 'La cámara de la columna 3 pasa a la fila 1: es el cambio que más baja. Ningún cambio mejora:
+    se para.|The camera in column 3 moves to row 1: it is the change that lowers it most. No change improves
+    it: it stops.'

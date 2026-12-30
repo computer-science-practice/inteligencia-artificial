@@ -1,0 +1,10 @@
+nombre: { es: "Máximo local", en: "Local maximum" }
+tipo: definicion
+definicion:
+  es: "Estado mejor que todos sus vecinos, pero no el mejor de todos, que es el máximo global."
+  en: "State that is better than all its neighbours, but not the best of all, which is the global maximum."
+ejemplo:
+  es: "La cima de una loma junto a una montaña más alta."
+  en: "The top of a hillock next to a higher mountain."
+alias: { es: ["óptimo local", "meseta", "máximo global"], en: ["local optimum", "plateau", "global maximum"] }
+relacionados: [ascenso-de-colinas, reinicio-aleatorio, enfriamiento-simulado]

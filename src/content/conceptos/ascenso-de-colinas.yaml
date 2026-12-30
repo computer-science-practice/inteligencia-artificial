@@ -1,0 +1,10 @@
+nombre: { es: "Ascenso de colinas", en: "Hill climbing" }
+tipo: metodo
+definicion:
+  es: "Pasa siempre al mejor vecino y se para cuando ninguno mejora al actual."
+  en: "It always moves to the best neighbour and stops when none improves on the current state."
+alias: { es: ["escalada"], en: ["steepest ascent"] }
+relacionados: [busqueda-local, maximo-local, reinicio-aleatorio]
+errores:
+  - es: "Seguir cuando el mejor vecino empata o empeora: ahí se para."
+    en: "Carrying on when the best neighbour ties or is worse: it stops there."
