@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-de-un-sistema
+enunciado:
+  es: ¿Qué describe un modelo de un aparato?
+  en: What does a model of a device describe?
+opciones:
+- texto:
+    es: Quién lo compró y cuándo
+    en: Who bought it and when
+  porque:
+    es: No dice cómo funciona.
+    en: It does not say how it works.
+- texto:
+    es: Sus piezas, cómo se conectan y qué hacen
+    en: Its parts, how they connect and what they do
+  correcta: true
+  porque:
+    es: Con eso se puede predecir.
+    en: With that you can predict.
+- texto:
+    es: Las reglas de quien lo arregla
+    en: The rules of whoever repairs it
+  porque:
+    es: Eso es experiencia.
+    en: That is experience.
+- texto:
+    es: Las averías que ha tenido hasta ahora
+    en: The breakdowns it has had so far
+  porque:
+    es: Eso son casos.
+    en: Those are cases.
+explicacion:
+  es: Y qué hacen cuando funcionan **bien** ([[modelo-de-un-sistema|modelo]]).
+  en: And what they do when they work **well** ([[modelo-de-un-sistema|model]]).

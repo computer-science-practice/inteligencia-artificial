@@ -1,0 +1,107 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- diagnostico-con-un-modelo
+- grupo-sospechoso
+enunciado:
+  es: Han salido mal p y q. Si solo falla **un** sumador, ¿cuáles pueden ser?
+  en: p and q have come out wrong. If only **one** adder is failing, which could it be?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 105
+    fila: 62
+    nodos:
+      a:
+        en:
+        - 0
+        - 2
+        nombre: a = 2
+        forma: ovalo
+      b:
+        en:
+        - 0
+        - 1
+        nombre: b = 3
+        forma: ovalo
+      c:
+        en:
+        - 2.6
+        - -0.9
+        nombre: c = 8
+        forma: ovalo
+      d:
+        en:
+        - 1.3
+        - 2.8
+        nombre: d = 1
+        forma: ovalo
+      S1:
+        en:
+        - 1.3
+        - 1
+        nombre: S1
+      S2:
+        en:
+        - 2.6
+        - 0
+        nombre: S2
+      S3:
+        en:
+        - 2.6
+        - 1.6
+        nombre: S3
+      S4:
+        en:
+        - 3.9
+        - 0.9
+        nombre: S4
+      S5:
+        en:
+        - 3.9
+        - 2.3
+        nombre: S5
+      p:
+        en:
+        - 3.9
+        - 0
+        nombre: p
+        forma: ovalo
+      q:
+        en:
+        - 4.9
+        - 0.9
+        nombre: q
+        forma: ovalo
+      r:
+        en:
+        - 4.9
+        - 2.3
+        nombre: r
+        forma: ovalo
+    arcos:
+    - a -> S1
+    - b -> S1
+    - 'S1 -> S2: x'
+    - c -> S2
+    - 'S1 -> S3: x'
+    - d -> S3
+    - 'S3 -> S4: y'
+    - c -> S4
+    - 'S3 -> S5: y'
+    - a -> S5
+    - S2 -> p
+    - S4 -> q
+    - S5 -> r
+columnas:
+- es: Pueden ser
+  en: Could be
+filas:
+- - ?S1
+casillas: conjunto
+pistas:
+- es: Busca los que están en los dos grupos sospechosos.
+  en: Look for those in both suspect groups.
+explicacion:
+  es: Los grupos son {S1, S2} y {S1, S3, S4}. En los dos está S1 ([[diagnostico-con-un-modelo|diagnóstico]]).
+  en: The groups are {S1, S2} and {S1, S3, S4}. S1 is in both ([[diagnostico-con-un-modelo|diagnosis]]).

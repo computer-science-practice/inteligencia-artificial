@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mantener-los-casos
+enunciado:
+  es: Un arreglo no ha funcionado. ¿Conviene guardar el caso?
+  en: A repair has not worked. Is it a good idea to store the case?
+opciones:
+- texto:
+    es: 'No: ocupa sitio'
+    en: 'No: it takes up space'
+  porque:
+    es: Vale lo que ocupa.
+    en: It is worth the space.
+- texto:
+    es: 'Sí: evita repetir el error'
+    en: 'Yes: it prevents the mistake from being repeated'
+  correcta: true
+  porque:
+    es: Enseña qué no hacer.
+    en: It teaches what not to do.
+- texto:
+    es: 'No: solo sirven los aciertos'
+    en: 'No: only successes are useful'
+  porque:
+    es: Un fallo también informa.
+    en: A failure is informative too.
+- texto:
+    es: Sí, diciendo que salió bien
+    en: Yes, saying that it went well
+  porque:
+    es: Llevaría a repetirlo.
+    en: It would lead to repeating it.
+explicacion:
+  es: Se anota cómo salió ([[mantener-los-casos|mantener los casos]]).
+  en: How it went is noted down ([[mantener-los-casos|maintaining the cases]]).

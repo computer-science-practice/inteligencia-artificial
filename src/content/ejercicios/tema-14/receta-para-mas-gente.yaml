@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- adaptar-un-caso
+enunciado:
+  es: Una receta para $4$ personas lleva $300$ gramos de arroz. Hoy vienen $6$. ¿Cuántos gramos hacen
+    falta, si se adapta recalculando?
+  en: A recipe for $4$ people takes $300$ grams of rice. Today there are $6$. How many grams are needed,
+    if it is adapted by recalculating?
+casillas:
+- respuesta: 450
+explicacion:
+  es: $300 · \frac{6}{4} = 450$ ([[adaptar-un-caso|adaptar]]).
+  en: $300 · \frac{6}{4} = 450$ ([[adaptar-un-caso|adapting]]).

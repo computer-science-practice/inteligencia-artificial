@@ -1,0 +1,90 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- modelo-de-un-sistema
+enunciado:
+  es: Cada S suma lo que le llega. Si todos funcionan, ¿qué debería salir?
+  en: Each S adds what reaches it. If they all work, what should come out?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 105
+    fila: 62
+    nodos:
+      a:
+        en:
+        - 0
+        - 0
+        nombre: a = 6
+        forma: ovalo
+      b:
+        en:
+        - 0
+        - 1
+        nombre: b = 3
+        forma: ovalo
+      c:
+        en:
+        - 0
+        - 2
+        nombre: c = 2
+        forma: ovalo
+      d:
+        en:
+        - 1.2
+        - 2.6
+        nombre: d = 8
+        forma: ovalo
+      S1:
+        en:
+        - 1.2
+        - 0.4
+        nombre: S1
+      S2:
+        en:
+        - 1.2
+        - 1.6
+        nombre: S2
+      S3:
+        en:
+        - 2.6
+        - 0.4
+        nombre: S3
+      S4:
+        en:
+        - 2.6
+        - 1.6
+        nombre: S4
+      p:
+        en:
+        - 3.6
+        - 0.4
+        nombre: p
+        forma: ovalo
+      q:
+        en:
+        - 3.6
+        - 1.6
+        nombre: q
+        forma: ovalo
+    arcos:
+    - a -> S1
+    - b -> S1
+    - b -> S2
+    - c -> S2
+    - 'S1 -> S3: x'
+    - 'S2 -> S3: y'
+    - 'S2 -> S4: y'
+    - d -> S4
+    - S3 -> p
+    - S4 -> q
+columnas:
+- p
+- q
+filas:
+- - ?14
+  - ?13
+casillas: num
+explicacion:
+  es: $x = 9$; $y = 5$; $p = 14$; $q = 13$. Predecir es el primer paso ([[modelo-de-un-sistema|modelo]]).
+  en: $x = 9$; $y = 5$; $p = 14$; $q = 13$. Predicting is the first step ([[modelo-de-un-sistema|model]]).

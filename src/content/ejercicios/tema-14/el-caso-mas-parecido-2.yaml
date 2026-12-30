@@ -1,0 +1,64 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- semejanza-entre-casos
+- razonamiento-basado-en-casos
+enunciado:
+  es: 'Calcula la semejanza del caso nuevo con cada uno (dos decimales) y di cuál es el más parecido.
+
+
+    | Caso | altura | hoja | flor | Sitio |
+
+    |---|---|---|---|---|
+
+    | F1 | 40 | ancha | blanca | sombra |
+
+    | F2 | 150 | fina | blanca | sol |
+
+    | F3 | 60 | fina | roja | sol |
+
+    | **nuevo** | 100 | fina | blanca | ? |
+
+
+    Pesos: altura, $1$, hoja, $2$, flor, $2$. Rango de altura: 200.'
+  en: 'Work out the similarity of the new case to each one (two decimals) and say which is the most similar.
+
+
+    | Case | height | leaf | flower | Place |
+
+    |---|---|---|---|---|
+
+    | F1 | 40 | broad | white | shade |
+
+    | F2 | 150 | narrow | white | sun |
+
+    | F3 | 60 | narrow | red | sun |
+
+    | **new** | 100 | narrow | white | ? |
+
+
+    Weights: height, $1$, leaf, $2$, flower, $2$. Range of height: 200.'
+columnas:
+- F1
+- F2
+- F3
+- es: Más parecido
+  en: Most similar
+filas:
+- - ?0,54
+  - ?0,95
+  - ?0,56
+  - ?F2
+casillas:
+- num
+- num
+- num
+- texto
+pistas:
+- es: Un número se parece $1 - \frac{\text{diferencia}}{\text{rango}}$; una palabra, $1$ o $0$.
+  en: A number is similar by $1 - \frac{\text{difference}}{\text{range}}$; a word, $1$ or $0$.
+- es: 'Divide entre la suma de los pesos: $5$.'
+  en: 'Divide by the sum of the weights: $5$.'
+explicacion:
+  es: 'Con F2: $1 · 0{,}75$ + $2 · 1$ + $2 · 1$, entre $5$ ([[semejanza-entre-casos|semejanza]]).'
+  en: 'With F2: $1 · 0{,}75$ + $2 · 1$ + $2 · 1$, over $5$ ([[semejanza-entre-casos|similarity]]).'

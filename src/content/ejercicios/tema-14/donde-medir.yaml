@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagnostico-con-un-modelo
+enunciado:
+  es: Una señal pasa por ocho aparatos en fila y al final sale mal. Solo falla uno, y todos son igual
+    de sospechosos. ¿Dónde conviene medir primero?
+  en: A signal goes through eight devices in a row and comes out wrong at the end. Only one is failing,
+    and all are equally suspect. Where is it best to measure first?
+opciones:
+- texto:
+    es: Después del primero
+    en: After the first
+  porque:
+    es: Casi seguro que deja siete.
+    en: It almost certainly leaves seven.
+- texto:
+    es: Antes del octavo
+    en: Before the eighth
+  porque:
+    es: Casi seguro que deja siete.
+    en: It almost certainly leaves seven.
+- texto:
+    es: Da igual dónde
+    en: It does not matter where
+  porque:
+    es: Unas medidas descartan más que otras.
+    en: Some measurements rule out more than others.
+- texto:
+    es: Entre el cuarto y el quinto
+    en: Between the fourth and the fifth
+  correcta: true
+  porque:
+    es: Deja cuatro, pase lo que pase.
+    en: It leaves four, whatever happens.
+pistas:
+- es: ¿Cuántos quedan en el peor caso?
+  en: How many are left in the worst case?
+explicacion:
+  es: Se reparte a los sospechosos en dos mitades ([[diagnostico-con-un-modelo|diagnóstico]]).
+  en: The suspects are split into two halves ([[diagnostico-con-un-modelo|diagnosis]]).

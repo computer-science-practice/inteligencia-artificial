@@ -1,0 +1,106 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- grupo-sospechoso
+enunciado:
+  es: Solo la salida r ha salido mal. ¿Qué sumadores forman su grupo sospechoso?
+  en: Only output r has come out wrong. Which adders make up its suspect group?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 105
+    fila: 62
+    nodos:
+      a:
+        en:
+        - 0
+        - 2
+        nombre: a = 5
+        forma: ovalo
+      b:
+        en:
+        - 0
+        - 1
+        nombre: b = 2
+        forma: ovalo
+      c:
+        en:
+        - 2.6
+        - -0.9
+        nombre: c = 1
+        forma: ovalo
+      d:
+        en:
+        - 1.3
+        - 2.8
+        nombre: d = 6
+        forma: ovalo
+      S1:
+        en:
+        - 1.3
+        - 1
+        nombre: S1
+      S2:
+        en:
+        - 2.6
+        - 0
+        nombre: S2
+      S3:
+        en:
+        - 2.6
+        - 1.6
+        nombre: S3
+      S4:
+        en:
+        - 3.9
+        - 0.9
+        nombre: S4
+      S5:
+        en:
+        - 3.9
+        - 2.3
+        nombre: S5
+      p:
+        en:
+        - 3.9
+        - 0
+        nombre: p
+        forma: ovalo
+      q:
+        en:
+        - 4.9
+        - 0.9
+        nombre: q
+        forma: ovalo
+      r:
+        en:
+        - 4.9
+        - 2.3
+        nombre: r
+        forma: ovalo
+    arcos:
+    - a -> S1
+    - b -> S1
+    - 'S1 -> S2: x'
+    - c -> S2
+    - 'S1 -> S3: x'
+    - d -> S3
+    - 'S3 -> S4: y'
+    - c -> S4
+    - 'S3 -> S5: y'
+    - a -> S5
+    - S2 -> p
+    - S4 -> q
+    - S5 -> r
+columnas:
+- es: Grupo de r
+  en: Group of r
+filas:
+- - ?S1, S3, S5
+casillas: conjunto
+pistas:
+- es: Ve hacia atrás desde r, por todas las flechas.
+  en: Go backwards from r, along all the arrows.
+explicacion:
+  es: Son los que, si fallan, cambian r ([[grupo-sospechoso|grupo sospechoso]]).
+  en: They are the ones that, if they fail, change r ([[grupo-sospechoso|suspect group]]).

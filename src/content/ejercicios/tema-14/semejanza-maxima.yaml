@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- semejanza-entre-casos
+enunciado:
+  es: La semejanza con pesos de dos casos sale $1$. ¿Qué quiere decir, si todos los pesos son mayores
+    que $0$?
+  en: The weighted similarity of two cases is $1$. What does it mean, if all the weights are greater than
+    $0$?
+opciones:
+- texto:
+    es: Que coinciden en todos los atributos
+    en: That they match in every attribute
+  correcta: true
+  porque:
+    es: Cada parecido vale $1$.
+    en: Each similarity is $1$.
+- texto:
+    es: Que coinciden en uno de los atributos
+    en: That they match in one of the attributes
+  porque:
+    es: Los demás bajarían la media.
+    en: The others would lower the average.
+- texto:
+    es: Que tienen la misma solución
+    en: That they have the same solution
+  porque:
+    es: La solución no se compara.
+    en: The solution is not compared.
+- texto:
+    es: Que hay que guardar los dos
+    en: That both must be stored
+  porque:
+    es: Más bien sobra uno.
+    en: Rather, one is superfluous.
+explicacion:
+  es: Es el valor más alto que puede salir ([[semejanza-entre-casos|semejanza]]).
+  en: It is the highest value possible ([[semejanza-entre-casos|similarity]]).

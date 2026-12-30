@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- razonamiento-basado-en-casos
+enunciado:
+  es: Llega un problema nuevo a un sistema de casos. ¿Qué hace primero?
+  en: A new problem reaches a case-based system. What does it do first?
+opciones:
+- texto:
+    es: Comprobar si ha funcionado
+    en: Check whether it worked
+  porque:
+    es: Aún no se ha hecho nada.
+    en: Nothing has been done yet.
+- texto:
+    es: Adaptar la solución
+    en: Adapt the solution
+  porque:
+    es: Antes hay que tener una.
+    en: You need to have one first.
+- texto:
+    es: Buscar los casos más parecidos
+    en: Look for the most similar cases
+  correcta: true
+  porque:
+    es: Recuperar es el primer paso.
+    en: Retrieving is the first step.
+- texto:
+    es: Guardar el problema
+    en: Store the problem
+  porque:
+    es: Es lo último.
+    en: That comes last.
+explicacion:
+  es: Recuperar, reutilizar, revisar y retener ([[razonamiento-basado-en-casos|casos]]).
+  en: Retrieve, reuse, revise and retain ([[razonamiento-basado-en-casos|cases]]).

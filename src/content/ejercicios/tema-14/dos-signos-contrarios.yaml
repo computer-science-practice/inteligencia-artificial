@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- razonamiento-cualitativo
+enunciado:
+  es: Suben las ventas y baja el precio de cada entrada. ¿Qué le pasa a lo recaudado?
+  en: Sales go up and the price of each ticket goes down. What happens to the takings?
+opciones:
+- texto:
+    es: Sube
+    en: It goes up
+  porque:
+    es: Puede bajar si el precio cae mucho.
+    en: It may go down if the price drops a lot.
+- texto:
+    es: No se sabe sin números
+    en: It is not known without numbers
+  correcta: true
+  porque:
+    es: Depende de cuál pese más.
+    en: It depends on which weighs more.
+- texto:
+    es: Baja
+    en: It goes down
+  porque:
+    es: Puede subir si se vende mucho más.
+    en: It may go up if many more are sold.
+- texto:
+    es: No cambia
+    en: It does not change
+  porque:
+    es: Sería casualidad.
+    en: That would be a coincidence.
+explicacion:
+  es: $+$ con $-$ da "?" ([[razonamiento-cualitativo|razonamiento cualitativo]]).
+  en: $+$ with $-$ gives "?" ([[razonamiento-cualitativo|qualitative reasoning]]).

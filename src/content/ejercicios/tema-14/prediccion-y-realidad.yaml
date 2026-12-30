@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- modelo-de-un-sistema
+enunciado:
+  es: Un depósito se llena a $12$ litros por minuto y pierde $4$. Empieza con $20$ litros. El modelo predice
+    cuántos habrá a los $5$ minutos, y se miden $50$. ¿Cuántos litros faltan?
+  en: A tank fills at $12$ litres per minute and loses $4$. It starts with $20$ litres. The model predicts
+    how many there will be after $5$ minutes, and $50$ are measured. How many litres are missing?
+casillas:
+- respuesta: 10
+pistas:
+- es: Predice primero y compara después.
+  en: Predict first and compare later.
+explicacion:
+  es: 'Predicción: $20 + 8 · 5 = 60$. Faltan $10$: puede haber una fuga, o entrar menos agua ([[modelo-de-un-sistema|modelo]]).'
+  en: 'Prediction: $20 + 8 · 5 = 60$. $10$ are missing: there may be a leak, or less water coming in ([[modelo-de-un-sistema|model]]).'

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- adaptar-un-caso
+enunciado:
+  es: Pintar una pared de $12$ m² con dos manos gastó $3$ litros. Hoy son $20$ m² y tres manos. ¿Cuántos
+    litros hacen falta?
+  en: Painting a $12$ m² wall with two coats used $3$ litres. Today it is $20$ m² and three coats. How
+    many litres are needed?
+casillas:
+- respuesta: 7.5
+pistas:
+- es: Calcula cuánto gasta un metro con una mano.
+  en: Work out how much one metre with one coat uses.
+explicacion:
+  es: $\frac{3}{24} = 0{,}125$ litros por metro y mano; $0{,}125 · 60 = 7{,}5$ ([[adaptar-un-caso|adaptar]]).
+  en: $\frac{3}{24} = 0{,}125$ litres per metre and coat; $0{,}125 · 60 = 7{,}5$ ([[adaptar-un-caso|adapting]]).

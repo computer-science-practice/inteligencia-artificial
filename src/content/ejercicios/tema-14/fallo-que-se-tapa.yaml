@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- grupo-sospechoso
+enunciado:
+  es: 'Dos sumadores en fila: S1 suma $3$ de más y S2, $3$ de menos. La salida está bien. ¿Qué dirá un
+    sistema de diagnóstico que solo mira la salida?'
+  en: 'Two adders in a row: S1 adds $3$ too much and S2, $3$ too little. The output is right. What will
+    a diagnosis system that only looks at the output say?'
+opciones:
+- texto:
+    es: Que falla S1, porque va primero en la fila
+    en: That S1 is failing, because it comes first in the row
+  porque:
+    es: No tiene ningún motivo para decirlo.
+    en: It has no reason to say so.
+- texto:
+    es: Que fallan los dos, porque los errores se suman
+    en: That both are failing, because errors add up
+  porque:
+    es: No ve ningún error.
+    en: It sees no error.
+- texto:
+    es: Que no hay nada estropeado, y se equivoca
+    en: That nothing is broken, and it is wrong
+  correcta: true
+  porque:
+    es: No hay ninguna medida mala.
+    en: There is no wrong measurement.
+- texto:
+    es: Que falla uno de los dos, sin saber cuál
+    en: That one of the two is failing, without knowing which
+  porque:
+    es: Eso sería con la salida mal.
+    en: That would be with a wrong output.
+pistas:
+- es: ¿Qué grupo sospechoso hay?
+  en: Which suspect group is there?
+explicacion:
+  es: Una medida entre los dos lo descubriría ([[grupo-sospechoso|grupo sospechoso]]).
+  en: A measurement between the two would uncover it ([[grupo-sospechoso|suspect group]]).

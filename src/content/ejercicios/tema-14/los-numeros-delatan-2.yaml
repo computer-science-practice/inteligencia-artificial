@@ -1,0 +1,102 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- diagnostico-con-un-modelo
+- modelo-de-un-sistema
+enunciado:
+  es: Cada S suma lo que le llega. Se observa $p = 14$; $q = 10$. Solo falla **uno**. ¿Cuál es y cuánto
+    suma de más (con signo $-$, si es de menos)?
+  en: Each S adds what reaches it. We observe $p = 14$; $q = 10$. Only **one** is failing. Which is it
+    and how much too much does it add (with a $-$ sign, if too little)?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 105
+    fila: 62
+    nodos:
+      a:
+        en:
+        - 0
+        - 0
+        nombre: a = 1
+        forma: ovalo
+      b:
+        en:
+        - 0
+        - 1
+        nombre: b = 6
+        forma: ovalo
+      c:
+        en:
+        - 0
+        - 2
+        nombre: c = 4
+        forma: ovalo
+      d:
+        en:
+        - 1.2
+        - 2.6
+        nombre: d = 3
+        forma: ovalo
+      S1:
+        en:
+        - 1.2
+        - 0.4
+        nombre: S1
+      S2:
+        en:
+        - 1.2
+        - 1.6
+        nombre: S2
+      S3:
+        en:
+        - 2.6
+        - 0.4
+        nombre: S3
+      S4:
+        en:
+        - 2.6
+        - 1.6
+        nombre: S4
+      p:
+        en:
+        - 3.6
+        - 0.4
+        nombre: p
+        forma: ovalo
+      q:
+        en:
+        - 3.6
+        - 1.6
+        nombre: q
+        forma: ovalo
+    arcos:
+    - a -> S1
+    - b -> S1
+    - b -> S2
+    - c -> S2
+    - 'S1 -> S3: x'
+    - 'S2 -> S3: y'
+    - 'S2 -> S4: y'
+    - d -> S4
+    - S3 -> p
+    - S4 -> q
+columnas:
+- es: Falla
+  en: Failing
+- es: De más
+  en: Too much
+filas:
+- - ?S2
+  - ?-3
+casillas:
+- texto
+- num
+pistas:
+- es: Calcula lo que debería salir y resta.
+  en: Work out what should come out and subtract.
+- es: El culpable tiene que explicar todas las diferencias, también las que son $0$.
+  en: The culprit has to explain all the differences, including those that are $0$.
+explicacion:
+  es: Debería salir $p = 17$; $q = 13$. Solo S2 cambia justo esas salidas ([[diagnostico-con-un-modelo|diagnóstico]]).
+  en: It should be $p = 17$; $q = 13$. Only S2 changes exactly those outputs ([[diagnostico-con-un-modelo|diagnosis]]).

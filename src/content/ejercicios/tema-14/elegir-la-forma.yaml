@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- razonamiento-basado-en-casos
+- modelo-de-un-sistema
+enunciado:
+  es: Un hotel recibe quejas muy variadas y tiene guardadas $8000$ con lo que se hizo y si la persona
+    quedó contenta. ¿Qué forma de razonar encaja mejor?
+  en: A hotel gets very varied complaints and has $8000$ stored, with what was done and whether the person
+    was satisfied. Which way of reasoning fits best?
+opciones:
+- texto:
+    es: 'Con modelos: se conocen sus piezas'
+    en: 'With models: their parts are known'
+  porque:
+    es: Una queja no tiene planos.
+    en: A complaint has no plans.
+- texto:
+    es: 'Con reglas: basta con una por queja'
+    en: 'With rules: one per complaint is enough'
+  porque:
+    es: Serían miles.
+    en: There would be thousands.
+- texto:
+    es: 'Con casos: ya hay miles resueltos'
+    en: 'With cases: thousands are already solved'
+  correcta: true
+  porque:
+    es: La experiencia está escrita.
+    en: The experience is written down.
+- texto:
+    es: 'Cualitativa: importa si suben o bajan'
+    en: 'Qualitative: what matters is whether they go up or down'
+  porque:
+    es: No dice qué contestar.
+    en: It does not say what to answer.
+pistas:
+- es: ¿Qué tienen ya hecho?
+  en: What do they already have?
+explicacion:
+  es: Muchos casos y pocas normas ([[razonamiento-basado-en-casos|casos]]).
+  en: Many cases and few regulations ([[razonamiento-basado-en-casos|cases]]).

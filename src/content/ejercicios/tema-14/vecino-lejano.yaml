@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- razonamiento-basado-en-casos
+- semejanza-entre-casos
+enunciado:
+  es: El caso más parecido tiene una semejanza de $0{,}31$. ¿Qué debería hacer un buen sistema?
+  en: The most similar case has a similarity of $0{,}31$. What should a good system do?
+opciones:
+- texto:
+    es: Subir los pesos hasta que pase de $0{,}8$
+    en: Raise the weights until it exceeds $0{,}8$
+  porque:
+    es: Cambiar la medida no acerca el caso.
+    en: Changing the measure does not bring the case closer.
+- texto:
+    es: Avisar de que no conoce nada parecido y pedir ayuda
+    en: Warn that it knows nothing similar and ask for help
+  correcta: true
+  porque:
+    es: El mejor de los malos sigue siendo malo.
+    en: The best of a bad lot is still bad.
+- texto:
+    es: 'Usar su solución: es el más parecido que hay'
+    en: 'Use its solution: it is the most similar there is'
+  porque:
+    es: Se parece muy poco.
+    en: It is hardly similar at all.
+- texto:
+    es: Borrar ese caso, porque no sirve de nada
+    en: Delete that case, because it is useless
+  porque:
+    es: Puede servir para otro problema.
+    en: It may help with another problem.
+pistas:
+- es: ¿Qué harías si nadie de tu alrededor hubiera visto nada igual?
+  en: What would you do if nobody around you had seen anything like it?
+explicacion:
+  es: Conviene poner una semejanza mínima. Lo que se resuelva será un caso muy valioso ([[razonamiento-basado-en-casos|casos]]).
+  en: It is a good idea to set a minimum similarity. Whatever gets solved will be a very valuable case
+    ([[razonamiento-basado-en-casos|cases]]).

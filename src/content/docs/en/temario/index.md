@@ -29,7 +29,7 @@ A full explanation of each topic in the subject.
 11. [Logic, semantic networks and ontologies](tema-11/)
 12. [Rule-based systems](tema-12/)
 13. [Frames](tema-13/)
-14. Reasoning with cases and with models
+14. [Reasoning with cases and with models](tema-14/)
 
 ## Reasoning under uncertainty
 

@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- adaptar-un-caso
+enunciado:
+  es: Un menú antiguo llevaba nueces. Hoy hay una persona alérgica y se ponen pipas en su lugar. ¿Cómo
+    se ha adaptado?
+  en: An old menu had walnuts. Today someone is allergic and sunflower seeds are used instead. How has
+    it been adapted?
+opciones:
+- texto:
+    es: Repitiendo todos los pasos
+    en: By repeating all the steps
+  porque:
+    es: No se ha rehecho el menú.
+    en: The menu has not been redone.
+- texto:
+    es: Copiándolo tal cual
+    en: By copying it as it is
+  porque:
+    es: Se ha cambiado algo.
+    en: Something has been changed.
+- texto:
+    es: Sustituyendo una parte
+    en: By substituting a part
+  correcta: true
+  porque:
+    es: Lo demás queda igual.
+    en: Everything else stays the same.
+- texto:
+    es: Recalculando un número
+    en: By recalculating a number
+  porque:
+    es: No cambia ninguna cantidad.
+    en: No amount changes.
+explicacion:
+  es: Una pieza por otra que cumple lo mismo ([[adaptar-un-caso|adaptar]]).
+  en: One part for another that does the same job ([[adaptar-un-caso|adapting]]).

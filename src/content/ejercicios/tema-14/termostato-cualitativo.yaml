@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- razonamiento-cualitativo
+enunciado:
+  es: 'En una sala con termostato: si sube la temperatura, sube el aire frío; y más aire frío baja la
+    temperatura. Entra una ola de calor. ¿Qué dice el razonamiento cualitativo de la temperatura?'
+  en: 'In a room with a thermostat: if the temperature goes up, the cold air goes up; and more cold air
+    lowers the temperature. A heat wave arrives. What does qualitative reasoning say about the temperature?'
+opciones:
+- texto:
+    es: 'Que recibe un efecto $+$ y otro $-$: no se sabe si acaba más alta'
+    en: 'That it gets a $+$ effect and a $-$ one: whether it ends up higher is not known'
+  correcta: true
+  porque:
+    es: Depende de la potencia del aparato.
+    en: It depends on how powerful the device is.
+- texto:
+    es: Que no cambia, porque los dos efectos siempre se anulan
+    en: That it does not change, because the two effects always cancel out
+  porque:
+    es: Podrían no anularse.
+    en: They might not cancel out.
+- texto:
+    es: Que baja, porque el aire frío es la última causa de la cadena
+    en: That it goes down, because the cold air is the last cause in the chain
+  porque:
+    es: El calor sigue ahí.
+    en: The heat is still there.
+- texto:
+    es: Que sube, porque la ola de calor llega antes que el aire frío
+    en: That it goes up, because the heat wave arrives before the cold air
+  porque:
+    es: Después actúa el aparato.
+    en: Then the device acts.
+pistas:
+- es: Junta los dos signos.
+  en: Combine the two signs.
+explicacion:
+  es: Los signos solos no miden fuerzas ([[razonamiento-cualitativo|razonamiento cualitativo]]).
+  en: Signs alone do not measure strength ([[razonamiento-cualitativo|qualitative reasoning]]).

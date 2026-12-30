@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-de-un-sistema
+enunciado:
+  es: '"Si el coche no arranca y hace frío, es la batería." ¿Qué clase de conocimiento es?'
+  en: '"If the car does not start and it is cold, it is the battery." What kind of knowledge is it?'
+opciones:
+- texto:
+    es: 'Profundo: habla de una pieza'
+    en: 'Deep: it talks about a part'
+  porque:
+    es: No explica cómo funciona.
+    en: It does not explain how it works.
+- texto:
+    es: 'Un caso: ocurrió una vez'
+    en: 'A case: it happened once'
+  porque:
+    es: Es una regla general.
+    en: It is a general rule.
+- texto:
+    es: 'Cualitativo: no tiene números'
+    en: 'Qualitative: it has no numbers'
+  porque:
+    es: No habla de cambios.
+    en: It does not talk about changes.
+- texto:
+    es: 'Superficial: no dice por qué'
+    en: 'Shallow: it does not say why'
+  correcta: true
+  porque:
+    es: Recoge la experiencia.
+    en: It captures experience.
+explicacion:
+  es: Es útil y rápido, pero no sirve si el frío no tiene la culpa ([[modelo-de-un-sistema|modelo]]).
+  en: It is useful and quick, but no good if the cold is not to blame ([[modelo-de-un-sistema|model]]).

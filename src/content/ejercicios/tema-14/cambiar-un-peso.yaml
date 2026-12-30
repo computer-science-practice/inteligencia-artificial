@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- semejanza-entre-casos
+enunciado:
+  es: 'Dos atributos: el primero, con peso $p$, y el segundo, con peso $2$. A se parece $1$ en el primero
+    y $0{,}2$ en el segundo; B, $0{,}6$ y $0{,}9$. ¿Para qué valor de $p$ empatan?'
+  en: 'Two attributes: the first, with weight $p$, and the second, with weight $2$. A is similar by $1$
+    in the first and $0{,}2$ in the second; B, $0{,}6$ and $0{,}9$. For which value of $p$ do they tie?'
+casillas:
+- respuesta: 3.5
+pistas:
+- es: 'Los dos se dividen entre lo mismo: iguala las sumas.'
+  en: 'Both are divided by the same thing: set the sums equal.'
+explicacion:
+  es: $p + 0{,}4 = 0{,}6p + 1{,}8$, así que $0{,}4p = 1{,}4$ y $p = 3{,}5$. Con más peso gana A ([[semejanza-entre-casos|semejanza]]).
+  en: $p + 0{,}4 = 0{,}6p + 1{,}8$, so $0{,}4p = 1{,}4$ and $p = 3{,}5$. With more weight A wins ([[semejanza-entre-casos|similarity]]).

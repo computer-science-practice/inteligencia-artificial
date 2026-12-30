@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- diagnostico-con-un-modelo
+enunciado:
+  es: $64$ aparatos en fila, solo uno falla y todos son igual de sospechosos. Se mide siempre en la mitad
+    de los que quedan. ¿Cuántas medidas hacen falta para encontrarlo?
+  en: $64$ devices in a row, only one is failing and all are equally suspect. You always measure in the
+    middle of those left. How many measurements are needed to find it?
+casillas:
+- respuesta: 6
+pistas:
+- es: $64$, $32$, $16$…
+  en: $64$, $32$, $16$…
+explicacion:
+  es: $2^6 = 64$. Midiendo de uno en uno podrían hacer falta $63$ ([[diagnostico-con-un-modelo|diagnóstico]]).
+  en: $2^6 = 64$. Measuring one by one, $63$ might be needed ([[diagnostico-con-un-modelo|diagnosis]]).

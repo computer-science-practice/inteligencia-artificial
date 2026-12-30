@@ -1,0 +1,95 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- diagnostico-con-un-modelo
+- modelo-de-un-sistema
+enunciado:
+  es: Cada S suma lo que le llega. Se observa $p = 14$; $q = 11$. Solo falla **uno**. ¿Cuál es y cuánto
+    suma de más (con signo $-$, si es de menos)?
+  en: Each S adds what reaches it. We observe $p = 14$; $q = 11$. Only **one** is failing. Which is it
+    and how much too much does it add (with a $-$ sign, if too little)?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 105
+    fila: 62
+    nodos:
+      a:
+        en:
+        - 0
+        - 0
+        nombre: a = 3
+        forma: ovalo
+      b:
+        en:
+        - 0
+        - 1
+        nombre: b = 4
+        forma: ovalo
+      c:
+        en:
+        - 1.2
+        - -0.6
+        nombre: c = 5
+        forma: ovalo
+      d:
+        en:
+        - 1.2
+        - 1.6
+        nombre: d = 2
+        forma: ovalo
+      S1:
+        en:
+        - 1.2
+        - 0.5
+        nombre: S1
+      S2:
+        en:
+        - 2.6
+        - 0
+        nombre: S2
+      S3:
+        en:
+        - 2.6
+        - 1
+        nombre: S3
+      p:
+        en:
+        - 3.6
+        - 0
+        nombre: p
+        forma: ovalo
+      q:
+        en:
+        - 3.6
+        - 1
+        nombre: q
+        forma: ovalo
+    arcos:
+    - a -> S1
+    - b -> S1
+    - 'S1 -> S2: x'
+    - c -> S2
+    - 'S1 -> S3: x'
+    - d -> S3
+    - S2 -> p
+    - S3 -> q
+columnas:
+- es: Falla
+  en: Failing
+- es: De más
+  en: Too much
+filas:
+- - ?S1
+  - ?2
+casillas:
+- texto
+- num
+pistas:
+- es: Calcula lo que debería salir y resta.
+  en: Work out what should come out and subtract.
+- es: El culpable tiene que explicar todas las diferencias, también las que son $0$.
+  en: The culprit has to explain all the differences, including those that are $0$.
+explicacion:
+  es: Debería salir $p = 12$; $q = 9$. Solo S1 cambia justo esas salidas ([[diagnostico-con-un-modelo|diagnóstico]]).
+  en: It should be $p = 12$; $q = 9$. Only S1 changes exactly those outputs ([[diagnostico-con-un-modelo|diagnosis]]).

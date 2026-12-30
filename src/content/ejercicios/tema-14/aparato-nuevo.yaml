@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-de-un-sistema
+enunciado:
+  es: Se estropea un aparato que ha salido a la venta esta semana. ¿Qué forma de razonar puede ayudar,
+    si se tienen los planos?
+  en: A device that went on sale this week breaks down. Which way of reasoning can help, if the plans
+    are available?
+opciones:
+- texto:
+    es: Con un guion
+    en: With a script
+  porque:
+    es: No describe una situación.
+    en: It does not describe a situation.
+- texto:
+    es: Con casos
+    en: With cases
+  porque:
+    es: Todavía no hay ninguno.
+    en: There are none yet.
+- texto:
+    es: Con modelos
+    en: With models
+  correcta: true
+  porque:
+    es: Los planos bastan.
+    en: The plans are enough.
+- texto:
+    es: Ninguna
+    en: None
+  porque:
+    es: Se puede razonar con los planos.
+    en: You can reason with the plans.
+explicacion:
+  es: El conocimiento profundo sirve sin experiencia ([[modelo-de-un-sistema|modelo]]).
+  en: Deep knowledge works without experience ([[modelo-de-un-sistema|model]]).

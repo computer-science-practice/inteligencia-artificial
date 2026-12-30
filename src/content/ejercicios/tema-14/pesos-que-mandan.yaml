@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- semejanza-entre-casos
+enunciado:
+  es: Dos atributos, con pesos $4$ y $1$. Un caso coincide solo en el primero, y otro, solo en el segundo.
+    ¿Qué semejanza tiene cada uno?
+  en: Two attributes, with weights $4$ and $1$. One case matches only in the first, and another, only
+    in the second. What is the similarity of each?
+casillas:
+- nombre:
+    es: primero
+    en: first
+  respuesta: 0.8
+- nombre:
+    es: segundo
+    en: second
+  respuesta: 0.2
+pistas:
+- es: Divide entre la suma de los pesos.
+  en: Divide by the sum of the weights.
+explicacion:
+  es: $\frac{4}{5} = 0{,}8$ y $\frac{1}{5} = 0{,}2$ ([[semejanza-entre-casos|semejanza]]).
+  en: $\frac{4}{5} = 0{,}8$ and $\frac{1}{5} = 0{,}2$ ([[semejanza-entre-casos|similarity]]).

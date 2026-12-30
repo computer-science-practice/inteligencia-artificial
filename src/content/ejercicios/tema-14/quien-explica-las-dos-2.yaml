@@ -1,0 +1,93 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- diagnostico-con-un-modelo
+- grupo-sospechoso
+enunciado:
+  es: Han salido mal p y q. Si solo falla **un** sumador, ¿cuáles pueden ser?
+  en: p and q have come out wrong. If only **one** adder is failing, which could it be?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 105
+    fila: 62
+    nodos:
+      a:
+        en:
+        - 0
+        - 0
+        nombre: a = 5
+        forma: ovalo
+      b:
+        en:
+        - 0
+        - 1
+        nombre: b = 5
+        forma: ovalo
+      c:
+        en:
+        - 0
+        - 2
+        nombre: c = 3
+        forma: ovalo
+      d:
+        en:
+        - 1.2
+        - 2.6
+        nombre: d = 4
+        forma: ovalo
+      S1:
+        en:
+        - 1.2
+        - 0.4
+        nombre: S1
+      S2:
+        en:
+        - 1.2
+        - 1.6
+        nombre: S2
+      S3:
+        en:
+        - 2.6
+        - 0.4
+        nombre: S3
+      S4:
+        en:
+        - 2.6
+        - 1.6
+        nombre: S4
+      p:
+        en:
+        - 3.6
+        - 0.4
+        nombre: p
+        forma: ovalo
+      q:
+        en:
+        - 3.6
+        - 1.6
+        nombre: q
+        forma: ovalo
+    arcos:
+    - a -> S1
+    - b -> S1
+    - b -> S2
+    - c -> S2
+    - 'S1 -> S3: x'
+    - 'S2 -> S3: y'
+    - 'S2 -> S4: y'
+    - d -> S4
+    - S3 -> p
+    - S4 -> q
+columnas:
+- es: Pueden ser
+  en: Could be
+filas:
+- - ?S2
+casillas: conjunto
+pistas:
+- es: Busca los que están en los dos grupos sospechosos.
+  en: Look for those in both suspect groups.
+explicacion:
+  es: Los grupos son {S1, S2, S3} y {S2, S4}. En los dos está S2 ([[diagnostico-con-un-modelo|diagnóstico]]).
+  en: The groups are {S1, S2, S3} and {S2, S4}. S2 is in both ([[diagnostico-con-un-modelo|diagnosis]]).

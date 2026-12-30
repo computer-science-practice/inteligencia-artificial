@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- semejanza-entre-casos
+enunciado:
+  es: En un sistema que recomienda abonos para plantas, "color de la maceta" tiene peso $5$, y "tipo de
+    planta", $1$. ¿Qué síntoma se verá?
+  en: In a system that recommends fertilisers for plants, "colour of the pot" has weight $5$, and "type
+    of plant", $1$. Which symptom will be seen?
+opciones:
+- texto:
+    es: Recupera casos muy "parecidos" con soluciones que no sirven
+    en: It retrieves very "similar" cases with solutions that do not work
+  correcta: true
+  porque:
+    es: Se parecen en lo que no importa.
+    en: They are alike in what does not matter.
+- texto:
+    es: No recupera ningún caso, porque los pesos suman más de $1$
+    en: It retrieves no case, because the weights add up to more than $1$
+  porque:
+    es: Se divide entre la suma.
+    en: You divide by the sum.
+- texto:
+    es: Da la misma semejanza a todos los casos guardados
+    en: It gives the same similarity to all the stored cases
+  porque:
+    es: Cambia con el color.
+    en: It changes with the colour.
+- texto:
+    es: Recupera los casos buenos, pero tarda mucho más
+    en: It retrieves the right cases, but takes much longer
+  porque:
+    es: El peso no cambia el tiempo.
+    en: The weight does not change the time.
+pistas:
+- es: ¿De qué depende de verdad el abono?
+  en: What does the fertiliser really depend on?
+explicacion:
+  es: 'Se nota al revisar: muchas soluciones fallan ([[semejanza-entre-casos|semejanza]]).'
+  en: 'It shows when revising: many solutions fail ([[semejanza-entre-casos|similarity]]).'

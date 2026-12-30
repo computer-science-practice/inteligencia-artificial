@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- diagnostico-con-un-modelo
+enunciado:
+  es: Los grupos sospechosos son {A, B}, {B, C} y {C, D}. ¿Cuántos diagnósticos mínimos hay?
+  en: The suspect groups are {A, B}, {B, C} and {C, D}. How many minimal diagnoses are there?
+casillas:
+- respuesta: 3
+pistas:
+- es: Ninguna pieza está en los tres. Prueba las parejas.
+  en: No part is in all three. Try pairs.
+- es: ¿Hay alguno de tres piezas del que no sobre ninguna?
+  en: Is there one with three parts and none to spare?
+explicacion:
+  es: '{B, C}, {A, C} y {B, D}. Con {A, D} falta el segundo grupo, y añadirle B o C deja una pieza de
+    sobra ([[diagnostico-con-un-modelo|diagnóstico]]).'
+  en: '{B, C}, {A, C} and {B, D}. With {A, D} the second group is missing, and adding B or C leaves a
+    part to spare ([[diagnostico-con-un-modelo|diagnosis]]).'

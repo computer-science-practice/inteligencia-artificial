@@ -1,0 +1,103 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- diagnostico-con-un-modelo
+enunciado:
+  es: Han salido mal p y q. Con los grupos sospechosos, ¿cuántos diagnósticos **mínimos** hay de una,
+    de dos y de tres piezas?
+  en: p and q have come out wrong. With the suspect groups, how many **minimal** diagnoses are there with
+    one, two and three parts?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 105
+    fila: 62
+    nodos:
+      a:
+        en:
+        - 0
+        - 0
+        nombre: a = 7
+        forma: ovalo
+      b:
+        en:
+        - 0
+        - 1
+        nombre: b = 2
+        forma: ovalo
+      c:
+        en:
+        - 0
+        - 2
+        nombre: c = 1
+        forma: ovalo
+      d:
+        en:
+        - 1.2
+        - 2.6
+        nombre: d = 4
+        forma: ovalo
+      S1:
+        en:
+        - 1.2
+        - 0.4
+        nombre: S1
+      S2:
+        en:
+        - 1.2
+        - 1.6
+        nombre: S2
+      S3:
+        en:
+        - 2.6
+        - 0.4
+        nombre: S3
+      S4:
+        en:
+        - 2.6
+        - 1.6
+        nombre: S4
+      p:
+        en:
+        - 3.6
+        - 0.4
+        nombre: p
+        forma: ovalo
+      q:
+        en:
+        - 3.6
+        - 1.6
+        nombre: q
+        forma: ovalo
+    arcos:
+    - a -> S1
+    - b -> S1
+    - b -> S2
+    - c -> S2
+    - 'S1 -> S3: x'
+    - 'S2 -> S3: y'
+    - 'S2 -> S4: y'
+    - d -> S4
+    - S3 -> p
+    - S4 -> q
+columnas:
+- es: De una
+  en: With one
+- es: De dos
+  en: With two
+- es: De tres
+  en: With three
+filas:
+- - ?1
+  - ?2
+  - ?0
+casillas: num
+pistas:
+- es: Escribe el grupo de cada salida mala.
+  en: Write the group of each wrong output.
+- es: 'De una pieza: las que están en todos los grupos. Los demás no pueden contener uno más pequeño que
+    ya sirva.'
+  en: 'With one part: those in every group. The rest cannot contain a smaller one that already works.'
+explicacion:
+  es: 'Los grupos son {S1, S2, S3} y {S2, S4}. Los mínimos: {S2}, {S1, S4}, {S3, S4} ([[diagnostico-con-un-modelo|diagnóstico]]).'
+  en: 'The groups are {S1, S2, S3} and {S2, S4}. The minimal ones: {S2}, {S1, S4}, {S3, S4} ([[diagnostico-con-un-modelo|diagnosis]]).'

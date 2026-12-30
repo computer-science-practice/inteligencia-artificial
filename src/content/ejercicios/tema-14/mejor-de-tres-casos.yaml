@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- razonamiento-basado-en-casos
+enunciado:
+  es: 'Las semejanzas con el problema nuevo son: C1, $0{,}45$; C2, $0{,}82$; C3, $0{,}79$. ¿Qué solución
+    se prueba primero?'
+  en: 'The similarities to the new problem are: C1, $0{,}45$; C2, $0{,}82$; C3, $0{,}79$. Which solution
+    is tried first?'
+opciones:
+- texto:
+    es: La de C3
+    en: That of C3
+  porque:
+    es: Queda como segunda opción.
+    en: It is left as a second option.
+- texto:
+    es: La de C1
+    en: That of C1
+  porque:
+    es: Es el menos parecido.
+    en: It is the least similar.
+- texto:
+    es: La media de los tres
+    en: The average of the three
+  porque:
+    es: Una solución no siempre se puede promediar.
+    en: A solution cannot always be averaged.
+- texto:
+    es: La de C2
+    en: That of C2
+  correcta: true
+  porque:
+    es: Es el más parecido.
+    en: It is the most similar.
+explicacion:
+  es: Y si falla, C3, que está muy cerca ([[razonamiento-basado-en-casos|casos]]).
+  en: And if it fails, C3, which is very close ([[razonamiento-basado-en-casos|cases]]).

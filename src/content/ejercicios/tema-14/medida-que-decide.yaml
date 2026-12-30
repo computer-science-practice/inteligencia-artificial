@@ -1,0 +1,109 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagnostico-con-un-modelo
+- modelo-de-un-sistema
+enunciado:
+  es: Solo falla uno. $x$ es lo que sale de S1. Se sabe que $p$ ha salido mal, y $q$ no se ha podido medir.
+    Se puede hacer **una** medida más. ¿Cuál permite saber seguro si falla S1 o S2?
+  en: Only one is failing. $x$ is what comes out of S1. It is known that $p$ has come out wrong, and $q$
+    could not be measured. **One** more measurement can be made. Which one tells you for certain whether
+    S1 or S2 is failing?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 105
+    fila: 62
+    nodos:
+      a:
+        en:
+        - 0
+        - 0
+        nombre: a = 9
+        forma: ovalo
+      b:
+        en:
+        - 0
+        - 1
+        nombre: b = 2
+        forma: ovalo
+      c:
+        en:
+        - 1.2
+        - -0.6
+        nombre: c = 3
+        forma: ovalo
+      d:
+        en:
+        - 1.2
+        - 1.6
+        nombre: d = 7
+        forma: ovalo
+      S1:
+        en:
+        - 1.2
+        - 0.5
+        nombre: S1
+      S2:
+        en:
+        - 2.6
+        - 0
+        nombre: S2
+      S3:
+        en:
+        - 2.6
+        - 1
+        nombre: S3
+      p:
+        en:
+        - 3.6
+        - 0
+        nombre: p
+        forma: ovalo
+      q:
+        en:
+        - 3.6
+        - 1
+        nombre: q
+        forma: ovalo
+    arcos:
+    - a -> S1
+    - b -> S1
+    - 'S1 -> S2: x'
+    - c -> S2
+    - 'S1 -> S3: x'
+    - d -> S3
+    - S2 -> p
+    - S3 -> q
+opciones:
+- texto:
+    es: 'Ninguna: siempre harían falta por lo menos dos'
+    en: 'Neither: at least two would always be needed'
+  porque:
+    es: Con una basta.
+    en: One is enough.
+- texto:
+    es: Solo la de $q$, porque es una salida de verdad
+    en: Only that of $q$, because it is a real output
+  porque:
+    es: Una medida interior también vale.
+    en: An inner measurement works too.
+- texto:
+    es: 'La de $x$, o la de $q$: las dos sirven'
+    en: 'That of $x$, or that of $q$: both work'
+  correcta: true
+  porque:
+    es: Si falla S1, las dos salen mal; si falla S2, las dos bien.
+    en: If S1 fails, both come out wrong; if S2 fails, both right.
+- texto:
+    es: Solo la de $x$, porque está justo entre los dos
+    en: Only that of $x$, because it is right between them
+  porque:
+    es: $q$ también depende de S1 y no de S2.
+    en: $q$ also depends on S1 and not on S2.
+pistas:
+- es: ¿Qué medidas cambian si falla S1? ¿Y si falla S2?
+  en: Which measurements change if S1 fails? And if S2 fails?
+explicacion:
+  es: Como solo falla uno, S3 está bien si falla S1 o S2, y $q$ refleja lo que hace S1 ([[diagnostico-con-un-modelo|diagnóstico]]).
+  en: As only one is failing, S3 is fine if S1 or S2 fails, and $q$ reflects what S1 does ([[diagnostico-con-un-modelo|diagnosis]]).

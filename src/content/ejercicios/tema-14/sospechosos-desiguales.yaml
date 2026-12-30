@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagnostico-con-un-modelo
+enunciado:
+  es: Cuatro piezas en fila, A, B, C y D, y solo falla una. Las probabilidades son $0{,}7$, $0{,}1$, $0{,}1$
+    y $0{,}1$. ¿Dónde conviene medir?
+  en: Four parts in a row, A, B, C and D, and only one is failing. The probabilities are $0{,}7$, $0{,}1$,
+    $0{,}1$ and $0{,}1$. Where is it best to measure?
+opciones:
+- texto:
+    es: Después de B
+    en: After B
+  porque:
+    es: Separa $0{,}8$ de $0{,}2$.
+    en: It splits $0{,}8$ from $0{,}2$.
+- texto:
+    es: En la mitad, siempre
+    en: In the middle, always
+  porque:
+    es: Eso es si son igual de sospechosas.
+    en: That is if they are equally suspect.
+- texto:
+    es: Después de A
+    en: After A
+  correcta: true
+  porque:
+    es: 'Separa $0{,}7$ de $0{,}3$: lo más parecido a la mitad.'
+    en: 'It splits $0{,}7$ from $0{,}3$: the closest to half.'
+- texto:
+    es: Después de C
+    en: After C
+  porque:
+    es: Separa $0{,}9$ de $0{,}1$.
+    en: It splits $0{,}9$ from $0{,}1$.
+pistas:
+- es: 'No se cuentan piezas: se suma probabilidad.'
+  en: 'You do not count parts: you add up probability.'
+explicacion:
+  es: Y si la medida sale mal, ya se sabe que es A ([[diagnostico-con-un-modelo|diagnóstico]]).
+  en: And if the measurement is wrong, you already know it is A ([[diagnostico-con-un-modelo|diagnosis]]).

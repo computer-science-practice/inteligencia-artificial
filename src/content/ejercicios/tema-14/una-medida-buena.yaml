@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- grupo-sospechoso
+enunciado:
+  es: Una medida que depende de S1 y S2 ha salido **bien**. ¿Qué se puede decir de las dos piezas?
+  en: A measurement that depends on S1 and S2 has come out **right**. What can be said about the two parts?
+opciones:
+- texto:
+    es: Que están bien las dos, sin ninguna duda
+    en: That both are fine, without any doubt
+  porque:
+    es: $+3$ y $-3$ también darían bien.
+    en: $+3$ and $-3$ would also come out right.
+- texto:
+    es: Que falla exactamente una de ellas
+    en: That exactly one of them is failing
+  porque:
+    es: Entonces saldría mal.
+    en: Then it would come out wrong.
+- texto:
+    es: 'Nada: solo informan las que salen mal'
+    en: 'Nothing: only wrong ones are informative'
+  porque:
+    es: También dan una pista.
+    en: Right ones give a clue too.
+- texto:
+    es: Que seguramente están bien, pero no es seguro
+    en: That they are probably fine, but it is not certain
+  correcta: true
+  porque:
+    es: Dos errores se pueden compensar.
+    en: Two errors can cancel out.
+pistas:
+- es: ¿Podría salir bien con las dos estropeadas?
+  en: Could it come out right with both broken?
+explicacion:
+  es: 'Lo contrario sí es seguro: si sale mal, algo falla ([[grupo-sospechoso|grupo sospechoso]]).'
+  en: 'The opposite is certain: if it comes out wrong, something is failing ([[grupo-sospechoso|suspect
+    group]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- semejanza-entre-casos
+enunciado:
+  es: Alguien compara pisos con la edad del edificio (de $0$ a $100$ años) y el número de baños (de $1$
+    a $4$), sumando las diferencias sin más. ¿Qué pasa?
+  en: Someone compares flats by the building's age (from $0$ to $100$ years) and the number of bathrooms
+    (from $1$ to $4$), simply adding the differences. What happens?
+opciones:
+- texto:
+    es: 'Nada: los dos cuentan igual'
+    en: 'Nothing: both count equally'
+  porque:
+    es: Las escalas son distintas.
+    en: The scales are different.
+- texto:
+    es: La edad manda y los baños casi no cuentan
+    en: Age rules and bathrooms hardly count
+  correcta: true
+  porque:
+    es: Sus diferencias son mucho mayores.
+    en: Its differences are much larger.
+- texto:
+    es: La semejanza sale siempre $1$
+    en: The similarity is always $1$
+  porque:
+    es: No hay ningún motivo.
+    en: There is no reason for that.
+- texto:
+    es: Los baños mandan y la edad casi no cuenta
+    en: Bathrooms rule and age hardly counts
+  porque:
+    es: Se diferencian en $3$ como mucho.
+    en: They differ by $3$ at most.
+pistas:
+- es: ¿Cuál es la mayor diferencia posible en cada uno?
+  en: What is the largest possible difference in each?
+explicacion:
+  es: Por eso se divide entre el rango ([[semejanza-entre-casos|semejanza]]).
+  en: That is why you divide by the range ([[semejanza-entre-casos|similarity]]).

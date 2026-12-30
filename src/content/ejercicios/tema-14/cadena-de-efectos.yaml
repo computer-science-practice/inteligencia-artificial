@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- razonamiento-cualitativo
+enunciado:
+  es: Más sol sube la temperatura; más temperatura sube la evaporación; más evaporación baja el nivel
+    del estanque. ¿Qué le pasa al nivel si hay **menos** sol?
+  en: More sun raises the temperature; a higher temperature raises evaporation; more evaporation lowers
+    the pond's level. What happens to the level if there is **less** sun?
+opciones:
+- texto:
+    es: No se sabe
+    en: It is not known
+  porque:
+    es: Solo hay un efecto.
+    en: There is only one effect.
+- texto:
+    es: Baja
+    en: It goes down
+  porque:
+    es: Eso es con más sol.
+    en: That is with more sun.
+- texto:
+    es: No cambia
+    en: It does not change
+  porque:
+    es: La cadena llega hasta el nivel.
+    en: The chain reaches the level.
+- texto:
+    es: Sube
+    en: It goes up
+  correcta: true
+  porque:
+    es: Baja la evaporación.
+    en: Evaporation goes down.
+pistas:
+- es: Sigue la cadena con el signo cambiado.
+  en: Follow the chain with the sign changed.
+explicacion:
+  es: Temperatura $-$, evaporación $-$, nivel $+$ (sin otros efectos) ([[razonamiento-cualitativo|razonamiento
+    cualitativo]]).
+  en: Temperature $-$, evaporation $-$, level $+$ (with no other effects) ([[razonamiento-cualitativo|qualitative
+    reasoning]]).

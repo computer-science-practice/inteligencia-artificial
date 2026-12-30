@@ -1,0 +1,31 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- razonamiento-cualitativo
+enunciado:
+  es: Más publicidad ($+$) trae más visitas y sube los gastos. Más visitas suben los ingresos. El beneficio
+    sube con los ingresos y baja con los gastos. Se baja la publicidad. ¿Qué signo tiene cada cosa?
+  en: More advertising ($+$) brings more visitors and raises costs. More visitors raise income. Profit
+    goes up with income and down with costs. Advertising is reduced. What is the sign of each thing?
+columnas:
+- es: Ingresos
+  en: Income
+- es: Gastos
+  en: Costs
+- es: Beneficio
+  en: Profit
+filas:
+- - ?-
+  - ?-
+  - ??
+casillas: texto
+pistas:
+- es: Gastar menos es bueno para el beneficio.
+  en: Spending less is good for profit.
+- es: Escribe $+$, $-$, $0$ o ?.
+  en: Write $+$, $-$, $0$ or ?.
+explicacion:
+  es: 'Los ingresos bajan (mala noticia) y los gastos también (buena): el beneficio queda en "?" ([[razonamiento-cualitativo|razonamiento
+    cualitativo]]).'
+  en: 'Income goes down (bad news) and so do costs (good news): profit is left at "?" ([[razonamiento-cualitativo|qualitative
+    reasoning]]).'

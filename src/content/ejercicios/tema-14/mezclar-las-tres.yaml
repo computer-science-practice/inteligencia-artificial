@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- razonamiento-basado-en-casos
+- modelo-de-un-sistema
+enunciado:
+  es: Un servicio técnico quiere contestar deprisa a lo de siempre y también resolver averías nuevas.
+    ¿Qué orden conviene?
+  en: A repair service wants to answer the usual things quickly and also solve new breakdowns. Which order
+    is best?
+opciones:
+- texto:
+    es: Usar el modelo con lo de siempre y los casos con las averías que nadie ha visto
+    en: Use the model for the usual things and the cases for breakdowns nobody has seen
+  porque:
+    es: Es justo al revés.
+    en: It is exactly the other way round.
+- texto:
+    es: Razonar siempre con el modelo y usar los casos solo para comprobar el resultado
+    en: Always reason with the model and use the cases only to check the result
+  porque:
+    es: Es lento para lo de siempre.
+    en: It is slow for the usual things.
+- texto:
+    es: Buscar un caso igual; si no lo hay, razonar con el modelo y guardar lo que salga
+    en: Look for an identical case; if there is none, reason with the model and store the result
+  correcta: true
+  porque:
+    es: Rápido con lo conocido y capaz con lo nuevo.
+    en: Quick with what is known and able with what is new.
+- texto:
+    es: Usar siempre el caso más parecido, aunque su semejanza sea muy baja, y no guardar nada
+    en: Always use the most similar case, even if its similarity is very low, and store nothing
+  porque:
+    es: Falla con lo nuevo y no aprende.
+    en: It fails with what is new and does not learn.
+pistas:
+- es: ¿Qué es más rápido y qué llega más lejos?
+  en: Which is quicker and which goes further?
+explicacion:
+  es: Cada avería nueva se razona una sola vez ([[razonamiento-basado-en-casos|casos]]).
+  en: Each new breakdown is reasoned out only once ([[razonamiento-basado-en-casos|cases]]).

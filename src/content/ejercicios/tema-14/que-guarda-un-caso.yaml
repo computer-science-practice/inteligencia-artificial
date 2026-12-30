@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- razonamiento-basado-en-casos
+enunciado:
+  es: ¿Qué guarda un caso?
+  en: What does a case store?
+opciones:
+- texto:
+    es: Los planos de un aparato
+    en: The plans of a device
+  porque:
+    es: Eso es un modelo.
+    en: That is a model.
+- texto:
+    es: Un problema, su solución y cómo salió
+    en: A problem, its solution and how it went
+  correcta: true
+  porque:
+    es: Las tres cosas sirven después.
+    en: All three are useful later.
+- texto:
+    es: Una regla con sus condiciones
+    en: A rule with its conditions
+  porque:
+    es: Eso es de los sistemas de reglas.
+    en: That belongs to rule-based systems.
+- texto:
+    es: Las propiedades de una clase
+    en: The properties of a class
+  porque:
+    es: Eso es un marco.
+    en: That is a frame.
+explicacion:
+  es: Es una experiencia concreta ([[razonamiento-basado-en-casos|casos]]).
+  en: It is a specific experience ([[razonamiento-basado-en-casos|cases]]).

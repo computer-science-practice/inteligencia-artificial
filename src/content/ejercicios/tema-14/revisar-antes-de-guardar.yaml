@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- razonamiento-basado-en-casos
+- mantener-los-casos
+enunciado:
+  es: Un sistema guarda cada solución **antes** de saber si funciona. ¿Qué acaba pasando?
+  en: A system stores each solution **before** knowing whether it works. What ends up happening?
+opciones:
+- texto:
+    es: La búsqueda deja de encontrar casos
+    en: The search stops finding cases
+  porque:
+    es: Los encuentra, pero son malos.
+    en: It finds them, but they are bad.
+- texto:
+    es: Las semejanzas pasan de $1$
+    en: Similarities go above $1$
+  porque:
+    es: No pueden.
+    en: They cannot.
+- texto:
+    es: 'Nada: el siguiente caso lo corrige siempre'
+    en: 'Nothing: the next case always corrects it'
+  porque:
+    es: No sabe que estaba mal.
+    en: It does not know it was wrong.
+- texto:
+    es: Se repiten soluciones malas, cada vez más
+    en: Bad solutions are repeated, more and more
+  correcta: true
+  porque:
+    es: Un error se convierte en ejemplo.
+    en: A mistake becomes an example.
+pistas:
+- es: ¿Qué se recuperará la próxima vez?
+  en: What will be retrieved next time?
+explicacion:
+  es: Primero se revisa y después se retiene ([[razonamiento-basado-en-casos|casos]]).
+  en: First you revise and then you retain ([[razonamiento-basado-en-casos|cases]]).

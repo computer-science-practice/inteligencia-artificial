@@ -1,0 +1,92 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- grupo-sospechoso
+enunciado:
+  es: Solo la salida q ha salido mal. ¿Qué sumadores forman su grupo sospechoso?
+  en: Only output q has come out wrong. Which adders make up its suspect group?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 105
+    fila: 62
+    nodos:
+      a:
+        en:
+        - 0
+        - 0
+        nombre: a = 4
+        forma: ovalo
+      b:
+        en:
+        - 0
+        - 1
+        nombre: b = 1
+        forma: ovalo
+      c:
+        en:
+        - 0
+        - 2
+        nombre: c = 7
+        forma: ovalo
+      d:
+        en:
+        - 1.2
+        - 2.6
+        nombre: d = 2
+        forma: ovalo
+      S1:
+        en:
+        - 1.2
+        - 0.4
+        nombre: S1
+      S2:
+        en:
+        - 1.2
+        - 1.6
+        nombre: S2
+      S3:
+        en:
+        - 2.6
+        - 0.4
+        nombre: S3
+      S4:
+        en:
+        - 2.6
+        - 1.6
+        nombre: S4
+      p:
+        en:
+        - 3.6
+        - 0.4
+        nombre: p
+        forma: ovalo
+      q:
+        en:
+        - 3.6
+        - 1.6
+        nombre: q
+        forma: ovalo
+    arcos:
+    - a -> S1
+    - b -> S1
+    - b -> S2
+    - c -> S2
+    - 'S1 -> S3: x'
+    - 'S2 -> S3: y'
+    - 'S2 -> S4: y'
+    - d -> S4
+    - S3 -> p
+    - S4 -> q
+columnas:
+- es: Grupo de q
+  en: Group of q
+filas:
+- - ?S2, S4
+casillas: conjunto
+pistas:
+- es: Ve hacia atrás desde q, por todas las flechas.
+  en: Go backwards from q, along all the arrows.
+explicacion:
+  es: Son los que, si fallan, cambian q ([[grupo-sospechoso|grupo sospechoso]]).
+  en: They are the ones that, if they fail, change q ([[grupo-sospechoso|suspect group]]).

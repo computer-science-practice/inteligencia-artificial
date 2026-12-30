@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- razonamiento-cualitativo
+enunciado:
+  es: Llueve más y además se abre la presa de arriba. ¿Qué le pasa al nivel del embalse, si no sale más
+    agua?
+  en: It rains more and the dam upstream is opened as well. What happens to the reservoir's level, if
+    no more water leaves?
+opciones:
+- texto:
+    es: Sube
+    en: It goes up
+  correcta: true
+  porque:
+    es: $+$ con $+$ da $+$.
+    en: $+$ with $+$ gives $+$.
+- texto:
+    es: No se sabe
+    en: It is not known
+  porque:
+    es: Los dos efectos van a favor.
+    en: Both effects go the same way.
+- texto:
+    es: No cambia
+    en: It does not change
+  porque:
+    es: Las dos cosas lo cambian.
+    en: Both things change it.
+- texto:
+    es: Baja
+    en: It goes down
+  porque:
+    es: Nada lo hace bajar.
+    en: Nothing makes it go down.
+explicacion:
+  es: No hace falta ningún número ([[razonamiento-cualitativo|razonamiento cualitativo]]).
+  en: No number is needed ([[razonamiento-cualitativo|qualitative reasoning]]).

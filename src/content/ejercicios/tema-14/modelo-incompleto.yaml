@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-de-un-sistema
+enunciado:
+  es: El modelo de una red eléctrica no dice que dos cables van por el mismo tubo. Un tubo se inunda y
+    fallan dos lámparas sin ninguna pieza en común en el modelo. ¿Qué dirá el diagnóstico?
+  en: The model of an electrical network does not say that two cables share a conduit. The conduit floods
+    and two lamps fail that have no part in common in the model. What will the diagnosis say?
+opciones:
+- texto:
+    es: Que no hay ninguna avería, porque los grupos no coinciden
+    en: That there is no fault, because the groups do not match
+  porque:
+    es: Hay dos medidas malas.
+    en: There are two wrong measurements.
+- texto:
+    es: Que falla el tubo, porque es la única pieza que explica las dos
+    en: That the conduit is failing, because it is the only part that explains both
+  porque:
+    es: El tubo no está en el modelo.
+    en: The conduit is not in the model.
+- texto:
+    es: Que basta con cambiar una pieza cualquiera de los dos grupos
+    en: That replacing any part of the two groups is enough
+  porque:
+    es: Hace falta una de cada.
+    en: One from each is needed.
+- texto:
+    es: Que hay dos averías a la vez, porque no puede ver la causa común
+    en: That there are two faults at once, because it cannot see the common cause
+  correcta: true
+  porque:
+    es: Un modelo solo encuentra lo que contiene.
+    en: A model only finds what it contains.
+pistas:
+- es: Si los grupos no comparten piezas, ¿cuántas tiene un diagnóstico mínimo?
+  en: If the groups share no parts, how many does a minimal diagnosis have?
+explicacion:
+  es: Un diagnóstico raro puede avisar de que falta algo en el modelo ([[modelo-de-un-sistema|modelo]]).
+  en: An odd diagnosis may be a warning that something is missing from the model ([[modelo-de-un-sistema|model]]).

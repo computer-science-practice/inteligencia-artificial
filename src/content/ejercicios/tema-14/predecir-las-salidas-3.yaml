@@ -1,0 +1,106 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- modelo-de-un-sistema
+enunciado:
+  es: Cada S suma lo que le llega. Si todos funcionan, ¿qué debería salir?
+  en: Each S adds what reaches it. If they all work, what should come out?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 105
+    fila: 62
+    nodos:
+      a:
+        en:
+        - 0
+        - 2
+        nombre: a = 1
+        forma: ovalo
+      b:
+        en:
+        - 0
+        - 1
+        nombre: b = 7
+        forma: ovalo
+      c:
+        en:
+        - 2.6
+        - -0.9
+        nombre: c = 5
+        forma: ovalo
+      d:
+        en:
+        - 1.3
+        - 2.8
+        nombre: d = 3
+        forma: ovalo
+      S1:
+        en:
+        - 1.3
+        - 1
+        nombre: S1
+      S2:
+        en:
+        - 2.6
+        - 0
+        nombre: S2
+      S3:
+        en:
+        - 2.6
+        - 1.6
+        nombre: S3
+      S4:
+        en:
+        - 3.9
+        - 0.9
+        nombre: S4
+      S5:
+        en:
+        - 3.9
+        - 2.3
+        nombre: S5
+      p:
+        en:
+        - 3.9
+        - 0
+        nombre: p
+        forma: ovalo
+      q:
+        en:
+        - 4.9
+        - 0.9
+        nombre: q
+        forma: ovalo
+      r:
+        en:
+        - 4.9
+        - 2.3
+        nombre: r
+        forma: ovalo
+    arcos:
+    - a -> S1
+    - b -> S1
+    - 'S1 -> S2: x'
+    - c -> S2
+    - 'S1 -> S3: x'
+    - d -> S3
+    - 'S3 -> S4: y'
+    - c -> S4
+    - 'S3 -> S5: y'
+    - a -> S5
+    - S2 -> p
+    - S4 -> q
+    - S5 -> r
+columnas:
+- p
+- q
+- r
+filas:
+- - ?13
+  - ?16
+  - ?12
+casillas: num
+explicacion:
+  es: $x = 8$; $y = 11$; $p = 13$; $q = 16$; $r = 12$. Predecir es el primer paso ([[modelo-de-un-sistema|modelo]]).
+  en: $x = 8$; $y = 11$; $p = 13$; $q = 16$; $r = 12$. Predicting is the first step ([[modelo-de-un-sistema|model]]).

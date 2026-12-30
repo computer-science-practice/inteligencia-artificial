@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagnostico-con-un-modelo
+- grupo-sospechoso
+enunciado:
+  es: 'Tres sumadores: S1 suma $a + b$ y su resultado va a S2 (que da $p$) y a S3 (que da $q$). Sale $p$
+    con $4$ de más y $q$ con $1$ de más. ¿Puede fallar **solo** S1?'
+  en: 'Three adders: S1 adds $a + b$ and its result goes to S2 (which gives $p$) and to S3 (which gives
+    $q$). $p$ comes out $4$ too high and $q$, $1$ too high. Could **only** S1 be failing?'
+opciones:
+- texto:
+    es: 'Sí: está en los dos grupos sospechosos'
+    en: 'Yes: it is in both suspect groups'
+  porque:
+    es: Está, pero no explica los números.
+    en: It is, but it does not explain the numbers.
+- texto:
+    es: 'No: su error llegaría igual a las dos salidas'
+    en: 'No: its error would reach both outputs equally'
+  correcta: true
+  porque:
+    es: Tendría que sumar $4$ y $1$ de más a la vez.
+    en: It would have to add $4$ and $1$ too much at once.
+- texto:
+    es: 'No: S1 no llega a ninguna de las dos salidas'
+    en: 'No: S1 does not reach either output'
+  porque:
+    es: Llega a las dos.
+    en: It reaches both.
+- texto:
+    es: 'Sí: suma $4$ de más para $p$ y $1$ para $q$'
+    en: 'Yes: it adds $4$ too much for $p$ and $1$ for $q$'
+  porque:
+    es: Solo tiene un resultado.
+    en: It has a single result.
+pistas:
+- es: ¿Qué diferencia vería cada salida si S1 sumara $4$ de más?
+  en: What difference would each output see if S1 added $4$ too much?
+explicacion:
+  es: 'Tienen que fallar dos: S1 y S2, S1 y S3, o S2 y S3. Los números dicen más que "bien" o "mal" ([[diagnostico-con-un-modelo|diagnóstico]]).'
+  en: 'Two must be failing: S1 and S2, S1 and S3, or S2 and S3. Numbers say more than "right" or "wrong"
+    ([[diagnostico-con-un-modelo|diagnosis]]).'

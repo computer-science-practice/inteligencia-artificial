@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grupo-sospechoso
+enunciado:
+  es: Un cuento llega de la escritora a la imprenta pasando por correo, corrección y maquetación. Sale
+    con erratas. En corrección ya las tenía al **llegar**. ¿Quiénes siguen siendo sospechosos?
+  en: A story goes from the writer to the printer's through post, proofreading and layout. It comes out
+    with typos. They were already there on **reaching** proofreading. Who are still suspects?
+opciones:
+- texto:
+    es: Los cinco
+    en: All five
+  porque:
+    es: La medida descarta a tres.
+    en: The measurement rules out three.
+- texto:
+    es: Corrección y maquetación
+    en: Proofreading and layout
+  porque:
+    es: Van después.
+    en: They come after.
+- texto:
+    es: Solo la imprenta
+    en: Only the printer's
+  porque:
+    es: Va al final.
+    en: It comes last.
+- texto:
+    es: La escritora y el correo
+    en: The writer and the post
+  correcta: true
+  porque:
+    es: Van antes de esa medida.
+    en: They come before that measurement.
+explicacion:
+  es: Una medida en medio reparte a los sospechosos ([[grupo-sospechoso|grupo sospechoso]]).
+  en: A measurement in the middle splits the suspects ([[grupo-sospechoso|suspect group]]).

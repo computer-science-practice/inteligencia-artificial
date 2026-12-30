@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagnostico-con-un-modelo
+enunciado:
+  es: Los grupos sospechosos son {A, B} y {B, C}. ¿Cuál es un diagnóstico **mínimo**?
+  en: The suspect groups are {A, B} and {B, C}. Which is a **minimal** diagnosis?
+opciones:
+- texto:
+    es: El formado por A y B
+    en: The one made up of A and B
+  porque:
+    es: 'Sobra A: B está en los dos.'
+    en: 'A is superfluous: B is in both.'
+- texto:
+    es: El formado por A, B y C
+    en: The one made up of A, B and C
+  porque:
+    es: Sobran piezas.
+    en: There are parts to spare.
+- texto:
+    es: El formado por A y C
+    en: The one made up of A and C
+  correcta: true
+  porque:
+    es: Uno de cada grupo, y no sobra ninguno.
+    en: One from each group, with none to spare.
+- texto:
+    es: El formado solo por C
+    en: The one made up of C alone
+  porque:
+    es: No explica el primer grupo.
+    en: It does not explain the first group.
+pistas:
+- es: Quita una pieza y mira si sigue sirviendo.
+  en: Remove a part and see whether it still works.
+explicacion:
+  es: El otro mínimo es {B} ([[diagnostico-con-un-modelo|diagnóstico]]).
+  en: The other minimal one is {B} ([[diagnostico-con-un-modelo|diagnosis]]).

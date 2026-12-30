@@ -1,0 +1,85 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- grupo-sospechoso
+enunciado:
+  es: Solo la salida p ha salido mal. ¿Qué sumadores forman su grupo sospechoso?
+  en: Only output p has come out wrong. Which adders make up its suspect group?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 105
+    fila: 62
+    nodos:
+      a:
+        en:
+        - 0
+        - 0
+        nombre: a = 3
+        forma: ovalo
+      b:
+        en:
+        - 0
+        - 1
+        nombre: b = 6
+        forma: ovalo
+      c:
+        en:
+        - 1.2
+        - -0.6
+        nombre: c = 2
+        forma: ovalo
+      d:
+        en:
+        - 1.2
+        - 1.6
+        nombre: d = 9
+        forma: ovalo
+      S1:
+        en:
+        - 1.2
+        - 0.5
+        nombre: S1
+      S2:
+        en:
+        - 2.6
+        - 0
+        nombre: S2
+      S3:
+        en:
+        - 2.6
+        - 1
+        nombre: S3
+      p:
+        en:
+        - 3.6
+        - 0
+        nombre: p
+        forma: ovalo
+      q:
+        en:
+        - 3.6
+        - 1
+        nombre: q
+        forma: ovalo
+    arcos:
+    - a -> S1
+    - b -> S1
+    - 'S1 -> S2: x'
+    - c -> S2
+    - 'S1 -> S3: x'
+    - d -> S3
+    - S2 -> p
+    - S3 -> q
+columnas:
+- es: Grupo de p
+  en: Group of p
+filas:
+- - ?S1, S2
+casillas: conjunto
+pistas:
+- es: Ve hacia atrás desde p, por todas las flechas.
+  en: Go backwards from p, along all the arrows.
+explicacion:
+  es: Son los que, si fallan, cambian p ([[grupo-sospechoso|grupo sospechoso]]).
+  en: They are the ones that, if they fail, change p ([[grupo-sospechoso|suspect group]]).

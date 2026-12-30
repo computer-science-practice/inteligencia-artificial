@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grupo-sospechoso
+enunciado:
+  es: La luz del pasillo pasa por el interruptor general, el del pasillo y la bombilla. No se enciende.
+    ¿Quiénes son sospechosos?
+  en: The hallway light goes through the main switch, the hallway switch and the bulb. It does not turn
+    on. Which are the suspects?
+opciones:
+- texto:
+    es: Solo los interruptores
+    en: Only the switches
+  porque:
+    es: La bombilla también falla.
+    en: Bulbs fail too.
+- texto:
+    es: Solo la bombilla
+    en: Only the bulb
+  porque:
+    es: Es la última, no la única.
+    en: It is the last one, not the only one.
+- texto:
+    es: Ninguno
+    en: None
+  porque:
+    es: Alguno falla.
+    en: One of them is failing.
+- texto:
+    es: Los tres
+    en: All three
+  correcta: true
+  porque:
+    es: La luz depende de todos.
+    en: The light depends on all of them.
+explicacion:
+  es: Todas las piezas de las que depende la medida ([[grupo-sospechoso|grupo sospechoso]]).
+  en: All the parts the measurement depends on ([[grupo-sospechoso|suspect group]]).

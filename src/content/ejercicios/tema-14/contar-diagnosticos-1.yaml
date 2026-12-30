@@ -1,0 +1,119 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- diagnostico-con-un-modelo
+enunciado:
+  es: Han salido mal p, q y r. Con los grupos sospechosos, ¿cuántos diagnósticos **mínimos** hay de una,
+    de dos y de tres piezas?
+  en: p, q and r have come out wrong. With the suspect groups, how many **minimal** diagnoses are there
+    with one, two and three parts?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 105
+    fila: 62
+    nodos:
+      a:
+        en:
+        - 0
+        - 2
+        nombre: a = 3
+        forma: ovalo
+      b:
+        en:
+        - 0
+        - 1
+        nombre: b = 1
+        forma: ovalo
+      c:
+        en:
+        - 2.6
+        - -0.9
+        nombre: c = 4
+        forma: ovalo
+      d:
+        en:
+        - 1.3
+        - 2.8
+        nombre: d = 6
+        forma: ovalo
+      S1:
+        en:
+        - 1.3
+        - 1
+        nombre: S1
+      S2:
+        en:
+        - 2.6
+        - 0
+        nombre: S2
+      S3:
+        en:
+        - 2.6
+        - 1.6
+        nombre: S3
+      S4:
+        en:
+        - 3.9
+        - 0.9
+        nombre: S4
+      S5:
+        en:
+        - 3.9
+        - 2.3
+        nombre: S5
+      p:
+        en:
+        - 3.9
+        - 0
+        nombre: p
+        forma: ovalo
+      q:
+        en:
+        - 4.9
+        - 0.9
+        nombre: q
+        forma: ovalo
+      r:
+        en:
+        - 4.9
+        - 2.3
+        nombre: r
+        forma: ovalo
+    arcos:
+    - a -> S1
+    - b -> S1
+    - 'S1 -> S2: x'
+    - c -> S2
+    - 'S1 -> S3: x'
+    - d -> S3
+    - 'S3 -> S4: y'
+    - c -> S4
+    - 'S3 -> S5: y'
+    - a -> S5
+    - S2 -> p
+    - S4 -> q
+    - S5 -> r
+columnas:
+- es: De una
+  en: With one
+- es: De dos
+  en: With two
+- es: De tres
+  en: With three
+filas:
+- - ?1
+  - ?1
+  - ?1
+casillas: num
+pistas:
+- es: Escribe el grupo de cada salida mala.
+  en: Write the group of each wrong output.
+- es: 'De una pieza: las que están en todos los grupos. Los demás no pueden contener uno más pequeño que
+    ya sirva.'
+  en: 'With one part: those in every group. The rest cannot contain a smaller one that already works.'
+explicacion:
+  es: 'Los grupos son {S1, S2} y {S1, S3, S4} y {S1, S3, S5}. Los mínimos: {S1}, {S2, S3}, {S2, S4, S5}
+    ([[diagnostico-con-un-modelo|diagnóstico]]).'
+  en: 'The groups are {S1, S2} and {S1, S3, S4} and {S1, S3, S5}. The minimal ones: {S1}, {S2, S3}, {S2,
+    S4, S5} ([[diagnostico-con-un-modelo|diagnosis]]).'

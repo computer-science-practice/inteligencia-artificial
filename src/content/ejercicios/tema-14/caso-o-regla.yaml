@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- razonamiento-basado-en-casos
+- mantener-los-casos
+enunciado:
+  es: 'Tras dos años, $300$ casos de una tienda dicen lo mismo: "si llega roto, se cambia gratis". ¿Qué
+    es lo más sensato?'
+  en: 'After two years, $300$ cases in a shop say the same: "if it arrives broken, it is replaced for
+    free". What is the most sensible thing to do?'
+opciones:
+- texto:
+    es: Convertirlos en una regla y dejar los casos para lo raro
+    en: Turn them into a rule and leave the cases for odd things
+  correcta: true
+  porque:
+    es: Lo estable se dice una sola vez.
+    en: What is stable is said just once.
+- texto:
+    es: Construir un modelo con las piezas de la tienda
+    en: Build a model with the parts of the shop
+  porque:
+    es: No hay ninguna pieza que falle.
+    en: There is no part failing.
+- texto:
+    es: Borrarlos, porque un caso tan frecuente ya no interesa
+    en: Delete them, because such a frequent case is no longer of interest
+  porque:
+    es: Es lo que más se pregunta.
+    en: It is what is asked most.
+- texto:
+    es: Seguir añadiendo casos iguales, para que ganen siempre
+    en: Go on adding identical cases, so that they always win
+  porque:
+    es: No enseñan nada nuevo.
+    en: They teach nothing new.
+pistas:
+- es: ¿Hace falta buscar el más parecido cada vez?
+  en: Is there any need to look for the most similar one each time?
+explicacion:
+  es: 'De los casos se pueden sacar reglas: lo hacen solos los métodos del tema 19 ([[mantener-los-casos|mantener
+    los casos]]).'
+  en: 'Rules can be drawn from cases: the methods in topic 19 do it on their own ([[mantener-los-casos|maintaining
+    the cases]]).'

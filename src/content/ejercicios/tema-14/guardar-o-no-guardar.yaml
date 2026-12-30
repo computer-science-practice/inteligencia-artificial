@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- mantener-los-casos
+enunciado:
+  es: Hay $500$ casos de "pantalla rota, se cambia la pantalla", casi idénticos. ¿Qué conviene?
+  en: There are $500$ cases of "broken screen, the screen is replaced", almost identical. What is best?
+opciones:
+- texto:
+    es: Quedarse con unos pocos
+    en: Keep a few of them
+  correcta: true
+  porque:
+    es: Los demás no enseñan nada nuevo.
+    en: The others teach nothing new.
+- texto:
+    es: Borrarlos todos
+    en: Delete them all
+  porque:
+    es: Se perdería lo que enseñan.
+    en: What they teach would be lost.
+- texto:
+    es: Cambiarles la solución
+    en: Change their solution
+  porque:
+    es: La solución es buena.
+    en: The solution is right.
+- texto:
+    es: Quedarse con los $500$
+    en: Keep all $500$
+  porque:
+    es: Hacen más lenta la búsqueda.
+    en: They slow down the search.
+pistas:
+- es: ¿Qué cambia al tener uno más?
+  en: What changes with one more?
+explicacion:
+  es: Importa que los casos sean variados ([[mantener-los-casos|mantener los casos]]).
+  en: What matters is for the cases to be varied ([[mantener-los-casos|maintaining the cases]]).

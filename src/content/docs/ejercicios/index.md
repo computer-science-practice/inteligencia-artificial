@@ -31,3 +31,4 @@ tabla, escribes un número o completas un árbol de juego. En los números se ad
 11. [Lógica, redes semánticas y ontologías](tema-11/) · [examen](tema-11/examen/)
 12. [Sistemas de reglas](tema-12/) · [examen](tema-12/examen/)
 13. [Marcos](tema-13/) · [examen](tema-13/examen/)
+14. [Razonar con casos y con modelos](tema-14/) · [examen](tema-14/examen/)
