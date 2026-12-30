@@ -1,0 +1,10 @@
+nombre: { es: "Procedimiento asociado (demonio)", en: "Attached procedure (demon)" }
+tipo: definicion
+definicion:
+  es: "Un trozo de programa pegado a una ranura que se pone en marcha solo: si se necesita el valor, si se añade o si se quita."
+  en: "A piece of program stuck to a slot that starts on its own: if the value is needed, if it is added or if it is removed."
+alias: { es: ["Si se necesita", "si se añade"], en: ["If needed", "if added"] }
+relacionados: [ranura-y-faceta]
+errores:
+  - es: "Guardar un valor que se puede calcular con otros: se queda antiguo cuando ellos cambian."
+    en: "Storing a value that can be worked out from others: it becomes out of date when they change."

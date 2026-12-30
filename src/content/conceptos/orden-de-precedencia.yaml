@@ -1,0 +1,10 @@
+nombre: { es: "Orden de precedencia", en: "Precedence order" }
+tipo: metodo
+definicion:
+  es: "Lista de marcos en los que se busca un valor. Cada uno se escribe cuando ya están todos los que tiene justo debajo; si hay varios, el que está justo encima del último escrito."
+  en: "List of frames in which a value is looked for. Each one is written once all those just below it are there; if there are several, the one just above the last one written."
+alias: { es: ["Lista de precedencia", "orden topológico"], en: ["Precedence list", "topological order"] }
+relacionados: [herencia-multiple, conflicto-de-herencia, { id: grafos/grafo-dirigido, nombre: { es: "grafo dirigido", en: "directed graph" } }]
+errores:
+  - es: "Subir por el primer camino hasta arriba del todo: lo general ganaría a algo más concreto que está en otro camino."
+    en: "Going up the first path all the way to the top: the general would beat something more specific that is on another path."

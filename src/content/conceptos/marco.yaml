@@ -1,0 +1,7 @@
+nombre: { es: "Marco", en: "Frame" }
+tipo: definicion
+definicion:
+  es: "Ficha con todo lo que se sabe de una clase o de un individuo: su nombre, los marcos de los que es un caso y unas ranuras con valores."
+  en: "A card with everything known about a class or an individual: its name, the frames it is a case of and some slots with values."
+alias: { es: ["Frame"], en: ["Frame"] }
+relacionados: [ranura-y-faceta, herencia, { id: programacion-orientada-objetos/clase, nombre: { es: "clase", en: "class" } }]

@@ -1,0 +1,199 @@
+---
+title: 'Tema 13. Marcos'
+description: 'Fichas con huecos para guardar lo que se sabe de cada cosa: valores que se heredan, que se calculan al pedirlos o que avisan al cambiar, y un orden para cuando se hereda de varios sitios.'
+sidebar:
+  label: '13. Marcos'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+Llega al museo `Eco`, una escultura que suena cuando alguien se acerca. En su ficha solo pone el precio, $9000$ euros. Tilo necesita más: ¿a qué distancia se para?, ¿cuánta luz admite?, ¿cuánto cuesta asegurarla?
+
+Nadie ha escrito esas respuestas. Pero el museo ya sabe mucho de las esculturas y de las piezas que suenan, y con la red semántica del tema 11 aprendimos a heredar. Ahora juntamos todo lo de cada cosa en una sola **ficha**.
+
+## Una ficha con huecos
+
+<Explica concepto="marco">
+
+Un **marco** (*frame*) reúne en una ficha todo lo que se sabe de una clase o de un individuo. Tiene un nombre, los marcos de los que es un caso ("es un" o "ejemplar de") y unos huecos con nombre, las **ranuras**, que se rellenan con valores.
+
+</Explica>
+
+La idea es de Marvin Minsky, de 1974. Al entrar en una cocina no empezamos de cero: ya esperamos una pila, un fuego y una nevera, y solo miramos lo que es distinto. Un marco guarda eso, lo que se espera.
+
+Se dibujan como las clases de UML: arriba el nombre, debajo las ranuras. El triángulo señala al marco más general.
+
+<Diagrama nombre="tema-13/fichas" />
+
+A `Eco` le falta algo para estar completo: ¿de qué cuelga la escultura sonora? Lo vemos enseguida.
+
+## Qué cabe en una ranura
+
+<Explica concepto="ranura-y-faceta">
+
+Una **ranura** es una propiedad del marco. Además del valor, puede tener **facetas**, que dicen cosas sobre ella:
+
+- el **valor por defecto**: el que se supone mientras no se diga otro;
+- el **tipo**: número, texto u otro marco;
+- los **valores permitidos**: por ejemplo, de $50$ a $300$ lux;
+- **cuántos** valores admite: una obra tiene un precio, pero puede tener varias autoras.
+
+</Explica>
+
+El valor de una ranura puede ser **otro marco**: la autora de `Marea` es `Iria`, que tiene su propia ficha. Así los marcos forman una red.
+
+Las facetas evitan errores: si alguien escribe que `Eco` admite $3000$ lux, el sistema lo rechaza.
+
+## Ranuras que hacen cosas
+
+La cuota del seguro es el $2 \%$ del precio. No conviene escribirla: si cambia el precio, quedaría mal. Es mejor calcularla cuando alguien la pida.
+
+<Explica concepto="procedimiento-asociado">
+
+Un **procedimiento asociado** (o **demonio**) es un trozo de programa pegado a una ranura, que se pone en marcha solo:
+
+- **si se necesita**: cuando se pide el valor y no está escrito, lo calcula;
+- **si se añade** (o si se cambia): cuando se escribe un valor, comprueba algo o avisa a quien haga falta;
+- **si se quita**: cuando se borra.
+
+</Explica>
+
+- `cuota`, en el marco de obra, lleva un "si se necesita": $0{,}02 · \text{precio}$. Para `Eco`, $0{,}02 · 9000 = 180$ euros. El programa es de la obra, y el precio, de `Eco`.
+- `sala` podría llevar un "si se añade": al mover una obra, avisa a Tilo para que cambie su mapa.
+
+
+## Heredar de varios sitios
+
+Una escultura sonora es una pieza sonora **y** una escultura.
+
+<Explica concepto="herencia-multiple">
+
+Hay **herencia múltiple** cuando un marco cuelga directamente de **varios**. Hereda las ranuras de todos ellos.
+
+</Explica>
+
+<Diagrama nombre="tema-13/dos_padres" />
+
+¿Cuánta luz admite `Eco`? Si subimos por la izquierda hasta arriba, encontramos los $200$ lux de obra. Pero la escultura es también una obra, y más concreta, y dice $300$. Lo general no puede ganar a lo concreto: hay que mirar la escultura **antes** que la obra.
+
+<Explica concepto="orden-de-precedencia">
+
+El **orden de precedencia** es la lista de los marcos en los que se busca un valor, del primero al último. Se empieza por el propio marco y se añade cada vez uno que cumpla:
+
+- ya están escritos **todos** los que están justo por debajo de él;
+- si hay varios así, el que esté justo por encima del **último** escrito; si no hay ninguno, del anterior, y así. Entre dos del mismo marco, el que vaya antes en su lista.
+
+El valor es el del **primer** marco de la lista que lo tenga.
+
+</Explica>
+
+Solo cuentan los marcos que están por encima del que preguntamos. Con `Eco` (en su lista, la pieza sonora va antes que la escultura):
+
+<Recorrido nombre="tema-13/precedencia" />
+
+La luz: `Eco` no la dice, la escultura sonora tampoco, ni la pieza sonora. La escultura, sí: $300$.
+
+
+Es un orden topológico de un [grafo dirigido](https://computer-science-practice.github.io/grafos/temario/tema-3/): ninguno aparece antes que los que están por debajo. Python ordena las clases casi de la misma manera.
+
+## Cuando no están de acuerdo
+
+¿A qué distancia se para Tilo? La pieza sonora dice $3$ metros, para no molestar. La escultura dice $2$. Ninguna de las dos es más concreta que la otra.
+
+<Explica concepto="conflicto-de-herencia">
+
+Hay un **conflicto** cuando dos marcos dan valores distintos y **ninguno** está por debajo del otro. El orden de precedencia da una respuesta, la del que se escribió antes en la lista, pero depende de cómo se escribió.
+
+Si uno está por debajo del otro no hay conflicto: gana el más concreto, sea cual sea el orden de la lista.
+
+</Explica>
+
+Con la lista tal como está, gana la pieza sonora: $3$ metros. Al revés, serían $2$. Cuando la respuesta importa, lo mejor es **escribirla** en el marco que junta a los dos: `distancia = 3` en la escultura sonora. Así no depende de la suerte.
+
+
+Todo junto, en Python:
+
+```python
+marcos = {
+    "obra": ([], {"seguro": "sí", "luz": 200,
+                  # una función: se calcula
+                  "cuota": lambda m: 0.02 * valor(m, "precio")}),
+    "pieza sonora": (["obra"], {"distancia": 3}),
+    "escultura": (["obra"], {"distancia": 2, "luz": 300}),
+    "escultura sonora": (["pieza sonora", "escultura"], {}),
+    "Eco": (["escultura sonora"], {"precio": 9000}),
+}
+
+def orden(marco):
+    lista = []
+    def visita(m):
+        if m not in lista:
+            for padre in reversed(marcos[m][0]):
+                visita(padre)
+            lista.insert(0, m)    # todos los de arriba ya están
+    visita(marco)
+    return lista
+
+def valor(marco, ranura):
+    for m in orden(marco):
+        ranuras = marcos[m][1]
+        if ranura in ranuras:
+            v = ranuras[ranura]
+            return v(marco) if callable(v) else v
+    return None                   # nadie lo sabe
+
+print(orden("Eco")[1:])
+for r in ["luz", "distancia", "cuota", "seguro"]:
+    print(r, valor("Eco", r))
+```
+
+```text
+['escultura sonora', 'pieza sonora', 'escultura', 'obra']
+luz 300
+distancia 3
+cuota 180.0
+seguro sí
+```
+
+`orden` construye la lista de atrás hacia delante: pone cada marco delante de todos los que tiene por encima, que ya están escritos.
+
+## Marcos, objetos y reglas
+
+Quien haya programado con [clases y herencia](https://computer-science-practice.github.io/programacion-orientada-objetos/temario/tema-9/) habrá notado el parecido. Las dos ideas nacieron en los mismos años, con fines distintos:
+
+| | Marcos | Objetos de un programa |
+|---|---|---|
+| Sirven para | guardar lo que se sabe y deducir | organizar un programa |
+| Un individuo | puede tener ranuras propias y cambiar cualquier valor heredado | suele tener los campos de su clase |
+| Los datos | se leen y se combinan desde fuera | suelen estar escondidos |
+| El código | se pone en marcha solo, al leer o al escribir | se llama con un método |
+
+Con las reglas se llevan bien. Un marco describe **cosas**; una regla dice **qué hacer** con ellas. Muchos sistemas expertos usan los dos: "si la obra tiene `luz` menor que $100$, entonces apaga el foco", y la luz la da el marco, heredada o calculada.
+
+Lo que los marcos hacen mal es lo que no cabe en una ficha: "o `Marea` o `Niebla` está en la sala 3", "ninguna obra tiene dos dueñas". Para eso, la lógica.
+
+## Situaciones que ya conocemos
+
+"Vera compró una entrada y vio a los animales." ¿Entró en el museo? Seguro que sí, aunque no lo pone.
+
+<Explica concepto="guion">
+
+Un **guion** (*script*) es un marco para una **situación** que siempre va más o menos igual: quién participa, qué objetos hay y qué **escenas** se siguen, en orden. Permite suponer lo que no se ha contado.
+
+</Explica>
+
+El de la visita: entrar, comprar la entrada, dejar la mochila, ver las salas, salir. Si se cuenta la segunda y la cuarta escena, se suponen las de en medio. También ayuda a ver lo raro: si alguien sale con dos mochilas, algo ha pasado.
+
+## La ficha de Eco
+
+Tilo completa la visita con una sola ficha y casi vacía: se para a $3$ metros, comprueba que el foco no pasa de $300$ lux y contesta a la aseguradora que son $180$ euros. Alguien del museo ha escrito un único número. Todo lo demás ya se sabía: solo había que colgar la ficha de su sitio.
+
+## Para practicar
+
+- Dibuja el marco de una bicicleta, con cinco ranuras. ¿Cuáles tienen un valor por defecto? ¿Cuál se podría calcular?
+- Escribe la lista de la escultura sonora al revés. ¿Qué cambia en la distancia? ¿Y en la luz?
+- Un murciélago es un mamífero y un animal volador. Busca una ranura en la que haya conflicto y otra en la que no.
+- Escribe el guion de ir al dentista. ¿Qué se supone si alguien cuenta solo "me dolió, pero ya puedo comer"?

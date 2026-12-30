@@ -1,0 +1,233 @@
+tipo: recorrido
+descripcion: Orden de precedencia de Eco|Precedence order of Eco
+columnas:
+- Paso|Step
+- Se pueden escribir|Can be written
+- Se escribe|Written
+pasos:
+- figura:
+    tipo: conceptos
+    columna: 175
+    fila: 80
+    nodos:
+      obra:
+        en:
+        - 1
+        - 0
+        nombre: obra|work
+      pieza_sonora:
+        en:
+        - 0.4
+        - 1
+        nombre: pieza sonora|sound piece
+      escultura:
+        en:
+        - 1.6
+        - 1
+        nombre: escultura|sculpture
+      escultura_sonora:
+        en:
+        - 1
+        - 2
+        nombre: escultura sonora|sound sculpture
+      Eco:
+        en:
+        - 1
+        - 3
+        nombre: Eco|Eco
+        forma: ejemplar
+        marca: true
+    arcos:
+    - Eco -> escultura_sonora
+    - escultura_sonora -> pieza_sonora
+    - escultura_sonora -> escultura
+    - pieza_sonora -> obra
+    - escultura -> obra
+  fila:
+  - 1
+  - Eco
+  - Eco
+  texto: Se empieza por Eco.|Start with Eco.
+- figura:
+    tipo: conceptos
+    columna: 175
+    fila: 80
+    nodos:
+      obra:
+        en:
+        - 1
+        - 0
+        nombre: obra|work
+      pieza_sonora:
+        en:
+        - 0.4
+        - 1
+        nombre: pieza sonora|sound piece
+      escultura:
+        en:
+        - 1.6
+        - 1
+        nombre: escultura|sculpture
+      escultura_sonora:
+        en:
+        - 1
+        - 2
+        nombre: escultura sonora|sound sculpture
+        marca: true
+      Eco:
+        en:
+        - 1
+        - 3
+        nombre: Eco|Eco
+        forma: ejemplar
+        marca: true
+    arcos:
+    - Eco -> escultura_sonora
+    - escultura_sonora -> pieza_sonora
+    - escultura_sonora -> escultura
+    - pieza_sonora -> obra
+    - escultura -> obra
+  fila:
+  - 2
+  - escultura sonora|sound sculpture
+  - escultura sonora|sound sculpture
+  texto: Se escribe escultura sonora.|Sound sculpture is written.
+- figura:
+    tipo: conceptos
+    columna: 175
+    fila: 80
+    nodos:
+      obra:
+        en:
+        - 1
+        - 0
+        nombre: obra|work
+      pieza_sonora:
+        en:
+        - 0.4
+        - 1
+        nombre: pieza sonora|sound piece
+        marca: true
+      escultura:
+        en:
+        - 1.6
+        - 1
+        nombre: escultura|sculpture
+      escultura_sonora:
+        en:
+        - 1
+        - 2
+        nombre: escultura sonora|sound sculpture
+        marca: true
+      Eco:
+        en:
+        - 1
+        - 3
+        nombre: Eco|Eco
+        forma: ejemplar
+        marca: true
+    arcos:
+    - Eco -> escultura_sonora
+    - escultura_sonora -> pieza_sonora
+    - escultura_sonora -> escultura
+    - pieza_sonora -> obra
+    - escultura -> obra
+  fila:
+  - 3
+  - pieza sonora, escultura|sound piece, sculpture
+  - pieza sonora|sound piece
+  texto: 'Se escribe pieza sonora, que va antes en la lista. Obra tiene que esperar: falta escultura.|Sound
+    piece is written, as it comes first in the list. Work has to wait: sculpture is missing.'
+- figura:
+    tipo: conceptos
+    columna: 175
+    fila: 80
+    nodos:
+      obra:
+        en:
+        - 1
+        - 0
+        nombre: obra|work
+      pieza_sonora:
+        en:
+        - 0.4
+        - 1
+        nombre: pieza sonora|sound piece
+        marca: true
+      escultura:
+        en:
+        - 1.6
+        - 1
+        nombre: escultura|sculpture
+        marca: true
+      escultura_sonora:
+        en:
+        - 1
+        - 2
+        nombre: escultura sonora|sound sculpture
+        marca: true
+      Eco:
+        en:
+        - 1
+        - 3
+        nombre: Eco|Eco
+        forma: ejemplar
+        marca: true
+    arcos:
+    - Eco -> escultura_sonora
+    - escultura_sonora -> pieza_sonora
+    - escultura_sonora -> escultura
+    - pieza_sonora -> obra
+    - escultura -> obra
+  fila:
+  - 4
+  - escultura|sculpture
+  - escultura|sculpture
+  texto: Se escribe escultura.|Sculpture is written.
+- figura:
+    tipo: conceptos
+    columna: 175
+    fila: 80
+    nodos:
+      obra:
+        en:
+        - 1
+        - 0
+        nombre: obra|work
+        marca: true
+      pieza_sonora:
+        en:
+        - 0.4
+        - 1
+        nombre: pieza sonora|sound piece
+        marca: true
+      escultura:
+        en:
+        - 1.6
+        - 1
+        nombre: escultura|sculpture
+        marca: true
+      escultura_sonora:
+        en:
+        - 1
+        - 2
+        nombre: escultura sonora|sound sculpture
+        marca: true
+      Eco:
+        en:
+        - 1
+        - 3
+        nombre: Eco|Eco
+        forma: ejemplar
+        marca: true
+    arcos:
+    - Eco -> escultura_sonora
+    - escultura_sonora -> pieza_sonora
+    - escultura_sonora -> escultura
+    - pieza_sonora -> obra
+    - escultura -> obra
+  fila:
+  - 5
+  - obra|work
+  - obra|work
+  texto: Se escribe obra.|Work is written.

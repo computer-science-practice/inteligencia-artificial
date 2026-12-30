@@ -1,0 +1,7 @@
+nombre: { es: "Guion", en: "Script" }
+tipo: definicion
+definicion:
+  es: "Marco de una situación que siempre va más o menos igual, con participantes, objetos y escenas en orden. Permite suponer lo que no se ha contado."
+  en: "Frame of a situation that always goes more or less the same way, with participants, objects and scenes in order. It lets you assume what has not been told."
+alias: { es: ["Script"], en: ["Script"] }
+relacionados: [marco]

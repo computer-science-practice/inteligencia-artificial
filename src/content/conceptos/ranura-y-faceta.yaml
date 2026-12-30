@@ -1,0 +1,7 @@
+nombre: { es: "Ranura y facetas", en: "Slot and facets" }
+tipo: definicion
+definicion:
+  es: "La ranura es una propiedad del marco. Sus facetas dicen el valor por defecto, el tipo, los valores permitidos y cuántos admite."
+  en: "The slot is a property of the frame. Its facets give the default value, the type, the allowed values and how many it admits."
+alias: { es: ["Slot", "campo", "valor por defecto"], en: ["Slot", "field", "default value"] }
+relacionados: [marco, procedimiento-asociado]

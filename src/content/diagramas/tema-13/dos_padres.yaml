@@ -1,0 +1,36 @@
+tipo: conceptos
+columna: 190
+fila: 85
+nodos:
+  obra:
+    en:
+    - 1
+    - 0
+    nombre: obra · luz 200|work · light 200
+  pieza:
+    en:
+    - 0.4
+    - 1
+    nombre: pieza sonora|sound piece
+  escultura:
+    en:
+    - 1.6
+    - 1
+    nombre: escultura · luz 300|sculpture · light 300
+  sonora:
+    en:
+    - 1
+    - 2
+    nombre: escultura sonora|sound sculpture
+  eco:
+    en:
+    - 1
+    - 3
+    nombre: Eco
+    forma: ejemplar
+arcos:
+- 'pieza -> obra: es un|is a'
+- 'escultura -> obra: es un|is a'
+- 'sonora -> pieza: es un|is a'
+- 'sonora -> escultura: es un|is a'
+- 'eco -> sonora: ejemplar de|instance of'

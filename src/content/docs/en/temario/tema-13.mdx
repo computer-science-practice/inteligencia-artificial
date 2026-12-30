@@ -1,0 +1,196 @@
+---
+title: 'Topic 13. Frames'
+description: 'Record cards with gaps for storing what is known about each thing: values that are inherited, worked out on request or that give a warning when they change, and an order for when there are several places to inherit from.'
+sidebar:
+  label: '13. Frames'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+`Eco` arrives at the museum: a sculpture that makes sounds when someone comes near. Its record card only gives the price, $9000$ euros. Tilo needs more: at what distance should it stop? How much light can the work take? How much does it cost to insure?
+
+Nobody has written those answers. But the museum already knows a lot about sculptures and about pieces that make sounds, and with the semantic network in topic 11 we learnt to inherit. Now we put everything about each thing together on a single **record card**.
+
+## A card with gaps
+
+<Explica concepto="marco">
+
+A **frame** gathers on one card everything known about a class or an individual. It has a name, the frames it is a case of ("is a" or "instance of") and some named gaps, the **slots**, which are filled with values.
+
+</Explica>
+
+The idea is Marvin Minsky's, from 1974. On entering a kitchen we do not start from scratch: we already expect a sink, a cooker and a fridge, and we only look at what is different. A frame stores that, what is expected.
+
+They are drawn like UML classes: the name on top, the slots below. The triangle points to the more general frame.
+
+<Diagrama nombre="tema-13/fichas" />
+
+`Eco` needs one more thing to be complete: what does the sound sculpture hang from? We will see shortly.
+
+## What fits in a slot
+
+<Explica concepto="ranura-y-faceta">
+
+A **slot** is a property of the frame. Besides the value, it can have **facets**, which say things about it:
+
+- the **default value**: the one assumed as long as no other is given;
+- the **type**: number, text or another frame;
+- the **allowed values**: for example, from $50$ to $300$ lux;
+- **how many** values it admits: a work has one price, but it can have several authors.
+
+</Explica>
+
+The value of a slot can be **another frame**: the author of `Marea` is `Iria`, who has a card too. That is how frames form a network.
+
+Facets prevent mistakes: if someone writes that `Eco` can take $3000$ lux, the system rejects it.
+
+## Slots that do things
+
+The insurance fee is $2 \%$ of the price. It is not a good idea to write it down: if the price changes, it would be wrong. It is better to work it out when someone asks for it.
+
+<Explica concepto="procedimiento-asociado">
+
+An **attached procedure** (or **demon**) is a piece of program stuck to a slot, which starts on its own:
+
+- **if needed**: when the value is asked for and is not written, it works it out;
+- **if added** (or if changed): when a value is written, it checks something or warns whoever needs to know;
+- **if removed**: when it is deleted.
+
+</Explica>
+
+- `fee`, in the work frame, has an "if needed": $0{,}02 · \text{price}$. For `Eco`, $0{,}02 · 9000 = 180$ euros. The program belongs to the work, and the price, to `Eco`.
+- `room` could have an "if added": when a work is moved, it warns Tilo to change its map.
+
+## Inheriting from several places
+
+A sound sculpture is a sound piece **and** a sculpture.
+
+<Explica concepto="herencia-multiple">
+
+There is **multiple inheritance** when a frame hangs directly from **several**. It inherits the slots of all of them.
+
+</Explica>
+
+<Diagrama nombre="tema-13/dos_padres" />
+
+How much light can `Eco` take? If we go up the left side to the top, we find the $200$ lux of work. But the sculpture is a work too, and a more specific one, and it says $300$. The general cannot beat the specific: the sculpture has to be looked at **before** the work.
+
+<Explica concepto="orden-de-precedencia">
+
+The **precedence order** is the list of frames in which a value is looked for, from first to last. You start with the frame itself and each time add one such that:
+
+- **all** those just below it are already written;
+- if there are several like that, the one just above the **last** one written; if there is none, above the previous one, and so on. Between two of the same frame, the one that comes first in its list.
+
+The value is that of the **first** frame in the list that has it.
+
+</Explica>
+
+Only the frames above the one we ask about count. With `Eco` (in its list, the sound piece comes before the sculpture):
+
+<Recorrido nombre="tema-13/precedencia" />
+
+The light: `Eco` does not say, nor does the sound sculpture, nor the sound piece. The sculpture does: $300$.
+
+It is a topological order of a [directed graph](https://computer-science-practice.github.io/grafos/en/temario/tema-3/): none appears before those below it. Python orders classes in almost the same way.
+
+## When they do not agree
+
+At what distance does Tilo stop? The sound piece says $3$ metres, so as not to disturb. The sculpture says $2$. Neither is more specific than the other.
+
+<Explica concepto="conflicto-de-herencia">
+
+There is a **conflict** when two frames give different values and **neither** is below the other. The precedence order gives an answer, that of the one written first in the list, but it depends on how it was written.
+
+If one is below the other there is no conflict: the more specific one wins, whatever the order of the list.
+
+</Explica>
+
+With the list as it stands, the sound piece wins: $3$ metres. The other way round, it would be $2$. When the answer matters, the best thing is to **write it** in the frame that joins the two: `distance = 3` in the sound sculpture. That way it does not depend on luck.
+
+All together, in Python:
+
+```python
+frames = {
+    "work": ([], {"insured": "yes", "light": 200,
+                  # a function: worked out
+                  "fee": lambda m: 0.02 * value_of(m, "price")}),
+    "sound piece": (["work"], {"distance": 3}),
+    "sculpture": (["work"], {"distance": 2, "light": 300}),
+    "sound sculpture": (["sound piece", "sculpture"], {}),
+    "Eco": (["sound sculpture"], {"price": 9000}),
+}
+
+def order(frame):
+    result = []
+    def visit(m):
+        if m not in result:
+            for parent in reversed(frames[m][0]):
+                visit(parent)
+            result.insert(0, m)    # those above are there
+    visit(frame)
+    return result
+
+def value_of(frame, slot):
+    for m in order(frame):
+        slots = frames[m][1]
+        if slot in slots:
+            v = slots[slot]
+            return v(frame) if callable(v) else v
+    return None                   # nobody knows
+
+print(order("Eco")[1:])
+for r in ["light", "distance", "fee", "insured"]:
+    print(r, value_of("Eco", r))
+```
+
+```text
+['sound sculpture', 'sound piece', 'sculpture', 'work']
+light 300
+distance 3
+fee 180.0
+insured yes
+```
+
+`order` builds the list from back to front: it puts each frame before all those above it, which are already written.
+
+## Frames, objects and rules
+
+Anyone who has programmed with [classes and inheritance](https://computer-science-practice.github.io/programacion-orientada-objetos/en/temario/tema-9/) will have noticed the resemblance. The two ideas were born in the same years, for different purposes:
+
+| | Frames | Objects in a program |
+|---|---|---|
+| They are for | storing what is known and deducing | organising a program |
+| An individual | can have slots of its own and change any inherited value | usually has the fields of its class |
+| The data | are read and combined from outside | are usually hidden |
+| The code | starts on its own, when reading or writing | is called with a method |
+
+They get on well with rules. A frame describes **things**; a rule says **what to do** with them. Many expert systems use both: "if the work has `light` below $100$, then turn off the spotlight", and the light is given by the frame, inherited or worked out.
+
+What frames do badly is what does not fit on a card: "either `Marea` or `Niebla` is in room 3", "no work has two owners". For that, logic.
+
+## Situations we already know
+
+"Vera bought a ticket and saw the animals." Did Vera go into the museum? Surely, although it does not say so.
+
+<Explica concepto="guion">
+
+A **script** is a frame for a **situation** that always goes more or less the same way: who takes part, which objects there are and which **scenes** follow, in order. It lets you assume what has not been told.
+
+</Explica>
+
+The one for the visit: going in, buying the ticket, leaving the backpack, seeing the rooms, going out. If the second and fourth scenes are told, those in between are assumed. It also helps to spot what is odd: if someone leaves with two backpacks, something has happened.
+
+## Eco's card
+
+Tilo completes the visit with a single, almost empty card: it stops at $3$ metres, checks that the spotlight does not exceed $300$ lux and tells the insurance company that it is $180$ euros. Someone at the museum has written a single number. Everything else was already known: the card only had to be hung in its place.
+
+## To practise
+
+- Draw the frame of a bicycle, with five slots. Which have a default value? Which could be worked out?
+- Write the sound sculpture's list the other way round. What changes in the distance? And in the light?
+- A bat is a mammal and a flying animal. Find a slot with a conflict and another without one.
+- Write the script for going to the dentist. What is assumed if someone only says "it hurt, but I can eat now"?

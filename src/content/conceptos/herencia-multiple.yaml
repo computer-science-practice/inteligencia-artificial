@@ -1,0 +1,6 @@
+nombre: { es: "Herencia múltiple", en: "Multiple inheritance" }
+tipo: definicion
+definicion:
+  es: "Un marco cuelga directamente de varios y hereda las ranuras de todos."
+  en: "A frame hangs directly from several and inherits the slots of all of them."
+relacionados: [herencia, orden-de-precedencia, { id: programacion-orientada-objetos/herencia, nombre: { es: "herencia entre clases", en: "inheritance between classes" } }]

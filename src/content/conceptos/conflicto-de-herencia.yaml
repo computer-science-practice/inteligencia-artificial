@@ -1,0 +1,9 @@
+nombre: { es: "Conflicto de herencia", en: "Inheritance conflict" }
+tipo: definicion
+definicion:
+  es: "Dos marcos dan valores distintos y ninguno está por debajo del otro. El resultado depende del orden de la lista."
+  en: "Two frames give different values and neither is below the other. The result depends on the order of the list."
+relacionados: [orden-de-precedencia, herencia-multiple]
+errores:
+  - es: "Ver un conflicto siempre que hay dos valores: si uno está por debajo del otro, gana el más concreto."
+    en: "Seeing a conflict whenever there are two values: if one is below the other, the more specific one wins."

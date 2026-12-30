@@ -1,0 +1,38 @@
+entidades:
+  obra:
+    nombre: obra|work
+    en:
+    - 1
+    - 0
+    atributos:
+    - seguro = sí|insured = yes
+    - luz = 200|light = 200
+    - 'cuota: se calcula|fee: worked out'
+  pieza:
+    nombre: pieza sonora|sound piece
+    en:
+    - 0
+    - 1
+    atributos:
+    - distancia = 3|distance = 3
+  escultura:
+    nombre: escultura|sculpture
+    en:
+    - 2
+    - 1
+    atributos:
+    - distancia = 2|distance = 2
+    - luz = 300|light = 300
+  eco:
+    nombre: 'Eco: escultura sonora|Eco: sound sculpture'
+    en:
+    - 1
+    - 2
+    objeto: true
+    atributos:
+    - precio = 9000|price = 9000
+jerarquias:
+- general: obra
+  especificas:
+  - pieza
+  - escultura
