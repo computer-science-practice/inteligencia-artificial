@@ -1,0 +1,11 @@
+nombre: { es: "Acción con requisitos y efectos", en: "Action with preconditions and effects" }
+tipo: definicion
+definicion:
+  es: "Se describe con lo que necesita para poder hacerse, los hechos que añade y los que quita. Lo que no menciona sigue igual."
+  en: "It is described by what it needs in order to be done, the facts it adds and those it removes. What it does not mention stays the same."
+formula: "s' = (s - \\text{quita}) \\cup \\text{añade} || s' = (s - \\text{removes}) \\cup \\text{adds}"
+alias: { es: ["STRIPS", "requisitos", "efectos"], en: ["STRIPS", "preconditions", "effects"] }
+relacionados: [problema-de-planificacion]
+errores:
+  - es: "Olvidar lo que quita: al ir a otra sala, Tilo deja de estar en la anterior."
+    en: "Forgetting what it removes: on going to another room, Tilo is no longer in the previous one."

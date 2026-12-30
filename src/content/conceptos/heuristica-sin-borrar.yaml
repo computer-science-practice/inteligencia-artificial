@@ -1,0 +1,6 @@
+nombre: { es: "Heurística sin borrar", en: "Delete-relaxation heuristic" }
+tipo: metodo
+definicion:
+  es: "Las acciones que harían falta si ninguna quitara nada. Vale para cualquier problema de planificación y es admisible."
+  en: "The actions that would be needed if none removed anything. It works for any planning problem and is admissible."
+relacionados: [problema-relajado, heuristica-admisible, accion-strips]

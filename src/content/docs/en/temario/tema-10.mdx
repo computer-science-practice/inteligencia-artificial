@@ -1,0 +1,217 @@
+---
+title: 'Topic 10. Planning'
+description: 'Finding the list of actions that leads from how things are to how we want them, when each action says what it needs and what it changes.'
+sidebar:
+  label: '10. Planning'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+A new painting has arrived and is in the store. Tilo, who is at the front desk, has to leave it in the room. The room is locked and the key is at the desk. What does Tilo do first?
+
+It is not a path on a map: you have to **pick**, **unlock**, **go** and **drop**, and each thing can only be done if something else has been done before. Nor is it enough to know whether you have arrived: you want to know **what is missing**.
+
+## States and actions with facts
+
+<Explica concepto="problema-de-planificacion">
+
+In **planning**, a state is the set of **facts** that are true. Whatever is not written is false.
+
+A problem has an **initial state**, some **actions** and a **goal**: the facts that must hold at the end. The rest can end up any way. A **plan** is a list of actions that leads from the initial state to one that meets the goal.
+
+</Explica>
+
+At the start these hold: `at(desk)`, which says where Tilo is; `is(key, desk)`, `is(painting, store)`, `open(desk)` and `open(store)`. The room does not appear, so it is locked. The goal is a single fact: `is(painting, room)`.
+
+<Explica concepto="accion-strips">
+
+An **action** is described with three lists of facts:
+
+- **preconditions**: what must be true to be able to do it;
+- what it **adds**: facts that become true;
+- what it **removes**: facts that stop being true.
+
+Everything the action does not mention **stays the same**.
+
+</Explica>
+
+This way of writing them is called STRIPS, after a 1971 program that made a robot's plans. Tilo's are:
+
+| Action | Preconditions | Adds | Removes |
+|---|---|---|---|
+| `go(x, y)` | `at(x)`, `open(y)` | `at(y)` | `at(x)` |
+| `pick(o, x)` | `at(x)`, `is(o, x)` | `carries(o)` | `is(o, x)` |
+| `drop(o, x)` | `at(x)`, `carries(o)` | `is(o, x)` | `carries(o)` |
+| `unlock(room)` | `carries(key)` | `open(room)` | nothing |
+
+The letters `x`, `y` and `o` are replaced by particular rooms and objects. A plan that works:
+
+<Recorrido nombre="tema-10/plan" />
+
+## Searching forwards
+
+It is the usual search: the states are sets of facts and the edges, the actions that can be done. All the algorithms from topics 3 to 5 work.
+
+<Explica concepto="busqueda-hacia-delante">
+
+When searching **forwards** you leave from the initial state and, at each state, try the actions whose preconditions hold. The new state is worked out by removing the facts in one list and adding those in the other.
+
+It ends when the state contains all the facts in the goal.
+
+</Explica>
+
+In Python, a state is a set that does not change (`frozenset`), and the search is breadth-first:
+
+```python
+from collections import deque
+
+actions = {   # nombre: (needs, adds, removes)
+    "pick key": ({"at desk", "key at desk"},
+                    {"carries key"}, {"key at desk"}),
+    "unlock room": ({"carries key"}, {"room open"}, set()),
+    "go to store": ({"at desk"},
+                      {"at store"}, {"at desk"}),
+    "pick painting": ({"at store", "painting at store"},
+                     {"carries painting"}, {"painting at store"}),
+    "go to room": ({"at store", "room open"},
+                     {"at room"}, {"at store"}),
+    "drop painting": ({"at room", "carries painting"},
+                     {"painting at room"}, {"carries painting"}),
+}
+start = frozenset({"at desk", "key at desk",
+                    "painting at store"})
+goal = {"painting at room"}
+
+def make_plan():
+    queue, seen = deque([(start, [])]), {start}
+    while queue:
+        facts, plan = queue.popleft()
+        if goal <= facts:              # the whole goal holds
+            return plan
+        for a, (needs, adds, removes) in actions.items():
+            new = (facts - removes) | adds
+            if needs <= facts and new not in seen:
+                seen.add(new)
+                queue.append((new, plan + [a]))
+
+for a in make_plan():
+    print(a)
+```
+
+```text
+pick key
+unlock room
+go to store
+pick painting
+go to room
+drop painting
+```
+
+The problem is the number of states. With $20$ facts that can be true or not, there are up to $2^{20}$, more than a million, and almost all the possible actions have nothing to do with what is sought.
+
+## Searching backwards
+
+In the opposite direction you only look at what is needed. If the goal is for the painting to be in the room, the last action has to be dropping it there.
+
+<Explica concepto="busqueda-hacia-atras">
+
+When searching **backwards** you leave from the goal and choose actions that **achieve** some of the missing facts and do **not remove** any of the others. When an action is placed, what is missing changes:
+
+- the facts that action adds are crossed out;
+- its preconditions are written down.
+
+It ends when everything missing already holds in the initial state.
+
+</Explica>
+
+<Recorrido nombre="tema-10/atras" />
+
+At the start Tilo can do two things. From the goal only one is useful: `drop(painting, room)`.
+
+## A heuristic for any problem
+
+In topic 5 heuristics came from removing rules. Here there is a way of doing it that always works, without knowing what the problem is about.
+
+<Explica concepto="heuristica-sin-borrar">
+
+The **delete-relaxation heuristic** solves the same problem, but with actions that remove nothing: whatever is achieved once stays for ever. The number of actions that would be needed this way never exceeds the real one: it is **admissible**.
+
+</Explica>
+
+Let us go to the store, where there are stacked boxes. Tilo can only do two things, one at a time: `lower(x, y)` puts on the floor box `x`, which was on top of `y`, and `stack(x, y)` puts on top of `y` box `x`, which was on the floor. To move a box, its top must be clear, and so must that of the one receiving it.
+
+<Diagrama nombre="tema-10/torre" />
+
+We want `A` alone on the floor and `C` on `B`. In reality it takes three actions: lower `C`, lower `B` and put `C` back on `B`. Without deleting, two are enough: on lowering `C`, the fact `on(C, B)` is not removed, so it is already achieved. The heuristic gives $2$, and the real figure is $3$.
+
+Working it out exactly is costly too, so planners usually use an approximation.
+
+## When goals get in each other's way
+
+It seems natural to split the goal into parts and achieve them one after another. Sometimes it does not work. `C` is on top of `A`, and we want `on(A, B)` and `on(B, C)`:
+
+<Diagrama nombre="tema-10/estorbo" />
+
+- If `on(A, B)` is achieved first, to put `B` on `C` you have to take `A` off: what was done is undone.
+- If `on(B, C)` is achieved first, `A` ends up under both: everything has to be undone.
+
+<Explica concepto="submetas-que-chocan">
+
+Two parts of the goal **get in each other's way** if achieving one undoes the other. Then they cannot be solved separately: their actions have to be **mixed** in a single plan.
+
+</Explica>
+
+The good plan mixes both: `lower(C, A)`, `stack(B, C)`, `stack(A, B)`. The first action is for `on(A, B)`; the second, for `on(B, C)`, and the third completes the first goal.
+
+## Plans without a fixed order
+
+In Tilo's plan, does the room have to be unlocked before going to the store? No: it is enough to already have the key and to unlock before going in.
+
+<Explica concepto="plan-de-orden-parcial">
+
+A **partial-order plan** only says which actions have to go before others. Everything else is left open. Any list that respects those arrows is a valid plan.
+
+</Explica>
+
+<Diagrama nombre="tema-10/orden-parcial" />
+
+Three different lists come out of this drawing, depending on where "unlock the room" is placed. It is useful when there are several robots, or when two things can be done at once.
+
+## How long it takes
+
+If actions take time and several people work at once, the partial order also says when it all ends. To set up the exhibition you have to paint (`P`, $3$ hours), fit the lights (`L`, $2$), hang the paintings (`C`, $2$) and put up the signs (`R`, $1$) once the paint is dry, and at the end, a test tour (`V`, $1$).
+
+<Diagrama nombre="tema-10/montaje" />
+
+<Explica concepto="camino-critico">
+
+The **critical path** is the **longest** path in the drawing, adding up durations. It says how long everything takes, because its tasks go one after another.
+
+The **slack** of a task is how much it can be delayed without delaying the end:
+
+$$
+\text{slack} = \text{latest start} - \text{earliest start}
+$$
+
+Those on the critical path have slack $0$.
+
+</Explica>
+
+- **Earliest start**: when the last of those that go before ends. `C` starts at $3$ hours and `V`, at $5$.
+- **Latest start**: worked out from the end. Everything takes $3 + 2 + 1 = 6$ hours, so `V` has to start at $5$, and `L`, which takes $2$, at $3$ at the latest.
+
+`L` has a slack of $3 - 0 = 3$ hours and `R`, of $4 - 3 = 1$. If you want to finish earlier, fitting the lights faster is no use: you have to shorten `P`, `C` or `V`.
+
+## The painting, in its place
+
+Tilo picks up the key, unlocks, goes to the store and comes back with the painting. On dropping it in the room, Tilo checks the goal: `is(painting, room)`. Tilo is still carrying the key, because nobody had asked for it to be returned. Tomorrow, the goal will have one more fact.
+
+## To practise
+
+- Add to the goal that the key goes back to the desk. How many actions does the shortest plan have now?
+- Write the action `lock(room)`. What preconditions does it have?
+- Tilo can only carry one thing at a time. What new fact is needed? How do the actions change?
+- In the set-up, painting now takes $1$ hour. What is the critical path now?

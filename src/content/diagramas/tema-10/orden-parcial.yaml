@@ -1,0 +1,40 @@
+tipo: conceptos
+columna: 150
+nodos:
+  llave:
+    en:
+    - 0
+    - 0.5
+    nombre: coger la llave|pick the key
+  abrir:
+    en:
+    - 1.2
+    - 0
+    nombre: abrir la sala|unlock the room
+  almacen:
+    en:
+    - 1.2
+    - 1
+    nombre: ir al almacén|go to the store
+  cuadro:
+    en:
+    - 2.4
+    - 1
+    nombre: coger el cuadro|pick the painting
+  sala:
+    en:
+    - 3.6
+    - 0.5
+    nombre: ir a la sala|go to the room
+  dejar:
+    en:
+    - 4.8
+    - 0.5
+    nombre: dejar el cuadro|drop the painting
+arcos:
+- llave -> abrir
+- llave -> almacen
+- almacen -> cuadro
+- abrir -> sala
+- cuadro -> sala
+- sala -> dejar

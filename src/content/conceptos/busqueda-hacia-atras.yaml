@@ -1,0 +1,11 @@
+nombre: { es: "Planificar hacia atrás", en: "Backward planning" }
+tipo: metodo
+definicion:
+  es: "Se sale de la meta y se eligen acciones que consiguen algo de lo que falta sin quitar nada de lo demás. Después falta lo que quedaba y los requisitos de la acción."
+  en: "You leave from the goal and choose actions that achieve something missing without removing any of the rest. Then what remained and the action's preconditions are needed."
+formula: "m' = (m - \\text{añade}) \\cup \\text{requisitos} || m' = (m - \\text{adds}) \\cup \\text{preconditions}"
+alias: { es: ["Regresión"], en: ["Regression"] }
+relacionados: [busqueda-hacia-delante, accion-strips]
+errores:
+  - es: "Elegir una acción que consigue un hecho, pero quita otro que también hace falta."
+    en: "Choosing an action that achieves one fact but removes another that is needed too."

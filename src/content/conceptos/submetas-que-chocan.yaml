@@ -1,0 +1,6 @@
+nombre: { es: "Metas que se estorban", en: "Goals that get in each other's way" }
+tipo: definicion
+definicion:
+  es: "Partes de la meta en las que conseguir una deshace la otra. No se pueden resolver una detrás de otra: hay que mezclar sus acciones."
+  en: "Parts of the goal where achieving one undoes the other. They cannot be solved one after another: their actions have to be mixed."
+relacionados: [problema-de-planificacion, plan-de-orden-parcial]

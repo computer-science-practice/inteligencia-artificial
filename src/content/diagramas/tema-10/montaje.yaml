@@ -1,0 +1,27 @@
+tipo: mapa
+dirigido: true
+vertices:
+  P:
+  - 0
+  - 0.9
+  L:
+  - 1.7
+  - 2.3
+  C:
+  - 1.7
+  - 0
+  R:
+  - 1.7
+  - 1.15
+  V:
+  - 3.4
+  - 0.9
+aristas: P-C P-R C-V R-V L-V
+etiquetas:
+  P: 3 h
+  L: 2 h
+  C: 2 h
+  R: 1 h
+  V: 1 h
+marcar: P C V
+resaltar: P-C C-V

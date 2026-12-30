@@ -1,0 +1,6 @@
+tipo: tablero
+filas:
+- '..'
+- C.
+- AB
+piezas: ABC

@@ -1,0 +1,10 @@
+nombre: { es: "Camino crítico y margen", en: "Critical path and slack" }
+tipo: metodo
+definicion:
+  es: "El camino más largo, sumando duraciones, dice lo que se tarda en total. El margen de una tarea es cuánto se puede retrasar sin retrasar el final; en el camino crítico es cero."
+  en: "The longest path, adding up durations, says how long everything takes. A task's slack is how much it can be delayed without delaying the end; on the critical path it is zero."
+formula: "\\text{margen} = \\text{más tarde} - \\text{más pronto} || \\text{slack} = \\text{latest} - \\text{earliest}"
+relacionados: [plan-de-orden-parcial]
+errores:
+  - es: "Acortar una tarea con margen: el final no cambia."
+    en: "Shortening a task with slack: the end does not change."

@@ -1,0 +1,44 @@
+tipo: recorrido
+descripcion: El mismo plan, encontrado desde la meta|The same plan, found from the goal
+columnas:
+- Acción|Action
+- Falta|Needed
+pasos:
+- fila:
+  - meta|goal
+  - está(cuadro, sala)|is(painting, room)
+  texto: Se empieza por lo que se quiere conseguir.|You start with what you want to achieve.
+- fila:
+  - dejar(cuadro, sala)|drop(painting, room)
+  - en(sala), lleva(cuadro)|at(room), carries(painting)
+  texto: Consigue `está(cuadro, sala)` y no quita nada de lo que falta. Ahora hacen falta sus requisitos.|It
+    achieves `is(painting, room)` and removes nothing that is needed. Its preconditions are now needed.
+- fila:
+  - ir(almacén, sala)|go(store, room)
+  - abierta(sala), en(almacén), lleva(cuadro)|open(room), at(store), carries(painting)
+  texto: Consigue `en(sala)` y no quita nada de lo que falta. Ahora hacen falta sus requisitos.|It achieves
+    `at(room)` and removes nothing that is needed. Its preconditions are now needed.
+- fila:
+  - coger(cuadro, almacén)|pick(painting, store)
+  - abierta(sala), en(almacén), está(cuadro, almacén)|open(room), at(store), is(painting, store)
+  texto: Consigue `lleva(cuadro)` y no quita nada de lo que falta. Ahora hacen falta sus requisitos.|It
+    achieves `carries(painting)` and removes nothing that is needed. Its preconditions are now needed.
+- fila:
+  - ir(recepción, almacén)|go(desk, store)
+  - abierta(almacén), abierta(sala), en(recepción), está(cuadro, almacén)|open(store), open(room), at(desk),
+    is(painting, store)
+  texto: Consigue `en(almacén)` y no quita nada de lo que falta. Ahora hacen falta sus requisitos.|It
+    achieves `at(store)` and removes nothing that is needed. Its preconditions are now needed.
+- fila:
+  - abrir(sala)|unlock(room)
+  - abierta(almacén), en(recepción), está(cuadro, almacén), lleva(llave)|open(store), at(desk), is(painting,
+    store), carries(key)
+  texto: Consigue `abierta(sala)` y no quita nada de lo que falta. Ahora hacen falta sus requisitos.|It
+    achieves `open(room)` and removes nothing that is needed. Its preconditions are now needed.
+- fila:
+  - coger(llave, recepción)|pick(key, desk)
+  - abierta(almacén), en(recepción), está(cuadro, almacén), está(llave, recepción)|open(store), at(desk),
+    is(painting, store), is(key, desk)
+  texto: 'Consigue `lleva(llave)` y no quita nada de lo que falta. Ahora hacen falta sus requisitos. Todo
+    se cumple ya al principio: plan terminado.|It achieves `carries(key)` and removes nothing that is
+    needed. Its preconditions are now needed. It all holds at the start already: plan finished.'

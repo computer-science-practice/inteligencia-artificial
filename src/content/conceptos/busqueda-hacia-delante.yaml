@@ -1,0 +1,7 @@
+nombre: { es: "Planificar hacia delante", en: "Forward planning" }
+tipo: metodo
+definicion:
+  es: "Se sale del estado inicial y se prueban las acciones que se pueden hacer, hasta un estado que contenga la meta."
+  en: "You leave from the initial state and try the actions that can be done, until a state that contains the goal."
+alias: { es: ["Progresión"], en: ["Progression"] }
+relacionados: [busqueda-hacia-atras, busqueda-en-anchura]

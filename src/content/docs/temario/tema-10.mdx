@@ -1,0 +1,224 @@
+---
+title: 'Tema 10. Planificación'
+description: 'Encontrar la lista de acciones que lleva de cómo están las cosas a cómo las queremos, cuando cada acción dice qué necesita y qué cambia.'
+sidebar:
+  label: '10. Planificación'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+Ha llegado un cuadro nuevo y está en el almacén. Tilo, que está en recepción, tiene que dejarlo en la sala. La sala está cerrada y la llave, en recepción. ¿Qué hace primero?
+
+No es un camino por un mapa: hay que **coger**, **abrir**, **ir** y **dejar**, y cada cosa solo se puede hacer si antes se ha hecho otra. Tampoco basta con saber si se ha llegado: interesa saber **qué falta**.
+
+## Estados y acciones con hechos
+
+<Explica concepto="problema-de-planificacion">
+
+En **planificación**, un estado es el conjunto de **hechos** que son verdad. Lo que no está escrito es falso.
+
+Un problema tiene un **estado inicial**, unas **acciones** y una **meta**: los hechos que tienen que cumplirse al final. Lo demás puede quedar de cualquier manera. Un **plan** es una lista de acciones que lleva del estado inicial a uno que cumple la meta.
+
+</Explica>
+
+Al principio se cumple: `en(recepción)`, que dice dónde está Tilo; `está(llave, recepción)`, `está(cuadro, almacén)`, `abierta(recepción)` y `abierta(almacén)`. La sala no aparece, así que está cerrada. La meta es un solo hecho: `está(cuadro, sala)`.
+
+<Explica concepto="accion-strips">
+
+Una **acción** se describe con tres listas de hechos:
+
+- **requisitos**: lo que tiene que ser verdad para poder hacerla;
+- lo que **añade**: hechos que pasan a ser verdad;
+- lo que **quita**: hechos que dejan de serlo.
+
+Todo lo que la acción no menciona **sigue igual**.
+
+</Explica>
+
+Esta forma de escribirlas se llama STRIPS, por un programa de 1971 que hacía los planes de un robot. Las de Tilo:
+
+| Acción | Requisitos | Añade | Quita |
+|---|---|---|---|
+| `ir(x, y)` | `en(x)`, `abierta(y)` | `en(y)` | `en(x)` |
+| `coger(o, x)` | `en(x)`, `está(o, x)` | `lleva(o)` | `está(o, x)` |
+| `dejar(o, x)` | `en(x)`, `lleva(o)` | `está(o, x)` | `lleva(o)` |
+| `abrir(sala)` | `lleva(llave)` | `abierta(sala)` | nada |
+
+Las letras `x`, `y` y `o` se cambian por salas y objetos concretos. Un plan que funciona:
+
+<Recorrido nombre="tema-10/plan" />
+
+
+## Buscar hacia delante
+
+Es la búsqueda de siempre: los estados son conjuntos de hechos y las aristas, las acciones que se pueden hacer. Valen todos los algoritmos de los temas 3 a 5.
+
+<Explica concepto="busqueda-hacia-delante">
+
+Al buscar **hacia delante** se sale del estado inicial y, en cada estado, se prueban las acciones cuyos requisitos se cumplen. El estado nuevo se calcula quitando los hechos de una lista y añadiendo los de la otra.
+
+Termina cuando el estado contiene todos los hechos de la meta.
+
+</Explica>
+
+En Python, un estado es un conjunto que no cambia (`frozenset`), y la búsqueda, en anchura:
+
+```python
+from collections import deque
+
+acciones = {   # nombre: (necesita, suma, quita)
+    "coger llave": ({"en recepción", "llave en recepción"},
+                    {"lleva llave"}, {"llave en recepción"}),
+    "abrir sala": ({"lleva llave"}, {"sala abierta"}, set()),
+    "ir al almacén": ({"en recepción"},
+                      {"en almacén"}, {"en recepción"}),
+    "coger cuadro": ({"en almacén", "cuadro en almacén"},
+                     {"lleva cuadro"}, {"cuadro en almacén"}),
+    "ir a la sala": ({"en almacén", "sala abierta"},
+                     {"en sala"}, {"en almacén"}),
+    "dejar cuadro": ({"en sala", "lleva cuadro"},
+                     {"cuadro en sala"}, {"lleva cuadro"}),
+}
+inicio = frozenset({"en recepción", "llave en recepción",
+                    "cuadro en almacén"})
+meta = {"cuadro en sala"}
+
+def planifica():
+    cola, vistos = deque([(inicio, [])]), {inicio}
+    while cola:
+        hechos, plan = cola.popleft()
+        if meta <= hechos:              # están todos los de meta
+            return plan
+        for a, (necesita, suma, quita) in acciones.items():
+            nuevos = (hechos - quita) | suma
+            if necesita <= hechos and nuevos not in vistos:
+                vistos.add(nuevos)
+                cola.append((nuevos, plan + [a]))
+
+for a in planifica():
+    print(a)
+```
+
+```text
+coger llave
+abrir sala
+ir al almacén
+coger cuadro
+ir a la sala
+dejar cuadro
+```
+
+El problema es la cantidad de estados. Con $20$ hechos que pueden ser verdad o no, hay hasta $2^{20}$, más de un millón, y casi todas las acciones posibles no tienen nada que ver con lo que se busca.
+
+
+## Buscar hacia atrás
+
+En la dirección contraria solo se mira lo que hace falta. Si la meta es que el cuadro esté en la sala, la última acción tiene que ser dejarlo allí.
+
+<Explica concepto="busqueda-hacia-atras">
+
+Al buscar **hacia atrás** se sale de la meta y se eligen acciones que **consigan** alguno de los hechos que faltan y **no quiten** ninguno de los demás. Al poner una acción, lo que falta cambia:
+
+- se tachan los hechos que esa acción añade;
+- se apuntan sus requisitos.
+
+Termina cuando todo lo que falta se cumple ya en el estado inicial.
+
+</Explica>
+
+<Recorrido nombre="tema-10/atras" />
+
+Al principio Tilo puede hacer dos cosas. Desde la meta solo sirve una: `dejar(cuadro, sala)`.
+
+
+## Una heurística para cualquier problema
+
+En el tema 5 las heurísticas salían de quitar reglas. Aquí hay una forma de hacerlo que vale siempre, sin saber de qué va el problema.
+
+<Explica concepto="heuristica-sin-borrar">
+
+La **heurística sin borrar** resuelve el mismo problema, pero con acciones que no quitan nada: lo que se consigue una vez se queda para siempre. El número de acciones que harían falta así nunca supera al real: es **admisible**.
+
+</Explica>
+
+Vamos al almacén, donde hay cajas apiladas. Tilo solo puede hacer dos cosas, de una en una: `bajar(x, y)` pone en el suelo la caja `x`, que estaba encima de `y`, y `apilar(x, y)` pone encima de `y` la caja `x`, que estaba en el suelo. Para mover una caja tiene que estar libre por arriba, y también la que la recibe.
+
+<Diagrama nombre="tema-10/torre" />
+
+Se quiere `A` sola en el suelo y `C` sobre `B`. De verdad hacen falta tres acciones: bajar `C`, bajar `B` y volver a poner `C` sobre `B`. Sin borrar bastan dos: al bajar `C`, el hecho `sobre(C, B)` no se quita, así que ya está conseguido. La heurística da $2$, y lo real es $3$.
+
+
+Calcularla exacta también cuesta, así que los planificadores suelen usar una aproximación.
+
+## Cuando las metas se estorban
+
+Parece natural separar la meta en partes y conseguirlas una detrás de otra. A veces no funciona. `C` está encima de `A`, y se quiere `sobre(A, B)` y `sobre(B, C)`:
+
+<Diagrama nombre="tema-10/estorbo" />
+
+- Si primero se consigue `sobre(A, B)`, para poner `B` sobre `C` hay que quitar `A` de encima: se deshace lo hecho.
+- Si primero se consigue `sobre(B, C)`, `A` queda debajo de las dos: hay que deshacerlo todo.
+
+<Explica concepto="submetas-que-chocan">
+
+Dos partes de la meta **se estorban** si al conseguir una se deshace la otra. Entonces no se pueden resolver por separado: hay que **mezclar** sus acciones en un solo plan.
+
+</Explica>
+
+El plan bueno mezcla las dos: `bajar(C, A)`, `apilar(B, C)`, `apilar(A, B)`. La primera acción es para `sobre(A, B)`; la segunda, para `sobre(B, C)`, y la tercera termina la primera meta.
+
+
+## Planes sin un orden fijo
+
+En el plan de Tilo, ¿hay que abrir la sala antes de ir al almacén? No: basta con tener ya la llave y abrir antes de entrar.
+
+<Explica concepto="plan-de-orden-parcial">
+
+Un **plan de orden parcial** dice solo qué acciones tienen que ir antes que otras. Todo lo demás se deja abierto. Cualquier lista que respete esas flechas es un plan válido.
+
+</Explica>
+
+<Diagrama nombre="tema-10/orden-parcial" />
+
+De este dibujo salen tres listas distintas, según dónde se ponga "abrir la sala". Sirve cuando hay varios robots, o cuando dos cosas se pueden hacer a la vez.
+
+
+## Cuánto se tarda
+
+Si las acciones duran y hay varias personas trabajando a la vez, el orden parcial dice también cuándo se acaba. Para montar la exposición hay que pintar (`P`, $3$ horas), poner las luces (`L`, $2$), colgar los cuadros (`C`, $2$) y poner los rótulos (`R`, $1$) con la pintura seca, y al final, una visita de prueba (`V`, $1$).
+
+<Diagrama nombre="tema-10/montaje" />
+
+<Explica concepto="camino-critico">
+
+El **camino crítico** es el camino más **largo** del dibujo, sumando duraciones. Dice lo que se tarda en todo, porque sus tareas van una detrás de otra.
+
+El **margen** de una tarea es cuánto se puede retrasar sin retrasar el final:
+
+$$
+\text{margen} = \text{inicio más tarde} - \text{inicio más pronto}
+$$
+
+Las del camino crítico tienen margen $0$.
+
+</Explica>
+
+- **Inicio más pronto**: cuando acaba la última de las que van antes. `C` empieza a las $3$ horas y `V`, a las $5$.
+- **Inicio más tarde**: se calcula desde el final. Todo dura $3 + 2 + 1 = 6$ horas, así que `V` tiene que empezar a las $5$, y `L`, que dura $2$, como muy tarde a las $3$.
+
+`L` tiene un margen de $3 - 0 = 3$ horas y `R`, de $4 - 3 = 1$. Si se quiere acabar antes, no sirve de nada poner las luces más deprisa: hay que acortar `P`, `C` o `V`.
+
+
+## El cuadro, en su sitio
+
+Tilo coge la llave, abre, va al almacén y vuelve con el cuadro. Al dejarlo en la sala comprueba la meta: `está(cuadro, sala)`. La llave la sigue llevando encima, porque nadie había pedido que la devolviera. Mañana, en la meta, habrá un hecho más.
+
+## Para practicar
+
+- Añade a la meta que la llave vuelva a recepción. ¿Cuántas acciones tiene ahora el plan más corto?
+- Escribe la acción `cerrar(sala)`. ¿Qué requisitos tiene?
+- Tilo solo puede llevar una cosa a la vez. ¿Qué hecho nuevo hace falta? ¿Cómo cambian las acciones?
+- En el montaje, pintar pasa a durar $1$ hora. ¿Cuál es ahora el camino crítico?

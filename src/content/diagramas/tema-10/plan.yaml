@@ -1,0 +1,42 @@
+tipo: recorrido
+descripcion: El plan para llevar el cuadro a la sala|The plan to take the painting to the room
+columnas:
+- Acción|Action
+- Se añade|Added
+- Se quita|Removed
+pasos:
+- fila:
+  - coger(llave, recepción)|pick(key, desk)
+  - lleva(llave)|carries(key)
+  - está(llave, recepción)|is(key, desk)
+  texto: Hacía falta `en(recepción)`, `está(llave, recepción)`, y se cumplía.|It needed `at(desk)`, `is(key,
+    desk)`, and that held.
+- fila:
+  - abrir(sala)|unlock(room)
+  - abierta(sala)|open(room)
+  - —|—
+  texto: Hacía falta `lleva(llave)`, y se cumplía.|It needed `carries(key)`, and that held.
+- fila:
+  - ir(recepción, almacén)|go(desk, store)
+  - en(almacén)|at(store)
+  - en(recepción)|at(desk)
+  texto: Hacía falta `abierta(almacén)`, `en(recepción)`, y se cumplía.|It needed `open(store)`, `at(desk)`,
+    and that held.
+- fila:
+  - coger(cuadro, almacén)|pick(painting, store)
+  - lleva(cuadro)|carries(painting)
+  - está(cuadro, almacén)|is(painting, store)
+  texto: Hacía falta `en(almacén)`, `está(cuadro, almacén)`, y se cumplía.|It needed `at(store)`, `is(painting,
+    store)`, and that held.
+- fila:
+  - ir(almacén, sala)|go(store, room)
+  - en(sala)|at(room)
+  - en(almacén)|at(store)
+  texto: Hacía falta `abierta(sala)`, `en(almacén)`, y se cumplía.|It needed `open(room)`, `at(store)`,
+    and that held.
+- fila:
+  - dejar(cuadro, sala)|drop(painting, room)
+  - está(cuadro, sala)|is(painting, room)
+  - lleva(cuadro)|carries(painting)
+  texto: Hacía falta `en(sala)`, `lleva(cuadro)`, y se cumplía. Ya se cumple la meta.|It needed `at(room)`,
+    `carries(painting)`, and that held. The goal now holds.

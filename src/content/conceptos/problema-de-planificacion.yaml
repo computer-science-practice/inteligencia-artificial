@@ -1,0 +1,10 @@
+nombre: { es: "Problema de planificación", en: "Planning problem" }
+tipo: definicion
+definicion:
+  es: "Un estado inicial, unas acciones y una meta, escritos con hechos que son verdad o no. Un plan es la lista de acciones que lleva del inicio a un estado que cumple la meta."
+  en: "An initial state, some actions and a goal, written with facts that are true or not. A plan is the list of actions that leads from the start to a state that meets the goal."
+alias: { es: ["Plan", "hechos", "meta"], en: ["Plan", "facts", "goal"] }
+relacionados: [accion-strips, problema-de-busqueda]
+errores:
+  - es: "Pensar que la meta describe todo el estado final: solo dice los hechos que importan."
+    en: "Thinking that the goal describes the whole final state: it only states the facts that matter."

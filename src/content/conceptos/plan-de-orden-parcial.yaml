@@ -1,0 +1,6 @@
+nombre: { es: "Plan de orden parcial", en: "Partial-order plan" }
+tipo: definicion
+definicion:
+  es: "Plan que solo fija qué acciones van antes que otras. Cualquier lista que lo respete es válida."
+  en: "Plan that only fixes which actions go before others. Any list that respects it is valid."
+relacionados: [problema-de-planificacion, camino-critico]
