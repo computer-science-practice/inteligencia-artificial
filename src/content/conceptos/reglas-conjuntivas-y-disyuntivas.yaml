@@ -1,0 +1,10 @@
+nombre: { es: "Reglas conjuntivas y disyuntivas", en: "Conjunctive and disjunctive rules" }
+tipo: definicion
+definicion:
+  es: "Disyuntivas: ejemplos que se juntan con \"o\". Conjuntivas: condiciones que se juntan con \"y\", calculadas con una implicación."
+  en: "Disjunctive: examples joined with \"or\". Conjunctive: conditions joined with \"and\", worked out with an implication."
+formula: "\\min(α, μ) \\text{ y máximo} \\qquad \\max(1 - α, μ) \\text{ y mínimo} || \\min(α, μ) \\text{ and maximum} \\qquad \\max(1 - α, μ) \\text{ and minimum}"
+relacionados: [implicacion-y-agregacion, sistema-difuso, { id: logica/implicacion, nombre: { es: "implicación", en: "implication" } }]
+errores:
+  - es: "Pensar que una regla conjuntiva que no se cumple prohíbe algo."
+    en: "Thinking that a conjunctive rule that does not hold forbids something."

@@ -1,0 +1,7 @@
+nombre: { es: "Fuzzificar", en: "Fuzzify" }
+tipo: metodo
+definicion:
+  es: "Calcular el grado de un valor en cada etiqueta de su variable."
+  en: "Working out the degree of a value in each label of its variable."
+alias: { es: ["Borrosificar"], en: ["Fuzzification"] }
+relacionados: [funciones-de-pertenencia, grado-de-activacion]

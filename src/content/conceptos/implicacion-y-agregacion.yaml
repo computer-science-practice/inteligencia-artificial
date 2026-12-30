@@ -1,0 +1,11 @@
+nombre: { es: "Aplicar y juntar reglas", en: "Applying and joining rules" }
+tipo: metodo
+definicion:
+  es: "Cada conclusión se recorta (o se escala) según la activación de su regla, y todas se juntan con el máximo."
+  en: "Each conclusion is clipped (or scaled) according to the firing strength of its rule, and all are joined with the maximum."
+formula: "\\max_i \\min(α_i, μ_i(x))"
+alias: { es: ["Recortar", "escalar", "agregar"], en: ["Clip", "scale", "aggregate"] }
+relacionados: [grado-de-activacion, desfuzzificar]
+errores:
+  - es: "Sumar dos reglas con la misma conclusión en lugar de quedarse con la mayor."
+    en: "Adding two rules with the same conclusion instead of keeping the larger."

@@ -1,0 +1,10 @@
+nombre: { es: "Grado de activación", en: "Firing strength" }
+tipo: definicion
+definicion:
+  es: "El grado en que se cumple la condición de una regla."
+  en: "The degree to which the condition of a rule holds."
+formula: "α = \\min(a, b) \\text{ con \"y\"} \\qquad α = \\max(a, b) \\text{ con \"o\"} || α = \\min(a, b) \\text{ with \"and\"} \\qquad α = \\max(a, b) \\text{ with \"or\"}"
+relacionados: [operaciones-difusas, t-normas, implicacion-y-agregacion]
+errores:
+  - es: "Usar el mínimo en una regla con \"o\"."
+    en: "Using the minimum in a rule with \"or\"."

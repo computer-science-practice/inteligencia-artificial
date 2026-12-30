@@ -1,0 +1,7 @@
+nombre: { es: "Tabla de reglas", en: "Rule table" }
+tipo: metodo
+definicion:
+  es: "Las reglas de dos entradas, con una casilla por cada pareja de etiquetas."
+  en: "The rules for two inputs, with one cell for each pair of labels."
+alias: { es: ["Base de reglas"], en: ["Rule base"] }
+relacionados: [sistema-difuso, grado-de-activacion]

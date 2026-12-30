@@ -1,0 +1,7 @@
+nombre: { es: "Sistema difuso", en: "Fuzzy system" }
+tipo: definicion
+definicion:
+  es: "Reglas con etiquetas difusas que convierten unas entradas en una salida: medir, activar, aplicar, juntar y elegir un número."
+  en: "Rules with fuzzy labels that turn some inputs into an output: measure, fire, apply, join and choose a number."
+alias: { es: ["Sistema de Mamdani", "control difuso"], en: ["Mamdani system", "fuzzy control"] }
+relacionados: [fuzzificar, desfuzzificar, variable-linguistica, regla-de-produccion]

@@ -1,0 +1,248 @@
+---
+title: 'Topic 17. Fuzzy systems'
+description: 'A fuzzy system turns rules said in words into a number: it measures the inputs, fires the rules, joins their conclusions and picks a value.'
+sidebar:
+  label: '17. Fuzzy systems'
+  order: 17
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Tilo has to decide what speed to move at. Lucía explains it like this: "If someone is near, slow. If they are far and there are few people, fast. Otherwise, normal".
+
+It is a perfect explanation, and there is not a single number in it. But the motor has to be given one: $40$ centimetres per second? $55$?
+
+## From words to a number
+
+<Explica concepto="sistema-difuso">
+
+A **fuzzy system** has **input variables**, an **output variable** (all linguistic, with their labels) and some **rules** of the kind "if the distance is medium **and** the people are few, then the speed is normal". To give the output it takes five steps:
+
+1. **measure** the degree of each label with the input values;
+2. **fire** each rule, with the degrees of its condition;
+3. **apply** each rule: clip its conclusion according to that degree;
+4. **join** all the conclusions into a single fuzzy set;
+5. **choose a number** to represent it.
+
+</Explica>
+
+In topic 12, a rule either fired or it did not. Here **they all fire a little**, and each one weighs as much as it holds. That way the speed changes smoothly.
+
+The version with the minimum, the maximum and clipping was proposed by Ebrahim Mamdani in the seventies, to control a steam engine, and is called a **Mamdani system**.
+
+## Tilo's variables and rules
+
+The **distance** to the nearest person is the one from the previous topic: near, medium and far. The **people** in the room, for every $10$ square metres, can be few, a fall $(2, 6)$, or many, a rise $(2, 6)$.
+
+The output is the **speed**, from $0$ to $100$ centimetres per second:
+
+<Grafica
+  descripcion={"Three labels for speed. Slow is 1 up to 20 and goes down to 0 at 50. Normal goes up from 20 to 50 and down to 80. Fast goes up from 50 to 80 and is 1 afterwards."}
+  x={[0, 100]}
+  y={[0, 1.15]}
+  curvas={[{"f": "1 - 0.5 * (abs((x - 20) / 30) - abs((x - 20) / 30 - 1) + 1)", "color": 0, "etiqueta": "slow"}, {"f": "0.5 * (abs((x - 20) / 30) - abs((x - 20) / 30 - 1) + 1) - 0.5 * (abs((x - 50) / 30) - abs((x - 50) / 30 - 1) + 1)", "color": 1, "etiqueta": "normal"}, {"f": "0.5 * (abs((x - 50) / 30) - abs((x - 50) / 30 - 1) + 1)", "color": 2, "etiqueta": "fast"}]}
+  paso={[20, 0.25]}
+  marcas={[1, 2]}
+  alto={150}
+  ejes={["cm/s", "degree"]}
+/>
+
+<Explica concepto="tabla-de-reglas">
+
+With two inputs, the rules joined with "and" fit in a **table**: one label per row, another per column and, in each cell, the conclusion. You need as many rules as the **product** of the number of labels of each input for no case to be left without an answer.
+
+</Explica>
+
+| | people: few | people: many |
+|---|---|---|
+| **distance: near** | slow | slow |
+| **distance: medium** | normal | slow |
+| **distance: far** | fast | normal |
+
+That is $3 · 2 = 6$ rules. With four inputs of five labels it would be $5^4 = 625$: that is why fuzzy systems usually have few inputs.
+
+A rule can also have "or" and "not": "if the distance is near **or** the people are **not** few, then slow".
+
+## How much each rule holds
+
+Right now there is someone at $2{,}6$ metres, and the people value is $3$.
+
+<Explica concepto="fuzzificar">
+
+**Fuzzifying** is the first step: working out to what degree each input value satisfies each of the labels of its variable.
+
+</Explica>
+
+- distance $2{,}6$: near, $0$; medium, $\frac{4 - 2{,}6}{4 - 2} = 0{,}7$; far, $\frac{2{,}6 - 2}{4 - 2} = 0{,}3$;
+- people $3$: few, $\frac{6 - 3}{6 - 2} = 0{,}75$; many, $\frac{3 - 2}{6 - 2} = 0{,}25$.
+
+<Explica concepto="grado-de-activacion">
+
+The **firing strength** of a rule is the degree to which its condition holds: the degrees are combined with the "and", the "or" and the "not" the system has chosen. In Mamdani's, the minimum, the maximum and $1 - a$.
+
+</Explica>
+
+| | few: $0{,}75$ | many: $0{,}25$ |
+|---|---|---|
+| **near: $0$** | slow: $0$ | slow: $0$ |
+| **medium: $0{,}7$** | normal: $0{,}7$ | slow: $0{,}25$ |
+| **far: $0{,}3$** | fast: $0{,}3$ | normal: $0{,}25$ |
+
+There are two rules that say "normal", with $0{,}7$ and $0{,}25$. The **larger** one counts, because the conclusions are joined with "or": normal stays at $0{,}7$; slow, at $0{,}25$, and fast, at $0{,}3$.
+
+## Clipping and joining
+
+<Explica concepto="implicacion-y-agregacion">
+
+**Applying** a rule with firing strength $α$ means clipping its conclusion $μ$ at that height: $\min(α, μ(x))$. It can also be **scaled**, $α · μ(x)$, which makes it lower without changing its shape. A rule with $α = 0$ contributes nothing.
+
+**Aggregating** means joining all the conclusions with the **maximum**: at each point the highest one counts.
+
+</Explica>
+
+<Grafica
+  descripcion={"The three clipped conclusions, slow at 0.25, normal at 0.7 and fast at 0.3, and on top the line of the maximum: 0.25 up to 27.5; it goes up to 0.7 at 41; stays until 59; goes down to 0.3 at 71 and stays there."}
+  x={[0, 100]}
+  y={[0, 1.15]}
+  curvas={[{"f": "0.25 - 0.125 * (abs((x - 42.5) / 7.5) - abs((x - 42.5) / 7.5 - 1) + 1)", "color": 0, "etiqueta": "slow", "discontinua": true}, {"f": "0.35 * (abs((x - 20) / 21) - abs((x - 20) / 21 - 1) + 1) - 0.35 * (abs((x - 59) / 21) - abs((x - 59) / 21 - 1) + 1)", "color": 1, "etiqueta": "normal", "discontinua": true}, {"f": "0.15 * (abs((x - 50) / 9) - abs((x - 50) / 9 - 1) + 1)", "color": 2, "etiqueta": "fast", "discontinua": true}, {"f": "0.25 + 0.225 * (abs((x - 27.5) / 13.5) - abs((x - 27.5) / 13.5 - 1) + 1) - 0.2 * (abs((x - 59) / 12) - abs((x - 59) / 12 - 1) + 1)", "color": 3}]}
+  paso={[20, 0.25]}
+  marcas={[1, 2]}
+  alto={150}
+  ejes={["cm/s", "degree"]}
+/>
+
+The result is a fuzzy set, the one drawn by the solid line. It says "mostly normal, with a bit of the other two".
+
+## Choosing a number
+
+The motor does not understand sets.
+
+<Explica concepto="desfuzzificar">
+
+**Defuzzifying** means summing up a fuzzy set in a single number. The two most common ways:
+
+- the **centre of gravity**: where the figure would balance if it were made of cardboard. It is worked out with evenly spaced points: $\dfrac{\sum x · μ(x)}{\sum μ(x)}$;
+- the **mean of the maxima**: the centre of the highest zone.
+
+</Explica>
+
+With a point every $20$ centimetres per second:
+
+| $x$ | $0$ | $20$ | $40$ | $60$ | $80$ | $100$ | sum |
+|---|---|---|---|---|---|---|---|
+| $μ(x)$ | $0{,}25$ | $0{,}25$ | $0{,}6667$ | $0{,}6667$ | $0{,}3$ | $0{,}3$ | $2{,}4333$ |
+| $x · μ(x)$ | $0$ | $5$ | $26{,}67$ | $40$ | $24$ | $30$ | $125{,}67$ |
+
+The result is $\frac{125{,}67}{2{,}4333} ≈ 51{,}6$ centimetres per second. More points make it finer: the exact value is $51{,}2$.
+
+The mean of the maxima is easier: the highest zone goes from $41$ to $59$, and its centre is $50$. But it only looks at the winning rule, and when the winner changes, it **jumps**. The centre of gravity takes all of them into account and changes little by little.
+
+Two warnings about the centre of gravity:
+
+- **It does not reach the ends.** With the room empty, the only rule fired is "fast", with $1$. Its centre is not $100$, but about $81$.
+- **It can land where nobody wanted.** In front of a column, one rule says "turn left" and another, "turn right". The centre of the two is to go straight on, into the column. You have to check whether the conclusions contradict each other.
+
+## Shorter: the Sugeno system
+
+<Explica concepto="sistema-de-sugeno">
+
+In a **Sugeno system**, the conclusion of each rule is not a label but a **number** (or a calculation with the inputs). The output is the average of those numbers, each with the **weight** of the firing strength of its rule:
+
+$$
+\dfrac{\sum α_i · z_i}{\sum α_i}
+$$
+
+</Explica>
+
+If slow is $20$, normal is $50$ and fast is $80$, with the four rules fired before:
+
+$$
+\dfrac{0{,}7 · 50 + 0{,}25 · 20 + 0{,}3 · 80 + 0{,}25 · 50}{0{,}7 + 0{,}25 + 0{,}3 + 0{,}25} = \dfrac{76{,}5}{1{,}5} = 51
+$$
+
+Here all **four** rules count, including the two that say the same thing. There is no clipping, joining or looking for centres: it is faster and easier to adjust with data. In exchange, the conclusions are no longer words.
+
+## Two ways of understanding a rule
+
+"If someone is near, go slow". Someone is far. What does the rule say? It can be understood in two ways.
+
+<Explica concepto="reglas-conjuntivas-y-disyuntivas">
+
+- **Disjunctive rule**: each rule gives **examples** of what can be done. It is worked out with an "and", $\min(α, μ)$, and the rules are joined with "or" (the maximum). If it does not hold, it contributes **nothing**: $0$ everywhere.
+- **Conjunctive rule**: each rule sets a **condition** that must be respected. It is worked out with an **implication**, such as $\max(1 - α, μ)$, and the rules are joined with "and" (the minimum). If it does not hold, it forbids nothing: $1$ everywhere.
+
+</Explica>
+
+The names come from **how the rules are joined**. The second is the "if… then…" of logic: when the condition is false, the implication is true whatever the conclusion.
+
+It shows above all in two cases:
+
+| | disjunctive | conjunctive |
+|---|---|---|
+| none holds | empty set: "I don't know" | everything is $1$: "whatever you like" |
+| two contradict each other | both conclusions are valid | no good one is left |
+
+Mamdani's are disjunctive, and they are the most used for controlling devices, because each rule can be added without looking at the others. Conjunctive ones fit better when the rules are **limits**: "if you are carrying a sculpture, do not go above $30$".
+
+## The whole system in Python
+
+```python
+def falls(a, b):
+    return lambda x: min(1, max(0, (b - x) / (b - a)))
+
+def rises(a, b):
+    return lambda x: min(1, max(0, (x - a) / (b - a)))
+
+def tri(a, b, c):
+    return lambda x: min(rises(a, b)(x), falls(b, c)(x))
+
+distance = {"near": falls(1, 2), "medium": tri(1, 2, 4),
+             "far": rises(2, 4)}
+people = {"few": falls(2, 6), "many": rises(2, 6)}
+output = {"slow": falls(20, 50), "normal": tri(20, 50, 80),
+          "fast": rises(50, 80)}
+rules = [("near", "few", "slow"),
+          ("near", "many", "slow"),
+          ("medium", "few", "normal"),
+          ("medium", "many", "slow"),
+          ("far", "few", "fast"),
+          ("far", "many", "normal")]
+
+def velocidad(d, g):
+    fired = [(min(distance[a](d), people[b](g)), s)
+              for a, b, s in rules]
+    total = weight = 0
+    for x in range(101):
+        degree = max(min(h, output[s](x)) for h, s in fired)
+        total += x * degree
+        weight += degree
+    return round(total / weight, 1)
+
+for d, g in [(2.6, 3), (2.5, 3), (5, 0), (0.5, 8)]:
+    print(d, g, velocidad(d, g))
+```
+
+```text
+2.6 3 51.3
+2.5 3 50.0
+5 0 81.7
+0.5 8 18.3
+```
+
+From $2{,}6$ to $2{,}5$ metres, the speed hardly changes. No more jerking about.
+
+## Tilo's speed
+
+Lucía crosses the room with a box. Tilo has Lucía at $2{,}6$ metres and drops to about $51$ centimetres per second. At $1{,}3$ metres, it goes at about $30$. When Lucía leaves and the room is empty, it goes back to $81$.
+
+If Lucía thinks it is slow, no formula needs touching: just change a cell of the table or move a label. And Lucía can read the six rules and understand **why** it does what it does.
+
+So far, everything Tilo knows has been told by someone. From the next topic on, it is going to learn from data.
+
+## To practise
+
+- Work out the firing strength of the six rules with distance $1{,}5$ and people $4$.
+- Add a third label to "people". How many rules would be needed?
+- In the program, change the minimum used for clipping to a product. Does the speed change much?
+- Think of a device at home that could have a fuzzy system and write three of its rules.

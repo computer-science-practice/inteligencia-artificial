@@ -1,0 +1,8 @@
+nombre: { es: "Sistema de Sugeno", en: "Sugeno system" }
+tipo: definicion
+definicion:
+  es: "Las conclusiones son números, y la salida es su media con el peso de cada activación."
+  en: "The conclusions are numbers, and the output is their average weighted by each firing strength."
+formula: "\\dfrac{\\sum α_i · z_i}{\\sum α_i}"
+alias: { es: ["Takagi-Sugeno"], en: ["Takagi-Sugeno"] }
+relacionados: [grado-de-activacion, sistema-difuso]

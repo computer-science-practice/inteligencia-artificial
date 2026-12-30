@@ -1,0 +1,11 @@
+nombre: { es: "Desfuzzificar", en: "Defuzzify" }
+tipo: metodo
+definicion:
+  es: "Resumir un conjunto difuso en un número, con el centro de gravedad o la media de los máximos."
+  en: "Summing up a fuzzy set in a number, with the centre of gravity or the mean of the maxima."
+formula: "\\dfrac{\\sum x · μ(x)}{\\sum μ(x)}"
+alias: { es: ["Nitidificar", "centro de gravedad", "media de los máximos"], en: ["Defuzzification", "centre of gravity", "mean of the maxima"] }
+relacionados: [implicacion-y-agregacion, sistema-difuso]
+errores:
+  - es: "Dividir entre el número de puntos en lugar de entre la suma de los grados."
+    en: "Dividing by the number of points instead of by the sum of the degrees."
