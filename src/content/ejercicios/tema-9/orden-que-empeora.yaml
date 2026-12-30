@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- elegir-variable-y-valor
+- vuelta-atras
+enunciado:
+  es: Un problema tiene $10$ variables casi libres y una, `Z`, con un solo valor, que choca con el de
+    `A`. ¿Qué pasa con la vuelta atrás por orden alfabético, sin mirar delante, si el primer valor de
+    `A` es justo ese?
+  en: A problem has $10$ almost free variables and one, `Z`, with a single value, which clashes with that
+    of `A`. What happens with backtracking in alphabetical order, without looking ahead, if the first
+    value of `A` is precisely that one?
+opciones:
+- texto:
+    es: Encuentra otra solución en la que `A` conserva su valor
+    en: It finds another solution where `A` keeps its value
+  porque:
+    es: Con ese valor no hay ninguna.
+    en: There is none with that value.
+- texto:
+    es: Vuelve directamente a `A`, que es la que choca
+    en: It goes straight back to `A`, which is the one that clashes
+  porque:
+    es: La vuelta atrás normal no sabe quién choca.
+    en: Plain backtracking does not know who clashes.
+- texto:
+    es: Termina enseguida y dice que no hay ninguna solución
+    en: It ends right away and says there is no solution
+  porque:
+    es: Acabará llegando a `A`.
+    en: It will eventually reach `A`.
+- texto:
+    es: Prueba todo lo de en medio antes de cambiar `A`
+    en: It tries everything in between before changing `A`
+  correcta: true
+  porque:
+    es: Vuelve siempre a la anterior, que no tiene la culpa.
+    en: It always goes back to the previous one, which is not to blame.
+pistas:
+- es: ¿A qué variable se vuelve cuando falla `Z`?
+  en: Which variable do you go back to when `Z` fails?
+explicacion:
+  es: Empezar por `Z`, la de menos valores, lo evita ([[elegir-variable-y-valor|qué variable y qué valor]]).
+  en: Starting with `Z`, the one with fewest values, avoids it ([[elegir-variable-y-valor|which variable
+    and which value]]).

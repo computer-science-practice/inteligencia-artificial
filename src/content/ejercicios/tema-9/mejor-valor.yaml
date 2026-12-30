@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- elegir-variable-y-valor
+enunciado:
+  es: Ya se ha elegido la variable. ¿Qué valor conviene probar primero?
+  en: The variable has already been chosen. Which value should be tried first?
+opciones:
+- texto:
+    es: El más pequeño de su dominio
+    en: The smallest in its domain
+  porque:
+    es: Es solo un orden cualquiera.
+    en: That is just any order.
+- texto:
+    es: El que más quita a las vecinas
+    en: The one that removes most from the neighbours
+  porque:
+    es: Haría más fácil que fallasen.
+    en: It would make them more likely to fail.
+- texto:
+    es: El que ya tiene una vecina
+    en: The one a neighbour already has
+  porque:
+    es: Suele chocar.
+    en: It usually clashes.
+- texto:
+    es: El que menos quita a las vecinas
+    en: The one that removes least from the neighbours
+  correcta: true
+  porque:
+    es: Deja sitio a las demás.
+    en: It leaves room for the others.
+explicacion:
+  es: 'Basta con uno que sirva: se empieza por el más prometedor ([[elegir-variable-y-valor|qué variable
+    y qué valor]]).'
+  en: 'One that works is enough: you start with the most promising ([[elegir-variable-y-valor|which variable
+    and which value]]).'

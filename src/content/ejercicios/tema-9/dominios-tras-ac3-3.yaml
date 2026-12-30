@@ -1,0 +1,44 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- consistencia-de-arcos
+enunciado:
+  es: Las restricciones son `A = B + 1` y `B > C`. ¿Qué queda en cada dominio cuando todos los arcos son
+    consistentes?
+  en: The constraints are `A = B + 1` and `B > C`. What is left in each domain once all the arcs are consistent?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      A:
+      - 0
+      - 0
+      B:
+      - 1.6
+      - 0
+      C:
+      - 3.2
+      - 0
+    aristas: A-B B-C
+    etiquetas:
+      A: 2 3 5
+      B: 1 2 3 4
+      C: 1 2 4
+columnas:
+- A
+- B
+- C
+filas:
+- - ?3, 5
+  - ?2, 4
+  - ?1, 2
+casillas: conjunto
+pistas:
+- es: Quita de cada variable los valores que no tengan pareja en la otra.
+  en: Remove from each variable the values without a partner in the other.
+- es: Cuando un dominio cambie, vuelve a mirar a sus vecinas.
+  en: When a domain changes, look at its neighbours again.
+explicacion:
+  es: 'Se va quitando: `B → A`: 3; `B → C`: 1; `C → B`: 4; `A → B`: 2 ([[consistencia-de-arcos|consistencia
+    de arcos]]).'
+  en: 'What is removed: `B → A`: 3; `B → C`: 1; `C → B`: 4; `A → B`: 2 ([[consistencia-de-arcos|arc consistency]]).'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- grafo-de-restricciones
+- consistencia-de-arcos
+enunciado:
+  es: El grafo de restricciones es un árbol y AC-3 no deja ningún dominio vacío. ¿Qué se puede asegurar?
+  en: The constraint graph is a tree and AC-3 leaves no domain empty. What can be guaranteed?
+opciones:
+- texto:
+    es: Hay justo una solución, con un valor en cada variable
+    en: There is exactly one solution, with one value per variable
+  porque:
+    es: Puede haber varias.
+    en: There may be several.
+- texto:
+    es: 'Nada: puede no haber solución, como en cualquier grafo'
+    en: 'Nothing: there may be no solution, as in any graph'
+  porque:
+    es: Eso pasa cuando hay ciclos.
+    en: That happens when there are cycles.
+- texto:
+    es: Hay solución, pero hará falta volver atrás muchas veces
+    en: There is a solution, but it will take a lot of backtracking
+  porque:
+    es: Ninguna.
+    en: None at all.
+- texto:
+    es: 'Hay solución: se dan valores desde la raíz, sin fallar'
+    en: 'There is a solution: values are given from the root, without failing'
+  correcta: true
+  porque:
+    es: Cada hija tiene pareja para el valor de su padre.
+    en: Each child has a partner for its parent's value.
+pistas:
+- es: Baja de padres a hijas. ¿Puede faltar un valor para la hija?
+  en: Go down from parents to children. Can a value for the child be missing?
+explicacion:
+  es: Sin ciclos, nadie tiene que cumplir con dos variables ya puestas ([[grafo-de-restricciones|grafo
+    de restricciones]]).
+  en: Without cycles, nobody has to satisfy two variables already set ([[grafo-de-restricciones|constraint
+    graph]]).

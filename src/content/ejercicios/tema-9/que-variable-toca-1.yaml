@@ -1,0 +1,62 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- elegir-variable-y-valor
+- comprobacion-hacia-delante
+enunciado:
+  es: 'Dos variables unidas no pueden tener el mismo valor; al lado de cada una está su dominio.
+
+
+    Se ha puesto `A = 1`. Se elige la variable con menos valores y, si empatan, la que tiene más vecinas
+    sin valor. ¿Cuál toca, y cuántos valores le quedan?'
+  en: 'Two joined variables cannot have the same value; next to each one is its domain.
+
+
+    We have set `A = 1`. The variable with fewest values is chosen and, if they tie, the one with most
+    neighbours without a value. Which is next, and how many values does it have left?'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      A:
+      - 3.2
+      - 0
+      B:
+      - 1.5
+      - 0
+      C:
+      - 3.2
+      - 1.8
+      D:
+      - 0
+      - 0.9
+      E:
+      - 1.5
+      - 1.8
+    aristas: A-C B-C B-D B-E C-E D-E
+    etiquetas:
+      A: 1 3
+      B: 1 2 3
+      C: 2 3
+      D: 2 3
+      E: 2 3
+columnas:
+- Variable
+- es: Le quedan
+  en: Left
+filas:
+- - ?E
+  - ?2
+casillas:
+- texto
+- num
+pistas:
+- es: Primero, quita de los dominios lo que ya no sirve.
+  en: First, remove from the domains what no longer works.
+- es: Las vecinas que ya tienen valor no cuentan para el grado.
+  en: Neighbours that already have a value do not count for the degree.
+explicacion:
+  es: Empatan `C`, `D` y `E`; gana `E`, con $3$ vecinas sin valor ([[elegir-variable-y-valor|qué variable
+    y qué valor]]).
+  en: '`C`, `D` and `E` tie; `E` wins, with $3$ neighbours without a value ([[elegir-variable-y-valor|which
+    variable and which value]]).'

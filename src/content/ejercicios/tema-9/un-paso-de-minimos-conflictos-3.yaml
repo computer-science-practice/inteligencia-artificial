@@ -1,0 +1,56 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- minimos-conflictos
+enunciado:
+  es: Cada variable puede valer $1$, $2$ o $3$, y dos unidas no pueden valer lo mismo. Con esta asignación
+    se va a cambiar `C`. ¿Con cuántas vecinas chocaría con cada valor? ¿Cuál se le da?
+  en: Each variable can be $1$, $2$ or $3$, and two joined ones cannot have the same value. With this
+    assignment, `C` is going to be changed. How many neighbours would it clash with for each value? Which
+    one is it given?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      A:
+      - 3.2
+      - 0
+      B:
+      - 0
+      - 0.9
+      C:
+      - 3.2
+      - 1.8
+      D:
+      - 1.5
+      - 0
+      E:
+      - 1.5
+      - 1.8
+    aristas: A-C A-D B-D B-E C-D C-E D-E
+    etiquetas:
+      A: = 1
+      B: = 1
+      C: = 1
+      D: = 2
+      E: = 2
+    marcar: C
+columnas:
+- C = 1
+- C = 2
+- C = 3
+- es: Se le da
+  en: Given
+filas:
+- - ?1
+  - ?2
+  - ?0
+  - ?3
+casillas: num
+pistas:
+- es: Mira qué valores tienen ahora sus vecinas.
+  en: Look at what values its neighbours have now.
+explicacion:
+  es: Sus vecinas son `A = 1`, `D = 2` y `E = 2`. Con $3$ es con el que menos choca ([[minimos-conflictos|mínimos
+    conflictos]]).
+  en: Its neighbours are `A = 1`, `D = 2` and `E = 2`. $3$ is the one with fewest clashes ([[minimos-conflictos|min-conflicts]]).

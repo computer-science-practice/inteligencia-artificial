@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- elegir-variable-y-valor
+enunciado:
+  es: 'Alguien dice: "se elige la variable **más** difícil, así que también hay que elegir el valor **más**
+    difícil". ¿Por qué no?'
+  en: 'Someone says: "the **hardest** variable is chosen, so the **hardest** value should be chosen too".
+    Why not?'
+opciones:
+- texto:
+    es: Porque el orden de los valores cambia qué soluciones hay
+    en: Because the order of the values changes which solutions exist
+  porque:
+    es: Solo cambia cuál sale primero.
+    en: It only changes which comes out first.
+- texto:
+    es: Todas las variables se usan, pero basta con un valor
+    en: All the variables are used, but one value is enough
+  correcta: true
+  porque:
+    es: Lo difícil hay que hacerlo; el valor malo, no.
+    en: The hard part has to be done; the bad value does not.
+- texto:
+    es: Porque el valor más difícil siempre deja un dominio vacío
+    en: Because the hardest value always leaves a domain empty
+  porque:
+    es: A veces también sirve.
+    en: Sometimes it works too.
+- texto:
+    es: Porque la variable también tendría que ser la más fácil
+    en: Because the variable should also be the easiest
+  porque:
+    es: Así se descubren tarde los fallos.
+    en: That way failures are discovered late.
+pistas:
+- es: ¿Se puede evitar una variable? ¿Y un valor?
+  en: Can a variable be avoided? And a value?
+explicacion:
+  es: Si se buscan **todas** las soluciones, el orden de los valores da igual ([[elegir-variable-y-valor|qué
+    variable y qué valor]]).
+  en: If **all** the solutions are wanted, the order of the values does not matter ([[elegir-variable-y-valor|which
+    variable and which value]]).

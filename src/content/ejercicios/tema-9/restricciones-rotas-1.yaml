@@ -1,0 +1,39 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- problema-de-restricciones
+- grafo-de-restricciones
+enunciado:
+  es: Dos variables unidas no pueden tener el mismo valor. ¿Cuántas restricciones rompe esta asignación?
+  en: Two joined variables cannot have the same value. How many constraints does this assignment break?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      A:
+      - 1.5
+      - 0
+      B:
+      - 1.5
+      - 1.8
+      C:
+      - 3.2
+      - 0
+      D:
+      - 3.2
+      - 1.8
+      E:
+      - 0
+      - 0.9
+    aristas: A-C A-D A-E B-D B-E C-D
+    etiquetas:
+      A: = 3
+      B: = 2
+      C: = 1
+      D: = 3
+      E: = 1
+casillas:
+- respuesta: 1
+explicacion:
+  es: Chocan `A` y `D` ([[problema-de-restricciones|problema con restricciones]]).
+  en: The clashes are `A` and `D` ([[problema-de-restricciones|constraint problem]]).

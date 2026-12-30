@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- vuelta-atras
+enunciado:
+  es: Con $4$ variables de $3$ valores, ¿cuántas hojas tiene el árbol si en **cada** nivel se elige a
+    la vez cualquier variable y cualquier valor? Y si cada nivel es una variable fija, son $3^4 = 81$.
+  en: With $4$ variables of $3$ values, how many leaves does the tree have if at **each** level any variable
+    and any value are chosen at once? If each level is a fixed variable, there are $3^4 = 81$.
+casillas:
+- respuesta: 1944
+pistas:
+- es: En el primer nivel hay $4 · 3 = 12$ opciones; en el segundo, $3 · 3$.
+  en: At the first level there are $4 · 3 = 12$ options; at the second, $3 · 3$.
+explicacion:
+  es: '$12 · 9 · 6 · 3 = 1944$: cada asignación sale $4! = 24$ veces, una por cada orden ([[vuelta-atras|vuelta
+    atrás]]).'
+  en: '$12 · 9 · 6 · 3 = 1944$: each assignment comes up $4! = 24$ times, once per order ([[vuelta-atras|backtracking]]).'

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- minimos-conflictos
+enunciado:
+  es: ¿De qué parte el método de mínimos conflictos?
+  en: What does the min-conflicts method start from?
+opciones:
+- texto:
+    es: De una asignación vacía, sin ningún valor
+    en: From an empty assignment, with no values
+  porque:
+    es: Eso es la vuelta atrás.
+    en: That is backtracking.
+- texto:
+    es: De una asignación completa, aunque sea mala
+    en: From a complete assignment, even a bad one
+  correcta: true
+  porque:
+    es: Y la va arreglando.
+    en: And it repairs it.
+- texto:
+    es: De una solución, que después mejora
+    en: From a solution, which it then improves
+  porque:
+    es: Si ya fuera solución, habría terminado.
+    en: If it were a solution, it would be over.
+- texto:
+    es: De los dominios que deja AC-3
+    en: From the domains AC-3 leaves
+  porque:
+    es: No los necesita.
+    en: It does not need them.
+explicacion:
+  es: Es una búsqueda local ([[minimos-conflictos|mínimos conflictos]]).
+  en: It is a local search ([[minimos-conflictos|min-conflicts]]).

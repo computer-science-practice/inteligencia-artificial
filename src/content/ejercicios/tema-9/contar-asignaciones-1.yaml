@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- problema-de-restricciones
+enunciado:
+  es: Hay $6$ variables y cada una tiene $2$ valores posibles. ¿Cuántas asignaciones completas existen,
+    sin mirar las restricciones?
+  en: There are $6$ variables and each has $2$ possible values. How many complete assignments exist, ignoring
+    the constraints?
+casillas:
+- respuesta: 64
+explicacion:
+  es: $2^{6} = 64$ ([[problema-de-restricciones|problema con restricciones]]).
+  en: $2^{6} = 64$ ([[problema-de-restricciones|constraint problem]]).

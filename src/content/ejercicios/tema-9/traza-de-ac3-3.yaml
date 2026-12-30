@@ -1,0 +1,61 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- consistencia-de-arcos
+enunciado:
+  es: 'Las restricciones son `A = C - 2` y `B < A`. AC-3 empieza con estos arcos: `A → B`, `A → C`, `B
+    → A`, `C → A`. Si un dominio cambia, los arcos que llegan a él desde sus otras vecinas se añaden al
+    final, si no están ya.
+
+
+    Escribe qué queda en el dominio de la **primera** variable del arco en cada paso.'
+  en: 'The constraints are `A = C - 2` and `B < A`. AC-3 starts with these arcs: `A → B`, `A → C`, `B
+    → A`, `C → A`. If a domain changes, the arcs that reach it from its other neighbours are added at
+    the end, if they are not there already.
+
+
+    Write what is left in the domain of the **first** variable of the arc at each step.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      B:
+      - 0
+      - 0
+      A:
+      - 1.6
+      - 0
+      C:
+      - 3.2
+      - 0
+    aristas: A-B A-C
+    etiquetas:
+      A: 1 2 3
+      B: 1 2 3
+      C: 1 2 3 4
+columnas:
+- es: Arco
+  en: Arc
+- es: Queda
+  en: Left
+filas:
+- - A → B
+  - ?2, 3
+- - A → C
+  - ?2
+- - B → A
+  - ?1
+- - C → A
+  - ?4
+casillas:
+- texto
+- conjunto
+titulos: true
+pistas:
+- es: Un valor se queda si tiene **alguna** pareja; no hace falta que valga con todas.
+  en: A value stays if it has **some** partner; it does not need to work with all.
+explicacion:
+  es: 'Se quita: `A → B`: 1; `A → C`: 3; `B → A`: 2, 3; `C → A`: 1, 2, 3 ([[consistencia-de-arcos|consistencia
+    de arcos]]).'
+  en: 'What is removed: `A → B`: 1; `A → C`: 3; `B → A`: 2, 3; `C → A`: 1, 2, 3 ([[consistencia-de-arcos|arc
+    consistency]]).'

@@ -1,0 +1,26 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-de-restricciones
+enunciado:
+  es: ¿Verdadero o falso? Una asignación en la que ninguna variable tiene valor es consistente.
+  en: True or false? An assignment in which no variable has a value is consistent.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+explicacion:
+  es: No rompe ninguna restricción. No es solución porque no está completa ([[problema-de-restricciones|problema
+    con restricciones]]).
+  en: It breaks no constraint. It is not a solution because it is not complete ([[problema-de-restricciones|constraint
+    problem]]).

@@ -1,0 +1,26 @@
+tipo: test
+dificultad: baja
+conceptos:
+- consistencia-de-arcos
+enunciado:
+  es: ¿Verdadero o falso? Si el arco `A → B` es consistente, `B → A` también lo es.
+  en: True or false? If the arc `A → B` is consistent, so is `B → A`.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+explicacion:
+  es: 'Con `A < B`, `A` de $1$ a $2$ y `B` de $1$ a $3$: todo valor de `A` tiene pareja, pero el $1$ de
+    `B`, no ([[consistencia-de-arcos|consistencia de arcos]]).'
+  en: 'With `A < B`, `A` from $1$ to $2$ and `B` from $1$ to $3$: every value of `A` has a partner, but
+    the $1$ of `B` does not ([[consistencia-de-arcos|arc consistency]]).'

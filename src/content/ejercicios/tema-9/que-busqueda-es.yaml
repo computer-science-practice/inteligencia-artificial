@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vuelta-atras
+- busqueda-en-profundidad
+enunciado:
+  es: ¿A qué búsqueda se parece la vuelta atrás?
+  en: Which search does backtracking resemble?
+opciones:
+- texto:
+    es: A la búsqueda en anchura
+    en: Breadth-first search
+  porque:
+    es: No guarda todas las asignaciones de un nivel.
+    en: It does not keep all the assignments of a level.
+- texto:
+    es: A la búsqueda en profundidad
+    en: Depth-first search
+  correcta: true
+  porque:
+    es: Baja por una rama hasta que falla.
+    en: It goes down a branch until it fails.
+- texto:
+    es: A la búsqueda voraz
+    en: Greedy search
+  porque:
+    es: No necesita ninguna heurística de distancia.
+    en: It needs no distance heuristic.
+- texto:
+    es: A la búsqueda local
+    en: Local search
+  porque:
+    es: Construye, no arregla.
+    en: It builds, it does not repair.
+explicacion:
+  es: Cada nivel da valor a una variable ([[vuelta-atras|vuelta atrás]]).
+  en: Each level gives a value to one variable ([[vuelta-atras|backtracking]]).

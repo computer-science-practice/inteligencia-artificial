@@ -1,0 +1,62 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- elegir-variable-y-valor
+enunciado:
+  es: 'Dos variables unidas no pueden tener el mismo valor; al lado de cada una está su dominio.
+
+
+    Toca dar valor a `C`. ¿Cuántos valores quita en total a sus vecinas cada opción? ¿Cuál conviene probar
+    primero?'
+  en: 'Two joined variables cannot have the same value; next to each one is its domain.
+
+
+    It is time to give `C` a value. How many values in all does each option remove from its neighbours?
+    Which should be tried first?'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      A:
+      - 1.5
+      - 0
+      B:
+      - 0
+      - 0.9
+      C:
+      - 3.2
+      - 1.8
+      D:
+      - 3.2
+      - 0
+      E:
+      - 1.5
+      - 1.8
+    aristas: A-B A-C A-E B-E C-D
+    etiquetas:
+      A: 1 2 3
+      B: 1 2
+      C: 1 2 3
+      D: 1 3
+      E: 1 2 3
+    marcar: C
+columnas:
+- C = 1
+- C = 2
+- C = 3
+- es: Se prueba
+  en: Tried first
+filas:
+- - ?2
+  - ?1
+  - ?2
+  - ?2
+casillas: num
+pistas:
+- es: Cuenta en cuántas vecinas de `C` está cada valor.
+  en: Count in how many neighbours of `C` each value appears.
+explicacion:
+  es: 'Se elige el que menos quita, $2$: deja más sitio ([[elegir-variable-y-valor|qué variable y qué
+    valor]]).'
+  en: 'The one that removes least is chosen, $2$: it leaves more room ([[elegir-variable-y-valor|which
+    variable and which value]]).'

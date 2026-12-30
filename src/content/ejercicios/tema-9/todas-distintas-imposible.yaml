@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- consistencia-de-arcos
+- problema-de-restricciones
+enunciado:
+  es: '`A`, `B`, `C` y `D` tienen que ser todas distintas. `A`, `B` y `C` pueden valer $1$ o $2$, y `D`,
+    de $1$ a $9$. ¿Qué pasa?'
+  en: '`A`, `B`, `C` and `D` must all be different. `A`, `B` and `C` can be $1$ or $2$, and `D`, from
+    $1$ to $9$. What happens?'
+opciones:
+- texto:
+    es: Hay solución, porque `D` tiene nueve valores
+    en: There is a solution, because `D` has nine values
+  porque:
+    es: El problema está en las otras tres.
+    en: The problem is in the other three.
+- texto:
+    es: No hay solución, y AC-3 vacía algún dominio
+    en: There is no solution, and AC-3 empties some domain
+  porque:
+    es: Cada valor tiene pareja en cada vecina.
+    en: Each value has a partner in each neighbour.
+- texto:
+    es: Hay solución, porque AC-3 no quita ningún valor
+    en: There is a solution, because AC-3 removes no value
+  porque:
+    es: Eso no lo garantiza.
+    en: That does not guarantee it.
+- texto:
+    es: No hay solución, pero AC-3 no lo ve
+    en: There is no solution, but AC-3 does not see it
+  correcta: true
+  porque:
+    es: De dos en dos, todo parece bien.
+    en: Two by two, everything looks fine.
+pistas:
+- es: ¿Cuántos valores se reparten `A`, `B` y `C`?
+  en: How many values do `A`, `B` and `C` share?
+explicacion:
+  es: 'Tres variables para dos valores: mirar la regla "todas distintas" **entera** lo ve al momento ([[consistencia-de-arcos|consistencia
+    de arcos]]).'
+  en: 'Three variables for two values: looking at the **whole** "all different" rule sees it at once ([[consistencia-de-arcos|arc
+    consistency]]).'

@@ -1,0 +1,24 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- consistencia-de-arcos
+enunciado:
+  es: '`B` empieza justo dos horas después que `A`. `A` puede empezar a las $9$, a las $10$ o a las $11$,
+    y `B`, a las $10$, a las $11$ o a las $12$. Tras AC-3, ¿qué queda?'
+  en: '`B` starts exactly two hours after `A`. `A` can start at $9$, $10$ or $11$, and `B`, at $10$, $11$
+    or $12$. After AC-3, what is left?'
+columnas:
+- A
+- B
+filas:
+- - ?9, 10
+  - ?11, 12
+casillas: conjunto
+pistas:
+- es: Busca la pareja de cada hora.
+  en: Look for the partner of each time.
+explicacion:
+  es: $9$ con $11$ y $10$ con $12$. Las $11$ de `A` y las $10$ de `B` no tienen pareja ([[consistencia-de-arcos|consistencia
+    de arcos]]).
+  en: $9$ with $11$ and $10$ with $12$. $11$ for `A` and $10$ for `B` have no partner ([[consistencia-de-arcos|arc
+    consistency]]).

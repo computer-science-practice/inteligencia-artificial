@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- problema-de-restricciones
+enunciado:
+  es: Hay $5$ variables y cada una tiene $3$ valores posibles. ¿Cuántas asignaciones completas existen,
+    sin mirar las restricciones?
+  en: There are $5$ variables and each has $3$ possible values. How many complete assignments exist, ignoring
+    the constraints?
+casillas:
+- respuesta: 243
+explicacion:
+  es: $3^{5} = 243$ ([[problema-de-restricciones|problema con restricciones]]).
+  en: $3^{5} = 243$ ([[problema-de-restricciones|constraint problem]]).

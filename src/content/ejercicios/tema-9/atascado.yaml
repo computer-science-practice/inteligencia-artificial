@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- minimos-conflictos
+- busqueda-local
+enunciado:
+  es: Mínimos conflictos está en una asignación con dos conflictos. Ningún cambio de una sola variable
+    los baja, pero hay solución. ¿Qué se puede hacer?
+  en: Min-conflicts is at an assignment with two conflicts. No change of a single variable lowers them,
+    but there is a solution. What can be done?
+opciones:
+- texto:
+    es: Quitar las dos restricciones que se están rompiendo
+    en: Remove the two constraints being broken
+  porque:
+    es: Cambia el problema.
+    en: It changes the problem.
+- texto:
+    es: Concluir que el problema no tiene ninguna solución
+    en: Conclude that the problem has no solution
+  porque:
+    es: Se dice que la hay.
+    en: We are told there is one.
+- texto:
+    es: Dar por buena esa asignación, porque es un mínimo
+    en: Accept that assignment, because it is a minimum
+  porque:
+    es: 'Rompe dos reglas: no es solución.'
+    en: 'It breaks two rules: it is not a solution.'
+- texto:
+    es: Permitir cambios que empaten o empezar desde otra al azar
+    en: Allow changes that tie or start from another random one
+  correcta: true
+  porque:
+    es: Como en cualquier búsqueda local.
+    en: As in any local search.
+pistas:
+- es: Recuerda los máximos locales del tema 6.
+  en: Remember the local maxima from topic 6.
+explicacion:
+  es: Está en un mínimo local ([[minimos-conflictos|mínimos conflictos]]).
+  en: It is at a local minimum ([[minimos-conflictos|min-conflicts]]).

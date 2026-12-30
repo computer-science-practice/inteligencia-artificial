@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- comprobacion-hacia-delante
+enunciado:
+  es: Al dar un valor a `A`, el dominio de su vecina `B` se queda vacío. ¿Qué se hace?
+  en: On giving `A` a value, the domain of its neighbour `B` is left empty. What is done?
+opciones:
+- texto:
+    es: Dar a `B` el valor de `A`
+    en: Give `B` the value of `A`
+  porque:
+    es: Rompería la restricción.
+    en: It would break the constraint.
+- texto:
+    es: 'Terminar: no hay solución'
+    en: 'Finish: there is no solution'
+  porque:
+    es: Puede haberla con otro valor de `A`.
+    en: There may be one with another value of `A`.
+- texto:
+    es: Dejar `B` sin valor
+    en: Leave `B` without a value
+  porque:
+    es: La solución tiene que ser completa.
+    en: The solution has to be complete.
+- texto:
+    es: Probar otro valor en `A`
+    en: Try another value in `A`
+  correcta: true
+  porque:
+    es: Con ese ya no hay salida.
+    en: There is no way out with that one.
+explicacion:
+  es: El fallo se ve antes de llegar a `B` ([[comprobacion-hacia-delante|comprobación hacia delante]]).
+  en: The failure is seen before reaching `B` ([[comprobacion-hacia-delante|forward checking]]).

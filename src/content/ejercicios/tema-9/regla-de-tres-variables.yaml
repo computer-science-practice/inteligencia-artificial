@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- grafo-de-restricciones
+enunciado:
+  es: '`A + B = C` es una restricción de tres variables. ¿Cómo se puede dejar todo en restricciones de
+    dos?'
+  en: '`A + B = C` is a constraint on three variables. How can everything be turned into constraints on
+    two?'
+opciones:
+- texto:
+    es: Con tres aristas que digan `A ≠ B`, `B ≠ C` y `A ≠ C` entre ellas
+    en: With three edges saying `A ≠ B`, `B ≠ C` and `A ≠ C` between them
+  porque:
+    es: Eso no dice nada de la suma.
+    en: That says nothing about the sum.
+- texto:
+    es: 'No se puede: hay que dejarla como está y no dibujarla'
+    en: 'It cannot be done: it must be left as it is and not drawn'
+  porque:
+    es: Siempre se puede.
+    en: It can always be done.
+- texto:
+    es: Con una variable nueva cuyos valores son tríos `(a, b, c)` que cumplen
+    en: With a new variable whose values are triples `(a, b, c)` that work
+  correcta: true
+  porque:
+    es: Y se une con cada una de las tres.
+    en: And it is joined to each of the three.
+- texto:
+    es: Quitando `C`, que se calcula con las otras dos al terminar
+    en: By removing `C`, computed from the other two at the end
+  porque:
+    es: Podría salir fuera de su dominio.
+    en: It could fall outside its domain.
+pistas:
+- es: ¿Y si una variable guardara los tres valores a la vez?
+  en: What if one variable stored all three values at once?
+explicacion:
+  es: La nueva coincide con `A` en el primero, con `B` en el segundo y con `C` en el tercero ([[grafo-de-restricciones|grafo
+    de restricciones]]).
+  en: The new one matches `A` in the first, `B` in the second and `C` in the third ([[grafo-de-restricciones|constraint
+    graph]]).

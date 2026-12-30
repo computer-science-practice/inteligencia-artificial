@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-de-restricciones
+enunciado:
+  es: ¿Qué hay que dar para describir un problema de satisfacción de restricciones?
+  en: What must be given to describe a constraint satisfaction problem?
+opciones:
+- texto:
+    es: Variables, costes y caminos
+    en: Variables, costs and paths
+  porque:
+    es: Aquí no importa el camino.
+    en: The path does not matter here.
+- texto:
+    es: Estado inicial, meta y heurística
+    en: Initial state, goal and heuristic
+  porque:
+    es: Eso es de una búsqueda informada.
+    en: That belongs to informed search.
+- texto:
+    es: Jugadores, jugadas y utilidad
+    en: Players, moves and utility
+  porque:
+    es: Eso es de un juego.
+    en: That belongs to a game.
+- texto:
+    es: Variables, dominios y restricciones
+    en: Variables, domains and constraints
+  correcta: true
+  porque:
+    es: Con eso basta.
+    en: That is enough.
+explicacion:
+  es: Qué se decide, entre qué valores y con qué reglas ([[problema-de-restricciones|problema con restricciones]]).
+  en: What is decided, among which values and with which rules ([[problema-de-restricciones|constraint
+    problem]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- problema-de-restricciones
+enunciado:
+  es: Hay que repartir $6$ turnos de vigilancia entre $4$ personas, cada turno para una sola. ¿Cuál es
+    la forma más cómoda de plantearlo?
+  en: $6$ guard shifts have to be shared among $4$ people, each shift for one person only. What is the
+    most convenient way to set it up?
+opciones:
+- texto:
+    es: Una sola variable con todos los turnos juntos
+    en: A single variable with all the shifts together
+  porque:
+    es: Se pierde lo que se gana mirando dentro.
+    en: What is gained by looking inside is lost.
+- texto:
+    es: Una variable por restricción que haya que cumplir
+    en: One variable per constraint to be met
+  porque:
+    es: Las variables son lo que se decide.
+    en: Variables are what is decided.
+- texto:
+    es: Una variable por persona; su dominio, los turnos
+    en: One variable per person; its domain, the shifts
+  porque:
+    es: 'Cada persona solo tendría un turno: faltarían dos.'
+    en: 'Each person would only have one shift: two would be missing.'
+- texto:
+    es: Una variable por turno; su dominio, las personas
+    en: One variable per shift; its domain, the people
+  correcta: true
+  porque:
+    es: Así cada turno tiene justo una.
+    en: That way each shift has exactly one.
+pistas:
+- es: ¿Qué hay que decidir exactamente?
+  en: What exactly has to be decided?
+explicacion:
+  es: '"¿Quién hace el turno 1?, ¿y el 2?…": seis preguntas, seis variables ([[problema-de-restricciones|problema
+    con restricciones]]).'
+  en: '"Who does shift 1? And 2?…": six questions, six variables ([[problema-de-restricciones|constraint
+    problem]]).'

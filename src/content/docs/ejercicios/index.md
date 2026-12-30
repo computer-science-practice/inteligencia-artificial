@@ -23,3 +23,4 @@ tabla, escribes un número o completas un árbol de juego. En los números se ad
 6. [Búsqueda local y algoritmos genéticos](tema-6/) · [examen](tema-6/examen/)
 7. [Juegos: minimax](tema-7/) · [examen](tema-7/examen/)
 8. [Poda alfa-beta y juegos con azar](tema-8/) · [examen](tema-8/examen/)
+9. [Problemas con restricciones](tema-9/) · [examen](tema-9/examen/)

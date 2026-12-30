@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- grafo-de-restricciones
+enunciado:
+  es: En un sudoku de $9 × 9$, ¿con cuántas casillas distintas comparte restricción una casilla (fila,
+    columna y bloque de $3 × 3$)?
+  en: In a $9 × 9$ sudoku, how many different cells does a cell share a constraint with (row, column and
+    $3 × 3$ block)?
+casillas:
+- respuesta: 20
+pistas:
+- es: No cuentes dos veces las del bloque que ya están en la fila o en la columna.
+  en: Do not count twice those in the block that are already in the row or column.
+explicacion:
+  es: '$8$ de la fila, $8$ de la columna y $4$ más del bloque: $8 + 8 + 4 = 20$ ([[grafo-de-restricciones|grafo
+    de restricciones]]).'
+  en: '$8$ in the row, $8$ in the column and $4$ more in the block: $8 + 8 + 4 = 20$ ([[grafo-de-restricciones|constraint
+    graph]]).'

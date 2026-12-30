@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- grafo-de-restricciones
+enunciado:
+  es: Cuatro variables forman un ciclo `A`-`B`-`C`-`D`-`A`, cada una con $1$, $2$ y $3$, y las unidas
+    son distintas. ¿Cuántas soluciones hay?
+  en: Four variables form a cycle `A`-`B`-`C`-`D`-`A`, each with $1$, $2$ and $3$, and the joined ones
+    are different. How many solutions are there?
+casillas:
+- respuesta: 18
+pistas:
+- es: 'Separa dos casos: `A = C` y `A ≠ C`.'
+  en: 'Split into two cases: `A = C` and `A ≠ C`.'
+- es: En cada caso, cuenta qué les queda a `B` y a `D`.
+  en: In each case, count what is left for `B` and `D`.
+explicacion:
+  es: 'Si `A = C`: $3 · 2 · 2 = 12$. Si `A ≠ C`: $3 · 2 · 1 · 1 = 6$. En total, $12 + 6 = 18$ ([[grafo-de-restricciones|grafo
+    de restricciones]]).'
+  en: 'If `A = C`: $3 · 2 · 2 = 12$. If `A ≠ C`: $3 · 2 · 1 · 1 = 6$. In all, $12 + 6 = 18$ ([[grafo-de-restricciones|constraint
+    graph]]).'

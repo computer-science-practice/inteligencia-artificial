@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- vuelta-atras
+enunciado:
+  es: Un problema tiene $8$ variables. ¿A qué profundidad del árbol de la vuelta atrás están las soluciones?
+  en: A problem has $8$ variables. At what depth of the backtracking tree are the solutions?
+casillas:
+- respuesta: 8
+explicacion:
+  es: Cada nivel da valor a una variable, así que todas están en el nivel $8$ ([[vuelta-atras|vuelta atrás]]).
+  en: Each level gives one variable a value, so they are all at level $8$ ([[vuelta-atras|backtracking]]).

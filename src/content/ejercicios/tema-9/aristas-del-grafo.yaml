@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafo-de-restricciones
+enunciado:
+  es: En un grafo de restricciones, ¿qué significa una arista entre `A` y `B`?
+  en: In a constraint graph, what does an edge between `A` and `B` mean?
+opciones:
+- texto:
+    es: Que `A` va antes que `B`
+    en: That `A` goes before `B`
+  porque:
+    es: No fija ningún orden.
+    en: It sets no order.
+- texto:
+    es: Que tienen el mismo dominio
+    en: That they have the same domain
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Que comparten una restricción
+    en: That they share a constraint
+  correcta: true
+  porque:
+    es: Del tipo que sea.
+    en: Of any kind.
+- texto:
+    es: Que tienen que valer lo mismo
+    en: That they must have the same value
+  porque:
+    es: Suele ser al contrario.
+    en: It is usually the opposite.
+explicacion:
+  es: Son vecinas ([[grafo-de-restricciones|grafo de restricciones]]).
+  en: They are neighbours ([[grafo-de-restricciones|constraint graph]]).

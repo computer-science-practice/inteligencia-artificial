@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- vuelta-atras
+enunciado:
+  es: La vuelta atrás ha encontrado la primera solución. ¿Qué hay que hacer para que dé la siguiente?
+  en: Backtracking has found the first solution. What must be done for it to give the next one?
+opciones:
+- texto:
+    es: Actuar como si la última variable hubiera fallado
+    en: Act as if the last variable had failed
+  correcta: true
+  porque:
+    es: Se prueba su siguiente valor y se sigue.
+    en: Its next value is tried and the search goes on.
+- texto:
+    es: Cambiar el orden de todas las variables
+    en: Change the order of all the variables
+  porque:
+    es: Podría salir la misma.
+    en: The same one could come out.
+- texto:
+    es: Empezar de nuevo con otro valor en la primera
+    en: Start again with another value in the first one
+  porque:
+    es: Se saltaría las que comparten ese valor.
+    en: It would skip those that share that value.
+- texto:
+    es: 'Nada: solo sabe encontrar la primera'
+    en: 'Nothing: it can only find the first'
+  porque:
+    es: Puede recorrerlas todas.
+    en: It can go through all of them.
+pistas:
+- es: El recorrido se puede seguir donde se dejó.
+  en: The search can go on where it left off.
+explicacion:
+  es: Así se cuentan todas las soluciones ([[vuelta-atras|vuelta atrás]]).
+  en: That is how all the solutions are counted ([[vuelta-atras|backtracking]]).

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- consistencia-de-arcos
+enunciado:
+  es: Al acabar AC-3, cada dominio tiene un solo valor. ¿Qué significa?
+  en: When AC-3 ends, each domain has a single value. What does it mean?
+opciones:
+- texto:
+    es: Que hay varias soluciones
+    en: That there are several solutions
+  porque:
+    es: Solo cabe una.
+    en: Only one is possible.
+- texto:
+    es: Que esa es la solución
+    en: That this is the solution
+  correcta: true
+  porque:
+    es: Todos los arcos se cumplen.
+    en: All the arcs are met.
+- texto:
+    es: Que hay que seguir buscando
+    en: That the search has to go on
+  porque:
+    es: Ya no hay nada que elegir.
+    en: There is nothing left to choose.
+- texto:
+    es: Que no hay solución
+    en: That there is no solution
+  porque:
+    es: Eso sería con un dominio vacío.
+    en: That would be with an empty domain.
+explicacion:
+  es: Con un valor en cada uno, consistencia es solución ([[consistencia-de-arcos|consistencia de arcos]]).
+  en: With one value in each, consistency is a solution ([[consistencia-de-arcos|arc consistency]]).

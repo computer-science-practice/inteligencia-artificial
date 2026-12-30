@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- minimos-conflictos
+enunciado:
+  es: Mínimos conflictos lleva mil cambios y no ha terminado. ¿Se puede decir que no hay solución?
+  en: Min-conflicts has made a thousand changes and has not finished. Can we say there is no solution?
+opciones:
+- texto:
+    es: 'Sí: siempre acaba si la hay'
+    en: 'Yes: it always ends if there is one'
+  porque:
+    es: Se puede atascar.
+    en: It can get stuck.
+- texto:
+    es: 'Sí: mil cambios son suficientes'
+    en: 'Yes: a thousand changes are enough'
+  porque:
+    es: Ningún número lo demuestra.
+    en: No number proves it.
+- texto:
+    es: 'No: puede estar dando vueltas'
+    en: 'No: it may be going round in circles'
+  correcta: true
+  porque:
+    es: No recorre todas las posibilidades.
+    en: It does not go through all the possibilities.
+- texto:
+    es: 'No: porque siempre hay solución'
+    en: 'No: because there is always a solution'
+  porque:
+    es: Algunos problemas no la tienen.
+    en: Some problems have none.
+explicacion:
+  es: Para demostrarlo hace falta una búsqueda completa, como la vuelta atrás ([[minimos-conflictos|mínimos
+    conflictos]]).
+  en: Proving it takes a complete search, such as backtracking ([[minimos-conflictos|min-conflicts]]).

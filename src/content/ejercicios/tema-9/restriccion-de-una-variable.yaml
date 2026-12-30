@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-de-restricciones
+enunciado:
+  es: '"La visita de Escultura no puede ser a las $12$". ¿Cómo se trata esta restricción?'
+  en: '"The sculpture tour cannot be at $12$". How is this constraint dealt with?'
+opciones:
+- texto:
+    es: Comprobándola solo al final
+    en: By checking it only at the end
+  porque:
+    es: Se haría trabajo de más.
+    en: Extra work would be done.
+- texto:
+    es: Quitando la variable del problema
+    en: By removing the variable from the problem
+  porque:
+    es: Hay que darle hora igualmente.
+    en: It still has to be given a time.
+- texto:
+    es: Quitando las $12$ de su dominio
+    en: By removing $12$ from its domain
+  correcta: true
+  porque:
+    es: Y ya no hay que volver a mirarla.
+    en: And there is no need to look at it again.
+- texto:
+    es: Con una arista a todas las demás
+    en: With an edge to all the others
+  porque:
+    es: Solo habla de una variable.
+    en: It only talks about one variable.
+explicacion:
+  es: Se aplica antes de empezar ([[problema-de-restricciones|problema con restricciones]]).
+  en: It is applied before starting ([[problema-de-restricciones|constraint problem]]).

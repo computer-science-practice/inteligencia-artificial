@@ -1,0 +1,18 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- consistencia-de-arcos
+enunciado:
+  es: '`A` puede valer 1, 2, 3, 4 y `B`, 1, 2, 3, con la restricción `A > B`. Se hace consistente el arco
+    `A → B`. ¿Qué queda en `A`?'
+  en: '`A` can be 1, 2, 3, 4 and `B`, 1, 2, 3, with the constraint `A > B`. The arc `A → B` is made consistent.
+    What is left in `A`?'
+columnas:
+- A
+filas:
+- - ?2, 3, 4
+casillas: conjunto
+explicacion:
+  es: 'Se quita $1$: no hay ningún valor de `B` que cumpla `A > B` ([[consistencia-de-arcos|consistencia
+    de arcos]]).'
+  en: '$1$ is removed: no value of `B` meets `A > B` ([[consistencia-de-arcos|arc consistency]]).'

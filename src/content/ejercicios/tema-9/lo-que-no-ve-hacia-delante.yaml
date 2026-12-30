@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- comprobacion-hacia-delante
+- consistencia-de-arcos
+enunciado:
+  es: '`A` choca con `B` y con `C`, y `B` choca con `C`. Los dominios son $1$ y $2$ para `B` y `C`, y
+    $1$, $2$ y $3$ para `A`. Se pone `A = 1`. ¿Qué técnica ve ya que no hay salida?'
+  en: '`A` clashes with `B` and with `C`, and `B` clashes with `C`. The domains are $1$ and $2$ for `B`
+    and `C`, and $1$, $2$ and $3$ for `A`. We set `A = 1`. Which technique already sees there is no way
+    out?'
+opciones:
+- texto:
+    es: Las dos, porque algún dominio queda vacío
+    en: Both, because some domain is left empty
+  porque:
+    es: Hacia delante quedan `B = 2` y `C = 2`.
+    en: Forward checking leaves `B = 2` and `C = 2`.
+- texto:
+    es: AC-3, pero no la comprobación hacia delante
+    en: AC-3, but not forward checking
+  correcta: true
+  porque:
+    es: Compara `B` y `C` entre sí.
+    en: It compares `B` and `C` with each other.
+- texto:
+    es: La comprobación hacia delante, pero no AC-3
+    en: Forward checking, but not AC-3
+  porque:
+    es: AC-3 mira todo lo que mira la otra, y más.
+    en: AC-3 looks at everything the other does, and more.
+- texto:
+    es: Ninguna, hasta que se dé valor a `B`
+    en: Neither, until `B` is given a value
+  porque:
+    es: AC-3 no espera.
+    en: AC-3 does not wait.
+pistas:
+- es: ¿Qué les queda a `B` y a `C`? ¿Pueden valer eso a la vez?
+  en: What is left for `B` and `C`? Can they both be that?
+explicacion:
+  es: A las dos les queda solo el $2$, y chocan entre sí ([[consistencia-de-arcos|consistencia de arcos]]).
+  en: Both are left with only $2$, and they clash with each other ([[consistencia-de-arcos|arc consistency]]).

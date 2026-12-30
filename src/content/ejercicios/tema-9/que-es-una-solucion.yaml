@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-de-restricciones
+enunciado:
+  es: ¿Qué es una solución?
+  en: What is a solution?
+opciones:
+- texto:
+    es: Una asignación consistente cualquiera
+    en: Any consistent assignment
+  porque:
+    es: Podrían faltar variables.
+    en: Variables could be missing.
+- texto:
+    es: Una asignación completa y consistente
+    en: A complete and consistent assignment
+  correcta: true
+  porque:
+    es: Todas con valor y ninguna regla rota.
+    en: All with a value and no rule broken.
+- texto:
+    es: La asignación con menos valores
+    en: The assignment with fewest values
+  porque:
+    es: No se cuentan los valores.
+    en: Values are not counted.
+- texto:
+    es: Una asignación completa cualquiera
+    en: Any complete assignment
+  porque:
+    es: Podría romper reglas.
+    en: It could break rules.
+explicacion:
+  es: Hacen falta las dos cosas ([[problema-de-restricciones|problema con restricciones]]).
+  en: Both things are needed ([[problema-de-restricciones|constraint problem]]).

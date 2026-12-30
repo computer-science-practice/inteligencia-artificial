@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- consistencia-de-arcos
+enunciado:
+  es: En AC-3, `D` tiene por vecinas a `A`, `B` y `E`. Al mirar el arco `D → B` se quita un valor de `D`.
+    ¿Qué arcos tienen que estar en la cola?
+  en: In AC-3, the neighbours of `D` are `A`, `B` and `E`. On looking at the arc `D → B`, a value is removed
+    from `D`. Which arcs have to be in the queue?
+opciones:
+- texto:
+    es: '`A → D` y `E → D`'
+    en: '`A → D` and `E → D`'
+  correcta: true
+  porque:
+    es: Son las que pueden haberse quedado sin pareja.
+    en: They are the ones that may have lost a partner.
+- texto:
+    es: '`D → A` y `D → E`'
+    en: '`D → A` and `D → E`'
+  porque:
+    es: 'A `D` le han quitado valores: los que quedan siguen teniendo pareja.'
+    en: '`D` has lost values: those left still have a partner.'
+- texto:
+    es: 'Ninguno: `D` ya está mirada'
+    en: 'None: `D` has already been looked at'
+  porque:
+    es: Su cambio puede afectar a las vecinas.
+    en: Its change may affect the neighbours.
+- texto:
+    es: '`A → D`, `B → D` y `E → D`'
+    en: '`A → D`, `B → D` and `E → D`'
+  porque:
+    es: 'El valor quitado no tenía pareja en `B`: a `B` no le afecta.'
+    en: 'The removed value had no partner in `B`: `B` is not affected.'
+pistas:
+- es: ¿A quién le puede faltar ahora una pareja en `D`?
+  en: Who may now be missing a partner in `D`?
+explicacion:
+  es: Los que **llegan** a `D`, menos el de `B` ([[consistencia-de-arcos|consistencia de arcos]]).
+  en: Those that **reach** `D`, except the one from `B` ([[consistencia-de-arcos|arc consistency]]).

@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- vuelta-atras
+- problema-de-restricciones
+enunciado:
+  es: Hay $8$ variables con $4$ valores. La vuelta atrás da a las dos primeras valores que chocan. ¿Cuántas
+    asignaciones completas se descartan de golpe?
+  en: There are $8$ variables with $4$ values. Backtracking gives the first two values that clash. How
+    many complete assignments are discarded at once?
+casillas:
+- respuesta: 4096
+pistas:
+- es: ¿Cuántas variables faltan?
+  en: How many variables are missing?
+explicacion:
+  es: 'Las que empiezan así: $4^6 = 4096$ ([[vuelta-atras|vuelta atrás]]).'
+  en: 'Those that start like that: $4^6 = 4096$ ([[vuelta-atras|backtracking]]).'

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- minimos-conflictos
+- problema-de-restricciones
+enunciado:
+  es: En un tablero de $4 × 4$, las reinas de las columnas $1$, $2$, $3$ y $4$ están en las filas $2$,
+    $4$, $1$ y $1$. ¿Cuántas parejas se atacan?
+  en: On a $4 × 4$ board, the queens in columns $1$, $2$, $3$ and $4$ are in rows $2$, $4$, $1$ and $1$.
+    How many pairs attack each other?
+casillas:
+- respuesta: 1
+pistas:
+- es: Mira filas iguales y diagonales (la misma diferencia en filas que en columnas).
+  en: Look at equal rows and diagonals (the same difference in rows as in columns).
+explicacion:
+  es: Solo las de las columnas $3$ y $4$, en la misma fila. Con la última en la fila $3$ no se ataca ninguna
+    ([[minimos-conflictos|mínimos conflictos]]).
+  en: Only those in columns $3$ and $4$, in the same row. With the last one in row $3$ none attack ([[minimos-conflictos|min-conflicts]]).

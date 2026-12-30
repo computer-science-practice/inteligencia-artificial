@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grafo-de-restricciones
+enunciado:
+  es: Cinco variables tienen que ser todas distintas. ¿Cuántas aristas hay en el grafo de restricciones?
+  en: Five variables must all be different. How many edges are there in the constraint graph?
+casillas:
+- respuesta: 10
+explicacion:
+  es: 'Una por pareja: $\dfrac{5 · 4}{2} = 10$ ([[grafo-de-restricciones|grafo de restricciones]]).'
+  en: 'One per pair: $\dfrac{5 · 4}{2} = 10$ ([[grafo-de-restricciones|constraint graph]]).'

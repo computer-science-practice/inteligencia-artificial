@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- problema-de-restricciones
+enunciado:
+  es: En un sudoku de $9 × 9$ visto como CSP, con una variable por casilla, ¿cuántas variables hay?
+  en: In a $9 × 9$ sudoku seen as a CSP, with one variable per cell, how many variables are there?
+casillas:
+- respuesta: 81
+explicacion:
+  es: 'Una por casilla: $9 · 9 = 81$. Las que ya vienen escritas tienen un dominio de un solo valor ([[problema-de-restricciones|problema
+    con restricciones]]).'
+  en: 'One per cell: $9 · 9 = 81$. Those already filled in have a domain with a single value ([[problema-de-restricciones|constraint
+    problem]]).'

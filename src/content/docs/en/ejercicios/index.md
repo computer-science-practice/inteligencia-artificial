@@ -23,3 +23,4 @@ accepted. When there is a tie, the question says what to choose.
 6. [Local search and genetic algorithms](tema-6/) · [exam](tema-6/examen/)
 7. [Games: minimax](tema-7/) · [exam](tema-7/examen/)
 8. [Alpha-beta pruning and games of chance](tema-8/) · [exam](tema-8/examen/)
+9. [Constraint satisfaction problems](tema-9/) · [exam](tema-9/examen/)

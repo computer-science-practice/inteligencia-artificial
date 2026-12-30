@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- grafo-de-restricciones
+- elegir-variable-y-valor
+enunciado:
+  es: En un grafo de restricciones, si se quita `K` lo que queda es un árbol. Todas las variables tienen
+    $3$ valores. ¿Cuál es una buena forma de resolverlo?
+  en: In a constraint graph, if `K` is removed what is left is a tree. All the variables have $3$ values.
+    What is a good way to solve it?
+opciones:
+- texto:
+    es: Quitar `K` del problema, porque no es del árbol
+    en: Remove `K` from the problem, because it is not in the tree
+  porque:
+    es: También hay que darle valor.
+    en: It has to be given a value too.
+- texto:
+    es: Resolver el árbol primero y dar valor a `K` al final
+    en: Solve the tree first and give `K` a value at the end
+  porque:
+    es: '`K` puede quedarse sin ninguno.'
+    en: '`K` may be left with none.'
+- texto:
+    es: Mirar todas las asignaciones completas, una por una
+    en: Look at all the complete assignments, one by one
+  porque:
+    es: No aprovecha la forma del grafo.
+    en: It does not use the shape of the graph.
+- texto:
+    es: Probar cada valor de `K` y resolver el árbol que queda
+    en: Try each value of `K` and solve the tree that is left
+  correcta: true
+  porque:
+    es: Son como mucho tres árboles, y los árboles se resuelven sin fallar.
+    en: At most three trees, and trees are solved without failing.
+pistas:
+- es: ¿Qué pasa con los ciclos cuando `K` ya tiene valor?
+  en: What happens to the cycles once `K` has a value?
+explicacion:
+  es: Con `K` puesta, se quita su valor a sus vecinas y ya no hay ciclos ([[grafo-de-restricciones|grafo
+    de restricciones]]).
+  en: With `K` set, its value is removed from its neighbours and there are no cycles left ([[grafo-de-restricciones|constraint
+    graph]]).

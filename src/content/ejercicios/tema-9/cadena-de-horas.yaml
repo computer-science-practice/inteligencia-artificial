@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- consistencia-de-arcos
+enunciado:
+  es: '`A < B`, `B < C` y `C < D`, y las cuatro van de $1$ a $6$. Tras AC-3, ¿cuántos valores le quedan
+    a `B`?'
+  en: '`A < B`, `B < C` and `C < D`, and all four go from $1$ to $6$. After AC-3, how many values are
+    left for `B`?'
+casillas:
+- respuesta: 3
+pistas:
+- es: ¿Cuál es el menor valor que puede tener `B`? ¿Cuántas tienen que ir por encima?
+  en: What is the lowest value `B` can have? How many have to go above it?
+explicacion:
+  es: 'Tiene una por debajo y dos por encima: de $2$ a $4$ ([[consistencia-de-arcos|consistencia de arcos]]).'
+  en: 'It has one below and two above: from $2$ to $4$ ([[consistencia-de-arcos|arc consistency]]).'

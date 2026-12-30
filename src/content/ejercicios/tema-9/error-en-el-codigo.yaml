@@ -1,0 +1,48 @@
+tipo: test
+dificultad: media
+conceptos:
+- comprobacion-hacia-delante
+enunciado:
+  es: Este trozo prueba los valores de una variable `v`. ¿Qué falta para que sea comprobación hacia delante?
+  en: This piece tries the values of a variable `v`. What is missing for it to be forward checking?
+figura:
+  codigo:
+    es: "for valor in posibles[v]:\n    quedan = {}\n    for w in vecinas_sin_valor(v):\n        quedan[w]\
+      \ = [x for x in posibles[w]\n                     if x != valor]\n    resuelve({**hechas, v: valor},\
+      \ {**posibles, **quedan})"
+    en: "for value in possible[v]:\n    left = {}\n    for w in neighbours_without_value(v):\n       \
+      \ left[w] = [x for x in possible[w]\n                   if x != value]\n    solve({**done, v: value},\
+      \ {**possible, **left})"
+opciones:
+- texto:
+    es: Ordenar los valores de menor a mayor antes
+    en: Sorting the values from lowest to highest first
+  porque:
+    es: El orden no es la comprobación.
+    en: Order is not the check.
+- texto:
+    es: Saltarse el valor si alguna lista queda vacía
+    en: Skipping the value if any list is left empty
+  correcta: true
+  porque:
+    es: Sin eso, los fallos se descubren tarde.
+    en: Without that, failures are discovered late.
+- texto:
+    es: Quitar el valor de los posibles de `v`
+    en: Removing the value from the possible ones of `v`
+  porque:
+    es: '`v` ya tiene valor.'
+    en: '`v` already has a value.'
+- texto:
+    es: Quitar el valor también a las que no son vecinas
+    en: Removing the value from non-neighbours too
+  porque:
+    es: Podrían usarlo.
+    en: They could use it.
+pistas:
+- es: ¿Qué se hace cuando a una vecina no le queda nada?
+  en: What is done when a neighbour has nothing left?
+explicacion:
+  es: Falta `if all(quedan.values())` antes de seguir ([[comprobacion-hacia-delante|comprobación hacia
+    delante]]).
+  en: '`if all(left.values())` is missing before going on ([[comprobacion-hacia-delante|forward checking]]).'

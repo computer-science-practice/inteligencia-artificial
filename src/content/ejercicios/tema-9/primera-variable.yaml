@@ -1,0 +1,17 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- elegir-variable-y-valor
+enunciado:
+  es: '`A` tiene $4$ valores posibles, `B` tiene $2$ y `C`, $3$. ¿Por cuál conviene empezar?'
+  en: '`A` has $4$ possible values, `B` has $2$ and `C`, $3$. Which should you start with?'
+respuestas:
+  es:
+  - B
+  en:
+  - B
+explicacion:
+  es: 'Por la que tiene menos: si va a fallar, mejor pronto ([[elegir-variable-y-valor|qué variable y
+    qué valor]]).'
+  en: 'The one with fewest: if it is going to fail, the sooner the better ([[elegir-variable-y-valor|which
+    variable and which value]]).'

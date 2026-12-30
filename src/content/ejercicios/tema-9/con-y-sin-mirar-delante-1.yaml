@@ -1,0 +1,74 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- vuelta-atras
+- comprobacion-hacia-delante
+enunciado:
+  es: 'Dos variables unidas no pueden tener el mismo valor; al lado de cada una está su dominio.
+
+
+    ¿Cuántos valores prueba la vuelta atrás hasta la primera solución, y cuántos con comprobación hacia
+    delante?
+
+
+    Las variables van por orden alfabético y los valores, de menor a mayor.
+
+
+    En el segundo caso, los valores ya quitados no se prueban, pero sí cuenta uno que deja un dominio
+    vacío.'
+  en: 'Two joined variables cannot have the same value; next to each one is its domain.
+
+
+    How many values does backtracking try until the first solution, and how many with forward checking?
+
+
+    Variables go in alphabetical order and values, from lowest to highest.
+
+
+    In the second case, values already removed are not tried, but one that leaves a domain empty does
+    count.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      A:
+      - 0
+      - 0.9
+      B:
+      - 1.5
+      - 1.8
+      C:
+      - 3.2
+      - 0
+      D:
+      - 1.5
+      - 0
+      E:
+      - 3.2
+      - 1.8
+    aristas: A-B A-D B-D B-E C-E D-E
+    etiquetas:
+      A: 1 2
+      B: 1 3
+      C: 1 2 3
+      D: 1 2 3
+      E: 1 2
+casillas:
+- nombre:
+    es: sin
+    en: without
+  respuesta: 13
+- nombre:
+    es: con
+    en: with
+  respuesta: 7
+pistas:
+- es: Sin mirar delante, cuentan también los que chocan.
+  en: Without looking ahead, those that clash count too.
+- es: La solución es la misma en los dos casos.
+  en: The solution is the same in both cases.
+explicacion:
+  es: Las dos llegan a `A = 1`, `B = 3`, `C = 2`, `D = 2` y `E = 1`. Sin mirar delante hay que volver
+    atrás $2$ veces ([[comprobacion-hacia-delante|comprobación hacia delante]]).
+  en: Both reach `A = 1`, `B = 3`, `C = 2`, `D = 2` and `E = 1`. Without looking ahead you have to go
+    back $2$ times ([[comprobacion-hacia-delante|forward checking]]).

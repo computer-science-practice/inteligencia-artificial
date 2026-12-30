@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- problema-de-restricciones
+enunciado:
+  es: 'Dos visitas de una hora no pueden solaparse ni ir seguidas: hace falta al menos una hora libre
+    en medio. Si `A` y `B` son las horas de inicio, ¿qué restricción es?'
+  en: 'Two one-hour tours cannot overlap or be back to back: at least one free hour is needed in between.
+    If `A` and `B` are the start times, which constraint is it?'
+opciones:
+- texto:
+    es: $|A - B| ≥ 2$, sin importar el orden
+    en: $|A - B| ≥ 2$, whatever the order
+  correcta: true
+  porque:
+    es: $10$ y $12$ valen; $10$ y $11$, no.
+    en: $10$ and $12$ work; $10$ and $11$ do not.
+- texto:
+    es: $A - B ≥ 2$, siempre en ese orden
+    en: $A - B ≥ 2$, always in that order
+  porque:
+    es: Obliga a que `A` sea la segunda.
+    en: It forces `A` to be second.
+- texto:
+    es: $|A - B| ≥ 1$, sin importar el orden
+    en: $|A - B| ≥ 1$, whatever the order
+  porque:
+    es: Permite que vayan seguidas.
+    en: It allows them back to back.
+- texto:
+    es: $A ≠ B$, sin ninguna otra condición
+    en: $A ≠ B$, with no other condition
+  porque:
+    es: Solo evita la misma hora.
+    en: It only prevents the same time.
+pistas:
+- es: Si una empieza a las $10$, acaba a las $11$.
+  en: If one starts at $10$, it ends at $11$.
+explicacion:
+  es: La siguiente no puede empezar antes de las $12$ ([[problema-de-restricciones|problema con restricciones]]).
+  en: The next cannot start before $12$ ([[problema-de-restricciones|constraint problem]]).

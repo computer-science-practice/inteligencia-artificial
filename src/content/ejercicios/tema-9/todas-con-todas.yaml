@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- grafo-de-restricciones
+enunciado:
+  es: Cuatro visitas chocan todas con todas y solo hay tres horas. ¿Cuántas soluciones hay?
+  en: Four tours all clash with each other and there are only three times. How many solutions are there?
+casillas:
+- respuesta: 0
+pistas:
+- es: Reparte tres horas entre cuatro visitas.
+  en: Share three times among four tours.
+explicacion:
+  es: Dos tendrían la misma hora por fuerza ([[grafo-de-restricciones|grafo de restricciones]]).
+  en: Two would have to have the same time ([[grafo-de-restricciones|constraint graph]]).

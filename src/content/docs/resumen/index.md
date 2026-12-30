@@ -21,7 +21,7 @@ Versión condensada de cada tema, pensada para repasar.
 6. [Búsqueda local y algoritmos genéticos](tema-6/)
 7. [Juegos: minimax](tema-7/)
 8. [Poda alfa-beta y juegos con azar](tema-8/)
-9. Problemas con restricciones
+9. [Problemas con restricciones](tema-9/)
 10. Planificación
 
 ## Representar lo que se sabe

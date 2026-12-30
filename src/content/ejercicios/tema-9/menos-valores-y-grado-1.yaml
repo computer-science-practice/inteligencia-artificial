@@ -1,0 +1,83 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- elegir-variable-y-valor
+- comprobacion-hacia-delante
+enunciado:
+  es: 'Dos variables unidas no pueden tener el mismo valor; al lado de cada una está su dominio.
+
+
+    Hay comprobación hacia delante. Se elige siempre la variable con menos valores; si empatan, la que
+    tiene más vecinas sin valor, y después, por orden alfabético. Los valores, de menor a mayor. Escribe
+    en qué orden se eligen y qué valor recibe cada una.'
+  en: 'Two joined variables cannot have the same value; next to each one is its domain.
+
+
+    Forward checking is used. The variable with fewest values is always chosen; if they tie, the one with
+    most neighbours without a value, and then, in alphabetical order. Values go from lowest to highest.
+    Write the order in which they are chosen and the value each one gets.'
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      A:
+      - 0
+      - 0
+      B:
+      - 3.4
+      - 0
+      C:
+      - 1.7
+      - 0
+      D:
+      - 3.4
+      - 1.6
+      E:
+      - 0
+      - 1.6
+      F:
+      - 1.7
+      - 1.6
+    aristas: A-C A-E B-D C-E C-F D-F E-F
+    etiquetas:
+      A: 1 3
+      B: 2 3
+      C: 1 2 3
+      D: 2 3
+      E: 2 3
+      F: 1 2
+columnas:
+- ''
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - Variable
+  - ?E
+  - ?F
+  - ?C
+  - ?A
+  - ?B
+  - ?D
+- - es: Valor
+    en: Value
+  - ?2
+  - ?1
+  - ?3
+  - ?1
+  - ?2
+  - ?3
+casillas: texto
+pistas:
+- es: Después de cada valor, actualiza los dominios y vuelve a contar.
+  en: After each value, update the domains and count again.
+- es: Para el grado, solo cuentan las vecinas que aún no tienen valor.
+  en: For the degree, only neighbours that do not have a value yet count.
+explicacion:
+  es: '`E = 2`, `F = 1`, `C = 3`, `A = 1`, `B = 2` y `D = 3`, por ese orden y sin ningún fallo ([[elegir-variable-y-valor|qué
+    variable y qué valor]]).'
+  en: '`E = 2`, `F = 1`, `C = 3`, `A = 1`, `B = 2` and `D = 3`, in that order and with no failure ([[elegir-variable-y-valor|which
+    variable and which value]]).'

@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- consistencia-de-arcos
+enunciado:
+  es: AC-3 no quita nada en este problema, en el que dos unidas no pueden valer lo mismo. ¿Cuántas soluciones
+    tiene?
+  en: AC-3 removes nothing in this problem, where two joined variables cannot have the same value. How
+    many solutions does it have?
+figura:
+  diagrama:
+    tipo: mapa
+    vertices:
+      A:
+      - 0
+      - 0
+      B:
+      - 1.6
+      - 0
+      C:
+      - 2.4
+      - 1.3
+      D:
+      - 0.8
+      - 2.2
+      E:
+      - -0.8
+      - 1.3
+    aristas: A-B A-E B-C C-D D-E
+    etiquetas:
+      A: 1 2
+      B: 1 2
+      C: 1 2
+      D: 1 2
+      E: 1 2
+casillas:
+- respuesta: 0
+pistas:
+- es: Pon `A = 1` y sigue el ciclo.
+  en: Set `A = 1` and follow the cycle.
+- es: El ciclo tiene un número impar de variables.
+  en: The cycle has an odd number of variables.
+explicacion:
+  es: '$1$, $2$, $1$, $2$, $1$: la última choca con la primera. Que cada arco sea consistente no garantiza
+    una solución ([[consistencia-de-arcos|consistencia de arcos]]).'
+  en: '$1$, $2$, $1$, $2$, $1$: the last clashes with the first. Every arc being consistent does not guarantee
+    a solution ([[consistencia-de-arcos|arc consistency]]).'

@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- problema-de-restricciones
+- vuelta-atras
+enunciado:
+  es: 'Ana, Blas y Celia vigilan cada uno una sala distinta: $1$, $2$ o $3$. Ana no puede estar en la
+    $1$; la de Blas tiene un número mayor que la de Celia; y Celia no puede estar en la $2$. ¿En qué sala
+    está Celia y cuántas soluciones hay?'
+  en: 'Ana, Blas and Celia each guard a different room: $1$, $2$ or $3$. Ana cannot be in $1$; Blas''s
+    has a higher number than Celia''s; and Celia cannot be in $2$. Which room is Celia in and how many
+    solutions are there?'
+casillas:
+- nombre:
+    es: Celia
+    en: Celia
+  respuesta: 1
+- nombre:
+    es: soluciones
+    en: solutions
+  respuesta: 2
+pistas:
+- es: ¿Puede Celia estar en la $3$?
+  en: Can Celia be in $3$?
+explicacion:
+  es: 'Celia no puede estar en la $3$, porque Blas no tendría una mayor: está en la $1$. Ana y Blas se
+    reparten la $2$ y la $3$ de dos maneras ([[problema-de-restricciones|problema con restricciones]]).'
+  en: 'Celia cannot be in $3$, because Blas would have no higher one: Celia is in $1$. Ana and Blas share
+    $2$ and $3$ in two ways ([[problema-de-restricciones|constraint problem]]).'

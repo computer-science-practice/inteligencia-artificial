@@ -43,7 +43,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 6. [Búsqueda local y algoritmos genéticos](temario/tema-6/) · [resumen](resumen/tema-6/) · [ejercicios](ejercicios/tema-6/) · [examen](ejercicios/tema-6/examen/)
 7. [Juegos: minimax](temario/tema-7/) · [resumen](resumen/tema-7/) · [ejercicios](ejercicios/tema-7/) · [examen](ejercicios/tema-7/examen/)
 8. [Poda alfa-beta y juegos con azar](temario/tema-8/) · [resumen](resumen/tema-8/) · [ejercicios](ejercicios/tema-8/) · [examen](ejercicios/tema-8/examen/)
-9. Problemas con restricciones
+9. [Problemas con restricciones](temario/tema-9/) · [resumen](resumen/tema-9/) · [ejercicios](ejercicios/tema-9/) · [examen](ejercicios/tema-9/examen/)
 10. Planificación
 
 ### Representar lo que se sabe

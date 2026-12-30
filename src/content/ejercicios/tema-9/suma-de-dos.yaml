@@ -1,0 +1,21 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- problema-de-restricciones
+- consistencia-de-arcos
+enunciado:
+  es: '`A + B = 7`, `A < B`, y los dos van de $1$ a $6$. ¿Qué queda en cada dominio?'
+  en: '`A + B = 7`, `A < B`, and both go from $1$ to $6$. What is left in each domain?'
+columnas:
+- A
+- B
+filas:
+- - ?1, 2, 3
+  - ?4, 5, 6
+casillas: conjunto
+pistas:
+- es: 'Mira las dos reglas a la vez: el valor de `B` es $7 - A$.'
+  en: 'Look at both rules at once: the value of `B` is $7 - A$.'
+explicacion:
+  es: $A < 7 - A$ solo con $A ≤ 3$ ([[consistencia-de-arcos|consistencia de arcos]]).
+  en: $A < 7 - A$ only with $A ≤ 3$ ([[consistencia-de-arcos|arc consistency]]).

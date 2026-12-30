@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- elegir-variable-y-valor
+- grafo-de-restricciones
+enunciado:
+  es: Se colorea un mapa con tres colores y, al empezar, todas las regiones pueden tener los tres. ¿Por
+    cuál conviene empezar?
+  en: A map is coloured with three colours and, at the start, every region can have all three. Which should
+    you start with?
+opciones:
+- texto:
+    es: La primera por orden alfabético
+    en: The first in alphabetical order
+  porque:
+    es: Vale, pero suele costar más.
+    en: It works, but usually costs more.
+- texto:
+    es: La que toca menos regiones
+    en: The one that touches fewest regions
+  porque:
+    es: Esa se puede dejar para el final.
+    en: That one can be left for the end.
+- texto:
+    es: La más grande del mapa
+    en: The largest on the map
+  porque:
+    es: El tamaño no está en el problema.
+    en: Size is not in the problem.
+- texto:
+    es: La que toca más regiones
+    en: The one that touches most regions
+  correcta: true
+  porque:
+    es: Es la que más va a condicionar.
+    en: It is the one that will constrain most.
+pistas:
+- es: Todas empatan en número de valores.
+  en: They all tie in number of values.
+explicacion:
+  es: El desempate es el grado ([[elegir-variable-y-valor|qué variable y qué valor]]).
+  en: The tie is broken by the degree ([[elegir-variable-y-valor|which variable and which value]]).

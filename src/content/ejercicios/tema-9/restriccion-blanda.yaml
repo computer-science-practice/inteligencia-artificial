@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- problema-de-restricciones
+enunciado:
+  es: '"Marta prefiere no trabajar el lunes, pero si hace falta, trabaja". ¿Qué es esto en el problema
+    de los turnos?'
+  en: '"Marta would rather not work on Monday, but will if necessary". What is this in the shifts problem?'
+opciones:
+- texto:
+    es: 'Una preferencia: entre las soluciones, se busca la que más cumple'
+    en: 'A preference: among the solutions, the one meeting most is sought'
+  correcta: true
+  porque:
+    es: No cumplirla no estropea la solución.
+    en: Not meeting it does not spoil the solution.
+- texto:
+    es: Una restricción más, que se añade a las otras como cualquiera
+    en: One more constraint, added to the others like any other
+  porque:
+    es: Podría dejar el problema sin solución.
+    en: It could leave the problem with no solution.
+- texto:
+    es: Una variable nueva, que recibe valor como todas las demás
+    en: A new variable, given a value like all the others
+  porque:
+    es: No hay nada nuevo que decidir.
+    en: There is nothing new to decide.
+- texto:
+    es: Un valor menos en el dominio de los turnos del lunes
+    en: One value fewer in the domain of the Monday shifts
+  porque:
+    es: Eso prohibiría que trabajase.
+    en: That would forbid Marta from working.
+pistas:
+- es: ¿Se puede incumplir?
+  en: Can it be left unmet?
+explicacion:
+  es: Una restricción no admite excepciones; una preferencia, sí ([[problema-de-restricciones|problema
+    con restricciones]]).
+  en: A constraint admits no exceptions; a preference does ([[problema-de-restricciones|constraint problem]]).

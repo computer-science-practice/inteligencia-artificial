@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- problema-de-restricciones
+enunciado:
+  es: En el problema de las ocho reinas se pone una variable por columna, y su valor es la fila. ¿Qué
+    restricción ya no hace falta escribir?
+  en: In the eight queens problem there is one variable per column, and its value is the row. Which constraint
+    no longer needs writing?
+opciones:
+- texto:
+    es: Que no haya dos en la misma columna
+    en: That no two are in the same column
+  correcta: true
+  porque:
+    es: Cada columna tiene una sola variable.
+    en: Each column has a single variable.
+- texto:
+    es: Que no haya dos en la misma diagonal
+    en: That no two are on the same diagonal
+  porque:
+    es: Hay que comprobarlo.
+    en: It has to be checked.
+- texto:
+    es: Que no haya dos en la misma fila
+    en: That no two are in the same row
+  porque:
+    es: Dos variables podrían valer lo mismo.
+    en: Two variables could have the same value.
+- texto:
+    es: 'Ninguna: hay que escribirlas todas'
+    en: 'None: they all have to be written'
+  porque:
+    es: Una sale gratis.
+    en: One comes for free.
+pistas:
+- es: ¿Qué no puede pasar nunca con esas variables?
+  en: What can never happen with those variables?
+explicacion:
+  es: Una buena elección de variables ahorra reglas ([[problema-de-restricciones|problema con restricciones]]).
+  en: A good choice of variables saves rules ([[problema-de-restricciones|constraint problem]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- minimos-conflictos
+enunciado:
+  es: El horario de $200$ clases ya está hecho y, el día antes, se cierra un aula. ¿Qué método encaja
+    mejor?
+  en: The timetable for $200$ classes is already made and, the day before, a classroom is closed. Which
+    method fits best?
+opciones:
+- texto:
+    es: Mínimos conflictos, partiendo del horario actual
+    en: Min-conflicts, starting from the current timetable
+  correcta: true
+  porque:
+    es: Cambia pocas clases.
+    en: It changes few classes.
+- texto:
+    es: Probar todas las asignaciones, una por una
+    en: Trying every assignment, one by one
+  porque:
+    es: Hay demasiadas.
+    en: There are too many.
+- texto:
+    es: Vuelta atrás desde cero, por orden alfabético
+    en: Backtracking from scratch, in alphabetical order
+  porque:
+    es: Puede salir un horario del todo distinto.
+    en: A completely different timetable may come out.
+- texto:
+    es: AC-3 sobre los dominios, sin buscar después
+    en: AC-3 on the domains, with no search afterwards
+  porque:
+    es: Rara vez basta para resolverlo.
+    en: It is rarely enough to solve it.
+pistas:
+- es: Interesa molestar a poca gente.
+  en: You want to bother few people.
+explicacion:
+  es: Repara solo lo que ha quedado roto ([[minimos-conflictos|mínimos conflictos]]).
+  en: It repairs only what has been broken ([[minimos-conflictos|min-conflicts]]).

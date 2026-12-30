@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- consistencia-de-arcos
+- grafo-de-restricciones
+enunciado:
+  es: Un grafo de restricciones tiene $7$ aristas. ¿Con cuántos arcos empieza la cola de AC-3?
+  en: A constraint graph has $7$ edges. How many arcs does the AC-3 queue start with?
+casillas:
+- respuesta: 14
+explicacion:
+  es: 'Dos por arista, uno en cada sentido: $2 · 7 = 14$ ([[consistencia-de-arcos|consistencia de arcos]]).'
+  en: 'Two per edge, one in each direction: $2 · 7 = 14$ ([[consistencia-de-arcos|arc consistency]]).'

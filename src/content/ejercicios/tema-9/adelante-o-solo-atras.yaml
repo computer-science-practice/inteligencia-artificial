@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- comprobacion-hacia-delante
+- vuelta-atras
+enunciado:
+  es: ¿Qué diferencia hay entre las soluciones que encuentra la vuelta atrás con y sin comprobación hacia
+    delante, si usan el mismo orden?
+  en: What is the difference between the solutions found by backtracking with and without forward checking,
+    if they use the same order?
+opciones:
+- texto:
+    es: Con ella se puede perder alguna solución
+    en: With it some solution may be lost
+  porque:
+    es: Un valor quitado choca seguro.
+    en: A removed value certainly clashes.
+- texto:
+    es: Con ella la solución es de menor coste
+    en: With it the solution has a lower cost
+  porque:
+    es: Aquí no hay costes.
+    en: There are no costs here.
+- texto:
+    es: Sin ella puede salir una que rompe reglas
+    en: Without it one that breaks rules may come out
+  porque:
+    es: Cada valor se comprueba al ponerlo.
+    en: Each value is checked when it is set.
+- texto:
+    es: 'Ninguna: es la misma, con menos pruebas'
+    en: 'None: it is the same one, with fewer tries'
+  correcta: true
+  porque:
+    es: Solo descarta lo que iba a fallar.
+    en: It only discards what was going to fail.
+pistas:
+- es: ¿Quita alguna vez un valor que podría servir?
+  en: Does it ever remove a value that could work?
+explicacion:
+  es: Cambia cuándo se descubre el fallo, no el resultado ([[comprobacion-hacia-delante|comprobación hacia
+    delante]]).
+  en: It changes when the failure is discovered, not the result ([[comprobacion-hacia-delante|forward
+    checking]]).

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- consistencia-de-arcos
+enunciado:
+  es: '`A`, `B` y `C` tienen que ser distintas dos a dos. Los dominios son $1$ para `A`; $1$ y $2$ para
+    `B`, y $1$, $2$ y $3$ para `C`. ¿Cuánto vale `C` tras AC-3?'
+  en: '`A`, `B` and `C` must be pairwise different. The domains are $1$ for `A`; $1$ and $2$ for `B`,
+    and $1$, $2$ and $3$ for `C`. What is `C` after AC-3?'
+casillas:
+- respuesta: 3
+pistas:
+- es: Empieza por la que solo tiene un valor.
+  en: Start with the one that has a single value.
+explicacion:
+  es: '`A = 1` quita el $1$ de `B`, que queda en $2$, y los dos se quitan de `C` ([[consistencia-de-arcos|consistencia
+    de arcos]]).'
+  en: '`A = 1` removes $1$ from `B`, which is left with $2$, and both are removed from `C` ([[consistencia-de-arcos|arc
+    consistency]]).'

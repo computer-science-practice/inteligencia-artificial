@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comprobacion-hacia-delante
+- elegir-variable-y-valor
+enunciado:
+  es: ¿En qué problema se nota **menos** la comprobación hacia delante?
+  en: In which problem does forward checking make the **least** difference?
+opciones:
+- texto:
+    es: Un sudoku con pocas casillas ya escritas
+    en: A sudoku with few cells already filled in
+  porque:
+    es: Cada casilla limita a otras $20$.
+    en: Each cell limits another $20$.
+- texto:
+    es: Muchos valores, pocas restricciones y muchas soluciones
+    en: Many values, few constraints and many solutions
+  correcta: true
+  porque:
+    es: Casi cualquier valor sirve.
+    en: Almost any value works.
+- texto:
+    es: Un problema sin solución, que hay que recorrer entero
+    en: A problem with no solution, which has to be gone through in full
+  porque:
+    es: Cada corte ahorra mucho.
+    en: Each cut saves a lot.
+- texto:
+    es: Pocos valores y casi todas las variables unidas
+    en: Few values and almost all the variables joined
+  porque:
+    es: Los dominios se vacían enseguida.
+    en: Domains empty right away.
+pistas:
+- es: ¿Cuándo hay pocos fallos que adelantar?
+  en: When are there few failures to bring forward?
+explicacion:
+  es: Si casi nunca se falla, mirar delante solo es trabajo de más ([[comprobacion-hacia-delante|comprobación
+    hacia delante]]).
+  en: If you hardly ever fail, looking ahead is just extra work ([[comprobacion-hacia-delante|forward
+    checking]]).

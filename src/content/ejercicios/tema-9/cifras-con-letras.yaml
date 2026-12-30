@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- problema-de-restricciones
+- vuelta-atras
+enunciado:
+  es: Cada letra es una cifra **distinta** de $1$ a $9$, con `A + B = C`, `B + B = D` y `D + A = 9`. ¿Cuántas
+    soluciones hay?
+  en: Each letter is a **different** digit from $1$ to $9$, with `A + B = C`, `B + B = D` and `D + A =
+    9`. How many solutions are there?
+casillas:
+- respuesta: 3
+pistas:
+- es: 'Elige la variable que lo decide todo: con `B` ya se sabe `D`, y con `D`, `A`.'
+  en: 'Choose the variable that decides everything: with `B` you know `D`, and with `D`, `A`.'
+- es: No olvides que las cuatro tienen que ser distintas.
+  en: Do not forget that all four must be different.
+explicacion:
+  es: '`B = 1`: `D = 2`, `A = 7`, `C = 8`. `B = 2`: `D = 4`, `A = 5`, `C = 7`. `B = 3`: `A = 3`, repetida.
+    `B = 4`: `D = 8`, `A = 1`, `C = 5`. Son $3$ ([[problema-de-restricciones|problema con restricciones]]).'
+  en: '`B = 1`: `D = 2`, `A = 7`, `C = 8`. `B = 2`: `D = 4`, `A = 5`, `C = 7`. `B = 3`: `A = 3`, repeated.
+    `B = 4`: `D = 8`, `A = 1`, `C = 5`. That makes $3$ ([[problema-de-restricciones|constraint problem]]).'

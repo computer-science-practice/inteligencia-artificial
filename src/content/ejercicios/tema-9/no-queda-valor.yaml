@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vuelta-atras
+enunciado:
+  es: En la vuelta atrás, ningún valor de la variable actual sirve. ¿Qué se hace?
+  en: In backtracking, no value of the current variable works. What is done?
+opciones:
+- texto:
+    es: Decir que no hay solución
+    en: Say that there is no solution
+  porque:
+    es: Solo si falla también la primera.
+    en: Only if the first one fails too.
+- texto:
+    es: Pasar a la siguiente variable
+    en: Move on to the next variable
+  porque:
+    es: Se quedaría una sin valor.
+    en: One would be left without a value.
+- texto:
+    es: Cambiar el valor de la anterior
+    en: Change the value of the previous one
+  correcta: true
+  porque:
+    es: Por eso se llama vuelta atrás.
+    en: That is why it is called backtracking.
+- texto:
+    es: Empezar otra vez desde cero
+    en: Start again from scratch
+  porque:
+    es: Se conserva lo de más arriba.
+    en: What is above is kept.
+explicacion:
+  es: Se deshace lo último ([[vuelta-atras|vuelta atrás]]).
+  en: The last thing is undone ([[vuelta-atras|backtracking]]).
