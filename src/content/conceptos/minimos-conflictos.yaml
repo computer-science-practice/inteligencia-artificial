@@ -1,0 +1,6 @@
+nombre: { es: "Mínimos conflictos", en: "Min-conflicts" }
+tipo: metodo
+definicion:
+  es: "Búsqueda local: de una asignación completa, se elige una variable en conflicto y se le da el valor que rompe menos restricciones, hasta que no quede ningún conflicto."
+  en: "Local search: from a complete assignment, a variable in conflict is chosen and given the value that breaks fewest constraints, until no conflict is left."
+relacionados: [busqueda-local, problema-de-restricciones]

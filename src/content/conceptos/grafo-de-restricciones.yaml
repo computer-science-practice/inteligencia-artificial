@@ -1,0 +1,6 @@
+nombre: { es: "Grafo de restricciones", en: "Constraint graph" }
+tipo: definicion
+definicion:
+  es: "Grafo con un vértice por variable y una arista entre las dos que comparten una restricción."
+  en: "Graph with one vertex per variable and an edge between any two that share a constraint."
+relacionados: [problema-de-restricciones, { id: grafos/coloracion, nombre: { es: "coloración", en: "colouring" } }]

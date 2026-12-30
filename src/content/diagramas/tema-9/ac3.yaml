@@ -1,0 +1,123 @@
+tipo: recorrido
+descripcion: AC-3 con A antes que B y B antes que C|AC-3 with A before B and B before C
+columnas:
+- Arco|Arc
+- Se quita|Removed
+- Queda|Left
+pasos:
+- figura:
+    tipo: mapa
+    vertices:
+      A:
+      - 0
+      - 0
+      B:
+      - 1.6
+      - 0
+      C:
+      - 3.2
+      - 0
+    aristas: A-B B-C
+    etiquetas:
+      A: 10 11
+      B: 10 11 12
+      C: 10 11 12
+    marcar: A
+  fila:
+  - A → B
+  - '12'
+  - 10 11
+  texto: 'Se quita $12$ de `A`: sin pareja en `B`.|$12$ is removed from `A`: no partner in `B`.'
+- figura:
+    tipo: mapa
+    vertices:
+      A:
+      - 0
+      - 0
+      B:
+      - 1.6
+      - 0
+      C:
+      - 3.2
+      - 0
+    aristas: A-B B-C
+    etiquetas:
+      A: 10 11
+      B: 11 12
+      C: 10 11 12
+    marcar: B
+  fila:
+  - B → A
+  - '10'
+  - 11 12
+  texto: 'Se quita $10$ de `B`: sin pareja en `A`.|$10$ is removed from `B`: no partner in `A`.'
+- figura:
+    tipo: mapa
+    vertices:
+      A:
+      - 0
+      - 0
+      B:
+      - 1.6
+      - 0
+      C:
+      - 3.2
+      - 0
+    aristas: A-B B-C
+    etiquetas:
+      A: 10 11
+      B: '11'
+      C: 10 11 12
+    marcar: B
+  fila:
+  - B → C
+  - '12'
+  - '11'
+  texto: 'Se quita $12$ de `B`: sin pareja en `C`.|$12$ is removed from `B`: no partner in `C`.'
+- figura:
+    tipo: mapa
+    vertices:
+      A:
+      - 0
+      - 0
+      B:
+      - 1.6
+      - 0
+      C:
+      - 3.2
+      - 0
+    aristas: A-B B-C
+    etiquetas:
+      A: 10 11
+      B: '11'
+      C: '12'
+    marcar: C
+  fila:
+  - C → B
+  - 10 11
+  - '12'
+  texto: 'Se quita $10$ y $11$ de `C`: sin pareja en `B`.|$10$ and $11$ is removed from `C`: no partner
+    in `B`.'
+- figura:
+    tipo: mapa
+    vertices:
+      A:
+      - 0
+      - 0
+      B:
+      - 1.6
+      - 0
+      C:
+      - 3.2
+      - 0
+    aristas: A-B B-C
+    etiquetas:
+      A: '10'
+      B: '11'
+      C: '12'
+    marcar: A
+  fila:
+  - A → B
+  - '11'
+  - '10'
+  texto: 'Se quita $11$ de `A`: sin pareja en `B`.|$11$ is removed from `A`: no partner in `B`.'

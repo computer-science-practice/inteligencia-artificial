@@ -1,0 +1,10 @@
+nombre: { es: "Qué variable y qué valor", en: "Which variable and which value" }
+tipo: regla
+definicion:
+  es: "Primero la variable con menos valores posibles y, si empatan, la que tiene más vecinas sin valor. De sus valores, primero el que menos quita a las vecinas."
+  en: "First the variable with fewest possible values and, if they tie, the one with most neighbours without a value. Of its values, first the one that removes least from the neighbours."
+alias: { es: ["MRV", "grado", "valor menos restrictivo"], en: ["MRV", "degree", "least constraining value"] }
+relacionados: [vuelta-atras, comprobacion-hacia-delante]
+errores:
+  - es: "Empezar por la variable más fácil: el fallo se descubre tarde."
+    en: "Starting with the easiest variable: the failure is discovered late."

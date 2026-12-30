@@ -1,0 +1,10 @@
+nombre: { es: "Vuelta atrás", en: "Backtracking" }
+tipo: metodo
+definicion:
+  es: "Búsqueda en profundidad que da valor a una variable cada vez. Si ningún valor sirve, vuelve a la variable anterior y se lo cambia."
+  en: "Depth-first search that gives a value to one variable at a time. If no value works, it goes back to the previous variable and changes its value."
+alias: { es: ["Backtracking"], en: ["Backtracking search"] }
+relacionados: [problema-de-restricciones, comprobacion-hacia-delante, busqueda-en-profundidad]
+errores:
+  - es: "Volver al principio del todo: solo se vuelve a la variable anterior."
+    en: "Going back to the very beginning: you only go back to the previous variable."

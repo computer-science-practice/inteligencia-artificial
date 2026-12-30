@@ -1,0 +1,10 @@
+nombre: { es: "Problema de satisfacción de restricciones", en: "Constraint satisfaction problem" }
+tipo: definicion
+definicion:
+  es: "Unas variables, un dominio de valores para cada una y unas restricciones sobre qué combinaciones se permiten. Una solución da valor a todas sin romper ninguna."
+  en: "Some variables, a domain of values for each one and some constraints on which combinations are allowed. A solution gives them all a value without breaking any."
+ejemplo:
+  es: "Un sudoku: una variable por casilla, dominio del 1 al 9 y restricciones de \"todas distintas\"."
+  en: "A sudoku: one variable per cell, domain from 1 to 9 and \"all different\" constraints."
+alias: { es: ["CSP", "variables", "dominio", "restricciones"], en: ["CSP", "variables", "domain", "constraints"] }
+relacionados: [vuelta-atras, grafo-de-restricciones]

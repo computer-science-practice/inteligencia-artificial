@@ -1,0 +1,10 @@
+nombre: { es: "Comprobación hacia delante", en: "Forward checking" }
+tipo: metodo
+definicion:
+  es: "Cada vez que una variable recibe un valor, se quitan de los dominios de sus vecinas sin valor los que ya no sirven. Si una se queda sin ninguno, ese valor se descarta."
+  en: "Each time a variable gets a value, those that no longer work are removed from the domains of its neighbours without a value. If one is left with none, that value is discarded."
+alias: { es: ["Forward checking"], en: ["Look-ahead"] }
+relacionados: [vuelta-atras, consistencia-de-arcos]
+errores:
+  - es: "Quitar valores también a variables que no son vecinas."
+    en: "Removing values from variables that are not neighbours too."

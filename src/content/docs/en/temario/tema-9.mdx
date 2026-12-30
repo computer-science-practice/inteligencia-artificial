@@ -1,0 +1,190 @@
+---
+title: 'Topic 9. Constraint satisfaction problems'
+description: 'Timetables, shifts and assignments: values are chosen for some variables without breaking any rule, and what cannot work out is discarded early.'
+sidebar:
+  label: '9. Constraint satisfaction problems'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+There are five guided tours tomorrow: Authors, Boats, Ceramics, Drawings and sculpture (Escultura, in Spanish, so its letter is `E`). They can start at $10$, $11$ or $12$. Tilo has to draw up the timetable, but some tours use the same room or the same guide and cannot coincide. Besides, the sculpture room closes at $12$: that tour can only be at $10$ or $11$.
+
+In the previous topics a state was a closed box: all you knew was whether it was the goal. Here you look **inside**: it is made of pieces, and each rule talks about a few of them. That lets you discard a huge amount at once.
+
+## Variables, domains and constraints
+
+<Explica concepto="problema-de-restricciones">
+
+A **constraint satisfaction problem** (CSP) has:
+
+- some **variables**: what has to be decided;
+- a **domain** for each one: the values it can take;
+- some **constraints**: which combinations of values are allowed.
+
+An assignment is **consistent** if it breaks no constraint, and **complete** if every variable has a value. A **solution** is both.
+
+</Explica>
+
+At the museum:
+
+- variables: `A`, `B`, `C`, `D` and `E`, the time of each tour;
+- domains: $\lbrace 10, 11, 12\rbrace $, except that of `E`, which is $\lbrace 10, 11\rbrace $;
+- constraints: `A ≠ B`, `A ≠ C`, `B ≠ C`, `B ≠ E`, `C ≠ D`, `C ≠ E` and `D ≠ E`.
+
+A constraint can involve a single variable (`E` cannot be $12$), two (`A ≠ B`, `A < B`) or many ("all different"). Those with one are applied at the start: just remove values from the domain, as we have done with `E`.
+
+<Explica concepto="grafo-de-restricciones">
+
+If the constraints involve two variables, they are drawn in a **constraint graph**: one vertex per variable and an edge between any two that share a constraint. Two joined variables are **neighbours**.
+
+</Explica>
+
+<Diagrama nombre="tema-9/visitas" />
+
+When all the constraints are "different from", the problem is [colouring a graph](https://computer-science-practice.github.io/grafos/en/temario/tema-11/): each time is a colour.
+
+How many complete assignments are there? $3 · 3 · 3 · 3 · 2 = 162$. With $n$ variables and $d$ values each there are $d^n$: with $30$ tours and $3$ times, more than $200$ trillion. They cannot all be tried.
+
+## Backtracking
+
+You do not need to finish an assignment to know it is bad. If `A` and `B` are both at $10$, it makes no difference what is done with the others.
+
+<Explica concepto="vuelta-atras">
+
+**Backtracking** is a depth-first search that gives a value to **one variable at a time**:
+
+1. a variable without a value is chosen;
+2. a value from its domain is tried; if it clashes with a variable that already has one, the next is tried;
+3. if one works, move on to another variable;
+4. if none works, go **back** to the previous variable and change its value.
+
+</Explica>
+
+With the variables in alphabetical order and the times from lowest to highest:
+
+<Recorrido nombre="tema-9/vuelta-atras" />
+
+$11$ values have been tried instead of going through the $162$ assignments, and only once was it necessary to go back.
+
+The order of the variables does not change **which** solutions there are: deciding `A` first or `B` first makes no difference. That is why it is enough to look at one variable per level.
+
+## Looking ahead
+
+In that run, the failure could be seen coming. With `B` at $11$, only $10$ was left for `E`. Even so, $10$ was given to `D`, and the clash was not discovered until `E` was reached.
+
+<Explica concepto="comprobacion-hacia-delante">
+
+**Forward checking** removes, each time a variable gets a value, those that no longer work from the domains of its neighbours without a value. If any of them is left with **none**, that value is discarded on the spot.
+
+</Explica>
+
+<Recorrido nombre="tema-9/hacia-delante" />
+
+Now there are $6$ tries and no going back.
+
+## Which variable and which value
+
+So far the order was alphabetical. You can choose better.
+
+<Explica concepto="elegir-variable-y-valor">
+
+- **Which variable:** the one with the **fewest** possible values. If it is going to fail, let it fail as soon as possible.
+- **If they tie:** the one with most neighbours **without a value** (the one with the highest **degree**).
+- **Which value:** the one that **removes least** from the neighbours. It is best to leave room for the others.
+
+</Explica>
+
+They look like opposites, but they are not. You have to go through **all** the variables, so it pays to start with the hard ones. On the other hand, **one** value that works is enough, so it pays to start with the most promising.
+
+At the museum you start with `E`, which only has two times. With `E` at $10$, `B`, `C` and `D` have two left and `A`, three. Of the three that tie, `C` wins: it has three neighbours without a value (`A`, `B` and `D`), and the others have two or one.
+
+This reaches the solution with $5$ tries: none fails.
+
+In Python, backtracking with forward checking, starting with the variable with fewest values, takes few lines:
+
+```python
+neighbours = {"A": "BC", "B": "ACE", "C": "ABDE",
+           "D": "CE", "E": "BCD"}
+domains = {v: [10, 11, 12] for v in neighbours}
+domains["E"] = [10, 11]
+
+def solve(done, possible):
+    free = [v for v in neighbours if v not in done]
+    if not free:
+        return done
+    # the one with fewest values
+    tightest = min(free, key=lambda v: len(possible[v]))
+    for value in possible[tightest]:
+        # domain without clashes
+        left = {v: [x for x in possible[v] if x != value]
+                  if v in neighbours[tightest] else possible[v]
+                  for v in free if v != tightest}
+        if all(left.values()):
+            solution = solve({**done, tightest: value}, left)
+            if solution:
+                return solution
+    return None
+
+print(solve({}, domains))
+```
+
+```text
+{'E': 10, 'B': 11, 'C': 12, 'A': 10, 'D': 11}
+```
+
+## Arc consistency
+
+Forward checking only looks at the neighbours of the variable that has just got a value. You can go further: compare the domains **with each other**, even before starting.
+
+<Explica concepto="consistencia-de-arcos">
+
+The arc `X → Y` is **consistent** if each value of `X` has, in the domain of `Y`, one that meets the constraint with it. The values of `X` that do not are removed.
+
+The **AC-3** algorithm repeats this for every arc with a queue. When the domain of `X` changes, the arcs that reach `X` from its other neighbours go back to the queue, because perhaps one of their values has been left without a partner.
+
+</Explica>
+
+The Authors tour has to be before the Boats one, and the Boats one, before the Ceramics one: `A < B` and `B < C`.
+
+<Recorrido nombre="tema-9/ac3" />
+
+Without trying anything, each tour has been left with a single time: it is solved. The last step is the arc `A → B`, which went back to the queue when `B` changed.
+
+It does not always work out so well:
+
+- if a domain is left **empty**, there is no solution;
+- if they are all left with **one** value, that is the solution;
+- if any is left with several, **we do not know**: the search has to go on.
+
+The third case is deceptive. Three tours that all clash with each other and only two times: each arc is consistent, because each time still has the other. And even so, there is no solution.
+
+The two ideas are combined: backtracking and, after each value, AC-3. Each step costs more, but more is discarded.
+
+## Repairing instead of building
+
+It can also be done the other way round, as in the local search of topic 6: start with a complete timetable, even a bad one, and repair it little by little.
+
+<Explica concepto="minimos-conflictos">
+
+The **min-conflicts** method starts from any complete assignment. While it breaks some constraint:
+
+1. a variable in conflict is chosen;
+2. it is given the value with which it breaks the **fewest** constraints.
+
+</Explica>
+
+It works very well when there are many solutions spread around: with a million queens on their board, a few dozen changes are usually enough. It is also useful for touching up an existing timetable when something changes at the last minute. In exchange, it cannot prove that there is **no** solution, and it may go round in circles.
+
+## Tomorrow's timetable
+
+Tilo puts up the timetable: sculpture at $10$, Ceramics at $11$, Boats at $12$, Authors at $10$ and Drawings at $12$. "And what if Ceramics had to be at $12$?" someone asks. No problem either: four timetables meet the rules, and in two of them Ceramics is at $12$.
+
+## To practise
+
+- Find by hand the four timetables that meet all the constraints.
+- Remove $10$ from the domain of `E`. What can be deduced about `B`, `C` and `D` without trying anything?
+- Is a sudoku a CSP? State its variables, its domains and its constraints.
+- Write a problem with four variables in which AC-3 removes nothing and there is no solution.

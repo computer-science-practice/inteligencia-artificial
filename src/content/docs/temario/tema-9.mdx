@@ -1,0 +1,199 @@
+---
+title: 'Tema 9. Problemas con restricciones'
+description: 'Horarios, turnos y repartos: se eligen valores para unas variables sin romper ninguna regla, y se descarta pronto lo que no puede salir bien.'
+sidebar:
+  label: '9. Problemas con restricciones'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+Mañana hay cinco visitas guiadas: Autores, Barcos, Cerámica, Dibujos y Escultura. Pueden empezar a las $10$, a las $11$ o a las $12$. Tilo tiene que hacer el horario, pero algunas visitas usan la misma sala o el mismo guía y no pueden coincidir. Además, la sala de Escultura cierra a las $12$: esa visita solo puede ser a las $10$ o a las $11$.
+
+En los temas anteriores un estado era una caja cerrada: solo se sabía si era la meta. Aquí se ve **por dentro**: está hecho de piezas, y cada regla habla de unas pocas. Eso permite descartar muchísimo de una vez.
+
+## Variables, dominios y restricciones
+
+<Explica concepto="problema-de-restricciones">
+
+Un **problema de satisfacción de restricciones** (CSP, por sus siglas en inglés) tiene:
+
+- unas **variables**: lo que hay que decidir;
+- un **dominio** para cada una: los valores que puede tomar;
+- unas **restricciones**: qué combinaciones de valores se permiten.
+
+Una asignación es **consistente** si no rompe ninguna restricción, y **completa** si todas las variables tienen valor. Una **solución** es las dos cosas.
+
+</Explica>
+
+En el museo:
+
+- variables: `A`, `B`, `C`, `D` y `E`, la hora de cada visita;
+- dominios: $\lbrace 10, 11, 12\rbrace $, salvo el de `E`, que es $\lbrace 10, 11\rbrace $;
+- restricciones: `A ≠ B`, `A ≠ C`, `B ≠ C`, `B ≠ E`, `C ≠ D`, `C ≠ E` y `D ≠ E`.
+
+Una restricción puede ser de una sola variable (`E` no puede ser $12$), de dos (`A ≠ B`, `A < B`) o de muchas ("todas distintas"). Las de una se aplican al empezar: basta con quitar valores del dominio, como hemos hecho con `E`.
+
+<Explica concepto="grafo-de-restricciones">
+
+Si las restricciones son de dos variables, se dibujan en un **grafo de restricciones**: un vértice por variable y una arista entre las dos que comparten una restricción. Dos variables unidas son **vecinas**.
+
+</Explica>
+
+<Diagrama nombre="tema-9/visitas" />
+
+
+Cuando las restricciones son todas "distinto de", el problema es el de [colorear un grafo](https://computer-science-practice.github.io/grafos/temario/tema-11/): cada hora es un color.
+
+¿Cuántas asignaciones completas hay? $3 · 3 · 3 · 3 · 2 = 162$. Con $n$ variables y $d$ valores en cada una son $d^n$: con $30$ visitas y $3$ horas, más de $200$ billones. No se pueden probar todas.
+
+
+## Vuelta atrás
+
+No hace falta terminar una asignación para saber que es mala. Si `A` y `B` son las dos a las $10$, da igual lo que se haga con las demás.
+
+<Explica concepto="vuelta-atras">
+
+La **vuelta atrás** (*backtracking*) es una búsqueda en profundidad que da valor a **una variable cada vez**:
+
+1. se elige una variable sin valor;
+2. se prueba un valor de su dominio; si choca con alguna que ya lo tiene, se prueba el siguiente;
+3. si uno sirve, se pasa a otra variable;
+4. si no sirve ninguno, se **vuelve** a la variable anterior y se le cambia el valor.
+
+</Explica>
+
+Con las variables por orden alfabético y las horas de menor a mayor:
+
+<Recorrido nombre="tema-9/vuelta-atras" />
+
+Se han probado $11$ valores en lugar de ir por las $162$ asignaciones, y solo ha habido que volver atrás una vez.
+
+El orden de las variables no cambia **qué** soluciones hay: da igual decidir primero `A` o primero `B`. Por eso basta con mirar una variable en cada nivel.
+
+
+## Mirar hacia delante
+
+En el recorrido, el fallo se veía venir. Con `B` a las $11$, a `E` ya solo le quedaban las $10$. Aun así se le dieron las $10$ a `D`, y el choque no se descubrió hasta llegar a `E`.
+
+<Explica concepto="comprobacion-hacia-delante">
+
+La **comprobación hacia delante** (*forward checking*) quita, cada vez que una variable recibe un valor, los que ya no sirven en los dominios de sus vecinas sin valor. Si alguna se queda **sin ninguno**, ese valor se descarta en el acto.
+
+</Explica>
+
+<Recorrido nombre="tema-9/hacia-delante" />
+
+Ahora son $6$ pruebas y ninguna vuelta atrás.
+
+
+## Qué variable y qué valor
+
+Hasta ahora el orden era alfabético. Se puede elegir mejor.
+
+<Explica concepto="elegir-variable-y-valor">
+
+- **Qué variable:** la que tiene **menos valores** posibles. Si va a fallar, que falle cuanto antes.
+- **Si empatan:** la que tiene más vecinas **sin valor** (la de mayor **grado**).
+- **Qué valor:** el que **menos quita** a las vecinas. Conviene dejar sitio a las demás.
+
+</Explica>
+
+Parecen contrarias, pero no lo son. Hay que pasar por **todas** las variables, así que interesa empezar por las difíciles. En cambio, basta con **un** valor que sirva, así que interesa empezar por el más prometedor.
+
+En el museo se empieza por `E`, que solo tiene dos horas. Con `E` a las $10$, a `B`, `C` y `D` les quedan dos y a `A`, tres. Entre las tres empatadas gana `C`: tiene tres vecinas sin valor (`A`, `B` y `D`), y las otras tienen dos o una.
+
+Así se llega a la solución con $5$ pruebas: ninguna falla.
+
+
+En Python, la vuelta atrás con comprobación hacia delante y empezando por la que menos valores tiene ocupa pocas líneas:
+
+```python
+vecinas = {"A": "BC", "B": "ACE", "C": "ABDE",
+           "D": "CE", "E": "BCD"}
+dominios = {v: [10, 11, 12] for v in vecinas}
+dominios["E"] = [10, 11]
+
+def resuelve(hechas, posibles):
+    libres = [v for v in vecinas if v not in hechas]
+    if not libres:
+        return hechas
+    # la que menos valores tiene
+    sola = min(libres, key=lambda v: len(posibles[v]))
+    for valor in posibles[sola]:
+        # dominio sin lo que choca
+        quedan = {v: [x for x in posibles[v] if x != valor]
+                  if v in vecinas[sola] else posibles[v]
+                  for v in libres if v != sola}
+        if all(quedan.values()):
+            solucion = resuelve({**hechas, sola: valor}, quedan)
+            if solucion:
+                return solucion
+    return None
+
+print(resuelve({}, dominios))
+```
+
+```text
+{'E': 10, 'B': 11, 'C': 12, 'A': 10, 'D': 11}
+```
+
+
+## Consistencia de arcos
+
+La comprobación hacia delante solo mira a las vecinas de la que acaba de recibir valor. Se puede ir más lejos: comparar los dominios **entre sí**, incluso antes de empezar.
+
+<Explica concepto="consistencia-de-arcos">
+
+El arco `X → Y` es **consistente** si cada valor de `X` tiene en el dominio de `Y` alguno que cumpla con él la restricción. Los valores de `X` que no lo tienen se quitan.
+
+El algoritmo **AC-3** repite esto para todos los arcos con una cola. Cuando el dominio de `X` cambia, vuelven a la cola los arcos que llegan a `X` desde sus otras vecinas, porque quizá alguno de sus valores se ha quedado sin pareja.
+
+</Explica>
+
+La visita de Autores tiene que ser antes que la de Barcos, y la de Barcos, antes que la de Cerámica: `A < B` y `B < C`.
+
+<Recorrido nombre="tema-9/ac3" />
+
+Sin probar nada, cada visita se ha quedado con una sola hora: está resuelto. El último paso es el arco `A → B`, que ha vuelto a la cola al cambiar `B`.
+
+
+No siempre sale tan bien:
+
+- si algún dominio queda **vacío**, no hay solución;
+- si todos quedan con **un** valor, esa es la solución;
+- si queda alguno con varios, **no se sabe**: hay que seguir buscando.
+
+El tercer caso engaña. Tres visitas que chocan todas con todas y solo dos horas: cada arco es consistente, porque a cada hora le queda la otra. Y aun así, no hay solución.
+
+
+Las dos ideas se juntan: vuelta atrás y, después de cada valor, AC-3. Cuesta más en cada paso, pero descarta más.
+
+## Arreglar en lugar de construir
+
+También se puede hacer al revés, como en la búsqueda local del tema 6: empezar con un horario completo, aunque sea malo, e ir arreglándolo.
+
+<Explica concepto="minimos-conflictos">
+
+El método de **mínimos conflictos** parte de una asignación completa cualquiera. Mientras rompa alguna restricción:
+
+1. se elige una variable que esté en conflicto;
+2. se le da el valor con el que rompe **menos** restricciones.
+
+</Explica>
+
+Va muy bien cuando hay muchas soluciones repartidas: con un millón de reinas en su tablero, suelen bastar unas decenas de cambios. También sirve para retocar un horario ya hecho cuando algo cambia a última hora. A cambio, no puede demostrar que **no** hay solución, y se puede quedar dando vueltas.
+
+## El horario de mañana
+
+Tilo cuelga el horario: Escultura a las $10$, Cerámica a las $11$, Barcos a las $12$, Autores a las $10$ y Dibujos a las $12$. "¿Y si Cerámica tuviera que ser a las $12$?", pregunta alguien. Tampoco pasa nada: hay cuatro horarios que cumplen, y en dos de ellos Cerámica es a las $12$.
+
+
+## Para practicar
+
+- Busca a mano los cuatro horarios que cumplen todas las restricciones.
+- Quita las $10$ del dominio de `E`. ¿Qué se puede deducir de `B`, `C` y `D` sin probar nada?
+- ¿Es un CSP un sudoku? Di sus variables, sus dominios y sus restricciones.
+- Escribe un problema con cuatro variables en el que AC-3 no quite nada y no haya solución.

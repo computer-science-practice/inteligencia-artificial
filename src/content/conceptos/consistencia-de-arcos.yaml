@@ -1,0 +1,9 @@
+nombre: { es: "Consistencia de arcos y AC-3", en: "Arc consistency and AC-3" }
+tipo: metodo
+definicion:
+  es: "Un arco X → Y es consistente si cada valor de X tiene alguno en Y que cumple la restricción con él. AC-3 quita los que no lo tienen y, si X cambia, vuelve a mirar los arcos que llegan a X."
+  en: "An arc X → Y is consistent if each value of X has one in Y that meets the constraint with it. AC-3 removes those that do not and, if X changes, looks again at the arcs that reach X."
+relacionados: [comprobacion-hacia-delante, problema-de-restricciones]
+errores:
+  - es: "Creer que, si no queda ningún dominio vacío, hay solución: puede que no."
+    en: "Believing that, if no domain is left empty, there is a solution: there may not be."
