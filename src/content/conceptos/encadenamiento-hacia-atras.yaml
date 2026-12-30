@@ -1,0 +1,6 @@
+nombre: { es: "Encadenamiento hacia atrás", en: "Backward chaining" }
+tipo: metodo
+definicion:
+  es: "Sale de una meta, busca una regla que la concluya y toma sus condiciones como metas nuevas, hasta llegar a hechos."
+  en: "It leaves from a goal, finds a rule that concludes it and takes its conditions as new goals, until it reaches facts."
+relacionados: [encadenamiento-hacia-delante, busqueda-hacia-atras, { id: logica/resolucion-de-prolog, nombre: { es: "resolución de Prolog", en: "Prolog resolution" } }]

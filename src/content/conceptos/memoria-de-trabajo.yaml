@@ -1,0 +1,10 @@
+nombre: { es: "Partes de un sistema de reglas", en: "Parts of a rule-based system" }
+tipo: definicion
+definicion:
+  es: "La base de reglas guarda lo que se sabe siempre; la memoria de trabajo, los hechos del caso y los que se deducen; el motor de inferencia elige qué regla usar."
+  en: "The rule base stores what is always known; the working memory, the facts of the case and those deduced; the inference engine chooses which rule to use."
+alias: { es: ["Memoria de trabajo", "base de reglas"], en: ["Working memory", "rule base"] }
+relacionados: [regla-de-produccion, base-de-conocimiento]
+errores:
+  - es: "Guardar en la base de reglas los hechos de un caso concreto."
+    en: "Storing the facts of a particular case in the rule base."

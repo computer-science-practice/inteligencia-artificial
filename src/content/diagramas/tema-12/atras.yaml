@@ -1,0 +1,21 @@
+tipo: arbol
+forma: caja
+raiz:
+  n: sala_3|sala_3
+  x: R5
+  h:
+  - n: animales|animals
+    x: R3
+    h:
+    - n: niños|children
+      marca: true
+    - n: corta|short
+      x: R2
+      h:
+      - n: prisa|hurry
+        marca: true
+  - n: interior|indoors
+    x: R4
+    h:
+    - n: lluvia|rain
+      marca: true

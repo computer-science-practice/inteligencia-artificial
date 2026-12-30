@@ -1,0 +1,7 @@
+nombre: { es: "Regla \"si… entonces…\"", en: "\"If… then…\" rule" }
+tipo: definicion
+definicion:
+  es: "Si se cumplen todas las condiciones, su conclusión pasa a ser un hecho. Cada una se entiende sola y se puede añadir sin tocar las demás."
+  en: "If all its conditions hold, its conclusion becomes a fact. Each one can be understood on its own and added without touching the others."
+alias: { es: ["Regla de producción"], en: ["Production rule"] }
+relacionados: [memoria-de-trabajo, { id: logica/clausula-de-horn, nombre: { es: "cláusula de Horn", en: "Horn clause" } }]

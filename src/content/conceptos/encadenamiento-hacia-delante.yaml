@@ -1,0 +1,6 @@
+nombre: { es: "Encadenamiento hacia delante", en: "Forward chaining" }
+tipo: metodo
+definicion:
+  es: "Sale de los hechos. En cada ciclo usa una regla cuyas condiciones se cumplen y añade su conclusión, hasta que ninguna añade nada."
+  en: "It leaves from the facts. In each cycle it uses a rule whose conditions hold and adds its conclusion, until none adds anything."
+relacionados: [encadenamiento-hacia-atras, conjunto-conflicto]

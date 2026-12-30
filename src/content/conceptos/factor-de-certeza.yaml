@@ -1,0 +1,10 @@
+nombre: { es: "Factor de certeza", en: "Certainty factor" }
+tipo: metodo
+definicion:
+  es: "Número de 0 a 1 que mide cuánto se confía en un hecho o una regla. Con \"y\" vale el menor; al usar la regla se multiplica; dos reglas con la misma conclusión se refuerzan."
+  en: "Number from 0 to 1 that measures how much a fact or a rule is trusted. With \"and\" the lowest counts; when the rule is used you multiply; two rules with the same conclusion reinforce each other."
+formula: "a + b · (1 - a)"
+relacionados: [regla-de-produccion]
+errores:
+  - es: "Tratarlo como una probabilidad, o sumar sin más y pasar de 1."
+    en: "Treating it as a probability, or just adding and going over 1."

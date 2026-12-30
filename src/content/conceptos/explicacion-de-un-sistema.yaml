@@ -1,0 +1,6 @@
+nombre: { es: "Explicación: cómo y por qué", en: "Explanation: how and why" }
+tipo: definicion
+definicion:
+  es: "Un sistema de reglas dice cómo ha llegado a una conclusión, con las reglas usadas, y por qué pregunta algo, con la regla que intenta usar."
+  en: "A rule-based system says how it reached a conclusion, with the rules used, and why it asks something, with the rule it is trying to use."
+relacionados: [encadenamiento-hacia-atras, sistema-experto]

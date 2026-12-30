@@ -1,0 +1,10 @@
+nombre: { es: "Conjunto conflicto y estrategias", en: "Conflict set and strategies" }
+tipo: definicion
+definicion:
+  es: "Las reglas que se pueden usar en un ciclo. Se elige una por orden, por prioridad, por especificidad (más condiciones) o por actualidad (el hecho más nuevo)."
+  en: "The rules that can be used in a cycle. One is chosen by order, by priority, by specificity (most conditions) or by recency (the newest fact)."
+alias: { es: ["Resolución de conflictos", "Rete"], en: ["Conflict resolution", "Rete"] }
+relacionados: [encadenamiento-hacia-delante]
+errores:
+  - es: "Pensar que es un error del sistema: solo quiere decir que hay varias reglas que se pueden usar."
+    en: "Thinking it is a fault in the system: it only means that several rules can be used."

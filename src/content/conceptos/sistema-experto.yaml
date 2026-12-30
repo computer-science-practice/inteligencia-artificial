@@ -1,0 +1,7 @@
+nombre: { es: "Sistema experto", en: "Expert system" }
+tipo: definicion
+definicion:
+  es: "Programa que resuelve problemas de un campo concreto con el saber de sus especialistas, casi siempre en reglas. Sacar y ordenar ese saber es la ingeniería del conocimiento."
+  en: "Program that solves problems in a specific field with its specialists' knowledge, almost always in rules. Getting that knowledge out and in order is knowledge engineering."
+alias: { es: ["Ingeniería del conocimiento", "MYCIN"], en: ["Knowledge engineering", "MYCIN"] }
+relacionados: [base-de-conocimiento, explicacion-de-un-sistema, ia-simbolica]

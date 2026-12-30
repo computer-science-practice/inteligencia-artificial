@@ -1,0 +1,220 @@
+---
+title: 'Tema 12. Sistemas de reglas'
+description: 'Lo que sabe una persona experta, escrito con reglas "si… entonces…", y un motor que las encadena y sabe explicar por qué.'
+sidebar:
+  label: '12. Sistemas de reglas'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+Lucía lleva veinte años en la taquilla. Mira a quien llega y sabe qué recorrido recomendar: "con niños y poco tiempo, los animales; y si llueve, empezad por la sala 3". Se jubila en junio. El museo quiere que Tilo recomiende igual de bien.
+
+Lucía no sigue un algoritmo. Pero cuando se le pregunta por qué, contesta siempre de la misma manera: **"si pasa esto, entonces…"**.
+
+## Reglas y hechos
+
+<Explica concepto="regla-de-produccion">
+
+Una **regla** tiene la forma "**si** condiciones, **entonces** conclusión". Cuando se cumplen todas sus condiciones, se puede usar, y su conclusión pasa a ser un hecho.
+
+</Explica>
+
+Las de Lucía, por ahora:
+
+| | Si | Entonces |
+|---|---|---|
+| R1 | `niños` y `mañana` | `taller` |
+| R2 | `prisa` | `corta` |
+| R3 | `niños` y `corta` | `animales` |
+| R4 | `lluvia` | `interior` |
+| R5 | `animales` e `interior` | `sala_3` |
+| R6 | `lluvia` | `paraguas` |
+
+<Explica concepto="memoria-de-trabajo">
+
+Un sistema de reglas tiene tres partes:
+
+- la **base de reglas**: lo que se sabe siempre;
+- la **memoria de trabajo**: los hechos del caso que se está mirando, y los que se van deduciendo;
+- el **motor de inferencia**: decide qué regla usar y añade su conclusión a la memoria.
+
+</Explica>
+
+Cada regla se entiende sola, y se puede añadir o quitar una sin tocar las demás. Es la gran ventaja frente a un programa lleno de `if` metidos unos dentro de otros.
+
+Llega una familia con niños y prisa, y está lloviendo. La memoria empieza con tres hechos: `niños`, `prisa` y `lluvia`.
+
+## Hacia delante: de los hechos a las conclusiones
+
+<Explica concepto="encadenamiento-hacia-delante">
+
+El **encadenamiento hacia delante** sale de los hechos y repite este ciclo:
+
+1. busca las reglas que se pueden usar: sus condiciones se cumplen y su conclusión es nueva;
+2. elige **una**;
+3. añade su conclusión a la memoria.
+
+Termina cuando ninguna regla añade nada, o cuando aparece lo que se buscaba.
+
+</Explica>
+
+<Recorrido nombre="tema-12/adelante" />
+
+R1 no se ha usado nunca: falta el hecho `mañana`.
+
+
+## Cuál se elige
+
+En el primer ciclo se podían usar tres reglas: R2, R4 y R6. Hemos elegido la de número más bajo.
+
+<Explica concepto="conjunto-conflicto">
+
+El **conjunto conflicto** es el de las reglas que se pueden usar en un ciclo. Para elegir una hay varias **estrategias**:
+
+- **orden**: la primera de la lista;
+- **prioridad**: cada regla lleva un número, puesto a mano;
+- **especificidad**: la que tiene más condiciones, porque habla de un caso más concreto;
+- **actualidad**: la que usa el hecho más reciente, para seguir con lo que se estaba deduciendo.
+
+</Explica>
+
+Si las reglas solo **añaden** hechos y se sigue hasta el final, la estrategia cambia el orden, pero no lo que se acaba sabiendo. Sí importa cuando una regla puede **borrar** hechos, cuando hace algo de verdad (abrir una puerta) o cuando se para en la primera respuesta.
+
+
+En cada ciclo habría que comprobar todas las condiciones de todas las reglas. Con miles de reglas es lento, y casi nada cambia de un ciclo a otro. El algoritmo **Rete** guarda lo que ya se cumplía y solo mira lo nuevo.
+
+## Hacia atrás: de la pregunta a los hechos
+
+Otra visitante solo pregunta: "¿Empiezo por la sala 3?". Para contestar no hace falta deducir lo del paraguas.
+
+<Explica concepto="encadenamiento-hacia-atras">
+
+El **encadenamiento hacia atrás** sale de una **meta** e intenta demostrarla:
+
+- si está en la memoria, ya está;
+- si no, busca una regla que la concluya y toma sus condiciones como metas nuevas, una por una;
+- si la regla falla, prueba otra. Si no hay ninguna, se **pregunta**, o la meta no se demuestra.
+
+</Explica>
+
+<Diagrama nombre="tema-12/atras" />
+
+Para `sala_3` hace falta R5, que pide `animales` e `interior`. Para `animales`, R3, que pide `niños` (está) y `corta`; para `corta`, R2, que pide `prisa` (está). Para `interior`, R4, que pide `lluvia` (está). Demostrado, y R6 no se ha mirado.
+
+
+Es lo mismo que hace [Prolog](https://computer-science-practice.github.io/logica/temario/tema-11/) con sus cláusulas.
+
+| | Hacia delante | Hacia atrás |
+|---|---|---|
+| Sale de | los hechos | la pregunta |
+| Va bien si | hay pocos hechos y se quiere ver qué sale | hay una pregunta concreta |
+| Ejemplo | avisar de una avería al llegar una medida | decidir si alguien tiene una enfermedad |
+| Riesgo | deducir muchas cosas que no interesan | dar vueltas, si las reglas forman un ciclo |
+
+En Python:
+
+```python
+reglas = [(["niños", "mañana"], "taller"),
+          (["prisa"], "corta"),
+          (["niños", "corta"], "animales"),
+          (["lluvia"], "interior"),
+          (["animales", "interior"], "sala 3"),
+          (["lluvia"], "paraguas")]
+
+def adelante(hechos):
+    hechos, pasos = set(hechos), []
+    while True:
+        nuevas = [n for n, (si, entonces) in enumerate(reglas)
+                  if entonces not in hechos
+                  and all(c in hechos for c in si)]
+        if not nuevas:
+            return pasos, len(hechos)
+        numero = nuevas[0]                # la primera
+        hechos.add(reglas[numero][1])
+        pasos.append(f"R{numero + 1}")
+
+def atras(meta, hechos):
+    if meta in hechos:
+        return True
+    return any(all(atras(c, hechos) for c in si)
+               for si, entonces in reglas if entonces == meta)
+
+print(adelante({"niños", "prisa", "lluvia"}))
+print(atras("sala 3", {"niños", "prisa", "lluvia"}))
+print(atras("taller", {"niños", "prisa", "lluvia"}))
+```
+
+```text
+(['R2', 'R3', 'R4', 'R5', 'R6'], 8)
+True
+False
+```
+
+## Explicar la respuesta
+
+<Explica concepto="explicacion-de-un-sistema">
+
+Un sistema de reglas puede **explicarse** con sus propias reglas:
+
+- **cómo** ha llegado a una conclusión: enseña las reglas que ha usado, en cadena;
+- **por qué** pregunta algo: enseña la regla que está intentando usar.
+
+</Explica>
+
+- "¿Cómo sabes que la sala 3?" "Por R5: hay que ver los animales y quedarse dentro. Los animales, por R3, porque venís con niños y con prisa."
+- "¿Por qué me preguntas si es por la mañana?" "Porque intento usar R1, que recomienda el taller."
+
+Esto distingue a estos sistemas de una red neuronal (tema 21), que acierta mucho pero no sabe decir por qué. En medicina o en un banco, la explicación puede ser obligatoria.
+
+## Reglas que no son seguras
+
+"Si está nublado, lloverá" no siempre se cumple. En los años setenta, el sistema MYCIN, que aconsejaba antibióticos, añadió a cada regla un número.
+
+<Explica concepto="factor-de-certeza">
+
+Un **factor de certeza** mide cuánto se confía en un hecho o en una regla. Aquí irá de $0$ (nada a favor) a $1$ (seguro).
+
+- Varias condiciones unidas con "y": vale la **menor**.
+- La conclusión de una regla: la certeza de las condiciones **por** la de la regla.
+- Dos reglas que concluyen lo mismo, con $a$ y $b$: se refuerzan, $a + b · (1 - a)$.
+
+</Explica>
+
+Una regla con certeza $0{,}8$ dice: si `nubes` y `viento`, entonces `lluvia`. Las nubes son seguras a $0{,}9$ y el viento, a $0{,}7$. La lluvia queda en $0{,}7 · 0{,}8 = 0{,}56$.
+
+Otra, con $0{,}5$, dice: si `barómetro_baja`, entonces `lluvia`, y que baja se sabe con $0{,}6$: da $0{,}6 · 0{,}5 = 0{,}3$. Juntas:
+
+$$
+0{,}56 + 0{,}3 · (1 - 0{,}56) = 0{,}692
+$$
+
+
+Es sencillo y da respuestas razonables, pero **no son probabilidades**: supone que las dos pistas no tienen que ver entre sí, y a menudo sí lo tienen. La forma rigurosa está en el tema 15.
+
+## Sistemas expertos
+
+<Explica concepto="sistema-experto">
+
+Un **sistema experto** resuelve problemas de un campo muy concreto con lo que saben sus especialistas, casi siempre escrito con reglas. Sacarles ese saber y ordenarlo es la **ingeniería del conocimiento**.
+
+</Explica>
+
+Es la parte difícil. Lucía no sabe explicar todo lo que hace; dice "eso se nota". Hay que entrevistarla, verla trabajar, escribir reglas, probarlas con casos y volver a preguntar.
+
+En los años ochenta hubo miles de sistemas así. Muchos se abandonaron: con miles de reglas, cambiar una estropeaba otras; no sabían nada fuera de su campo, y no aprendían solos. Las reglas siguen vivas donde hay que **justificar** cada decisión: seguros, impuestos, alarmas, controles de calidad.
+
+Antes de usar uno se comprueban dos cosas: que está **bien hecho** (sin reglas que se contradigan, que sobren o que den vueltas: verificación) y que **acierta** en casos reales (validación).
+
+## En la taquilla
+
+Tilo recomienda la sala 3, y cuando le preguntan por qué, lo explica. Lucía escucha y asiente. "Pero si es martes, no", dice. Los martes la sala 3 cierra a mediodía. No estaba en ninguna regla, porque nadie lo había preguntado. Se añade una condición más y Tilo ya sabe algo que ayer no sabía.
+
+## Para practicar
+
+- Añade a la memoria el hecho `mañana`. ¿Qué cambia hacia delante? ¿Y hacia atrás para `sala_3`?
+- Escribe la regla de los martes. ¿Hay que cambiar R5 o basta con añadir una nueva?
+- Inventa dos reglas con las que el encadenamiento hacia atrás dé vueltas sin parar.
+- Entrevista a alguien sobre algo que haga bien (cocinar, aparcar) y escribe cinco reglas. ¿Qué le ha costado explicar?

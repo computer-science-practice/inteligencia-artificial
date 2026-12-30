@@ -1,0 +1,216 @@
+---
+title: 'Topic 12. Rule-based systems'
+description: 'What an expert knows, written as "if… then…" rules, and an engine that chains them together and can explain why.'
+sidebar:
+  label: '12. Rule-based systems'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+Lucía has spent twenty years at the ticket desk. A look at whoever arrives is enough to know which route to recommend: "with children and little time, the animals; and if it rains, start with room 3". Lucía retires in June. The museum wants Tilo to give equally good recommendations.
+
+Lucía does not follow an algorithm. But when asked why, the answer always has the same form: **"if this happens, then…"**.
+
+## Rules and facts
+
+<Explica concepto="regla-de-produccion">
+
+A **rule** has the form "**if** conditions, **then** conclusion". When all its conditions hold, it can be used, and its conclusion becomes a fact.
+
+</Explica>
+
+Lucía's rules, for now:
+
+| | If | Then |
+|---|---|---|
+| R1 | `children` and `morning` | `workshop` |
+| R2 | `hurry` | `short` |
+| R3 | `children` and `short` | `animals` |
+| R4 | `rain` | `indoors` |
+| R5 | `animals` and `indoors` | `room_3` |
+| R6 | `rain` | `umbrella` |
+
+<Explica concepto="memoria-de-trabajo">
+
+A rule-based system has three parts:
+
+- the **rule base**: what is always known;
+- the **working memory**: the facts of the case being looked at, and those deduced along the way;
+- the **inference engine**: decides which rule to use and adds its conclusion to memory.
+
+</Explica>
+
+Each rule can be understood on its own, and one can be added or removed without touching the others. That is the great advantage over a program full of `if`s nested inside each other.
+
+A family arrives with children and in a hurry, and it is raining. Memory starts with three facts: `children`, `hurry` and `rain`.
+
+## Forwards: from the facts to the conclusions
+
+<Explica concepto="encadenamiento-hacia-delante">
+
+**Forward chaining** leaves from the facts and repeats this cycle:
+
+1. it looks for the rules that can be used: their conditions hold and their conclusion is new;
+2. it chooses **one**;
+3. it adds its conclusion to memory.
+
+It ends when no rule adds anything, or when what was sought appears.
+
+</Explica>
+
+<Recorrido nombre="tema-12/adelante" />
+
+R1 has never been used: the fact `morning` is missing.
+
+## Which one is chosen
+
+In the first cycle three rules could be used: R2, R4 and R6. We chose the one with the lowest number.
+
+<Explica concepto="conjunto-conflicto">
+
+The **conflict set** is the set of rules that can be used in a cycle. There are several **strategies** for choosing one:
+
+- **order**: the first in the list;
+- **priority**: each rule carries a number, set by hand;
+- **specificity**: the one with most conditions, because it talks about a more specific case;
+- **recency**: the one that uses the most recent fact, to carry on with what was being deduced.
+
+</Explica>
+
+If the rules only **add** facts and you go on to the end, the strategy changes the order, but not what ends up being known. It does matter when a rule can **delete** facts, when it does something real (opening a door) or when you stop at the first answer.
+
+In each cycle all the conditions of all the rules would have to be checked. With thousands of rules that is slow, and almost nothing changes from one cycle to the next. The **Rete** algorithm stores what already held and only looks at what is new.
+
+## Backwards: from the question to the facts
+
+Another visitor only asks: "Should I start with room 3?" To answer there is no need to deduce the part about the umbrella.
+
+<Explica concepto="encadenamiento-hacia-atras">
+
+**Backward chaining** leaves from a **goal** and tries to prove it:
+
+- if it is in memory, that is it;
+- if not, it looks for a rule that concludes it and takes its conditions as new goals, one by one;
+- if the rule fails, it tries another. If there is none, it **asks**, or the goal is not proved.
+
+</Explica>
+
+<Diagrama nombre="tema-12/atras" />
+
+For `room_3` R5 is needed, which asks for `animals` and `indoors`. For `animals`, R3, which asks for `children` (there) and `short`; for `short`, R2, which asks for `hurry` (there). For `indoors`, R4, which asks for `rain` (there). Proved, and R6 has not been looked at.
+
+It is the same as what [Prolog](https://computer-science-practice.github.io/logica/en/temario/tema-11/) does with its clauses.
+
+| | Forwards | Backwards |
+|---|---|---|
+| Leaves from | the facts | the question |
+| Works well if | there are few facts and you want to see what comes out | there is a specific question |
+| Example | warning of a fault when a reading arrives | deciding whether someone has a disease |
+| Risk | deducing many things of no interest | going round in circles, if the rules form a cycle |
+
+In Python:
+
+```python
+rules = [(["children", "morning"], "workshop"),
+          (["hurry"], "short"),
+          (["children", "short"], "animals"),
+          (["rain"], "indoors"),
+          (["animals", "indoors"], "room 3"),
+          (["rain"], "umbrella")]
+
+def forward(facts):
+    facts, steps = set(facts), []
+    while True:
+        usable = [n for n, (needs, gives) in enumerate(rules)
+                  if gives not in facts
+                  and all(c in facts for c in needs)]
+        if not usable:
+            return steps, len(facts)
+        number = usable[0]                # la primera
+        facts.add(rules[number][1])
+        steps.append(f"R{number + 1}")
+
+def backward(goal, facts):
+    if goal in facts:
+        return True
+    return any(all(backward(c, facts) for c in needs)
+               for needs, gives in rules if gives == goal)
+
+print(forward({"children", "hurry", "rain"}))
+print(backward("room 3", {"children", "hurry", "rain"}))
+print(backward("workshop", {"children", "hurry", "rain"}))
+```
+
+```text
+(['R2', 'R3', 'R4', 'R5', 'R6'], 8)
+True
+False
+```
+
+## Explaining the answer
+
+<Explica concepto="explicacion-de-un-sistema">
+
+A rule-based system can **explain itself** with its own rules:
+
+- **how** it reached a conclusion: it shows the rules it has used, in a chain;
+- **why** it asks something: it shows the rule it is trying to use.
+
+</Explica>
+
+- "How do you know it is room 3?" "Because of R5: you have to see the animals and stay indoors. The animals, because of R3, as you come with children and in a hurry."
+- "Why do you ask me whether it is morning?" "Because I am trying to use R1, which recommends the workshop."
+
+This sets these systems apart from a neural network (topic 21), which is right very often but cannot say why. In medicine or at a bank, the explanation may be compulsory.
+
+## Rules that are not certain
+
+"If it is cloudy, it will rain" does not always hold. In the seventies, the MYCIN system, which gave advice on antibiotics, added a number to each rule.
+
+<Explica concepto="factor-de-certeza">
+
+A **certainty factor** measures how much a fact or a rule is trusted. Here it will go from $0$ (nothing in favour) to $1$ (certain).
+
+- Several conditions joined by "and": the **lowest** counts.
+- A rule's conclusion: the certainty of the conditions **times** that of the rule.
+- Two rules that conclude the same, with $a$ and $b$: they reinforce each other, $a + b · (1 - a)$.
+
+</Explica>
+
+A rule with certainty $0{,}8$ says: if `clouds` and `wind`, then `rain`. The clouds are certain to $0{,}9$ and the wind, to $0{,}7$. Rain comes out at $0{,}7 · 0{,}8 = 0{,}56$.
+
+Another, with $0{,}5$, says: if `barometer_falls`, then `rain`, and that it falls is known with $0{,}6$: it gives $0{,}6 · 0{,}5 = 0{,}3$. Together:
+
+$$
+0{,}56 + 0{,}3 · (1 - 0{,}56) = 0{,}692
+$$
+
+It is simple and gives reasonable answers, but **they are not probabilities**: it assumes that the two clues have nothing to do with each other, and often they do. The rigorous way is in topic 15.
+
+## Expert systems
+
+<Explica concepto="sistema-experto">
+
+An **expert system** solves problems in a very specific field with what its specialists know, almost always written as rules. Getting that knowledge out of them and putting it in order is **knowledge engineering**.
+
+</Explica>
+
+It is the hard part. Lucía cannot explain everything that goes on at the desk; "you can just tell" is a frequent answer. You have to interview Lucía, watch the work, write rules, test them with cases and ask again.
+
+In the eighties there were thousands of systems like this. Many were abandoned: with thousands of rules, changing one spoiled others; they knew nothing outside their field, and they did not learn on their own. Rules live on where each decision has to be **justified**: insurance, taxes, alarms, quality control.
+
+Before using one, two things are checked: that it is **well made** (with no rules that contradict each other, are superfluous or go round in circles: verification) and that it is **right** in real cases (validation).
+
+## At the ticket desk
+
+Tilo recommends room 3 and, when asked why, explains it. Lucía listens and nods. "But not on Tuesdays," comes the reply. On Tuesdays room 3 closes at midday. It was in no rule, because nobody had asked. One more condition is added and Tilo now knows something it did not know yesterday.
+
+## To practise
+
+- Add the fact `morning` to memory. What changes forwards? And backwards for `room_3`?
+- Write the rule about Tuesdays. Does R5 have to be changed or is adding a new one enough?
+- Invent two rules with which backward chaining goes round and round without stopping.
+- Interview someone about something they do well (cooking, parking) and write five rules. What did they find hard to explain?
