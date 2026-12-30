@@ -1,0 +1,59 @@
+tipo: test
+dificultad: alta
+conceptos:
+- minimax
+enunciado:
+  es: En este árbol, ¿cuál es el único intervalo de valores de $x$ con el que la raíz vale justo $x$?
+  en: In this tree, what is the only range of values of $x$ for which the root is worth exactly $x$?
+figura:
+  diagrama:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 5
+        - v: 8
+        n: B
+      - t: min
+        h:
+        - v: 9
+        - v: x
+        n: C
+      n: A
+    niveles:
+    - MAX
+    - MIN
+opciones:
+- texto:
+    es: $x ≤ 5$
+    en: $x ≤ 5$
+  porque:
+    es: MAX iría a `B`, que vale $5$.
+    en: MAX would go to `B`, worth $5$.
+- texto:
+    es: $x ≥ 9$
+    en: $x ≥ 9$
+  porque:
+    es: '`C` valdría $9$.'
+    en: '`C` would be worth $9$.'
+- texto:
+    es: $8 ≤ x ≤ 9$
+    en: $8 ≤ x ≤ 9$
+  porque:
+    es: Con $x = 6$ también vale $x$.
+    en: With $x = 6$ it is also worth $x$.
+- texto:
+    es: $5 ≤ x ≤ 9$
+    en: $5 ≤ x ≤ 9$
+  correcta: true
+  porque:
+    es: Entonces `C` vale $x$ y gana a `B`.
+    en: Then `C` is worth $x$ and beats `B`.
+pistas:
+- es: 'Escribe la raíz: $\max(5, \min(9, x))$.'
+  en: 'Write the root: $\max(5, \min(9, x))$.'
+explicacion:
+  es: Por debajo de $5$ manda `B`; por encima de $9$, la otra hoja de `C` ([[minimax|minimax]]).
+  en: Below $5$, `B` rules; above $9$, the other leaf of `C` ([[minimax|minimax]]).

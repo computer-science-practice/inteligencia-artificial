@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-de-utilidad
+- minimax
+enunciado:
+  es: Un programa de tres en raya gana siempre que puede, pero a veces tarda dos jugadas más de lo necesario.
+    ¿Qué cambio lo arregla?
+  en: A noughts and crosses program always wins when it can, but sometimes takes two moves more than necessary.
+    Which change fixes it?
+opciones:
+- texto:
+    es: Que empatar valga lo mismo que ganar la partida
+    en: Make a draw worth the same as winning the game
+  porque:
+    es: Dejaría de querer ganar.
+    en: It would stop wanting to win.
+- texto:
+    es: Que elija al azar entre las jugadas con más valor
+    en: Have it choose at random among the best moves
+  porque:
+    es: Seguiría tardando a veces.
+    en: It would still take longer sometimes.
+- texto:
+    es: Que ganar valga menos cuantos más turnos hayan pasado
+    en: Make winning worth less the more turns have gone by
+  correcta: true
+  porque:
+    es: Así prefiere la victoria más corta.
+    en: Then it prefers the shortest win.
+- texto:
+    es: Que perder valga menos cuantos más turnos pasen
+    en: Make losing worth less the more turns go by
+  porque:
+    es: Querría perder cuanto antes.
+    en: It would want to lose as soon as possible.
+pistas:
+- es: Para minimax, ganar en $1$ o en $3$ jugadas vale lo mismo.
+  en: For minimax, winning in $1$ or in $3$ moves is worth the same.
+explicacion:
+  es: Por ejemplo, $10$ menos el número de turnos ([[funcion-de-utilidad|utilidad]]).
+  en: For example, $10$ minus the number of turns ([[funcion-de-utilidad|utility]]).

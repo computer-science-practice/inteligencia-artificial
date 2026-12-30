@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- minimax
+enunciado:
+  es: Vera juega **al azar**. Desde `B`, sus tres jugadas dan $5, 5, 5$; desde `C`, dan $3, 9, 12$. ¿Qué
+    elige minimax y qué daría más de media?
+  en: Vera plays **at random**. From `B`, her three moves give $5, 5, 5$; from `C`, $3, 9, 12$. What does
+    minimax choose and what would give more on average?
+opciones:
+- texto:
+    es: Las dos cosas, `C`, con $12$
+    en: Both, `C`, with $12$
+  porque:
+    es: $12$ es la mejor hoja, no la media.
+    en: $12$ is the best leaf, not the average.
+- texto:
+    es: Las dos cosas, `B`, con $5$
+    en: Both, `B`, with $5$
+  porque:
+    es: La media de `C` es $8$.
+    en: The average at `C` is $8$.
+- texto:
+    es: Minimax, `B`; de media, `C`, con $8$
+    en: Minimax, `B`; on average, `C`, with $8$
+  correcta: true
+  porque:
+    es: Minimax se protege de un rival perfecto.
+    en: Minimax protects itself from a perfect rival.
+- texto:
+    es: Minimax, `C`; de media, `B`, con $5$
+    en: Minimax, `C`; on average, `B`, with $5$
+  porque:
+    es: '`C` asegura solo $3$.'
+    en: '`C` only guarantees $3$.'
+pistas:
+- es: Compara el menor y la media de cada una.
+  en: Compare the lowest and the average of each.
+explicacion:
+  es: 'Menores: $5$ y $3$. Medias: $5$ y $8$. Suponer un rival perfecto es prudente, no siempre lo más
+    rentable ([[minimax|minimax]]).'
+  en: 'Lowest: $5$ and $3$. Averages: $5$ and $8$. Assuming a perfect rival is cautious, not always the
+    most profitable ([[minimax|minimax]]).'

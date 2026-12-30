@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- minimax
+enunciado:
+  es: ¿En qué dirección se calculan los valores de minimax?
+  en: In which direction are minimax values computed?
+opciones:
+- texto:
+    es: De las hojas a la raíz
+    en: From the leaves to the root
+  correcta: true
+  porque:
+    es: Cada nodo necesita los de sus hijos.
+    en: Each node needs those of its children.
+- texto:
+    es: En cualquier orden
+    en: In any order
+  porque:
+    es: No se puede sin los hijos.
+    en: It cannot be done without the children.
+- texto:
+    es: De izquierda a derecha, por niveles
+    en: From left to right, by levels
+  porque:
+    es: Un nivel necesita el de abajo.
+    en: A level needs the one below.
+- texto:
+    es: De la raíz a las hojas
+    en: From the root to the leaves
+  porque:
+    es: La raíz es la última que se sabe.
+    en: The root is the last one known.
+explicacion:
+  es: El árbol se recorre en profundidad y los valores suben ([[minimax|minimax]]).
+  en: The tree is gone through depth-first and the values rise ([[minimax|minimax]]).

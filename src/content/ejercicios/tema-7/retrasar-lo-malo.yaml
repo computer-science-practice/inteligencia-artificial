@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- efecto-horizonte
+enunciado:
+  es: Un programa mira $4$ niveles. Va a perder una pieza sin remedio, pero hace dos amenazas sin sentido
+    que solo retrasan la pérdida. ¿Por qué?
+  en: A program looks at $4$ levels. It is going to lose a piece whatever it does, but it makes two pointless
+    threats that only delay the loss. Why?
+opciones:
+- texto:
+    es: Las amenazas dan puntos en minimax
+    en: Threats give points in minimax
+  porque:
+    es: Solo cuentan las hojas.
+    en: Only the leaves count.
+- texto:
+    es: Quiere que el contrario se canse
+    en: It wants the opponent to get tired
+  porque:
+    es: Supone un rival perfecto.
+    en: It assumes a perfect rival.
+- texto:
+    es: Así la pérdida queda fuera de lo que mira
+    en: That way the loss falls outside what it looks at
+  correcta: true
+  porque:
+    es: Cree que la ha evitado.
+    en: It thinks it has avoided it.
+- texto:
+    es: Ha confundido MAX con MIN
+    en: It has mixed up MAX and MIN
+  porque:
+    es: Entonces buscaría perder.
+    en: Then it would try to lose.
+pistas:
+- es: ¿Qué se ve en las hojas si la pérdida pasa en el nivel $6$?
+  en: What is seen at the leaves if the loss happens at level $6$?
+explicacion:
+  es: Empuja el problema detrás del [[efecto-horizonte|horizonte]].
+  en: It pushes the problem beyond the [[efecto-horizonte|horizon]].

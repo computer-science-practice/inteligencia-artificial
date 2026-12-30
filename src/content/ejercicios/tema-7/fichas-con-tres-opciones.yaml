@@ -1,0 +1,42 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- minimax
+- arbol-de-juego
+enunciado:
+  es: Se pueden retirar $1$, $3$ o $4$ fichas, y gana quien retira la última. Completa si gana quien tiene
+    el turno.
+  en: $1$, $3$ or $4$ counters may be removed, and whoever removes the last one wins. Fill in whether
+    the player to move wins.
+columnas:
+- es: Fichas
+  en: Counters
+- es: Gana (sí/no)
+  en: Wins (yes/no)
+filas:
+- - '1'
+  - ?sí|si|yes
+- - '2'
+  - ?no
+- - '3'
+  - ?sí|si|yes
+- - '4'
+  - ?sí|si|yes
+- - '5'
+  - ?sí|si|yes
+- - '6'
+  - ?sí|si|yes
+- - '7'
+  - ?no
+- - '8'
+  - ?sí|si|yes
+casillas: texto
+titulos: true
+pistas:
+- es: Se gana si **alguna** jugada deja al otro en una posición perdedora.
+  en: You win if **some** move leaves the other in a losing position.
+- es: Con $0$ fichas pierde quien tiene el turno.
+  en: With $0$ counters, the player to move loses.
+explicacion:
+  es: Solo pierden $2$ y $7$. Desde $8$, por ejemplo, se retira una y quedan $7$ ([[minimax|minimax]]).
+  en: Only $2$ and $7$ lose. From $8$, for example, you remove one and leave $7$ ([[minimax|minimax]]).

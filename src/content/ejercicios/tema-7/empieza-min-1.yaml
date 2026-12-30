@@ -1,0 +1,30 @@
+tipo: arbol-juego
+dificultad: baja
+conceptos:
+- minimax
+enunciado:
+  es: Esta vez en la raíz juega **MIN**. Escribe el valor de cada nodo.
+  en: This time **MIN** plays at the root. Write the value of each node.
+arbol:
+  t: min
+  h:
+  - t: max
+    h:
+    - v: 15
+    - v: 2
+    n: B
+  - t: max
+    h:
+    - v: 12
+    - v: 14
+    n: C
+  - t: max
+    h:
+    - v: 3
+    - v: 13
+    n: D
+  n: A
+pide: valores
+explicacion:
+  es: 'Abajo juega MAX, que toma el mayor; la raíz toma el menor: $13$ ([[minimax|minimax]]).'
+  en: 'MAX plays below and takes the highest; the root takes the lowest: $13$ ([[minimax|minimax]]).'

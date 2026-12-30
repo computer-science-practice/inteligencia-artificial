@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- minimax
+enunciado:
+  es: En un nodo MAX hay cuatro jugadas, que valen $7$, $3$, $9$, $5$. ¿Cuánto vale el nodo?
+  en: At a MAX node there are four moves, worth $7$, $3$, $9$, $5$. What is the node worth?
+casillas:
+- respuesta: 9
+explicacion:
+  es: MAX se queda con el mayor ([[minimax|minimax]]).
+  en: MAX keeps the highest ([[minimax|minimax]]).

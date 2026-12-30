@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- minimax
+- arbol-de-juego
+enunciado:
+  es: Se retiran de $1$ a $3$ fichas cada vez, y gana quien retira la última. Quedan $10$ y te toca. ¿Cuántas
+    retiras para ganar seguro?
+  en: From $1$ to $3$ counters are removed each time, and whoever removes the last one wins. There are
+    $10$ left and it is your turn. How many do you remove to be sure of winning?
+casillas:
+- respuesta: 2
+pistas:
+- es: 'Empieza por el final: ¿con cuántas pierde seguro el que juega?'
+  en: 'Start from the end: with how many does the player to move surely lose?'
+explicacion:
+  es: 'Pierde quien se encuentra un múltiplo de $4$: retire las que retire, el otro completa $4$. Hay
+    que dejar $8$ ([[minimax|minimax]]).'
+  en: 'Whoever faces a multiple of $4$ loses: however many they remove, the other makes it up to $4$.
+    You have to leave $8$ ([[minimax|minimax]]).'

@@ -1,0 +1,69 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- minimax
+enunciado:
+  es: En la raíz juega **MIN**. ¿Cuánto vale la raíz, y cuánto valdría si los **dos** jugadores ayudaran
+    a MAX?
+  en: '**MIN** plays at the root. What is the root worth, and what would it be worth if **both** players
+    helped MAX?'
+figura:
+  diagrama:
+    tipo: arbol
+    raiz:
+      t: min
+      h:
+      - t: max
+        h:
+        - t: min
+          h:
+          - v: 11
+          - v: 9
+          - v: 15
+          n: D
+        - t: min
+          h:
+          - v: 1
+          - v: 14
+          - v: 5
+          n: E
+        n: B
+      - t: max
+        h:
+        - t: min
+          h:
+          - v: 10
+          - v: 6
+          - v: 8
+          n: F
+        - t: min
+          h:
+          - v: 13
+          - v: 4
+          - v: 12
+          n: G
+        n: C
+      n: A
+    niveles:
+    - MIN
+    - MAX
+    - MIN
+casillas:
+- nombre:
+    es: minimax
+    en: minimax
+  respuesta: 6
+- nombre:
+    es: si ayudan
+    en: if they help
+  respuesta: 15
+pistas:
+- es: Los niveles son MIN, MAX, MIN.
+  en: The levels are MIN, MAX, MIN.
+- es: Si todos ayudan, se llega a la hoja que se quiera.
+  en: If everyone helps, any leaf can be reached.
+explicacion:
+  es: La partida va por `A`, `C`, `F` hasta $6$. La diferencia con $15$ es lo que vale tener un contrario
+    ([[minimax|minimax]]).
+  en: The game goes through `A`, `C`, `F` to $6$. The difference from $15$ is what having an opponent
+    costs ([[minimax|minimax]]).

@@ -41,7 +41,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 4. [Heurísticas: búsqueda voraz y A*](temario/tema-4/) · [resumen](resumen/tema-4/) · [ejercicios](ejercicios/tema-4/) · [examen](ejercicios/tema-4/examen/)
 5. [Cuándo es buena una heurística](temario/tema-5/) · [resumen](resumen/tema-5/) · [ejercicios](ejercicios/tema-5/) · [examen](ejercicios/tema-5/examen/)
 6. [Búsqueda local y algoritmos genéticos](temario/tema-6/) · [resumen](resumen/tema-6/) · [ejercicios](ejercicios/tema-6/) · [examen](ejercicios/tema-6/examen/)
-7. Juegos: minimax
+7. [Juegos: minimax](temario/tema-7/) · [resumen](resumen/tema-7/) · [ejercicios](ejercicios/tema-7/) · [examen](ejercicios/tema-7/examen/)
 8. Poda alfa-beta y juegos con azar
 9. Problemas con restricciones
 10. Planificación

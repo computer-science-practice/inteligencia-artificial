@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-de-juego
+- minimax
+enunciado:
+  es: Se retiran de $1$ a $3$ fichas cada vez, y gana quien retira la última. Quedan $8$ y juega MAX.
+    ¿Cuánto vale la raíz, con $1$ si gana MAX y $-1$ si gana MIN?
+  en: From $1$ to $3$ counters are removed each time, and whoever removes the last one wins. There are
+    $8$ left and MAX plays. What is the root worth, with $1$ if MAX wins and $-1$ if MIN wins?
+casillas:
+- respuesta: -1
+pistas:
+- es: Calcula el valor con pocas fichas y ve subiendo.
+  en: Compute the value with few counters and work up.
+explicacion:
+  es: '$8$ es múltiplo de $4$: retire las que retire MAX, MIN completa $4$ y al final se lleva la última
+    ([[arbol-de-juego|árbol de juego]]).'
+  en: '$8$ is a multiple of $4$: however many MAX removes, MIN makes it up to $4$ and finally takes the
+    last one ([[arbol-de-juego|game tree]]).'

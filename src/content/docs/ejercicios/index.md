@@ -21,3 +21,4 @@ tabla, escribes un número o completas un árbol de juego. En los números se ad
 4. [Heurísticas: búsqueda voraz y A*](tema-4/) · [examen](tema-4/examen/)
 5. [Cuándo es buena una heurística](tema-5/) · [examen](tema-5/examen/)
 6. [Búsqueda local y algoritmos genéticos](tema-6/) · [examen](tema-6/examen/)
+7. [Juegos: minimax](tema-7/) · [examen](tema-7/examen/)

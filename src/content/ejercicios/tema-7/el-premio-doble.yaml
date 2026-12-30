@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-de-utilidad
+enunciado:
+  es: Todas las utilidades se **multiplican por 10**. ¿Cambia la jugada que elige minimax?
+  en: All utilities are **multiplied by 10**. Does the move minimax chooses change?
+opciones:
+- texto:
+    es: Sí, porque ahora hay más en juego
+    en: Yes, because more is at stake now
+  porque:
+    es: Minimax solo compara.
+    en: Minimax only compares.
+- texto:
+    es: 'No: el orden es el mismo'
+    en: 'No: the order is the same'
+  correcta: true
+  porque:
+    es: Solo cambia la escala.
+    en: Only the scale changes.
+- texto:
+    es: Sí, pero solo en los nodos MIN
+    en: Yes, but only at MIN nodes
+  porque:
+    es: El menor sigue siendo el mismo.
+    en: The lowest is still the same one.
+- texto:
+    es: No, porque la raíz vale lo mismo
+    en: No, because the root is worth the same
+  porque:
+    es: Vale diez veces más.
+    en: It is worth ten times more.
+pistas:
+- es: ¿Depende minimax de cuánto se diferencian los valores?
+  en: Does minimax depend on how different the values are?
+explicacion:
+  es: Minimax solo usa el orden. En el tema 8, con azar, eso cambia ([[funcion-de-utilidad|utilidad]]).
+  en: Minimax only uses the order. In topic 8, with chance, that changes ([[funcion-de-utilidad|utility]]).

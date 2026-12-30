@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- minimax
+enunciado:
+  es: Minimax dice que la raíz vale $8$. El contrario se equivoca. ¿Qué puede conseguir MAX?
+  en: Minimax says that the root is worth $8$. The opponent makes a mistake. What can MAX get?
+opciones:
+- texto:
+    es: $8$ como mucho
+    en: $8$ at most
+  porque:
+    es: Es lo mínimo, no lo máximo.
+    en: It is the least, not the most.
+- texto:
+    es: $8$ o más
+    en: $8$ or more
+  correcta: true
+  porque:
+    es: Minimax asegura el peor caso.
+    en: Minimax guarantees the worst case.
+- texto:
+    es: Justo $8$
+    en: Exactly $8$
+  porque:
+    es: Eso, si el otro no falla.
+    en: That is if the other does not slip up.
+- texto:
+    es: Cualquier valor
+    en: Any value
+  porque:
+    es: Nunca menos de $8$, si MAX juega bien.
+    en: Never less than $8$, if MAX plays well.
+explicacion:
+  es: Un rival peor solo puede darle más ([[minimax|minimax]]).
+  en: A worse rival can only give it more ([[minimax|minimax]]).

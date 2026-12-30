@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funcion-de-utilidad
+enunciado:
+  es: La utilidad vale $+1$, $0$ o $-1$. MIN gana la partida. ¿Cuánto vale ese final?
+  en: Utility is $+1$, $0$ or $-1$. MIN wins the game. What is that ending worth?
+casillas:
+- respuesta: -1
+explicacion:
+  es: La utilidad es para MAX, que ha perdido ([[funcion-de-utilidad|utilidad]]).
+  en: Utility is for MAX, who has lost ([[funcion-de-utilidad|utility]]).

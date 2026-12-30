@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-de-juego
+enunciado:
+  es: Un programa evalúa $35^2 = 1225$ posiciones por milisegundo. Con $35$ jugadas por turno, ¿cuántos
+    **segundos** tarda minimax en evaluar las hojas de $4$ niveles?
+  en: A program evaluates $35^2 = 1225$ positions per millisecond. With $35$ moves per turn, how many
+    **seconds** does minimax take to evaluate the leaves of $4$ levels?
+casillas:
+- respuesta: 1.225
+pistas:
+- es: Hay $35^4$ hojas.
+  en: There are $35^4$ leaves.
+explicacion:
+  es: $\dfrac{35^4}{35^2} = 1225$ milisegundos. Con dos niveles más serían unos $25$ minutos ([[arbol-de-juego|árbol
+    de juego]]).
+  en: $\dfrac{35^4}{35^2} = 1225$ milliseconds. With two more levels it would be about $25$ minutes ([[arbol-de-juego|game
+    tree]]).

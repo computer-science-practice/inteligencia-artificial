@@ -1,0 +1,63 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- minimax
+enunciado:
+  es: Los dos juegan bien. ¿A qué nodo va MAX desde `A`, y en qué hoja acaba la partida?
+  en: Both play well. Which node does MAX go to from `A`, and at which leaf does the game end?
+figura:
+  diagrama:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - t: max
+          h:
+          - v: 15
+          - v: 12
+          n: D
+        - t: max
+          h:
+          - v: 2
+          - v: 8
+          n: E
+        n: B
+      - t: min
+        h:
+        - t: max
+          h:
+          - v: 11
+          - v: 6
+          n: F
+        - t: max
+          h:
+          - v: 9
+          - v: 4
+          n: G
+        n: C
+      n: A
+    niveles:
+    - MAX
+    - MIN
+    - MAX
+columnas:
+- es: Primer nodo
+  en: First node
+- es: Hoja final
+  en: Final leaf
+filas:
+- - ?C
+  - ?9
+casillas:
+- texto
+- num
+pistas:
+- es: Calcula primero los valores de abajo arriba.
+  en: First compute the values from the bottom up.
+- es: Baja después eligiendo en cada nodo el hijo con su mismo valor.
+  en: Then go down choosing at each node the child with its same value.
+explicacion:
+  es: Se pasa por `A`, `C`, `G`. La hoja es siempre el valor de la raíz ([[minimax|minimax]]).
+  en: The game goes through `A`, `C`, `G`. The leaf is always the value of the root ([[minimax|minimax]]).

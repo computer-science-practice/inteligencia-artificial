@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- juego-de-suma-cero
+- arbol-de-juego
+enunciado:
+  es: En el tres en raya empieza `X`. En un tablero hay $5$ casillas libres. ¿A quién le toca?
+  en: '`X` starts in noughts and crosses. A board has $5$ free squares. Whose turn is it?'
+opciones:
+- texto:
+    es: A `X`
+    en: '`X`''s'
+  correcta: true
+  porque:
+    es: 'Hay $4$ fichas: dos de cada uno.'
+    en: 'There are $4$ pieces: two each.'
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: Basta con contar las fichas.
+    en: Counting the pieces is enough.
+- texto:
+    es: A cualquiera
+    en: Either
+  porque:
+    es: Los turnos se alternan.
+    en: Turns alternate.
+- texto:
+    es: A `O`
+    en: '`O`''s'
+  porque:
+    es: Le tocaría con un número impar de fichas.
+    en: It would be with an odd number of pieces.
+pistas:
+- es: Cuenta cuántas fichas hay puestas.
+  en: Count how many pieces have been placed.
+explicacion:
+  es: Con las mismas `X` que `O`, juega `X` ([[arbol-de-juego|árbol de juego]]).
+  en: With as many `X` as `O`, `X` plays ([[arbol-de-juego|game tree]]).

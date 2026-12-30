@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- arbol-de-juego
+enunciado:
+  es: En el tres en raya, si las posiciones iguales al girar o reflejar el tablero se cuentan como **una**,
+    ¿cuántas primeras jugadas distintas tiene `X`?
+  en: In noughts and crosses, if positions that are the same after rotating or reflecting the board count
+    as **one**, how many different first moves does `X` have?
+casillas:
+- respuesta: 3
+pistas:
+- es: Todas las esquinas son la misma jugada.
+  en: All the corners are the same move.
+explicacion:
+  es: Esquina, lado y centro. El árbol pasa de $9$ ramas a $3$ en el primer turno ([[arbol-de-juego|árbol
+    de juego]]).
+  en: Corner, side and centre. The tree goes from $9$ branches to $3$ on the first turn ([[arbol-de-juego|game
+    tree]]).

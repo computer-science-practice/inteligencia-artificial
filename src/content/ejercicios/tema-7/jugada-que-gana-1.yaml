@@ -1,0 +1,33 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- minimax
+enunciado:
+  es: Le toca a `X`. No puede ganar en esta jugada, pero hay **una** que le asegura la victoria. ¿En qué
+    columna y en qué fila?
+  en: It is `X`'s turn. It cannot win on this move, but there is **one** that guarantees victory. In which
+    column and which row?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - O.X
+    - O..
+    - .X.
+    ejes: true
+casillas:
+- nombre:
+    es: columna
+    en: column
+  respuesta: 1
+- nombre:
+    es: fila
+    en: row
+  respuesta: 3
+pistas:
+- es: Busca una jugada que amenace dos líneas a la vez, o que obligue a `O` a responder.
+  en: Look for a move that threatens two lines at once, or that forces `O` to respond.
+explicacion:
+  es: 'Con ella, haga lo que haga `O`, `X` hace tres en raya: vale $1$. Las demás valen $0$ o $-1$ ([[minimax|minimax]]).'
+  en: 'With it, whatever `O` does, `X` gets three in a row: it is worth $1$. The others are worth $0$
+    or $-1$ ([[minimax|minimax]]).'

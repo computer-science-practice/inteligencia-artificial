@@ -1,0 +1,30 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- efecto-horizonte
+- minimax
+enunciado:
+  es: MAX puede ir a `B` o a `C`. La función de evaluación les da $7$ y $5$. Un nivel más abajo, MIN tiene
+    en `B` hojas de $1$ y $9$, y en `C`, de $4$ y $6$. ¿Adónde va cortando en el primer nivel y cuánto
+    pierde respecto a mirar uno más?
+  en: MAX can go to `B` or `C`. The evaluation function gives them $7$ and $5$. One level down, MIN has
+    leaves of $1$ and $9$ at `B`, and of $4$ and $6$ at `C`. Where does it go when cutting at the first
+    level, and how much does it lose compared with looking one further?
+columnas:
+- es: Va a
+  en: Goes to
+- es: Pierde
+  en: Loses
+filas:
+- - ?B
+  - ?3
+casillas:
+- texto
+- num
+pistas:
+- es: Compara lo que consigue en `B` y en `C` contra un MIN perfecto.
+  en: Compare what it gets at `B` and at `C` against a perfect MIN.
+explicacion:
+  es: Va a `B` por el $7$, y consigue $1$; en `C` habría conseguido $4$ ([[efecto-horizonte|efecto horizonte]]).
+  en: It goes to `B` for the $7$, and gets $1$; at `C` it would have got $4$ ([[efecto-horizonte|horizon
+    effect]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- efecto-horizonte
+- evaluacion-de-posiciones
+enunciado:
+  es: Un programa cuenta el material y corta siempre justo después de una jugada **suya**. ¿Qué error
+    comete a menudo?
+  en: A program counts material and always cuts just after a move of **its own**. What error does it often
+    make?
+opciones:
+- texto:
+    es: Confunde sus piezas con las del contrario
+    en: It mixes up its pieces with the opponent's
+  porque:
+    es: No tiene que ver con el corte.
+    en: That is unrelated to the cut.
+- texto:
+    es: 'Se cree mejor de lo que está: no ve la respuesta'
+    en: 'It thinks it is better off than it is: it does not see the reply'
+  correcta: true
+  porque:
+    es: Acaba de comer y no ve que le comen.
+    en: It has just captured and does not see the recapture.
+- texto:
+    es: Ninguno, porque los turnos se compensan
+    en: None, because turns even out
+  porque:
+    es: El último en jugar tiene ventaja en el corte.
+    en: Whoever moves last has an edge at the cut.
+- texto:
+    es: 'Se cree peor de lo que está: no ve su propia jugada'
+    en: 'It thinks it is worse off: it does not see its own move'
+  porque:
+    es: La suya es la última que ve.
+    en: Its own is the last one it sees.
+pistas:
+- es: ¿Quién mueve justo después del corte?
+  en: Who moves just after the cut?
+explicacion:
+  es: Por eso se sigue hasta una posición tranquila ([[efecto-horizonte|efecto horizonte]]).
+  en: That is why the search goes on until a quiet position ([[efecto-horizonte|horizon effect]]).

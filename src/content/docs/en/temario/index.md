@@ -19,7 +19,7 @@ A full explanation of each topic in the subject.
 4. [Heuristics: greedy search and A*](tema-4/)
 5. [When a heuristic is good](tema-5/)
 6. [Local search and genetic algorithms](tema-6/)
-7. Games: minimax
+7. [Games: minimax](tema-7/)
 8. Alpha-beta pruning and games of chance
 9. Constraint satisfaction problems
 10. Planning

@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- juego-de-suma-cero
+- funcion-de-utilidad
+enunciado:
+  es: En un juego de suma cero, un final vale $3$ para MAX. ¿Cuánto vale para MIN, si cada uno mide lo
+    suyo?
+  en: In a zero-sum game, an ending is worth $3$ to MAX. What is it worth to MIN, if each measures their
+    own?
+casillas:
+- respuesta: -3
+pistas:
+- es: Las dos cantidades suman cero.
+  en: The two amounts add up to zero.
+explicacion:
+  es: $3 + (-3) = 0$. Por eso basta con guardar la de MAX ([[juego-de-suma-cero|juego de suma cero]]).
+  en: $3 + (-3) = 0$. That is why storing MAX's is enough ([[juego-de-suma-cero|zero-sum game]]).

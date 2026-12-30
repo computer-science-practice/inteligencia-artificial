@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-de-juego
+enunciado:
+  es: En un juego hay unas $20$ jugadas por turno. ¿Por cuánto se multiplica el trabajo de minimax al
+    mirar **dos** niveles más?
+  en: In a game there are about $20$ moves per turn. By how much does minimax's work grow on looking at
+    **two** more levels?
+casillas:
+- respuesta: 400
+pistas:
+- es: Cada nivel multiplica las hojas por $20$.
+  en: Each level multiplies the leaves by $20$.
+explicacion:
+  es: $20 · 20 = 400$ ([[arbol-de-juego|árbol de juego]]).
+  en: $20 · 20 = 400$ ([[arbol-de-juego|game tree]]).

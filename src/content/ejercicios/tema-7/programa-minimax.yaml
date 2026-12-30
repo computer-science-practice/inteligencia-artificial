@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- minimax
+enunciado:
+  es: ¿Qué falla en este minimax?
+  en: What is wrong with this minimax?
+figura:
+  codigo:
+    es: "def valor(nodo):\n    if es_final(nodo):\n        return utilidad(nodo)\n    return max(valor(h)\
+      \ for h in hijos(nodo))"
+    en: "def valor(nodo):                   # value, node\n    if es_final(nodo):             # is it\
+      \ an ending?\n        return utilidad(nodo)      # utility\n    return max(valor(h) for h in hijos(nodo))\
+      \   # children"
+opciones:
+- texto:
+    es: Falta guardar todos los nodos
+    en: It should store every node
+  porque:
+    es: No hace falta.
+    en: It is not necessary.
+- texto:
+    es: También toma el mayor cuando juega MIN
+    en: It also takes the highest when MIN plays
+  correcta: true
+  porque:
+    es: Supone que el contrario ayuda.
+    en: It assumes the opponent helps.
+- texto:
+    es: Recorre el árbol desde las hojas
+    en: It goes through the tree from the leaves
+  porque:
+    es: Los valores tienen que subir desde ahí.
+    en: Values have to rise from there.
+- texto:
+    es: No devuelve la utilidad en las hojas
+    en: It does not return the utility at the leaves
+  porque:
+    es: Sí la devuelve.
+    en: It does.
+pistas:
+- es: ¿Quién juega en cada nivel?
+  en: Who plays at each level?
+explicacion:
+  es: 'Falta decir de quién es el turno: `max` o `min` ([[minimax|minimax]]).'
+  en: 'It has to say whose turn it is: `max` or `min` ([[minimax|minimax]]).'

@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arbol-de-juego
+- funcion-de-utilidad
+enunciado:
+  es: Si se dibuja el árbol de juego entero, ¿qué hay en las hojas?
+  en: If the whole game tree is drawn, what is at the leaves?
+opciones:
+- texto:
+    es: Las mejores jugadas de cada uno
+    en: Each player's best moves
+  porque:
+    es: Están todas, buenas y malas.
+    en: They are all there, good and bad.
+- texto:
+    es: Las posiciones donde juega MAX
+    en: The positions where MAX plays
+  porque:
+    es: Las hay en muchos niveles.
+    en: They are at many levels.
+- texto:
+    es: Las primeras jugadas
+    en: The first moves
+  porque:
+    es: Están junto a la raíz.
+    en: They are next to the root.
+- texto:
+    es: Los finales de partida
+    en: The ends of the game
+  correcta: true
+  porque:
+    es: Ahí se conoce el resultado.
+    en: The result is known there.
+explicacion:
+  es: En ellas se pone la [[funcion-de-utilidad|utilidad]].
+  en: The [[funcion-de-utilidad|utility]] is placed there.

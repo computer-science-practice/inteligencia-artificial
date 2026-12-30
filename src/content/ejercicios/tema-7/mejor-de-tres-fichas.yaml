@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- arbol-de-juego
+- minimax
+enunciado:
+  es: En el juego de las fichas se puede retirar $1$, $3$ o $4$, y gana quien retira la última. ¿Cuál
+    es la menor cantidad de fichas, mayor que $0$, con la que **pierde** el que juega?
+  en: In the counters game you may remove $1$, $3$ or $4$, and whoever removes the last one wins. What
+    is the smallest number of counters, greater than $0$, with which the player to move **loses**?
+casillas:
+- respuesta: 2
+pistas:
+- es: Pierde quien solo puede dejar posiciones ganadoras.
+  en: You lose if you can only leave winning positions.
+explicacion:
+  es: Con $1$ se gana. Con $2$ solo se puede retirar $1$, y queda $1$ para el otro, que gana ([[arbol-de-juego|árbol
+    de juego]]).
+  en: With $1$ you win. With $2$ you can only remove $1$, and $1$ is left for the other, who wins ([[arbol-de-juego|game
+    tree]]).

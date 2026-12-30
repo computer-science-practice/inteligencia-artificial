@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- evaluacion-de-posiciones
+- efecto-horizonte
+enunciado:
+  es: Con una función de evaluación mala, ¿mirar más niveles da siempre mejores jugadas?
+  en: With a bad evaluation function, does looking at more levels always give better moves?
+opciones:
+- texto:
+    es: 'No: mirar más niveles siempre empeora la jugada'
+    en: 'No: looking at more levels always makes it worse'
+  porque:
+    es: Normalmente mejora.
+    en: It normally improves.
+- texto:
+    es: 'Sí: porque el efecto horizonte desaparece'
+    en: 'Yes: because the horizon effect disappears'
+  porque:
+    es: Solo se aleja.
+    en: It just moves further away.
+- texto:
+    es: 'Sí: cada nivel corrige los errores del anterior'
+    en: 'Yes: each level corrects the errors of the last'
+  porque:
+    es: Los valores vienen de las hojas, no de en medio.
+    en: Values come from the leaves, not from in between.
+- texto:
+    es: 'No: en general ayuda, pero no está asegurado'
+    en: 'No: it generally helps, but it is not guaranteed'
+  correcta: true
+  porque:
+    es: Las hojas siguen teniendo valores equivocados.
+    en: The leaves still have wrong values.
+pistas:
+- es: ¿De dónde salen los valores que suben?
+  en: Where do the rising values come from?
+explicacion:
+  es: Solo hay garantía si las hojas son finales de verdad ([[evaluacion-de-posiciones|función de evaluación]]).
+  en: There is only a guarantee if the leaves are real endings ([[evaluacion-de-posiciones|evaluation
+    function]]).

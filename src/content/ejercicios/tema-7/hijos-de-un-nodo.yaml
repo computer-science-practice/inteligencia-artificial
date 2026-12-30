@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arbol-de-juego
+enunciado:
+  es: En el árbol de las fichas, donde se retiran una o dos, un nodo tiene $5$ fichas. ¿Qué dos hijos
+    tiene?
+  en: In the counters tree, where one or two are removed, a node has $5$ counters. Which two children
+    does it have?
+opciones:
+- texto:
+    es: De $4$ y de $3$
+    en: With $4$ and $3$
+  correcta: true
+  porque:
+    es: Una menos y dos menos.
+    en: One less and two less.
+- texto:
+    es: De $6$ y de $7$
+    en: With $6$ and $7$
+  porque:
+    es: Las fichas no se añaden.
+    en: Counters are not added.
+- texto:
+    es: De $0$ y de $1$
+    en: With $0$ and $1$
+  porque:
+    es: No se puede quitar tantas de una vez.
+    en: That many cannot be removed at once.
+- texto:
+    es: De $1$ y de $2$
+    en: With $1$ and $2$
+  porque:
+    es: Esas son las que se retiran.
+    en: Those are the ones removed.
+explicacion:
+  es: $5 - 1 = 4$ y $5 - 2 = 3$ ([[arbol-de-juego|árbol de juego]]).
+  en: $5 - 1 = 4$ and $5 - 2 = 3$ ([[arbol-de-juego|game tree]]).

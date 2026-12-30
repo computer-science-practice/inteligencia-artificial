@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- efecto-horizonte
+enunciado:
+  es: ¿De dónde viene el efecto horizonte?
+  en: Where does the horizon effect come from?
+opciones:
+- texto:
+    es: De que el contrario juega muy bien
+    en: From the opponent playing very well
+  porque:
+    es: Eso ya se supone.
+    en: That is already assumed.
+- texto:
+    es: De que hay dos jugadores
+    en: From there being two players
+  porque:
+    es: El árbol entero no lo tendría.
+    en: The whole tree would not have it.
+- texto:
+    es: De empezar por las hojas
+    en: From starting at the leaves
+  porque:
+    es: Es lo normal en minimax.
+    en: That is normal in minimax.
+- texto:
+    es: De cortar el árbol a una profundidad
+    en: From cutting the tree at a depth
+  correcta: true
+  porque:
+    es: Lo que está detrás no se ve.
+    en: What lies beyond is not seen.
+explicacion:
+  es: Si se llegara al final, no habría horizonte ([[efecto-horizonte|efecto horizonte]]).
+  en: If the end were reached, there would be no horizon ([[efecto-horizonte|horizon effect]]).

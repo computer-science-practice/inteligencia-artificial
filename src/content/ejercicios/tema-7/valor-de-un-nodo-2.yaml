@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- minimax
+enunciado:
+  es: En un nodo MIN hay cuatro jugadas, que valen $6$, $11$, $4$, $8$. ¿Cuánto vale el nodo?
+  en: At a MIN node there are four moves, worth $6$, $11$, $4$, $8$. What is the node worth?
+casillas:
+- respuesta: 4
+explicacion:
+  es: MIN se queda con el menor ([[minimax|minimax]]).
+  en: MIN keeps the lowest ([[minimax|minimax]]).

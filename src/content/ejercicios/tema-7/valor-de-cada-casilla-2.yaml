@@ -1,0 +1,40 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- minimax
+- funcion-de-utilidad
+enunciado:
+  es: 'Le toca a `X`, que es MAX. Da el valor minimax de cada una de sus jugadas: $1$ si acaba ganando
+    `X`, $-1$ si gana `O` y $0$ si empatan.'
+  en: 'It is the turn of `X`, which is MAX. Give the minimax value of each of its moves: $1$ if `X` ends
+    up winning, $-1$ if `O` wins and $0$ for a draw.'
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - .X.
+    - XOO
+    - OX.
+    ejes: true
+columnas:
+- es: Casilla (columna, fila)
+  en: Square (column, row)
+- es: Valor
+  en: Value
+filas:
+- - (1, 1)
+  - ?-1
+- - (3, 1)
+  - ?0
+- - (3, 3)
+  - ?-1
+casillas:
+- texto
+- num
+titulos: true
+pistas:
+- es: 'Después de `X` solo quedan dos casillas: prueba lo que haría `O` en cada una.'
+  en: 'After `X` only two squares are left: try what `O` would do in each.'
+explicacion:
+  es: 'El tablero vale $0$: el mayor de los tres ([[minimax|minimax]]).'
+  en: 'The board is worth $0$: the highest of the three ([[minimax|minimax]]).'

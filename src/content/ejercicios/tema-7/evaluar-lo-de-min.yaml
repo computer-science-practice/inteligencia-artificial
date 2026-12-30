@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- evaluacion-de-posiciones
+enunciado:
+  es: Una función de evaluación da $-6$ a una posición. ¿Quién va mejor?
+  en: An evaluation function gives a position $-6$. Who is better off?
+opciones:
+- texto:
+    es: MIN
+    en: MIN
+  correcta: true
+  porque:
+    es: Los números bajos le convienen.
+    en: Low numbers suit it.
+- texto:
+    es: Quien tenga el turno
+    en: Whoever has the turn
+  porque:
+    es: El signo no depende del turno.
+    en: The sign does not depend on the turn.
+- texto:
+    es: MAX
+    en: MAX
+  porque:
+    es: Le convienen los altos.
+    en: High ones suit it.
+- texto:
+    es: Van iguales
+    en: They are level
+  porque:
+    es: Eso sería $0$.
+    en: That would be $0$.
+explicacion:
+  es: Se mide siempre desde MAX ([[evaluacion-de-posiciones|función de evaluación]]).
+  en: It is always measured from MAX's side ([[evaluacion-de-posiciones|evaluation function]]).

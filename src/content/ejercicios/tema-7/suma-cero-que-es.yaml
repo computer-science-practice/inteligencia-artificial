@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- juego-de-suma-cero
+enunciado:
+  es: ¿Qué quiere decir que un juego sea de suma cero?
+  en: What does it mean for a game to be zero-sum?
+opciones:
+- texto:
+    es: Que siempre acaba en empate
+    en: That it always ends in a draw
+  porque:
+    es: Puede ganar cualquiera.
+    en: Either may win.
+- texto:
+    es: Que no hay dados ni cartas
+    en: That there are no dice or cards
+  porque:
+    es: Eso es no tener azar.
+    en: That is having no chance.
+- texto:
+    es: Que lo que gana uno lo pierde el otro
+    en: That what one wins, the other loses
+  correcta: true
+  porque:
+    es: Sus intereses son contrarios.
+    en: Their interests are opposed.
+- texto:
+    es: Que los dos ven todo el tablero
+    en: That both see the whole board
+  porque:
+    es: Eso es información perfecta.
+    en: That is perfect information.
+explicacion:
+  es: 'Por eso basta con un número por posición: el de MAX ([[juego-de-suma-cero|juego de suma cero]]).'
+  en: 'That is why one number per position is enough: MAX''s ([[juego-de-suma-cero|zero-sum game]]).'

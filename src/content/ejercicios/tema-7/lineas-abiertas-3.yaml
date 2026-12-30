@@ -1,0 +1,38 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- evaluacion-de-posiciones
+enunciado:
+  es: 'Evalúa este tablero de tres en raya: líneas que aún puede hacer `X`, líneas que aún puede hacer
+    `O` y la diferencia.'
+  en: 'Evaluate this noughts and crosses board: lines `X` can still make, lines `O` can still make and
+    the difference.'
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - .OX
+    - ..O
+    - ..X
+    ejes: true
+casillas:
+- nombre:
+    es: de X
+    en: of X
+  respuesta: 4
+- nombre:
+    es: de O
+    en: of O
+  respuesta: 3
+- nombre:
+    es: diferencia
+    en: difference
+  respuesta: 1
+pistas:
+- es: 'Hay ocho líneas: tres filas, tres columnas y dos diagonales.'
+  en: 'There are eight lines: three rows, three columns and two diagonals.'
+- es: Una línea está abierta para `X` si no hay ninguna `O` en ella.
+  en: A line is open for `X` if there is no `O` in it.
+explicacion:
+  es: A favor de `X`, según esta cuenta ([[evaluacion-de-posiciones|función de evaluación]]).
+  en: In favour of `X`, according to this count ([[evaluacion-de-posiciones|evaluation function]]).

@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-de-juego
+enunciado:
+  es: En un juego hay $5$ jugadas en el primer turno, $4$ en el segundo y $3$ en el tercero, y ahí acaba.
+    ¿Cuántas hojas y cuántos nodos en **total**, con la raíz, tiene el árbol?
+  en: In a game there are $5$ moves in the first turn, $4$ in the second and $3$ in the third, and it
+    ends there. How many leaves and how many nodes in **total**, with the root, does the tree have?
+casillas:
+- nombre:
+    es: hojas
+    en: leaves
+  respuesta: 60
+- nombre:
+    es: nodos
+    en: nodes
+  respuesta: 86
+pistas:
+- es: 'Suma los niveles: $1$, $5$, $5 · 4$…'
+  en: 'Add up the levels: $1$, $5$, $5 · 4$…'
+explicacion:
+  es: 'Hojas: $5 · 4 · 3 = 60$. Nodos: $1 + 5 + 20 + 60 = 86$ ([[arbol-de-juego|árbol de juego]]).'
+  en: 'Leaves: $5 · 4 · 3 = 60$. Nodes: $1 + 5 + 20 + 60 = 86$ ([[arbol-de-juego|game tree]]).'

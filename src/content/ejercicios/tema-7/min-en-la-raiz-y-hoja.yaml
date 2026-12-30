@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- minimax
+enunciado:
+  es: La raíz es MIN. Sus hijos MAX tienen hojas $\{4, 10\}$, $\{7, 6\}$ y $\{12, 1\}$. ¿Cuánto vale la
+    raíz?
+  en: The root is MIN. Its MAX children have leaves $\{4, 10\}$, $\{7, 6\}$ and $\{12, 1\}$. What is the
+    root worth?
+casillas:
+- respuesta: 7
+pistas:
+- es: Primero los tres máximos.
+  en: First the three maxima.
+explicacion:
+  es: Los hijos valen $10$, $7$ y $12$; MIN elige el $7$ ([[minimax|minimax]]).
+  en: The children are worth $10$, $7$ and $12$; MIN chooses $7$ ([[minimax|minimax]]).

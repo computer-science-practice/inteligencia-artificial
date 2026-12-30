@@ -1,0 +1,29 @@
+tipo: arbol-juego
+dificultad: baja
+conceptos:
+- minimax
+enunciado:
+  es: Escribe el valor minimax de cada nodo.
+  en: Write the minimax value of each node.
+arbol:
+  t: max
+  h:
+  - t: min
+    h:
+    - v: 5
+    - v: 9
+    - v: 2
+    n: B
+  - t: min
+    h:
+    - v: 10
+    - v: 6
+    - v: 3
+    n: C
+  n: A
+pide: valores
+explicacion:
+  es: 'Los nodos MIN se quedan con el menor de sus hijos y la raíz, MAX, con el mayor: $3$. Se juega hacia
+    `C` ([[minimax|minimax]]).'
+  en: 'MIN nodes keep the lowest of their children and the root, MAX, the highest: $3$. The move is towards
+    `C` ([[minimax|minimax]]).'

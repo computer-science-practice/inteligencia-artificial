@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- juego-de-suma-cero
+enunciado:
+  es: ¿A cuál de estos juegos se le puede aplicar minimax tal cual?
+  en: Minimax can be applied as it is to which of these games?
+opciones:
+- texto:
+    es: El parchís
+    en: Ludo
+  porque:
+    es: Hay dados.
+    en: There are dice.
+- texto:
+    es: Las damas
+    en: Draughts
+  correcta: true
+  porque:
+    es: Dos jugadores, por turnos, sin azar y a la vista.
+    en: Two players, in turns, no chance and all in view.
+- texto:
+    es: El póquer
+    en: Poker
+  porque:
+    es: No se ven las cartas del otro.
+    en: You cannot see the other's cards.
+- texto:
+    es: Piedra, papel o tijera
+    en: Rock, paper, scissors
+  porque:
+    es: Se juega a la vez, no por turnos.
+    en: It is played at once, not in turns.
+explicacion:
+  es: Hacen falta turnos, [[juego-de-suma-cero|información perfecta]] y nada de azar.
+  en: Turns, [[juego-de-suma-cero|perfect information]] and no chance are needed.

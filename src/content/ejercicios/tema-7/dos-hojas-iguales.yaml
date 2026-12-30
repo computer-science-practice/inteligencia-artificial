@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- minimax
+enunciado:
+  es: Dos jugadas de MAX llevan a nodos que valen lo mismo, $6$. En el primero, las hojas son $6, 6, 6$;
+    en el segundo, $6, 15, 20$. ¿Qué dice minimax, y qué convendría contra un rival que a veces falla?
+  en: Two of MAX's moves lead to nodes with the same value, $6$. In the first, the leaves are $6, 6, 6$;
+    in the second, $6, 15, 20$. What does minimax say, and what would be best against a rival who sometimes
+    slips up?
+opciones:
+- texto:
+    es: Minimax elige la segunda, y es la que conviene
+    en: Minimax chooses the second, and it is best
+  porque:
+    es: Para minimax empatan.
+    en: For minimax they tie.
+- texto:
+    es: Minimax las ve iguales; conviene la primera
+    en: Minimax sees them as equal; the first is best
+  porque:
+    es: Con la primera nunca se pasa de $6$.
+    en: With the first you never get more than $6$.
+- texto:
+    es: Minimax las ve iguales; conviene la segunda
+    en: Minimax sees them as equal; the second is best
+  correcta: true
+  porque:
+    es: Si falla, da $15$ o $20$.
+    en: If the rival slips up, it gives $15$ or $20$.
+- texto:
+    es: Minimax elige la primera, por ser más segura
+    en: Minimax chooses the first, as it is safer
+  porque:
+    es: Las dos aseguran $6$.
+    en: Both guarantee $6$.
+pistas:
+- es: ¿Qué puede salir mal en cada una? ¿Y bien?
+  en: What can go wrong with each one? And right?
+explicacion:
+  es: Las dos aseguran $6$, pero la segunda deja sitio al error del otro ([[minimax|minimax]]).
+  en: Both guarantee $6$, but the second leaves room for the other's mistake ([[minimax|minimax]]).

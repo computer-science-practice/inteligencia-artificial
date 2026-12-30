@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- minimax
+enunciado:
+  es: Minimax recorre un árbol con $b = 30$ y $m = 6$. ¿Cuántos nodos guarda a la vez, más o menos, con
+    $b · m$?
+  en: Minimax goes through a tree with $b = 30$ and $m = 6$. Roughly how many nodes does it store at once,
+    using $b · m$?
+casillas:
+- respuesta: 180
+pistas:
+- es: Va en profundidad.
+  en: It goes depth-first.
+explicacion:
+  es: $30 · 6 = 180$, aunque mira más de $700$ millones de hojas ([[minimax|minimax]]).
+  en: $30 · 6 = 180$, although it looks at more than $700$ million leaves ([[minimax|minimax]]).

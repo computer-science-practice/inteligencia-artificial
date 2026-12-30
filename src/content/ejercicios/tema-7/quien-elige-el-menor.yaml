@@ -1,0 +1,24 @@
+tipo: test
+dificultad: baja
+conceptos:
+- minimax
+enunciado:
+  es: ¿Verdadero o falso? MIN elige siempre el hijo de menor valor.
+  en: True or false? MIN always chooses the child with the lowest value.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+explicacion:
+  es: 'Los valores son para MAX: cuanto más bajos, mejor para MIN ([[minimax|minimax]]).'
+  en: 'Values are for MAX: the lower, the better for MIN ([[minimax|minimax]]).'

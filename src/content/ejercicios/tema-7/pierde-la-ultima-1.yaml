@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- minimax
+- arbol-de-juego
+enunciado:
+  es: 'Cambia la regla: se retiran de $1$ a $2$ fichas y **pierde** quien retira la última. Quedan $9$
+    y te toca. ¿Cuántas retiras para ganar seguro?'
+  en: 'The rule changes: from $1$ to $2$ counters are removed and whoever removes the last one **loses**.
+    There are $9$ left and it is your turn. How many do you remove to be sure of winning?'
+casillas:
+- respuesta: 2
+pistas:
+- es: Con una ficha pierde quien juega. ¿Con cuántas más también?
+  en: With one counter, the player to move loses. With how many more, too?
+- es: Se puede completar siempre $3$ entre los dos.
+  en: The two moves can always be made to add up to $3$.
+explicacion:
+  es: 'Pierden $1, 4, 7…$: uno más que un múltiplo de $3$. Hay que dejar $7$ ([[minimax|minimax]]).'
+  en: '$1, 4, 7…$ lose: one more than a multiple of $3$. You have to leave $7$ ([[minimax|minimax]]).'

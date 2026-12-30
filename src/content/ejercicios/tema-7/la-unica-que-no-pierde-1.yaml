@@ -1,0 +1,31 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- minimax
+enunciado:
+  es: Le toca a `O`. Solo hay una jugada que no pierde si `X` juega bien. ¿En qué columna y en qué fila?
+  en: It is `O`'s turn. There is only one move that does not lose if `X` plays well. In which column and
+    which row?
+figura:
+  diagrama:
+    tipo: tablero
+    filas:
+    - XOX
+    - X.O
+    - '...'
+    ejes: true
+casillas:
+- nombre:
+    es: columna
+    en: column
+  respuesta: 1
+- nombre:
+    es: fila
+    en: row
+  respuesta: 3
+pistas:
+- es: ¿Qué amenaza `X`?
+  en: What is `X` threatening?
+explicacion:
+  es: Con cualquier otra gana `X`; con esa, la partida vale $0$ ([[minimax|minimax]]).
+  en: With any other, `X` wins; with that one, the game is worth $0$ ([[minimax|minimax]]).

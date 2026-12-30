@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- evaluacion-de-posiciones
+enunciado:
+  es: Se evalúa una posición de ajedrez con peón $1$, caballo y alfil $3$, torre $5$ y dama $9$. MAX tiene
+    una torre, un alfil y cuatro peones; MIN, una dama y un peón. ¿Cuánto vale?
+  en: A chess position is evaluated with pawn $1$, knight and bishop $3$, rook $5$ and queen $9$. MAX
+    has a rook, a bishop and four pawns; MIN, a queen and a pawn. What is it worth?
+casillas:
+- respuesta: 2
+explicacion:
+  es: $(5 + 3 + 4) - (9 + 1) = 12 - 10 = 2$ ([[evaluacion-de-posiciones|función de evaluación]]).
+  en: $(5 + 3 + 4) - (9 + 1) = 12 - 10 = 2$ ([[evaluacion-de-posiciones|evaluation function]]).

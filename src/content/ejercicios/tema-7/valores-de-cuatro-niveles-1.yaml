@@ -1,0 +1,78 @@
+tipo: arbol-juego
+dificultad: alta
+conceptos:
+- minimax
+enunciado:
+  es: Escribe el valor minimax de cada nodo.
+  en: Write the minimax value of each node.
+arbol:
+  t: max
+  h:
+  - t: min
+    h:
+    - t: max
+      h:
+      - t: min
+        h:
+        - v: 16
+        - v: 2
+        n: H
+      - t: min
+        h:
+        - v: 4
+        - v: 1
+        n: I
+      n: D
+    - t: max
+      h:
+      - t: min
+        h:
+        - v: 18
+        - v: 8
+        n: J
+      - t: min
+        h:
+        - v: 13
+        - v: 3
+        n: K
+      n: E
+    n: B
+  - t: min
+    h:
+    - t: max
+      h:
+      - t: min
+        h:
+        - v: 10
+        - v: 6
+        n: L
+      - t: min
+        h:
+        - v: 14
+        - v: 7
+        n: M
+      n: F
+    - t: max
+      h:
+      - t: min
+        h:
+        - v: 17
+        - v: 12
+        n: N
+      - t: min
+        h:
+        - v: 9
+        - v: 19
+        n: O
+      n: G
+    n: C
+  n: A
+pide: valores
+pistas:
+- es: El nivel de abajo es de MIN.
+  en: The lowest level is MIN's.
+- es: Sube nivel a nivel y no te saltes ninguno.
+  en: Go up level by level and do not skip any.
+explicacion:
+  es: Si los dos juegan bien, se pasa por `A`, `C`, `F`, `M` y se acaba en $7$ ([[minimax|minimax]]).
+  en: If both play well, the game goes through `A`, `C`, `F`, `M` and ends at $7$ ([[minimax|minimax]]).

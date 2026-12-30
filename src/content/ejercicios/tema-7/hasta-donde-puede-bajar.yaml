@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- minimax
+enunciado:
+  es: 'La raíz es MAX y tiene dos hijos MIN: `B`, con hojas $6$ y $9$, y `C`, con hojas $11$ y $x$. ¿Cuál
+    es el menor valor entero de $x$ con el que MAX prefiere `C`, sin empatar?'
+  en: 'The root is MAX and has two MIN children: `B`, with leaves $6$ and $9$, and `C`, with leaves $11$
+    and $x$. What is the lowest whole value of $x$ for which MAX prefers `C`, without a tie?'
+casillas:
+- respuesta: 7
+pistas:
+- es: ¿Cuánto vale `B`?
+  en: What is `B` worth?
+explicacion:
+  es: '`B` vale $6$. Hace falta $\min(11, x) > 6$: a partir de $x = 7$ ([[minimax|minimax]]).'
+  en: '`B` is worth $6$. $\min(11, x) > 6$ is needed: from $x = 7$ ([[minimax|minimax]]).'

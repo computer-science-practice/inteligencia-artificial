@@ -1,0 +1,49 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- minimax
+enunciado:
+  es: En este árbol, ¿a qué número entero hay que **subir**, como mínimo, la hoja $4$ de `C` para que
+    MAX vaya a `C`, sin empatar?
+  en: In this tree, to what whole number, at least, must leaf $4$ of `C` be **raised** for MAX to go to
+    `C`, without a tie?
+figura:
+  diagrama:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 9
+        - v: 7
+        - v: 15
+        n: B
+      - t: min
+        h:
+        - v: 4
+        - v: 11
+        - v: 8
+        n: C
+      - t: min
+        h:
+        - v: 5
+        - v: 2
+        - v: 13
+        n: D
+      n: A
+    niveles:
+    - MAX
+    - MIN
+casillas:
+- respuesta: 8
+pistas:
+- es: ¿Cuánto vale ahora el mejor de los otros dos?
+  en: What is the better of the other two worth now?
+- es: '`C` no puede valer más que la menor de sus otras hojas.'
+  en: '`C` cannot be worth more than the lowest of its other leaves.'
+explicacion:
+  es: '`B` vale $7$. Con $x = 8$, `C` vale $\min(8, 11, 8) = 8$. Subirla más ya no cambia nada: `C` se
+    queda en $8$ ([[minimax|minimax]]).'
+  en: '`B` is worth $7$. With $x = 8$, `C` is worth $\min(8, 11, 8) = 8$. Raising it further changes nothing:
+    `C` stays at $8$ ([[minimax|minimax]]).'

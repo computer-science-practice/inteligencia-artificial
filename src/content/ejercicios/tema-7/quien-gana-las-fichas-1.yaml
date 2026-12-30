@@ -1,0 +1,24 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- arbol-de-juego
+enunciado:
+  es: En el juego de las fichas se retiran **una o dos** cada vez, y gana quien retira la última. Quedan
+    $1$ y te toca. ¿Puedes ganar seguro?
+  en: In the counters game **one or two** are removed each time, and whoever removes the last one wins.
+    There are $1$ left and it is your turn. Can you be sure of winning?
+columnas:
+- es: Fichas
+  en: Counters
+- es: Gano seguro (sí/no)
+  en: Sure win (yes/no)
+filas:
+- - '1'
+  - ?sí|si|yes
+casillas:
+- num
+- texto
+explicacion:
+  es: Se retiran todas y se gana. Son las hojas y los nodos más bajos del [[arbol-de-juego|árbol de juego]].
+  en: You remove them all and win. They are the leaves and the lowest nodes of the [[arbol-de-juego|game
+    tree]].

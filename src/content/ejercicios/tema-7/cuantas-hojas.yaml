@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- arbol-de-juego
+enunciado:
+  es: En un juego hay siempre $4$ jugadas posibles y se miran $3$ niveles. ¿Cuántas hojas tiene el árbol?
+  en: In a game there are always $4$ possible moves and $3$ levels are looked at. How many leaves does
+    the tree have?
+casillas:
+- respuesta: 64
+explicacion:
+  es: $4^3 = 64$ ([[arbol-de-juego|árbol de juego]]).
+  en: $4^3 = 64$ ([[arbol-de-juego|game tree]]).

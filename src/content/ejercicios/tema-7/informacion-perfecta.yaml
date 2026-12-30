@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- juego-de-suma-cero
+enunciado:
+  es: ¿Qué quiere decir "información perfecta"?
+  en: What does "perfect information" mean?
+opciones:
+- texto:
+    es: Que el programa conoce al rival
+    en: That the program knows its rival
+  porque:
+    es: No hace falta conocerlo.
+    en: There is no need to know them.
+- texto:
+    es: Que los dos ven toda la partida
+    en: That both see the whole game
+  correcta: true
+  porque:
+    es: No hay nada oculto.
+    en: Nothing is hidden.
+- texto:
+    es: Que no hay empates
+    en: That there are no draws
+  porque:
+    es: Puede haberlos.
+    en: There may be.
+- texto:
+    es: Que los dos juegan sin fallos
+    en: That both play without mistakes
+  porque:
+    es: Se puede ver todo y fallar.
+    en: You can see everything and still slip up.
+explicacion:
+  es: Las cartas de una mano, en cambio, están ocultas ([[juego-de-suma-cero|juego de suma cero]]).
+  en: The cards in a hand, on the other hand, are hidden ([[juego-de-suma-cero|zero-sum game]]).

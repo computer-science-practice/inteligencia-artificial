@@ -19,7 +19,7 @@ Explicación completa de cada tema de la asignatura.
 4. [Heurísticas: búsqueda voraz y A*](tema-4/)
 5. [Cuándo es buena una heurística](tema-5/)
 6. [Búsqueda local y algoritmos genéticos](tema-6/)
-7. Juegos: minimax
+7. [Juegos: minimax](tema-7/)
 8. Poda alfa-beta y juegos con azar
 9. Problemas con restricciones
 10. Planificación

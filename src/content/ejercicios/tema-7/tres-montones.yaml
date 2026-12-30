@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- juego-de-suma-cero
+enunciado:
+  es: 'Vera propone un juego: los dos escriben un número en secreto y lo enseñan a la vez. Si la suma
+    es par gana Tilo; si no, Vera. ¿Por qué no sirve minimax tal como lo hemos visto?'
+  en: 'Vera suggests a game: both write a number in secret and show it at the same time. If the sum is
+    even Tilo wins; otherwise, Vera. Why does minimax as we have seen it not work?'
+opciones:
+- texto:
+    es: Tiene azar, como los dados
+    en: It has chance, like dice
+  porque:
+    es: Cada uno elige lo que quiere.
+    en: Each one chooses what they want.
+- texto:
+    es: No es de suma cero
+    en: It is not zero-sum
+  porque:
+    es: 'Sí lo es: uno gana y otro pierde.'
+    en: 'It is: one wins and the other loses.'
+- texto:
+    es: No se juega por turnos
+    en: It is not played in turns
+  correcta: true
+  porque:
+    es: El segundo no puede responder a lo que ve.
+    en: The second player cannot respond to what they see.
+- texto:
+    es: Puede acabar en empate
+    en: It may end in a draw
+  porque:
+    es: No puede, y daría igual.
+    en: It cannot, and it would not matter.
+pistas:
+- es: ¿Qué sabe cada uno cuando decide?
+  en: What does each one know when deciding?
+explicacion:
+  es: Falta la [[juego-de-suma-cero|información perfecta]] con turnos.
+  en: '[[juego-de-suma-cero|Perfect information]] with turns is missing.'

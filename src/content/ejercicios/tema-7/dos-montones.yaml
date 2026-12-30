@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- minimax
+- arbol-de-juego
+enunciado:
+  es: Hay **dos** montones, de $3$ y de $5$ fichas. En cada turno se retiran las que se quieran, al menos
+    una, de **un solo** montón. Gana quien retira la última. ¿Cuántas retiras del montón de $5$ para ganar
+    seguro?
+  en: There are **two** piles, with $3$ and $5$ counters. On each turn you remove as many as you like,
+    at least one, from **a single** pile. Whoever removes the last one wins. How many do you remove from
+    the pile of $5$ to be sure of winning?
+casillas:
+- respuesta: 2
+pistas:
+- es: ¿Qué pasa si los dos montones son iguales y juega el otro?
+  en: What happens if the two piles are equal and the other player moves?
+explicacion:
+  es: Se dejan iguales, $3$ y $3$, y desde ahí se copia en un montón lo que el otro haga en el otro ([[minimax|minimax]]).
+  en: They are left equal, $3$ and $3$, and from there you copy in one pile what the other does in the
+    other ([[minimax|minimax]]).

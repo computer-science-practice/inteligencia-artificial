@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- minimax
+enunciado:
+  es: 'En un nodo MIN hay tres hojas: $8$, $5$ y $x$. El nodo vale $3$. ¿Cuánto vale $x$?'
+  en: 'At a MIN node there are three leaves: $8$, $5$ and $x$. The node is worth $3$. What is $x$?'
+casillas:
+- respuesta: 3
+pistas:
+- es: El menor de los tres es $3$.
+  en: The lowest of the three is $3$.
+explicacion:
+  es: Ninguna de las otras dos vale $3$, así que es $x$ ([[minimax|minimax]]).
+  en: Neither of the other two is $3$, so it is $x$ ([[minimax|minimax]]).

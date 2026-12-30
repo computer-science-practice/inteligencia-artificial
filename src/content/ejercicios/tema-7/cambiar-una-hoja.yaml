@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- minimax
+enunciado:
+  es: Un nodo MIN tiene las hojas $4$, $9$ y $12$. Se cambia el $12$ por un $100$. ¿Qué le pasa a su valor?
+  en: A MIN node has leaves $4$, $9$ and $12$. The $12$ is changed to $100$. What happens to its value?
+opciones:
+- texto:
+    es: Sube hasta $9$
+    en: It rises to $9$
+  porque:
+    es: El menor no ha cambiado.
+    en: The lowest has not changed.
+- texto:
+    es: Sube hasta $100$
+    en: It rises to $100$
+  porque:
+    es: Eso haría MAX.
+    en: That is what MAX would do.
+- texto:
+    es: Baja, porque es la media
+    en: It drops, because it is the average
+  porque:
+    es: No se hace la media.
+    en: No average is taken.
+- texto:
+    es: 'Nada: sigue siendo $4$'
+    en: 'Nothing: it is still $4$'
+  correcta: true
+  porque:
+    es: MIN no iría nunca al $100$.
+    en: MIN would never go to the $100$.
+pistas:
+- es: ¿Cuál es el menor antes y después?
+  en: Which is the lowest before and after?
+explicacion:
+  es: Solo importa la hoja que elegiría MIN ([[minimax|minimax]]).
+  en: Only the leaf MIN would choose matters ([[minimax|minimax]]).

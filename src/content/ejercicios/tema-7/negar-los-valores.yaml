@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funcion-de-utilidad
+- minimax
+enunciado:
+  es: Se cambia el signo de todas las hojas y se cambian los nodos MAX por MIN y al revés. La raíz valía
+    $7$. ¿Cuánto vale ahora?
+  en: The sign of every leaf is changed, and MAX nodes become MIN and vice versa. The root was worth $7$.
+    What is it worth now?
+casillas:
+- respuesta: -7
+pistas:
+- es: El mayor de unos números es menos el menor de sus opuestos.
+  en: The highest of some numbers is minus the lowest of their opposites.
+explicacion:
+  es: '$\max(a, b) = -\min(-a, -b)$: todo cambia de signo. Es el mismo juego visto por el otro ([[funcion-de-utilidad|utilidad]]).'
+  en: '$\max(a, b) = -\min(-a, -b)$: everything changes sign. It is the same game seen by the other player
+    ([[funcion-de-utilidad|utility]]).'

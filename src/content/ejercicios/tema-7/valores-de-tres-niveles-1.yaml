@@ -1,0 +1,61 @@
+tipo: arbol-juego
+dificultad: media
+conceptos:
+- minimax
+enunciado:
+  es: Escribe el valor minimax de cada nodo.
+  en: Write the minimax value of each node.
+arbol:
+  t: max
+  h:
+  - t: min
+    h:
+    - t: max
+      h:
+      - v: 5
+      - v: 4
+      n: E
+    - t: max
+      h:
+      - v: 12
+      - v: 15
+      n: F
+    n: B
+  - t: min
+    h:
+    - t: max
+      h:
+      - v: 11
+      - v: 10
+      n: G
+    - t: max
+      h:
+      - v: 1
+      - v: 13
+      n: H
+    n: C
+  - t: min
+    h:
+    - t: max
+      h:
+      - v: 14
+      - v: 2
+      n: I
+    - t: max
+      h:
+      - v: 3
+      - v: 6
+      n: J
+    n: D
+  n: A
+pide: valores
+pistas:
+- es: Empieza por los nodos de abajo, que son MAX.
+  en: Start with the lowest nodes, which are MAX.
+- es: Mira en cada nivel quién juega antes de elegir.
+  en: Check who plays at each level before choosing.
+explicacion:
+  es: La raíz vale $11$ y se juega hacia `C`. Si los dos juegan bien, la partida pasa por `A`, `C`, `G`
+    ([[minimax|minimax]]).
+  en: The root is worth $11$ and the move is towards `C`. If both play well, the game goes through `A`,
+    `C`, `G` ([[minimax|minimax]]).

@@ -1,0 +1,24 @@
+tipo: test
+dificultad: baja
+conceptos:
+- minimax
+enunciado:
+  es: ¿Verdadero o falso? MAX debe ir siempre hacia la rama donde está la hoja más alta del árbol.
+  en: True or false? MAX should always go towards the branch with the highest leaf in the tree.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+explicacion:
+  es: MIN también juega y no dejará llegar a ella ([[minimax|minimax]]).
+  en: MIN plays too and will not let it get there ([[minimax|minimax]]).

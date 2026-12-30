@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- evaluacion-de-posiciones
+- funcion-de-utilidad
+enunciado:
+  es: La función de evaluación va de $-8$ a $8$. ¿Qué valor conviene dar a un final en el que **gana**
+    MAX, si se mezclan finales y posiciones cortadas?
+  en: The evaluation function ranges from $-8$ to $8$. What value should be given to an ending in which
+    MAX **wins**, if endings and cut positions are mixed?
+opciones:
+- texto:
+    es: $8$, el más alto de la función
+    en: $8$, the highest of the function
+  porque:
+    es: Se confundiría con una posición muy buena sin acabar.
+    en: It would be confused with a very good unfinished position.
+- texto:
+    es: $0$, porque ya no hay más jugadas
+    en: $0$, because there are no more moves
+  porque:
+    es: Sería como empatar.
+    en: It would be like a draw.
+- texto:
+    es: Uno mucho mayor, como $100$
+    en: A much higher one, such as $100$
+  correcta: true
+  porque:
+    es: Ganar es mejor que cualquier buena posición.
+    en: Winning is better than any good position.
+- texto:
+    es: $1$, como siempre
+    en: $1$, as always
+  porque:
+    es: Parecería peor que una posición de valor $3$.
+    en: It would look worse than a position worth $3$.
+pistas:
+- es: Compara ese final con una posición que solo parece buena.
+  en: Compare that ending with a position that only looks good.
+explicacion:
+  es: La [[funcion-de-utilidad|utilidad]] tiene que ganar siempre a la estimación.
+  en: The [[funcion-de-utilidad|utility]] must always beat the estimate.

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- evaluacion-de-posiciones
+enunciado:
+  es: ¿Cuándo hace falta una función de evaluación?
+  en: When is an evaluation function needed?
+opciones:
+- texto:
+    es: Cuando no se puede llegar al final de la partida
+    en: When the end of the game cannot be reached
+  correcta: true
+  porque:
+    es: Se corta y se estima.
+    en: You cut and estimate.
+- texto:
+    es: Cuando el contrario juega demasiado bien
+    en: When the opponent plays too well
+  porque:
+    es: Minimax ya cuenta con eso.
+    en: Minimax already allows for that.
+- texto:
+    es: Cuando el juego no es de suma cero
+    en: When the game is not zero-sum
+  porque:
+    es: Eso cambia el algoritmo, no el corte.
+    en: That changes the algorithm, not the cut.
+- texto:
+    es: Cuando los dos jugadores empatan
+    en: When the two players draw
+  porque:
+    es: 'Un empate es un final: tiene utilidad.'
+    en: 'A draw is an ending: it has a utility.'
+explicacion:
+  es: Es la heurística de los juegos ([[evaluacion-de-posiciones|función de evaluación]]).
+  en: It is the heuristic of games ([[evaluacion-de-posiciones|evaluation function]]).

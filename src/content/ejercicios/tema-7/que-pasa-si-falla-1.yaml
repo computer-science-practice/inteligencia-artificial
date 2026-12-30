@@ -1,0 +1,54 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- minimax
+enunciado:
+  es: MAX juega bien, según minimax. ¿Cuánto consigue si MIN juega bien, y cuánto si MIN se equivoca lo
+    **más** posible?
+  en: MAX plays well, according to minimax. How much does it get if MIN plays well, and how much if MIN
+    makes the **biggest** possible mistake?
+figura:
+  diagrama:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+        - v: 10
+        n: B
+      - t: min
+        h:
+        - v: 7
+        - v: 14
+        - v: 8
+        n: C
+      - t: min
+        h:
+        - v: 2
+        - v: 6
+        - v: 15
+        n: D
+      n: A
+    niveles:
+    - MAX
+    - MIN
+casillas:
+- nombre:
+    es: bien
+    en: well
+  respuesta: 7
+- nombre:
+    es: fallando
+    en: slipping up
+  respuesta: 14
+pistas:
+- es: Primero decide a qué nodo va MAX.
+  en: First decide which node MAX goes to.
+- es: Ahí, la peor jugada de MIN es la hoja más alta.
+  en: There, MIN's worst move is the highest leaf.
+explicacion:
+  es: MAX va a `C`, que vale $7$. Ahí, lo peor que puede hacer MIN le da $14$ ([[minimax|minimax]]).
+  en: MAX goes to `C`, worth $7$. There, the worst MIN can do gives it $14$ ([[minimax|minimax]]).

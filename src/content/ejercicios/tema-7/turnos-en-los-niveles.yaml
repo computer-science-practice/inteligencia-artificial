@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arbol-de-juego
+enunciado:
+  es: La raíz es MAX y está en el nivel $0$. ¿Quién juega en los nodos del nivel $3$?
+  en: The root is MAX and is at level $0$. Who plays at the nodes of level $3$?
+opciones:
+- texto:
+    es: Depende de la jugada
+    en: It depends on the move
+  porque:
+    es: Los turnos se alternan siempre.
+    en: Turns always alternate.
+- texto:
+    es: Los dos
+    en: Both
+  porque:
+    es: En cada nivel juega uno.
+    en: One plays at each level.
+- texto:
+    es: MAX
+    en: MAX
+  porque:
+    es: 'Juega en los pares: $0$, $2$, $4$…'
+    en: 'It plays at even ones: $0$, $2$, $4$…'
+- texto:
+    es: MIN
+    en: MIN
+  correcta: true
+  porque:
+    es: Los niveles impares son de MIN.
+    en: Odd levels are MIN's.
+explicacion:
+  es: MAX, MIN, MAX, MIN ([[arbol-de-juego|árbol de juego]]).
+  en: MAX, MIN, MAX, MIN ([[arbol-de-juego|game tree]]).

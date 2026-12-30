@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- minimax
+enunciado:
+  es: ¿Qué hace el jugador MIN en minimax?
+  en: What does the MIN player do in minimax?
+opciones:
+- texto:
+    es: Elige la jugada con menos fichas
+    en: It chooses the move with fewest pieces
+  porque:
+    es: No tiene que ver con las fichas.
+    en: It has nothing to do with the pieces.
+- texto:
+    es: Elige lo que menos le conviene a MAX
+    en: It chooses what suits MAX least
+  correcta: true
+  porque:
+    es: Es el contrario.
+    en: It is the opponent.
+- texto:
+    es: Ayuda a MAX a ganar deprisa
+    en: It helps MAX to win quickly
+  porque:
+    es: Quiere lo contrario.
+    en: It wants the opposite.
+- texto:
+    es: Juega al azar entre las peores
+    en: It plays at random among the worst
+  porque:
+    es: Juega perfectamente.
+    en: It plays perfectly.
+explicacion:
+  es: Los valores son siempre para MAX, así que MIN los baja ([[minimax|minimax]]).
+  en: Values are always for MAX, so MIN lowers them ([[minimax|minimax]]).

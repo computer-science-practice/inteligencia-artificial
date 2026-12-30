@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- arbol-de-juego
+- minimax
+enunciado:
+  es: Un juego tiene partidas de $10$ turnos con $4$ jugadas en cada uno, pero solo $5000$ posiciones
+    distintas. ¿Cuántas **veces** más hojas tiene el árbol que posiciones hay? Redondea a un entero.
+  en: A game has $10$-turn games with $4$ moves each, but only $5000$ different positions. How many **times**
+    more leaves does the tree have than there are positions? Round to a whole number.
+casillas:
+- respuesta: 209.7152
+  tolerancia: 0.01
+pistas:
+- es: $4^{10} = 1048576$.
+  en: $4^{10} = 1048576$.
+explicacion:
+  es: $\dfrac{1048576}{5000} ≈ 209{,}7$. Guardar el valor de cada posición evita repetirlas ([[arbol-de-juego|árbol
+    de juego]]).
+  en: $\dfrac{1048576}{5000} ≈ 209{,}7$. Storing the value of each position avoids repeating them ([[arbol-de-juego|game
+    tree]]).

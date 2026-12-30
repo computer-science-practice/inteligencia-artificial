@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- efecto-horizonte
+- evaluacion-de-posiciones
+enunciado:
+  es: Un programa de ajedrez corta justo cuando acaba de comerse una torre con su dama, sin ver que en
+    la jugada siguiente se la comen. ¿Qué arreglo es el normal?
+  en: A chess program cuts just after taking a rook with its queen, without seeing that the queen is taken
+    on the next move. What is the usual fix?
+opciones:
+- texto:
+    es: Contar más puntos por la dama que por la torre
+    en: Give more points to the queen than to the rook
+  porque:
+    es: Ya se cuentan, pero no ve que la pierde.
+    en: They are already counted, but it does not see that it loses it.
+- texto:
+    es: Cortar siempre un nivel antes
+    en: Always cut one level earlier
+  porque:
+    es: Vería todavía menos.
+    en: It would see even less.
+- texto:
+    es: Prohibir que la dama coma torres
+    en: Forbid the queen to take rooks
+  porque:
+    es: A veces es buena jugada.
+    en: Sometimes it is a good move.
+- texto:
+    es: Seguir mirando mientras haya capturas pendientes
+    en: Keep looking while captures are pending
+  correcta: true
+  porque:
+    es: La posición aún no está tranquila.
+    en: The position is not quiet yet.
+pistas:
+- es: ¿Qué no puede ver, por estar detrás del corte?
+  en: What can it not see, because it is beyond the cut?
+explicacion:
+  es: Se evalúan solo posiciones tranquilas ([[efecto-horizonte|efecto horizonte]]).
+  en: Only quiet positions are evaluated ([[efecto-horizonte|horizon effect]]).

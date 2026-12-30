@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- evaluacion-de-posiciones
+enunciado:
+  es: Una función de evaluación es $3 · (\text{damas}) + 1 · (\text{peones}) + 2 · (\text{centro})$, siempre
+    lo de MAX menos lo de MIN. MAX tiene $1$ dama, $5$ peones y $2$ casillas del centro; MIN, $0$ damas,
+    $7$ peones y $1$ casilla. ¿Cuánto vale?
+  en: An evaluation function is $3 · (\text{kings}) + 1 · (\text{men}) + 2 · (\text{centre})$, always
+    MAX's minus MIN's. MAX has $1$ king, $5$ men and $2$ central squares; MIN, $0$ kings, $7$ men and
+    $1$ square. What is it worth?
+casillas:
+- respuesta: 3
+pistas:
+- es: Resta primero cada cosa y después multiplica por su peso.
+  en: Subtract each thing first and then multiply by its weight.
+explicacion:
+  es: $3 · 1 + 1 · (-2) + 2 · 1 = 3$ ([[evaluacion-de-posiciones|función de evaluación]]).
+  en: $3 · 1 + 1 · (-2) + 2 · 1 = 3$ ([[evaluacion-de-posiciones|evaluation function]]).

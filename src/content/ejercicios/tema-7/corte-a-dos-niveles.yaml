@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- evaluacion-de-posiciones
+- minimax
+enunciado:
+  es: Se corta en el nivel $2$ y se evalúan las hojas. Con MAX en la raíz, ¿quién acaba de mover en esas
+    hojas?
+  en: The search is cut at level $2$ and the leaves are evaluated. With MAX at the root, who has just
+    moved at those leaves?
+opciones:
+- texto:
+    es: MIN
+    en: MIN
+  correcta: true
+  porque:
+    es: MAX movió en el nivel $0$ y MIN, en el $1$.
+    en: MAX moved at level $0$ and MIN, at $1$.
+- texto:
+    es: MAX
+    en: MAX
+  porque:
+    es: Le toca ahora.
+    en: It is its turn now.
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: Los turnos se alternan por niveles.
+    en: Turns alternate by levels.
+- texto:
+    es: Nadie, porque son finales
+    en: Nobody, because they are endings
+  porque:
+    es: Son posiciones cortadas, no finales.
+    en: They are cut positions, not endings.
+pistas:
+- es: Cuenta las jugadas hechas desde la raíz.
+  en: Count the moves made from the root.
+explicacion:
+  es: 'Dos jugadas: una de cada uno ([[evaluacion-de-posiciones|función de evaluación]]).'
+  en: 'Two moves: one each ([[evaluacion-de-posiciones|evaluation function]]).'
