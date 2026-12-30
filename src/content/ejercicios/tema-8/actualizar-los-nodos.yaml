@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-montecarlo
+enunciado:
+  es: Un nodo tiene $w = 7$ y $n = 12$. En la vuelta siguiente se pasa por él y se **pierde**. ¿Qué queda?
+  en: A node has $w = 7$ and $n = 12$. In the next round it is gone through and the game is **lost**.
+    What is left?
+casillas:
+- nombre:
+    es: w
+    en: w
+  respuesta: 7
+- nombre:
+    es: n
+    en: n
+  respuesta: 13
+pistas:
+- es: Se ha probado una vez más.
+  en: It has been tried once more.
+explicacion:
+  es: 'Sube $n$, pero no $w$: de $0{,}583$ baja a $\dfrac{7}{13} ≈ 0{,}538$ ([[busqueda-montecarlo|búsqueda
+    de Montecarlo]]).'
+  en: '$n$ rises, but not $w$: from $0{,}583$ it drops to $\dfrac{7}{13} ≈ 0{,}538$ ([[busqueda-montecarlo|Monte
+    Carlo tree search]]).'

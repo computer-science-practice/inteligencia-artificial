@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- orden-de-jugadas
+enunciado:
+  es: ¿Qué jugadas conviene mirar primero para que se corte más?
+  en: Which moves should be looked at first so that more is cut?
+opciones:
+- texto:
+    es: Las que tienen más hijos
+    en: Those with most children
+  porque:
+    es: No depende de eso.
+    en: It does not depend on that.
+- texto:
+    es: Las peores
+    en: The worst ones
+  porque:
+    es: No se cortaría casi nada.
+    en: Almost nothing would be cut.
+- texto:
+    es: Da igual el orden
+    en: The order does not matter
+  porque:
+    es: Cambia muchísimo el trabajo.
+    en: It changes the work enormously.
+- texto:
+    es: Las mejores
+    en: The best ones
+  correcta: true
+  porque:
+    es: La ventana se cierra antes.
+    en: The window closes sooner.
+explicacion:
+  es: Con el mejor orden se llega al doble de profundidad ([[orden-de-jugadas|orden de las jugadas]]).
+  en: With the best order you reach twice the depth ([[orden-de-jugadas|move ordering]]).

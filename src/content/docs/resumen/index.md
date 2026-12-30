@@ -20,7 +20,7 @@ Versión condensada de cada tema, pensada para repasar.
 5. [Cuándo es buena una heurística](tema-5/)
 6. [Búsqueda local y algoritmos genéticos](tema-6/)
 7. [Juegos: minimax](tema-7/)
-8. Poda alfa-beta y juegos con azar
+8. [Poda alfa-beta y juegos con azar](tema-8/)
 9. Problemas con restricciones
 10. Planificación
 

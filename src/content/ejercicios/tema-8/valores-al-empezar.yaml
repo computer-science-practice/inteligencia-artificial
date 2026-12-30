@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- alfa-y-beta
+enunciado:
+  es: ¿Con qué α y β empieza la búsqueda en la raíz?
+  en: With what α and β does the search start at the root?
+opciones:
+- texto:
+    es: Con α $= -∞$ y con β $= ∞$
+    en: With α $= -∞$ and with β $= ∞$
+  correcta: true
+  porque:
+    es: Nadie tiene nada asegurado todavía.
+    en: Nobody has anything guaranteed yet.
+- texto:
+    es: Con α $= 0$ y con β $= 0$
+    en: With α $= 0$ and with β $= 0$
+  porque:
+    es: También se cortaría.
+    en: It would cut too.
+- texto:
+    es: Con α $= 0$ y con β $= 1$
+    en: With α $= 0$ and with β $= 1$
+  porque:
+    es: No valdría para otros valores.
+    en: It would not work for other values.
+- texto:
+    es: Con α $= ∞$ y con β $= -∞$
+    en: With α $= ∞$ and with β $= -∞$
+  porque:
+    es: Se cortaría nada más empezar.
+    en: It would cut right at the start.
+explicacion:
+  es: La ventana empieza abierta del todo ([[alfa-y-beta|alfa y beta]]).
+  en: The window starts fully open ([[alfa-y-beta|alpha and beta]]).

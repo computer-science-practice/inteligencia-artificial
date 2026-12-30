@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-montecarlo
+enunciado:
+  es: Una jugada se ha probado $60$ veces y ha ganado $45$. Por la posición se ha pasado $200$ veces,
+    y $c = 0{,}5$. ¿Cuánto vale su nota, $\dfrac{w}{n} + c · \sqrt{\dfrac{\ln N}{n}}$? Dos decimales.
+  en: A move has been tried $60$ times and has won $45$. The position has been gone through $200$ times,
+    and $c = 0{,}5$. What is its score, $\dfrac{w}{n} + c · \sqrt{\dfrac{\ln N}{n}}$? Two decimals.
+casillas:
+- respuesta: 0.89858103
+  tolerancia: 0.02
+pistas:
+- es: Calcula aparte la parte ganada y la raíz.
+  en: Work out the share won and the root separately.
+explicacion:
+  es: $0{,}75 + 0{,}5 · 0{,}2972 ≈ 0{,}8986$ ([[busqueda-montecarlo|búsqueda de Montecarlo]]).
+  en: $0{,}75 + 0{,}5 · 0{,}2972 ≈ 0{,}8986$ ([[busqueda-montecarlo|Monte Carlo tree search]]).

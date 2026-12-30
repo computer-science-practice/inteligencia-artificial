@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-montecarlo
+enunciado:
+  es: Dos jugadas ganan la misma parte de sus partidas, $0{,}5$. Una se ha probado $100$ veces y la otra,
+    $4$. ¿Cuál tiene mejor nota UCB?
+  en: Two moves win the same share of their games, $0{,}5$. One has been tried $100$ times and the other,
+    $4$. Which has the better UCB score?
+opciones:
+- texto:
+    es: Depende de cuál se probó antes
+    en: It depends on which was tried first
+  porque:
+    es: El orden no está en la fórmula.
+    en: The order is not in the formula.
+- texto:
+    es: Las dos la misma
+    en: Both the same
+  porque:
+    es: La raíz depende de $n$.
+    en: The root depends on $n$.
+- texto:
+    es: La probada $4$ veces
+    en: The one tried $4$ times
+  correcta: true
+  porque:
+    es: 'Se sabe menos de ella: hay que mirarla más.'
+    en: 'Less is known about it: it has to be looked at more.'
+- texto:
+    es: La probada $100$ veces
+    en: The one tried $100$ times
+  porque:
+    es: Ya se conoce bien.
+    en: It is already well known.
+pistas:
+- es: Mira la parte de la raíz.
+  en: Look at the root part.
+explicacion:
+  es: $\sqrt{\dfrac{\ln N}{n}}$ es mayor cuanto menor es $n$ ([[busqueda-montecarlo|búsqueda de Montecarlo]]).
+  en: $\sqrt{\dfrac{\ln N}{n}}$ is larger the smaller $n$ is ([[busqueda-montecarlo|Monte Carlo tree search]]).

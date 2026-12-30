@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- orden-de-jugadas
+- profundidad-iterativa
+enunciado:
+  es: ¿Para qué se busca primero a $4$ niveles si después se va a buscar a $5$?
+  en: Why search first to $4$ levels if you are then going to search to $5$?
+opciones:
+- texto:
+    es: Para que la poda sea exacta
+    en: So that pruning is exact
+  porque:
+    es: Ya lo es.
+    en: It already is.
+- texto:
+    es: Para ordenar las jugadas
+    en: To order the moves
+  correcta: true
+  porque:
+    es: El orden bueno compensa la repetición.
+    en: The good order makes up for the repetition.
+- texto:
+    es: Para no tener que buscar a $5$
+    en: To avoid having to search to $5$
+  porque:
+    es: Se busca igualmente.
+    en: It is searched anyway.
+- texto:
+    es: Para gastar menos memoria
+    en: To use less memory
+  porque:
+    es: La memoria ya es poca.
+    en: Little memory is already used.
+pistas:
+- es: ¿Qué necesita alfa-beta para cortar mucho?
+  en: What does alpha-beta need in order to cut a lot?
+explicacion:
+  es: Además, si se acaba el tiempo ya hay una jugada pensada ([[orden-de-jugadas|orden de las jugadas]]).
+  en: Besides, if time runs out there is already a move worked out ([[orden-de-jugadas|move ordering]]).

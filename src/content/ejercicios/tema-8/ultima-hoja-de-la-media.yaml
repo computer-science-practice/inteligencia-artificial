@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- nodo-de-azar
+- poda-alfa-beta
+enunciado:
+  es: 'Todas las hojas están entre $0$ y $10$. MAX ya tiene $6$. En un nodo de azar con probabilidades
+    $0{,}5$; $0{,}3$ y $0{,}2$, el primer hijo vale $4$. Si se mira el segundo, ¿cuánto tiene que valer
+    como **mínimo** para que merezca la pena mirar el tercero?
+
+
+    La media tendría que poder llegar al menos a $6$. Dos decimales.'
+  en: 'All leaves are between $0$ and $10$. MAX already has $6$. At a chance node with probabilities $0{,}5$;
+    $0{,}3$ and $0{,}2$, the first child is worth $4$. If the second is looked at, what is the **least**
+    it must be worth for the third to be worth looking at?
+
+
+    The average would have to be able to reach at least $6$. Two decimals.'
+casillas:
+- respuesta: 6.66666667
+  tolerancia: 0.01
+pistas:
+- es: Pon $10$ en el tercero, que es lo mejor posible.
+  en: Put $10$ in the third, which is the best possible.
+- es: $0{,}5 · 4 + 0{,}3x + 0{,}2 · 10 = 6$.
+  en: $0{,}5 · 4 + 0{,}3x + 0{,}2 · 10 = 6$.
+explicacion:
+  es: $2 + 0{,}3x + 2 = 6$, así que $x = \dfrac{2}{0{,}3} ≈ 6{,}67$ ([[nodo-de-azar|nodo de azar]]).
+  en: $2 + 0{,}3x + 2 = 6$, so $x = \dfrac{2}{0{,}3} ≈ 6{,}67$ ([[nodo-de-azar|chance node]]).

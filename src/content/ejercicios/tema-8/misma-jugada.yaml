@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- poda-alfa-beta
+enunciado:
+  es: Comparada con minimax, ¿qué da la poda alfa-beta?
+  en: Compared with minimax, what does alpha-beta pruning give?
+opciones:
+- texto:
+    es: La misma jugada, mirando los mismos nodos
+    en: The same move, looking at the same nodes
+  porque:
+    es: Entonces no serviría.
+    en: Then it would be no use.
+- texto:
+    es: La misma jugada, mirando menos nodos
+    en: The same move, looking at fewer nodes
+  correcta: true
+  porque:
+    es: Solo quita lo que no puede influir.
+    en: It only removes what cannot have any influence.
+- texto:
+    es: Una jugada casi igual de buena, más deprisa
+    en: A move almost as good, faster
+  porque:
+    es: No es aproximada.
+    en: It is not approximate.
+- texto:
+    es: Una jugada mejor, porque se concentra
+    en: A better move, because it concentrates
+  porque:
+    es: No hay mejor que la de minimax con ese árbol.
+    en: There is none better than minimax's with that tree.
+explicacion:
+  es: Es minimax sin trabajo inútil ([[poda-alfa-beta|poda alfa-beta]]).
+  en: It is minimax without useless work ([[poda-alfa-beta|alpha-beta pruning]]).

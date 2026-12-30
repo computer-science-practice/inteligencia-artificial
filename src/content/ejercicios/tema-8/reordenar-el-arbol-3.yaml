@@ -1,0 +1,63 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- orden-de-jugadas
+- poda-alfa-beta
+enunciado:
+  es: '¿Cuántas hojas mira la poda tal como está el árbol, y cuántas si antes se ordenan los hijos de
+    cada nodo de la mejor manera?
+
+
+    La poda va de izquierda a derecha y corta en cuanto α ≥ β.'
+  en: 'How many leaves does pruning look at with the tree as it is, and how many if each node''s children
+    are first sorted in the best way?
+
+
+    Pruning goes from left to right and cuts as soon as α ≥ β.'
+figura:
+  diagrama:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 12
+        - v: 8
+        - v: 13
+        n: B
+      - t: min
+        h:
+        - v: 9
+        - v: 3
+        - v: 5
+        n: C
+      - t: min
+        h:
+        - v: 15
+        - v: 10
+        - v: 11
+        n: D
+      n: A
+    niveles:
+    - MAX
+    - MIN
+casillas:
+- nombre:
+    es: como está
+    en: as it is
+  respuesta: 8
+- nombre:
+    es: ordenado
+    en: sorted
+  respuesta: 5
+pistas:
+- es: El mejor orden pone primero la mejor jugada de MAX y, en cada nodo MIN, la hoja más baja.
+  en: The best order puts MAX's best move first and, at each MIN node, the lowest leaf.
+- es: Ordenado, basta una hoja en cada nodo salvo en el primero.
+  en: Once sorted, one leaf is enough at each node except the first.
+explicacion:
+  es: 'Ordenado: $3$ hojas del primero y una de cada uno de los otros dos, $5$ ([[orden-de-jugadas|orden
+    de las jugadas]]).'
+  en: 'Sorted: $3$ leaves from the first and one from each of the other two, $5$ ([[orden-de-jugadas|move
+    ordering]]).'

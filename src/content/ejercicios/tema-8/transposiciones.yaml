@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- orden-de-jugadas
+- arbol-de-juego
+enunciado:
+  es: ¿Qué se guarda en una tabla de transposiciones?
+  en: What is stored in a transposition table?
+opciones:
+- texto:
+    es: Las partidas ya jugadas por el rival
+    en: The games already played by the rival
+  porque:
+    es: 'Eso es otra ayuda: estudiar al contrario.'
+    en: 'That is another aid: studying the opponent.'
+- texto:
+    es: Las ramas que se han cortado
+    en: The branches that have been cut
+  porque:
+    es: No hace falta recordarlas.
+    en: There is no need to remember them.
+- texto:
+    es: Posiciones ya calculadas y su valor
+    en: Positions already computed and their value
+  correcta: true
+  porque:
+    es: Se llega a ellas por varios caminos.
+    en: They are reached by several paths.
+- texto:
+    es: Los valores de α y β de cada nivel
+    en: The values of α and β at each level
+  porque:
+    es: Se pasan de padres a hijos.
+    en: They are passed from parents to children.
+pistas:
+- es: Mover primero una pieza y después otra, o al revés, lleva al mismo sitio.
+  en: Moving one piece and then another, or the other way round, leads to the same place.
+explicacion:
+  es: Es la misma idea que los estados explorados de la búsqueda ([[arbol-de-juego|árbol de juego]]).
+  en: It is the same idea as the explored states in search ([[arbol-de-juego|game tree]]).

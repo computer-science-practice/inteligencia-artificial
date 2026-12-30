@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- nodo-de-azar
+enunciado:
+  es: Se tiran dos dados y se gana un premio de $36$ si salen dos seises, y $0$ en otro caso. ¿Cuánto
+    vale el nodo de azar?
+  en: Two dice are rolled and you win a prize of $36$ if two sixes come up, and $0$ otherwise. What is
+    the chance node worth?
+casillas:
+- respuesta: 1
+pistas:
+- es: ¿Qué probabilidad tienen dos seises?
+  en: What is the probability of two sixes?
+explicacion:
+  es: $\dfrac{1}{36} · 36 = 1$ ([[nodo-de-azar|nodo de azar]]).
+  en: $\dfrac{1}{36} · 36 = 1$ ([[nodo-de-azar|chance node]]).

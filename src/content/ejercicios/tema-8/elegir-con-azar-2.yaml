@@ -1,0 +1,61 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- expectiminimax
+- nodo-de-azar
+enunciado:
+  es: ¿A qué nodo va MAX y cuánto espera ganar de media? En los nodos de azar, las ramas tienen probabilidad
+    $0{,}6$; $0{,}4$, de izquierda a derecha.
+  en: Which node does MAX go to and how much does it expect to win on average? At chance nodes, the branches
+    have probability $0{,}6$; $0{,}4$, from left to right.
+figura:
+  diagrama:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: azar
+        h:
+        - v: 11
+        - v: 2
+        p:
+        - 0.6
+        - 0.4
+        n: B
+      - t: azar
+        h:
+        - v: 1
+        - v: 4
+        p:
+        - 0.6
+        - 0.4
+        n: C
+      - t: azar
+        h:
+        - v: 6
+        - v: 5
+        p:
+        - 0.6
+        - 0.4
+        n: D
+      n: A
+    niveles:
+    - MAX
+    - azar|chance
+columnas:
+- es: Va a
+  en: Goes to
+- es: Valor esperado
+  en: Expected value
+filas:
+- - ?B
+  - ?7,4
+casillas:
+- texto
+- num
+pistas:
+- es: Calcula la media de cada nodo de azar.
+  en: Work out the average of each chance node.
+explicacion:
+  es: Las medias son `B`, $7{,}4$; `C`, $2{,}2$; `D`, $5{,}6$ ([[nodo-de-azar|nodo de azar]]).
+  en: The averages are `B`, $7{,}4$; `C`, $2{,}2$; `D`, $5{,}6$ ([[nodo-de-azar|chance node]]).

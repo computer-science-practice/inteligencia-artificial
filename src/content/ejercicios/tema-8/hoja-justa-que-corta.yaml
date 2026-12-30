@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- poda-alfa-beta
+- alfa-y-beta
+enunciado:
+  es: La raíz es MAX. Su primer hijo ha dado $8$. En el segundo, que es MIN, la primera hoja vale $x$.
+    ¿Cuál es el mayor valor entero de $x$ con el que se corta ahí?
+  en: The root is MAX. Its first child has given $8$. In the second, which is MIN, the first leaf is worth
+    $x$. What is the highest whole value of $x$ for which the search is cut there?
+casillas:
+- respuesta: 8
+pistas:
+- es: α $= 8$. Tras la hoja, β $= x$.
+  en: α $= 8$. After the leaf, β $= x$.
+explicacion:
+  es: 'Se corta si α ≥ β, es decir, si $8 ≥ x$. Con $x = 8$ también: ese nodo no puede **mejorar** lo
+    que hay ([[alfa-y-beta|alfa y beta]]).'
+  en: 'The search is cut if α ≥ β, that is, if $8 ≥ x$. With $x = 8$ too: that node cannot **improve**
+    on what there is ([[alfa-y-beta|alpha and beta]]).'

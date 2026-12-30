@@ -1,0 +1,70 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- alfa-y-beta
+- poda-alfa-beta
+enunciado:
+  es: '¿Con qué α y β se empieza a mirar el nodo `F`? Escribe `inf` si aún es infinito (con su signo,
+    si es negativo).
+
+
+    La poda va de izquierda a derecha y corta en cuanto α ≥ β.'
+  en: 'With what α and β does the search start looking at node `F`? Write `inf` if it is still infinite
+    (with its sign, if negative).
+
+
+    Pruning goes from left to right and cuts as soon as α ≥ β.'
+figura:
+  diagrama:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - t: max
+          h:
+          - v: 6
+          - v: 7
+          n: D
+        - t: max
+          h:
+          - v: 14
+          - v: 8
+          n: E
+        n: B
+      - t: min
+        h:
+        - t: max
+          h:
+          - v: 4
+          - v: 3
+          n: F
+        - t: max
+          h:
+          - v: 11
+          - v: 13
+          n: G
+        n: C
+      n: A
+    niveles:
+    - MAX
+    - MIN
+    - MAX
+columnas:
+- α
+- β
+filas:
+- - ?7
+  - ?inf|∞
+casillas:
+- texto
+- texto
+pistas:
+- es: Primero termina toda la rama de `B`.
+  en: First finish the whole `B` branch.
+- es: '`F` es el primer hijo de `C`.'
+  en: '`F` is the first child of `C`.'
+explicacion:
+  es: '`B` vale $7$, y la raíz se lo pasa a `C` y este a `F` ([[alfa-y-beta|alfa y beta]]).'
+  en: '`B` is worth $7$, and the root passes it to `C` and this one to `F` ([[alfa-y-beta|alpha and beta]]).'

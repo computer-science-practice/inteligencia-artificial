@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-montecarlo
+enunciado:
+  es: ¿Cómo sabe la búsqueda de Montecarlo si una posición es buena?
+  en: How does Monte Carlo search know whether a position is good?
+opciones:
+- texto:
+    es: Con una fórmula del material
+    en: With a formula for material
+  porque:
+    es: Eso es una función de evaluación.
+    en: That is an evaluation function.
+- texto:
+    es: Preguntando al contrario
+    en: By asking the opponent
+  porque:
+    es: No ayudaría.
+    en: They would not help.
+- texto:
+    es: Jugando muchas partidas desde ella
+    en: By playing many games from it
+  correcta: true
+  porque:
+    es: Cuenta cuántas se ganan.
+    en: It counts how many are won.
+- texto:
+    es: Mirando todas las hojas
+    en: By looking at every leaf
+  porque:
+    es: Eso es minimax.
+    en: That is minimax.
+explicacion:
+  es: Por eso sirve en el go, donde es difícil evaluar ([[busqueda-montecarlo|búsqueda de Montecarlo]]).
+  en: That is why it works in go, where evaluating is hard ([[busqueda-montecarlo|Monte Carlo tree search]]).

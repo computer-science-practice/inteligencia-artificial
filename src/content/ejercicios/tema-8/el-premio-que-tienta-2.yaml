@@ -1,0 +1,63 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- expectiminimax
+- nodo-de-azar
+enunciado:
+  es: ¿A qué nodo va MAX, y cuánto pierde de media si va al nodo que tiene la hoja más alta de todas?
+    En los nodos de azar, las ramas tienen probabilidad $0{,}2$; $0{,}8$, de izquierda a derecha.
+  en: Which node does MAX go to, and how much does it lose on average if it goes to the node with the
+    highest leaf of all? At chance nodes, the branches have probability $0{,}2$; $0{,}8$, from left to
+    right.
+figura:
+  diagrama:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: azar
+        h:
+        - v: 1
+        - v: 8
+        p:
+        - 0.2
+        - 0.8
+        n: B
+      - t: azar
+        h:
+        - v: 9
+        - v: 1
+        p:
+        - 0.2
+        - 0.8
+        n: C
+      - t: azar
+        h:
+        - v: 2
+        - v: 3
+        p:
+        - 0.2
+        - 0.8
+        n: D
+      n: A
+    niveles:
+    - MAX
+    - azar|chance
+columnas:
+- es: Va a
+  en: Goes to
+- es: Pierde de media
+  en: Loses on average
+filas:
+- - ?B
+  - ?4
+casillas:
+- texto
+- num
+pistas:
+- es: Calcula las medias, no los máximos.
+  en: Work out the averages, not the maxima.
+explicacion:
+  es: Las medias son `B`, $6{,}6$; `C`, $2{,}6$; `D`, $2{,}8$. El $9$ está en `C`, pero sale poco ([[expectiminimax|expectiminimax]]).
+  en: The averages are `B`, $6{,}6$; `C`, $2{,}6$; `D`, $2{,}8$. The $9$ is in `C`, but it rarely comes
+    up ([[expectiminimax|expectiminimax]]).

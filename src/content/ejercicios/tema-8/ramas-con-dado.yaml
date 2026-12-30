@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- nodo-de-azar
+- arbol-de-juego
+enunciado:
+  es: Hay $10$ jugadas por turno y, después de cada una, se tira un dado de $6$ caras. ¿Cuántas hojas
+    tiene el árbol con **dos** turnos (jugada, dado, jugada, dado)?
+  en: There are $10$ moves per turn and, after each one, a $6$-sided die is rolled. How many leaves does
+    the tree have with **two** turns (move, die, move, die)?
+casillas:
+- respuesta: 3600
+pistas:
+- es: Cada turno multiplica por $10 · 6$.
+  en: Each turn multiplies by $10 · 6$.
+explicacion:
+  es: $60^2 = 3600$; sin dado serían $100$ ([[nodo-de-azar|nodo de azar]]).
+  en: $60^2 = 3600$; without the die it would be $100$ ([[nodo-de-azar|chance node]]).

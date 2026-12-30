@@ -1,0 +1,35 @@
+tipo: arbol-juego
+dificultad: baja
+conceptos:
+- poda-alfa-beta
+enunciado:
+  es: 'Marca las ramas que **no** mira la poda alfa-beta.
+
+
+    La poda va de izquierda a derecha y corta en cuanto α ≥ β.'
+  en: 'Mark the branches that alpha-beta pruning does **not** look at.
+
+
+    Pruning goes from left to right and cuts as soon as α ≥ β.'
+arbol:
+  t: max
+  h:
+  - t: min
+    h:
+    - v: 14
+    - v: 15
+    - v: 11
+    n: B
+  - t: min
+    h:
+    - v: 4
+    - v: 6
+    - v: 1
+    n: C
+  n: A
+pide: podas
+explicacion:
+  es: 'En `C` aparece una hoja que no supera lo que MAX ya tiene asegurado: el resto da igual. La raíz
+    vale $11$ ([[poda-alfa-beta|poda alfa-beta]]).'
+  en: 'At `C` a leaf appears that does not beat what MAX already has guaranteed: the rest makes no difference.
+    The root is worth $11$ ([[poda-alfa-beta|alpha-beta pruning]]).'

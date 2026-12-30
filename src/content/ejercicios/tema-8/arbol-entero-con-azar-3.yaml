@@ -1,0 +1,63 @@
+tipo: arbol-juego
+dificultad: alta
+conceptos:
+- expectiminimax
+enunciado:
+  es: Escribe el valor de cada nodo. En los nodos de azar, las ramas tienen probabilidad $0{,}5$; $0{,}5$,
+    de izquierda a derecha.
+  en: Write the value of each node. At chance nodes, the branches have probability $0{,}5$; $0{,}5$, from
+    left to right.
+arbol:
+  t: azar
+  h:
+  - t: max
+    h:
+    - t: azar
+      h:
+      - v: 6
+      - v: 10
+      p:
+      - 0.5
+      - 0.5
+      n: D
+    - t: azar
+      h:
+      - v: 4
+      - v: 4
+      p:
+      - 0.5
+      - 0.5
+      n: E
+    n: B
+  - t: max
+    h:
+    - t: azar
+      h:
+      - v: 4
+      - v: 8
+      p:
+      - 0.5
+      - 0.5
+      n: F
+    - t: azar
+      h:
+      - v: 10
+      - v: 12
+      p:
+      - 0.5
+      - 0.5
+      n: G
+    n: C
+  p:
+  - 0.5
+  - 0.5
+  n: A
+pide: valores
+pistas:
+- es: 'Mira la forma de cada nivel: hacia arriba, MAX; hacia abajo, MIN; círculo, azar.'
+  en: 'Look at the shape at each level: up, MAX; down, MIN; circle, chance.'
+- es: 'En los de azar no se elige: se hace la media.'
+  en: 'At chance nodes nothing is chosen: the average is taken.'
+explicacion:
+  es: 'Por niveles: `A` $9{,}5$; `B` $8$; `C` $11$; `D` $8$; `E` $4$; `F` $6$; `G` $11$ ([[expectiminimax|expectiminimax]]).'
+  en: 'By levels: `A` $9{,}5$; `B` $8$; `C` $11$; `D` $8$; `E` $4$; `F` $6$; `G` $11$ ([[expectiminimax|expectiminimax]]).'

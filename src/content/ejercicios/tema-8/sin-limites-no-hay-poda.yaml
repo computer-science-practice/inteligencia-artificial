@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nodo-de-azar
+- poda-alfa-beta
+enunciado:
+  es: ¿Por qué no se puede podar en un nodo de azar si **no** se sabe entre qué valores están las hojas?
+  en: Why can you not prune at a chance node if you do **not** know what range the leaves are in?
+opciones:
+- texto:
+    es: α y β no existen en los juegos en los que hay dados
+    en: α and β do not exist in games with dice
+  porque:
+    es: Se siguen pasando de padres a hijos.
+    en: They are still passed from parents to children.
+- texto:
+    es: En los nodos de azar no hay jugadas que comparar
+    en: At chance nodes there are no moves to compare
+  porque:
+    es: Se comparan los valores en el nodo de arriba.
+    en: Values are compared at the node above.
+- texto:
+    es: La que falta puede cambiar la media tanto como quiera
+    en: The missing one can change the average as much as it likes
+  correcta: true
+  porque:
+    es: Un valor enorme la sube siempre.
+    en: A huge value always raises it.
+- texto:
+    es: La media de los hijos vistos ya es el valor del nodo
+    en: The average of the children seen is already the node's value
+  porque:
+    es: Faltan los que no se han visto.
+    en: Those not seen are missing.
+pistas:
+- es: Imagina que la última hoja vale un millón.
+  en: Imagine that the last leaf is worth a million.
+explicacion:
+  es: En MIN, ver un $4$ ya pone un tope. En una media, no ([[nodo-de-azar|nodo de azar]]).
+  en: At MIN, seeing a $4$ already sets a limit. In an average, it does not ([[nodo-de-azar|chance node]]).

@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- poda-alfa-beta
+- alfa-y-beta
+enunciado:
+  es: ¿Cuándo se corta en la poda alfa-beta?
+  en: When does alpha-beta pruning cut?
+opciones:
+- texto:
+    es: Cuando α ≥ β
+    en: When α ≥ β
+  correcta: true
+  porque:
+    es: La ventana se ha cerrado.
+    en: The window has closed.
+- texto:
+    es: Cuando α = 0
+    en: When α = 0
+  porque:
+    es: El cero no tiene nada especial.
+    en: Zero is nothing special.
+- texto:
+    es: Cuando α < β
+    en: When α < β
+  porque:
+    es: Entonces hay que seguir.
+    en: Then you have to go on.
+- texto:
+    es: Cuando β sube
+    en: When β rises
+  porque:
+    es: β nunca sube.
+    en: β never rises.
+explicacion:
+  es: Alguno de los dos ya tiene algo mejor en otra parte ([[alfa-y-beta|alfa y beta]]).
+  en: One of the two already has something better elsewhere ([[alfa-y-beta|alpha and beta]]).

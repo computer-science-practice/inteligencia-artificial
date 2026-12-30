@@ -1,0 +1,38 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- poda-alfa-beta
+- alfa-y-beta
+enunciado:
+  es: ¿Con qué valores enteros de $x$, de $1$ a $12$, **no** se mira la hoja $5$? Di cuántos son.
+  en: For which whole values of $x$, from $1$ to $12$, is leaf $5$ **not** looked at? Say how many there
+    are.
+figura:
+  diagrama:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 8
+        - v: 6
+        n: B
+      - t: min
+        h:
+        - v: x
+        - v: 5
+        n: C
+      n: A
+    niveles:
+    - MAX
+    - MIN
+casillas:
+- respuesta: 6
+pistas:
+- es: ¿Cuánto vale `B`?
+  en: What is `B` worth?
+explicacion:
+  es: '`B` vale $6$. Se corta si $x ≤ 6$: de $1$ a $6$, seis valores ([[alfa-y-beta|alfa y beta]]).'
+  en: '`B` is worth $6$. The search is cut if $x ≤ 6$: from $1$ to $6$, six values ([[alfa-y-beta|alpha
+    and beta]]).'

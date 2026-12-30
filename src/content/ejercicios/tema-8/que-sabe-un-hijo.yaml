@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- alfa-y-beta
+enunciado:
+  es: En la raíz, MAX tiene α $= 5$. Baja a un nodo MIN y de ahí a un nodo MAX. ¿Con qué α empieza ese
+    último, si en el nodo MIN aún no se ha visto nada?
+  en: At the root, MAX has α $= 5$. It goes down to a MIN node and from there to a MAX node. With what
+    α does the last one start, if nothing has been seen yet at the MIN node?
+casillas:
+- respuesta: 5
+pistas:
+- es: La ventana se pasa de padres a hijos.
+  en: The window is passed from parents to children.
+explicacion:
+  es: Hereda α $= 5$ y β $= ∞$ ([[alfa-y-beta|alfa y beta]]).
+  en: It inherits α $= 5$ and β $= ∞$ ([[alfa-y-beta|alpha and beta]]).

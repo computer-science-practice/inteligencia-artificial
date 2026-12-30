@@ -1,0 +1,24 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- alfa-y-beta
+enunciado:
+  es: En un nodo MIN hay α $= 2$ y β $= 11$. Un hijo devuelve $7$. ¿Cuánto valen después, y se corta?
+  en: At a MIN node, α $= 2$ and β $= 11$. A child returns $7$. What are they afterwards, and is the search
+    cut?
+columnas:
+- α
+- β
+- es: Se corta (sí/no)
+  en: Cut (yes/no)
+filas:
+- - ?2
+  - ?7
+  - ?no
+casillas:
+- num
+- num
+- texto
+explicacion:
+  es: En un nodo MIN solo cambia β, que baja. Sigue habiendo ventana ([[alfa-y-beta|alfa y beta]]).
+  en: At a MIN node only β changes, and drops. There is still a window ([[alfa-y-beta|alpha and beta]]).

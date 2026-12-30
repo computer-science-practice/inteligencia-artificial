@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- poda-alfa-beta
+enunciado:
+  es: La raíz es MAX. Su primer hijo ha dado $5$ y del segundo, que es MIN, se ha cortado todo tras una
+    hoja de $2$. ¿Qué pasaría si una de las hojas no miradas valiera $1000$?
+  en: The root is MAX. Its first child gave $5$ and in the second, which is MIN, everything was cut after
+    a leaf of $2$. What would happen if one of the leaves not looked at were worth $1000$?
+opciones:
+- texto:
+    es: 'Nada: MIN elegiría el $2$ o algo menor'
+    en: 'Nothing: MIN would choose the $2$ or something lower'
+  correcta: true
+  porque:
+    es: MAX nunca llegaría al $1000$.
+    en: MAX would never reach the $1000$.
+- texto:
+    es: La raíz valdría $1000$ y la poda habría fallado
+    en: The root would be worth $1000$ and pruning would have failed
+  porque:
+    es: Elige MIN, no MAX.
+    en: MIN chooses, not MAX.
+- texto:
+    es: No se puede saber sin mirar todas las hojas
+    en: You cannot tell without looking at every leaf
+  porque:
+    es: Es justo lo que la poda demuestra.
+    en: That is precisely what pruning proves.
+- texto:
+    es: El segundo hijo valdría $1000$, pero no la raíz
+    en: The second child would be worth $1000$, but not the root
+  porque:
+    es: El segundo vale $2$ o menos.
+    en: The second is worth $2$ or less.
+pistas:
+- es: ¿Quién mueve en el segundo hijo?
+  en: Who moves at the second child?
+explicacion:
+  es: Se corta lo que el contrario no va a permitir ([[poda-alfa-beta|poda alfa-beta]]).
+  en: What gets cut is what the opponent will not allow ([[poda-alfa-beta|alpha-beta pruning]]).

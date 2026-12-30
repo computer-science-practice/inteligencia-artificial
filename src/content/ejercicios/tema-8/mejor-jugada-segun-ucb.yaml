@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- busqueda-montecarlo
+enunciado:
+  es: $N = 50$, $c = 1$. La jugada `A` tiene $w = 20$ y $n = 30$; `B`, $w = 9$ y $n = 15$; `C`, $w = 2$
+    y $n = 5$. ¿Cuál se elige en la selección?
+  en: $N = 50$, $c = 1$. Move `A` has $w = 20$ and $n = 30$; `B`, $w = 9$ and $n = 15$; `C`, $w = 2$ and
+    $n = 5$. Which is chosen in the selection?
+respuestas:
+  es:
+  - C
+  en:
+  - C
+pistas:
+- es: $\ln 50 ≈ 3{,}912$.
+  en: $\ln 50 ≈ 3{,}912$.
+- es: Calcula las tres notas.
+  en: Work out all three scores.
+explicacion:
+  es: 'Notas: $0{,}667 + 0{,}361 = 1{,}028$; $0{,}6 + 0{,}511 = 1{,}111$; $0{,}4 + 0{,}885 = 1{,}285$.
+    Gana la menos probada ([[busqueda-montecarlo|búsqueda de Montecarlo]]).'
+  en: 'Scores: $0{,}667 + 0{,}361 = 1{,}028$; $0{,}6 + 0{,}511 = 1{,}111$; $0{,}4 + 0{,}885 = 1{,}285$.
+    The least tried one wins ([[busqueda-montecarlo|Monte Carlo tree search]]).'

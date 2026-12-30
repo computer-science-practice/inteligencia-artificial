@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nodo-de-azar
+enunciado:
+  es: ¿Cuál de estos juegos necesita nodos de azar?
+  en: Which of these games needs chance nodes?
+opciones:
+- texto:
+    es: El parchís
+    en: Ludo
+  correcta: true
+  porque:
+    es: Se tira un dado en cada turno.
+    en: A die is rolled every turn.
+- texto:
+    es: El tres en raya
+    en: Tic-tac-toe
+  porque:
+    es: Solo deciden los jugadores.
+    en: Only the players decide.
+- texto:
+    es: El ajedrez
+    en: Chess
+  porque:
+    es: Nada depende de la suerte.
+    en: Nothing depends on luck.
+- texto:
+    es: Las damas
+    en: Draughts
+  porque:
+    es: Tampoco hay dados.
+    en: There are no dice either.
+explicacion:
+  es: Cada tirada es un nodo de azar entre dos jugadas ([[nodo-de-azar|nodo de azar]]).
+  en: Each roll is a chance node between two moves ([[nodo-de-azar|chance node]]).

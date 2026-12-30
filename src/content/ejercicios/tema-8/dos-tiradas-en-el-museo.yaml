@@ -1,0 +1,29 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- expectiminimax
+- nodo-de-azar
+enunciado:
+  es: 'En un juego, MAX puede plantarse con lo que tiene o lanzar otra moneda: con cara dobla sus puntos
+    y con cruz se queda con $3$. Tiene $8$. ¿Qué vale más y cuánto vale la raíz, si solo puede lanzar
+    **una** vez?'
+  en: 'In a game, MAX can stop with what it has or toss another coin: heads doubles its points and tails
+    leaves it with $3$. It has $8$. Which is worth more and what is the root worth, if it can only toss
+    **once**?'
+columnas:
+- es: Lanza o se planta
+  en: Toss or stop
+- es: Raíz
+  en: Root
+filas:
+- - ?lanza|lanzar|toss
+  - ?9,5
+casillas:
+- texto
+- num
+pistas:
+- es: Lanzar es un nodo de azar con dos ramas.
+  en: Tossing is a chance node with two branches.
+explicacion:
+  es: Lanzar vale $\dfrac{16 + 3}{2} = 9{,}5 > 8$ ([[expectiminimax|expectiminimax]]).
+  en: Tossing is worth $\dfrac{16 + 3}{2} = 9{,}5 > 8$ ([[expectiminimax|expectiminimax]]).

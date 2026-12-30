@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-montecarlo
+enunciado:
+  es: Una jugada se ha probado $5$ veces y ha ganado $3$. Por la posición se ha pasado $60$ veces, y $c
+    = 1{,}4$. ¿Cuánto vale su nota, $\dfrac{w}{n} + c · \sqrt{\dfrac{\ln N}{n}}$? Dos decimales.
+  en: A move has been tried $5$ times and has won $3$. The position has been gone through $60$ times,
+    and $c = 1{,}4$. What is its score, $\dfrac{w}{n} + c · \sqrt{\dfrac{\ln N}{n}}$? Two decimals.
+casillas:
+- respuesta: 1.86687926
+  tolerancia: 0.02
+pistas:
+- es: Calcula aparte la parte ganada y la raíz.
+  en: Work out the share won and the root separately.
+explicacion:
+  es: $0{,}6 + 1{,}4 · 0{,}9049 ≈ 1{,}8669$ ([[busqueda-montecarlo|búsqueda de Montecarlo]]).
+  en: $0{,}6 + 1{,}4 · 0{,}9049 ≈ 1{,}8669$ ([[busqueda-montecarlo|Monte Carlo tree search]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-montecarlo
+enunciado:
+  es: Al acabar el tiempo, `A` se ha probado $900$ veces y gana el $61$ %; `B`, $6$ veces y gana el $67$ %.
+    ¿Cuál se suele jugar?
+  en: When time runs out, `A` has been tried $900$ times and wins $61$%; `B`, $6$ times and wins $67$%.
+    Which is usually played?
+opciones:
+- texto:
+    es: La que se probó primero
+    en: The one tried first
+  porque:
+    es: El orden no importa.
+    en: The order does not matter.
+- texto:
+    es: '`B`, porque gana más a menudo'
+    en: '`B`, because it wins more often'
+  porque:
+    es: Con $6$ partidas no se sabe.
+    en: With $6$ games you cannot tell.
+- texto:
+    es: '`B`, porque tiene mejor nota UCB'
+    en: '`B`, because it has a better UCB score'
+  porque:
+    es: Esa nota es para decidir qué mirar, no qué jugar.
+    en: That score is for deciding what to look at, not what to play.
+- texto:
+    es: '`A`, porque su dato es mucho más fiable'
+    en: '`A`, because its figure is much more reliable'
+  correcta: true
+  porque:
+    es: $4$ de $6$ puede ser suerte.
+    en: $4$ out of $6$ may be luck.
+pistas:
+- es: ¿Te fiarías de seis partidas?
+  en: Would you trust six games?
+explicacion:
+  es: 'Se juega la más **probada**: la búsqueda ya volvía a las que iban bien ([[busqueda-montecarlo|búsqueda
+    de Montecarlo]]).'
+  en: 'The most **tried** one is played: the search already kept returning to those doing well ([[busqueda-montecarlo|Monte
+    Carlo tree search]]).'

@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- expectiminimax
+- nodo-de-azar
+enunciado:
+  es: MAX elige entre `B`, que da $9$ con probabilidad $p$ y $1$ si no, y `C`, que da $2$ con probabilidad
+    $p$ y $6$ si no. ¿A partir de qué $p$ conviene `B`?
+  en: MAX chooses between `B`, which gives $9$ with probability $p$ and $1$ otherwise, and `C`, which
+    gives $2$ with probability $p$ and $6$ otherwise. From what $p$ on is `B` better?
+casillas:
+- respuesta: 0.41666667
+  tolerancia: 0.005
+pistas:
+- es: Escribe el valor de cada nodo con $p$ y $1 - p$.
+  en: Write each node's value with $p$ and $1 - p$.
+- es: Iguala los dos valores.
+  en: Set the two values equal.
+explicacion:
+  es: '`B` vale $9p + 1 - p$ y `C`, $2p + 6(1 - p)$. Son iguales con $12p = 5$, $p ≈ 0{,}4167$ ([[expectiminimax|expectiminimax]]).'
+  en: '`B` is worth $9p + 1 - p$ and `C`, $2p + 6(1 - p)$. They are equal with $12p = 5$, $p ≈ 0{,}4167$
+    ([[expectiminimax|expectiminimax]]).'

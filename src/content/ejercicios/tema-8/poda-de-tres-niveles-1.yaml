@@ -1,0 +1,56 @@
+tipo: arbol-juego
+dificultad: media
+conceptos:
+- poda-alfa-beta
+- alfa-y-beta
+enunciado:
+  es: 'Marca las ramas que **no** mira la poda alfa-beta. Si se quita un nodo, no hace falta marcar lo
+    que tiene debajo.
+
+
+    La poda va de izquierda a derecha y corta en cuanto α ≥ β.'
+  en: 'Mark the branches that alpha-beta pruning does **not** look at. If a node is removed, there is
+    no need to mark what is below it.
+
+
+    Pruning goes from left to right and cuts as soon as α ≥ β.'
+arbol:
+  t: max
+  h:
+  - t: min
+    h:
+    - t: max
+      h:
+      - v: 2
+      - v: 5
+      n: D
+    - t: max
+      h:
+      - v: 10
+      - v: 6
+      n: E
+    n: B
+  - t: min
+    h:
+    - t: max
+      h:
+      - v: 11
+      - v: 8
+      n: F
+    - t: max
+      h:
+      - v: 15
+      - v: 12
+      n: G
+    n: C
+  n: A
+pide: podas
+pistas:
+- es: Lleva α y β apuntadas y pásalas a los hijos.
+  en: Keep α and β written down and pass them to the children.
+- es: α cambia en los nodos MAX; β, en los MIN.
+  en: α changes at MAX nodes; β, at MIN ones.
+explicacion:
+  es: Se corta en `E`, `G`. Se miran $6$ de las $8$ hojas y la raíz vale $11$ ([[poda-alfa-beta|poda alfa-beta]]).
+  en: The search is cut at `E`, `G`. $6$ of the $8$ leaves are looked at and the root is worth $11$ ([[poda-alfa-beta|alpha-beta
+    pruning]]).

@@ -1,0 +1,58 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- expectiminimax
+- nodo-de-azar
+enunciado:
+  es: ¿A qué nodo va MAX, y cuánto pierde de media si va al nodo que tiene la hoja más alta de todas?
+    En los nodos de azar, las ramas tienen probabilidad $0{,}1$; $0{,}6$; $0{,}3$, de izquierda a derecha.
+  en: Which node does MAX go to, and how much does it lose on average if it goes to the node with the
+    highest leaf of all? At chance nodes, the branches have probability $0{,}1$; $0{,}6$; $0{,}3$, from
+    left to right.
+figura:
+  diagrama:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: azar
+        h:
+        - v: 12
+        - v: 6
+        - v: 2
+        p:
+        - 0.1
+        - 0.6
+        - 0.3
+        n: B
+      - t: azar
+        h:
+        - v: 4
+        - v: 9
+        - v: 10
+        p:
+        - 0.1
+        - 0.6
+        - 0.3
+        n: C
+      n: A
+    niveles:
+    - MAX
+    - azar|chance
+columnas:
+- es: Va a
+  en: Goes to
+- es: Pierde de media
+  en: Loses on average
+filas:
+- - ?C
+  - ?3,4
+casillas:
+- texto
+- num
+pistas:
+- es: Calcula las medias, no los máximos.
+  en: Work out the averages, not the maxima.
+explicacion:
+  es: Las medias son `B`, $5{,}4$; `C`, $8{,}8$. El $12$ está en `B`, pero sale poco ([[expectiminimax|expectiminimax]]).
+  en: The averages are `B`, $5{,}4$; `C`, $8{,}8$. The $12$ is in `B`, but it rarely comes up ([[expectiminimax|expectiminimax]]).

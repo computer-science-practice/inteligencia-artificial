@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-montecarlo
+enunciado:
+  es: ¿Cuál es el orden de una vuelta de la búsqueda de Montecarlo en árboles?
+  en: What is the order of one round of Monte Carlo tree search?
+opciones:
+- texto:
+    es: Expansión, simulación, selección y actualización
+    en: Expansion, simulation, selection and update
+  porque:
+    es: Primero se baja por el árbol.
+    en: First you go down the tree.
+- texto:
+    es: Actualización, selección, expansión y simulación
+    en: Update, selection, expansion and simulation
+  porque:
+    es: Aún no hay nada que apuntar.
+    en: There is nothing to write down yet.
+- texto:
+    es: Selección, expansión, simulación y actualización
+    en: Selection, expansion, simulation and update
+  correcta: true
+  porque:
+    es: Se baja, se añade, se juega y se apunta.
+    en: Go down, add, play and write down.
+- texto:
+    es: Simulación, selección, actualización y expansión
+    en: Simulation, selection, update and expansion
+  porque:
+    es: No se puede jugar desde un sitio sin elegir.
+    en: You cannot play from a place not yet chosen.
+explicacion:
+  es: Y vuelta a empezar, miles de veces ([[busqueda-montecarlo|búsqueda de Montecarlo]]).
+  en: And start again, thousands of times ([[busqueda-montecarlo|Monte Carlo tree search]]).

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- poda-alfa-beta
+enunciado:
+  es: En un árbol de dos niveles, ¿se puede cortar algo en el **primer** hijo de la raíz?
+  en: In a two-level tree, can anything be cut at the **first** child of the root?
+opciones:
+- texto:
+    es: No, porque la raíz es MAX
+    en: No, because the root is MAX
+  porque:
+    es: Con MIN en la raíz pasaría lo mismo.
+    en: With MIN at the root it would be the same.
+- texto:
+    es: No, aún no hay nada con que comparar
+    en: No, there is nothing to compare with yet
+  correcta: true
+  porque:
+    es: α sigue en $-∞$.
+    en: α is still $-∞$.
+- texto:
+    es: Sí, si sus hojas son muy bajas
+    en: Yes, if its leaves are very low
+  porque:
+    es: Puede ser lo mejor que haya.
+    en: It may be the best there is.
+- texto:
+    es: Sí, si sus hojas están ordenadas
+    en: Yes, if its leaves are sorted
+  porque:
+    es: El orden ayuda en los siguientes.
+    en: Order helps in the following ones.
+explicacion:
+  es: Hace falta tener antes algo asegurado ([[poda-alfa-beta|poda alfa-beta]]).
+  en: Something has to be guaranteed first ([[poda-alfa-beta|alpha-beta pruning]]).

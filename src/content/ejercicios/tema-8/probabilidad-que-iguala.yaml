@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- nodo-de-azar
+enunciado:
+  es: MAX elige entre $5$ puntos seguros y una apuesta que da $8$ con probabilidad $p$ y $0$ si no. ¿Con
+    qué $p$ da igual?
+  en: MAX chooses between a sure $5$ points and a bet that gives $8$ with probability $p$ and $0$ otherwise.
+    For what $p$ does it make no difference?
+casillas:
+- respuesta: 0.625
+pistas:
+- es: $8 · p = 5$.
+  en: $8 · p = 5$.
+explicacion:
+  es: $p = \dfrac{5}{8} = 0{,}625$. Con más, conviene apostar ([[nodo-de-azar|nodo de azar]]).
+  en: $p = \dfrac{5}{8} = 0{,}625$. With more, betting is better ([[nodo-de-azar|chance node]]).

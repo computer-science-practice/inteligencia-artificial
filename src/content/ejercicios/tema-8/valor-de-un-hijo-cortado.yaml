@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- poda-alfa-beta
+enunciado:
+  es: 'Un programa apunta el valor que devuelve la poda en cada hijo de la raíz: $7$, $4$ y $6$. Alguien
+    dice: "la segunda mejor jugada es la tercera, que vale $6$". ¿Es seguro?'
+  en: 'A program writes down the value that pruning returns for each child of the root: $7$, $4$ and $6$.
+    Someone says: "the second best move is the third, worth $6$". Is that certain?'
+opciones:
+- texto:
+    es: 'Sí: los hijos de la raíz no se cortan'
+    en: 'Yes: the root''s children are not cut'
+  porque:
+    es: Se cortan por dentro.
+    en: They are cut inside.
+- texto:
+    es: 'Sí: la poda da los mismos valores que minimax'
+    en: 'Yes: pruning gives the same values as minimax'
+  porque:
+    es: Solo en la raíz.
+    en: Only at the root.
+- texto:
+    es: 'No: la segunda mejor es la de $4$'
+    en: 'No: the second best is the $4$ one'
+  porque:
+    es: Tampoco se sabe.
+    en: That is not known either.
+- texto:
+    es: 'No: el $4$ y el $6$ son solo topes'
+    en: 'No: the $4$ and the $6$ are only upper limits'
+  correcta: true
+  porque:
+    es: 'Pueden valer menos: se cortaron.'
+    en: 'They may be worth less: they were cut.'
+pistas:
+- es: ¿Qué se sabe de un nodo MIN en el que se ha cortado?
+  en: What do we know about a MIN node that has been cut?
+explicacion:
+  es: El tercero vale $6$ o menos y el segundo, $4$ o menos ([[poda-alfa-beta|poda alfa-beta]]).
+  en: The third is worth $6$ or less and the second, $4$ or less ([[poda-alfa-beta|alpha-beta pruning]]).

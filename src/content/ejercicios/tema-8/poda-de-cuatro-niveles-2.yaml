@@ -1,0 +1,89 @@
+tipo: arbol-juego
+dificultad: alta
+conceptos:
+- poda-alfa-beta
+- alfa-y-beta
+enunciado:
+  es: 'Marca las ramas que **no** mira la poda alfa-beta. Si se quita un nodo, no hace falta marcar lo
+    que tiene debajo.
+
+
+    La poda va de izquierda a derecha y corta en cuanto α ≥ β.'
+  en: 'Mark the branches that alpha-beta pruning does **not** look at. If a node is removed, there is
+    no need to mark what is below it.
+
+
+    Pruning goes from left to right and cuts as soon as α ≥ β.'
+arbol:
+  t: max
+  h:
+  - t: min
+    h:
+    - t: max
+      h:
+      - t: min
+        h:
+        - v: 3
+        - v: 5
+        n: H
+      - t: min
+        h:
+        - v: 15
+        - v: 7
+        n: I
+      n: D
+    - t: max
+      h:
+      - t: min
+        h:
+        - v: 20
+        - v: 16
+        n: J
+      - t: min
+        h:
+        - v: 17
+        - v: 8
+        n: K
+      n: E
+    n: B
+  - t: min
+    h:
+    - t: max
+      h:
+      - t: min
+        h:
+        - v: 18
+        - v: 19
+        n: L
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+        n: M
+      n: F
+    - t: max
+      h:
+      - t: min
+        h:
+        - v: 2
+        - v: 6
+        n: N
+      - t: min
+        h:
+        - v: 1
+        - v: 9
+        n: O
+      n: G
+    n: C
+  n: A
+pide: podas
+pistas:
+- es: Un nodo hereda la ventana de su padre tal como está en ese momento.
+  en: A node inherits its parent's window as it is at that moment.
+- es: 'Al subir, el valor de un hijo cambia α o β del padre: comprueba entonces si se corta.'
+  en: 'On the way up, a child''s value changes the parent''s α or β: check then whether to cut.'
+explicacion:
+  es: Se corta en `E`, `M`, `N`, `O`, por ese orden. Se miran $11$ de las $16$ hojas y la raíz vale $7$
+    ([[poda-alfa-beta|poda alfa-beta]]).
+  en: The search is cut at `E`, `M`, `N`, `O`, in that order. $11$ of the $16$ leaves are looked at and
+    the root is worth $7$ ([[poda-alfa-beta|alpha-beta pruning]]).

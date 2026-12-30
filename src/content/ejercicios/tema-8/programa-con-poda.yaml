@@ -1,0 +1,60 @@
+tipo: test
+dificultad: media
+conceptos:
+- poda-alfa-beta
+- alfa-y-beta
+enunciado:
+  es: En el trozo de los nodos MIN de un programa con poda hay un error. ¿Cuál es el arreglo?
+  en: In the part for MIN nodes of a pruning program there is a mistake. Which is the fix?
+figura:
+  codigo:
+    es: '1  for hijo in nodo:
+
+      2      mejor = min(mejor, valor(hijo, alfa, beta))
+
+      3      alfa = max(alfa, mejor)
+
+      4      if alfa >= beta:
+
+      5          break'
+    en: '1  for hijo in nodo:                       # child, node
+
+      2      mejor = min(mejor, valor(hijo, alfa, beta))
+
+      3      alfa = max(alfa, mejor)             # mejor = best
+
+      4      if alfa >= beta:
+
+      5          break'
+opciones:
+- texto:
+    es: 'En la $4$: `if alfa <= beta`'
+    en: 'On line $4$: `if alfa <= beta`'
+  porque:
+    es: Cortaría cuando hay ventana.
+    en: It would cut while there is a window.
+- texto:
+    es: 'En la $2$: `mejor = max(...)`'
+    en: 'On line $2$: `mejor = max(...)`'
+  porque:
+    es: MIN toma el menor.
+    en: MIN takes the lowest.
+- texto:
+    es: 'En la $3$: `beta = min(beta, mejor)`'
+    en: 'On line $3$: `beta = min(beta, mejor)`'
+  correcta: true
+  porque:
+    es: En los nodos MIN cambia β.
+    en: At MIN nodes β changes.
+- texto:
+    es: 'En la $5$: `continue`'
+    en: 'On line $5$: `continue`'
+  porque:
+    es: Seguiría mirando los demás.
+    en: It would keep looking at the others.
+pistas:
+- es: ¿Cuál de las dos cambia en un nodo MIN?
+  en: Which of the two changes at a MIN node?
+explicacion:
+  es: α es de MAX y β, de MIN ([[alfa-y-beta|alfa y beta]]).
+  en: α belongs to MAX and β, to MIN ([[alfa-y-beta|alpha and beta]]).

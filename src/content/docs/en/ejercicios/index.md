@@ -22,3 +22,4 @@ accepted. When there is a tie, the question says what to choose.
 5. [When a heuristic is good](tema-5/) · [exam](tema-5/examen/)
 6. [Local search and genetic algorithms](tema-6/) · [exam](tema-6/examen/)
 7. [Games: minimax](tema-7/) · [exam](tema-7/examen/)
+8. [Alpha-beta pruning and games of chance](tema-8/) · [exam](tema-8/examen/)

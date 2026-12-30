@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- poda-alfa-beta
+- alfa-y-beta
+enunciado:
+  es: 'La raíz es MAX y ya tiene $6$. Un nodo MIN ve una hoja de $6$ y se corta. Alguien protesta: "podría
+    valer $6$ y ser igual de bueno". ¿Tiene importancia?'
+  en: 'The root is MAX and already has $6$. A MIN node sees a leaf of $6$ and is cut. Someone objects:
+    "it could be worth $6$ and be just as good". Does it matter?'
+opciones:
+- texto:
+    es: 'Sí: puede que ese nodo valga más de $6$'
+    en: 'Yes: that node may be worth more than $6$'
+  porque:
+    es: MIN ya puede elegir el $6$.
+    en: MIN can already choose the $6$.
+- texto:
+    es: 'No: el nodo vale justo $6$ seguro'
+    en: 'No: the node is certainly worth exactly $6$'
+  porque:
+    es: Podría valer menos.
+    en: It could be worth less.
+- texto:
+    es: 'Sí: la raíz dejaría de valer $6$'
+    en: 'Yes: the root would no longer be worth $6$'
+  porque:
+    es: MAX conserva su $6$.
+    en: MAX keeps its $6$.
+- texto:
+    es: 'No: como mucho empata, y ya hay un $6$'
+    en: 'No: at most it ties, and there is already a $6$'
+  correcta: true
+  porque:
+    es: El valor de la raíz no cambia.
+    en: The root's value does not change.
+pistas:
+- es: ¿Puede ese nodo **mejorar** lo que hay?
+  en: Can that node **improve** on what there is?
+explicacion:
+  es: Por eso se corta también con igualdad ([[alfa-y-beta|alfa y beta]]).
+  en: That is why the search is cut on equality too ([[alfa-y-beta|alpha and beta]]).

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- poda-alfa-beta
+enunciado:
+  es: La raíz es **MIN**. Su primer hijo ha dado $7$. En el segundo, que es MAX, las hojas son $3$, $9$
+    y $1$. ¿Cuántas de esas tres se miran?
+  en: The root is **MIN**. Its first child has given $7$. In the second, which is MAX, the leaves are
+    $3$, $9$ and $1$. How many of those three are looked at?
+casillas:
+- respuesta: 2
+pistas:
+- es: β $= 7$. ¿Qué hoja hace que α llegue a $7$?
+  en: β $= 7$. Which leaf makes α reach $7$?
+explicacion:
+  es: 'Con el $3$, α $= 3$; con el $9$, α $= 9 ≥ 7$: se corta y el $1$ no se mira ([[poda-alfa-beta|poda
+    alfa-beta]]).'
+  en: 'With the $3$, α $= 3$; with the $9$, α $= 9 ≥ 7$: the search is cut and the $1$ is not looked at
+    ([[poda-alfa-beta|alpha-beta pruning]]).'

@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- orden-de-jugadas
+enunciado:
+  es: Con $b$ jugadas y profundidad $m$, en el mejor orden se miran justo $b^{⌈m/2⌉} + b^{⌊m/2⌋} - 1$
+    hojas. ¿Cuántas son con $b = 3$ y $m = 4$, y cuántas mira minimax?
+  en: With $b$ moves and depth $m$, in the best order exactly $b^{⌈m/2⌉} + b^{⌊m/2⌋} - 1$ leaves are looked
+    at. How many is that with $b = 3$ and $m = 4$, and how many does minimax look at?
+casillas:
+- nombre:
+    es: con poda
+    en: with pruning
+  respuesta: 17
+- nombre:
+    es: minimax
+    en: minimax
+  respuesta: 81
+pistas:
+- es: $⌈m/2⌉$ redondea hacia arriba y $⌊m/2⌋$, hacia abajo.
+  en: $⌈m/2⌉$ rounds up and $⌊m/2⌋$, down.
+explicacion:
+  es: $3^{2} + 3^{2} - 1 = 17$ frente a $3^{4} = 81$ ([[orden-de-jugadas|orden de las jugadas]]).
+  en: $3^{2} + 3^{2} - 1 = 17$ against $3^{4} = 81$ ([[orden-de-jugadas|move ordering]]).

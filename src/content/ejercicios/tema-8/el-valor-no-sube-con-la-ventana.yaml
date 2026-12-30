@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- alfa-y-beta
+- poda-alfa-beta
+enunciado:
+  es: Un nodo MIN ha visto una hoja de $6$, con α $= 2$. Su siguiente hijo es un nodo MAX, y su primera
+    hoja vale $9$. ¿Qué pasa?
+  en: A MIN node has seen a leaf of $6$, with α $= 2$. Its next child is a MAX node, whose first leaf
+    is worth $9$. What happens?
+opciones:
+- texto:
+    es: El nodo MIN pasa a valer $9$
+    en: The MIN node becomes worth $9$
+  porque:
+    es: MIN se queda con lo menor.
+    en: MIN keeps the lowest.
+- texto:
+    es: 'No se corta: $9$ es mayor que α'
+    en: 'It is not cut: $9$ is greater than α'
+  porque:
+    es: Se compara con β, que es $6$.
+    en: It is compared with β, which is $6$.
+- texto:
+    es: 'Se corta en el nodo MIN: $9 ≥ 2$'
+    en: 'The MIN node is cut: $9 ≥ 2$'
+  porque:
+    es: Su β sigue siendo $6$, mayor que $2$.
+    en: Its β is still $6$, greater than $2$.
+- texto:
+    es: 'Se corta en el nodo MAX: $9 ≥ 6$'
+    en: 'The MAX node is cut: $9 ≥ 6$'
+  correcta: true
+  porque:
+    es: MIN ya tiene el $6$ y no irá ahí.
+    en: MIN already has the $6$ and will not go there.
+pistas:
+- es: En el nodo MAX, α pasa a ser $9$ y β es $6$.
+  en: At the MAX node, α becomes $9$ and β is $6$.
+explicacion:
+  es: Los nodos MAX se cortan cuando pasan de lo que MIN ya tiene ([[poda-alfa-beta|poda alfa-beta]]).
+  en: MAX nodes are cut when they exceed what MIN already has ([[poda-alfa-beta|alpha-beta pruning]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- expectiminimax
+- evaluacion-de-posiciones
+enunciado:
+  es: MAX elige entre un seguro de $4$ y una moneda que da $1$ o $6$. Alguien cambia la función de evaluación
+    y ahora el $6$ es un $20$, sin cambiar el orden. ¿Qué pasa?
+  en: MAX chooses between a sure $4$ and a coin that gives $1$ or $6$. Someone changes the evaluation
+    function and the $6$ is now a $20$, without changing the order. What happens?
+opciones:
+- texto:
+    es: Antes iba a lo seguro y ahora, a la moneda
+    en: It used to take the sure thing and now, the coin
+  correcta: true
+  porque:
+    es: La media pasa de $3{,}5$ a $10{,}5$.
+    en: The average goes from $3{,}5$ to $10{,}5$.
+- texto:
+    es: 'Nada: sigue yendo a la moneda'
+    en: 'Nothing: it still takes the coin'
+  porque:
+    es: Antes la moneda valía $3{,}5$, menos que $4$.
+    en: Before, the coin was worth $3{,}5$, less than $4$.
+- texto:
+    es: Antes iba a la moneda y ahora, a lo seguro
+    en: It used to take the coin and now, the sure thing
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: 'Nada: el orden es el mismo'
+    en: 'Nothing: the order is the same'
+  porque:
+    es: Con azar no basta con el orden.
+    en: With chance, the order is not enough.
+pistas:
+- es: Calcula la media de la moneda en los dos casos.
+  en: Work out the coin's average in both cases.
+explicacion:
+  es: Con azar, los valores tienen que medir de verdad cuánto se gana ([[expectiminimax|expectiminimax]]).
+  en: With chance, values have to really measure how much is won ([[expectiminimax|expectiminimax]]).

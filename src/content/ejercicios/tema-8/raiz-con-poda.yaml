@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- poda-alfa-beta
+- minimax
+enunciado:
+  es: Minimax da $12$ en la raíz de un árbol. ¿Cuánto da la poda alfa-beta en ese mismo árbol?
+  en: Minimax gives $12$ at the root of a tree. What does alpha-beta pruning give for that same tree?
+casillas:
+- respuesta: 12
+explicacion:
+  es: Siempre lo mismo ([[poda-alfa-beta|poda alfa-beta]]).
+  en: Always the same ([[poda-alfa-beta|alpha-beta pruning]]).

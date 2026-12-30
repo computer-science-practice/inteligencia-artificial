@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- poda-alfa-beta
+enunciado:
+  es: En un nodo MIN se ha cortado tras ver un $4$ y un $9$. ¿Qué se sabe de su valor?
+  en: At a MIN node the search was cut after seeing a $4$ and a $9$. What is known about its value?
+opciones:
+- texto:
+    es: Que es $4$ o menos
+    en: That it is $4$ or less
+  correcta: true
+  porque:
+    es: Lo que falta solo puede bajarlo.
+    en: What is left can only lower it.
+- texto:
+    es: Que está entre $4$ y $9$
+    en: That it is between $4$ and $9$
+  porque:
+    es: No pasa de $4$.
+    en: It does not exceed $4$.
+- texto:
+    es: Que es $4$ o más
+    en: That it is $4$ or more
+  porque:
+    es: MIN ya puede elegir el $4$.
+    en: MIN can already choose the $4$.
+- texto:
+    es: Que es justo $4$
+    en: That it is exactly $4$
+  porque:
+    es: Puede haber algo menor sin mirar.
+    en: There may be something lower not looked at.
+explicacion:
+  es: Basta para descartarlo ([[poda-alfa-beta|poda alfa-beta]]).
+  en: That is enough to discard it ([[poda-alfa-beta|alpha-beta pruning]]).

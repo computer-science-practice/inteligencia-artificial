@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- expectiminimax
+enunciado:
+  es: A todas las hojas de un árbol **con azar** se les aplica $v → 3v + 10$. ¿Cambia la jugada elegida?
+  en: $v → 3v + 10$ is applied to all the leaves of a tree **with chance**. Does the chosen move change?
+opciones:
+- texto:
+    es: 'Sí: con azar cualquier cambio de valores importa'
+    en: 'Yes: with chance any change of values matters'
+  porque:
+    es: Importa si no es de esta forma, $av + b$ con $a > 0$.
+    en: It matters if it is not of this form, $av + b$ with $a > 0$.
+- texto:
+    es: 'No: las medias cambian de la misma forma'
+    en: 'No: the averages change in the same way'
+  correcta: true
+  porque:
+    es: $3 · \text{media} + 10$.
+    en: $3 · \text{average} + 10$.
+- texto:
+    es: 'No: porque el orden de las hojas no cambia'
+    en: 'No: because the order of the leaves does not change'
+  porque:
+    es: Con azar eso no basta.
+    en: With chance that is not enough.
+- texto:
+    es: 'Sí: se suma una vez por cada nivel de azar'
+    en: 'Yes: it is added once for each chance level'
+  porque:
+    es: 'Las probabilidades suman $1$: se suma una vez.'
+    en: 'The probabilities add up to $1$: it is added once.'
+pistas:
+- es: Aplica el cambio a $p_1 v_1 + p_2 v_2$.
+  en: Apply the change to $p_1 v_1 + p_2 v_2$.
+explicacion:
+  es: $p_1(3v_1 + 10) + p_2(3v_2 + 10) = 3(p_1 v_1 + p_2 v_2) + 10$. Elevar al cuadrado, en cambio, sí
+    podría cambiarla ([[expectiminimax|expectiminimax]]).
+  en: $p_1(3v_1 + 10) + p_2(3v_2 + 10) = 3(p_1 v_1 + p_2 v_2) + 10$. Squaring, on the other hand, could
+    change it ([[expectiminimax|expectiminimax]]).

@@ -1,0 +1,25 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- alfa-y-beta
+enunciado:
+  es: En un nodo MIN hay α $= 5$ y β $= 8$. Un hijo devuelve $3$. ¿Cuánto valen después, y se corta?
+  en: At a MIN node, α $= 5$ and β $= 8$. A child returns $3$. What are they afterwards, and is the search
+    cut?
+columnas:
+- α
+- β
+- es: Se corta (sí/no)
+  en: Cut (yes/no)
+filas:
+- - ?5
+  - ?3
+  - ?sí|si|yes
+casillas:
+- num
+- num
+- texto
+explicacion:
+  es: En un nodo MIN solo cambia β, que baja. Como α ≥ β, se corta ([[alfa-y-beta|alfa y beta]]).
+  en: At a MIN node only β changes, and drops. Since α ≥ β, the search is cut ([[alfa-y-beta|alpha and
+    beta]]).

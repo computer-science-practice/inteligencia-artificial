@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- alfa-y-beta
+- poda-alfa-beta
+enunciado:
+  es: La raíz es MAX y tiene α $= 7$. Por debajo hay un nodo MIN, luego uno MAX y luego otro MIN, `K`,
+    sin que en los de en medio se haya visto nada. La primera hoja de `K` es $5$. ¿Se corta `K`?
+  en: The root is MAX and has α $= 7$. Below there is a MIN node, then a MAX one and then another MIN,
+    `K`, with nothing seen in the ones in between. `K`'s first leaf is $5$. Is `K` cut?
+opciones:
+- texto:
+    es: 'No: solo se corta comparando con el nodo de encima'
+    en: 'No: only comparing with the node above can cut'
+  porque:
+    es: Vale cualquiera de los de arriba.
+    en: Any of those above will do.
+- texto:
+    es: 'Sí: α $= 7$ ha llegado hasta `K`, y $7 ≥ 5$'
+    en: 'Yes: α $= 7$ has come down to `K`, and $7 ≥ 5$'
+  correcta: true
+  porque:
+    es: La ventana baja por todos los niveles.
+    en: The window goes down through every level.
+- texto:
+    es: 'No: su padre MAX todavía no tiene ningún valor'
+    en: 'No: its MAX parent does not have any value yet'
+  porque:
+    es: Hereda el de más arriba.
+    en: It inherits the one from above.
+- texto:
+    es: 'Sí: en un nodo MIN la primera hoja siempre corta'
+    en: 'Yes: at a MIN node the first leaf always cuts'
+  porque:
+    es: Con un $9$ no se cortaría.
+    en: With a $9$ it would not be cut.
+pistas:
+- es: ¿Con qué α empieza cada nodo del camino?
+  en: With what α does each node on the path start?
+explicacion:
+  es: Ninguna partida que pase por `K` mejorará el $7$ de la raíz ([[alfa-y-beta|alfa y beta]]).
+  en: No game going through `K` will improve on the root's $7$ ([[alfa-y-beta|alpha and beta]]).

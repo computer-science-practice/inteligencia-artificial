@@ -1,0 +1,26 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- expectiminimax
+enunciado:
+  es: 'MAX puede asegurar $6$ puntos o arriesgarse: $50$ con probabilidad $0{,}1$ y $0$ si no. ¿Qué hace
+    y cuánto espera ganar?'
+  en: 'MAX can make sure of $6$ points or take a risk: $50$ with probability $0{,}1$ and $0$ otherwise.
+    What does it do and how much does it expect to win?'
+columnas:
+- es: Asegura o arriesga
+  en: Safe or risk
+- es: Valor esperado
+  en: Expected value
+filas:
+- - ?asegura|asegurar|safe
+  - ?6
+casillas:
+- texto
+- num
+pistas:
+- es: Calcula lo que vale de media arriesgarse.
+  en: Work out what taking the risk is worth on average.
+explicacion:
+  es: Arriesgarse vale $0{,}1 · 50 = 5$, menos que $6$ ([[expectiminimax|expectiminimax]]).
+  en: Taking the risk is worth $0{,}1 · 50 = 5$, less than $6$ ([[expectiminimax|expectiminimax]]).

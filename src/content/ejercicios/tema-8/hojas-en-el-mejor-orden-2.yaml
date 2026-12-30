@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- orden-de-jugadas
+enunciado:
+  es: Con $b$ jugadas y profundidad $m$, en el mejor orden se miran justo $b^{⌈m/2⌉} + b^{⌊m/2⌋} - 1$
+    hojas. ¿Cuántas son con $b = 2$ y $m = 6$, y cuántas mira minimax?
+  en: With $b$ moves and depth $m$, in the best order exactly $b^{⌈m/2⌉} + b^{⌊m/2⌋} - 1$ leaves are looked
+    at. How many is that with $b = 2$ and $m = 6$, and how many does minimax look at?
+casillas:
+- nombre:
+    es: con poda
+    en: with pruning
+  respuesta: 15
+- nombre:
+    es: minimax
+    en: minimax
+  respuesta: 64
+pistas:
+- es: $⌈m/2⌉$ redondea hacia arriba y $⌊m/2⌋$, hacia abajo.
+  en: $⌈m/2⌉$ rounds up and $⌊m/2⌋$, down.
+explicacion:
+  es: $2^{3} + 2^{3} - 1 = 15$ frente a $2^{6} = 64$ ([[orden-de-jugadas|orden de las jugadas]]).
+  en: $2^{3} + 2^{3} - 1 = 15$ against $2^{6} = 64$ ([[orden-de-jugadas|move ordering]]).

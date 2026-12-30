@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- orden-de-jugadas
+enunciado:
+  es: En un árbol con $b = 10$ y $m = 4$, ¿cuántas hojas se miran en el peor orden, en el que no se corta
+    nada?
+  en: In a tree with $b = 10$ and $m = 4$, how many leaves are looked at in the worst order, in which
+    nothing is cut?
+casillas:
+- respuesta: 10000
+explicacion:
+  es: Todas, $10^4$, igual que minimax. En el mejor orden serían unas $10^2$ ([[orden-de-jugadas|orden
+    de las jugadas]]).
+  en: All of them, $10^4$, as in minimax. In the best order they would be about $10^2$ ([[orden-de-jugadas|move
+    ordering]]).

@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-montecarlo
+enunciado:
+  es: Una jugada se ha probado $20$ veces y ha ganado $12$. Por la posición se ha pasado $100$ veces,
+    y $c = 1$. ¿Cuánto vale su nota, $\dfrac{w}{n} + c · \sqrt{\dfrac{\ln N}{n}}$? Dos decimales.
+  en: A move has been tried $20$ times and has won $12$. The position has been gone through $100$ times,
+    and $c = 1$. What is its score, $\dfrac{w}{n} + c · \sqrt{\dfrac{\ln N}{n}}$? Two decimals.
+casillas:
+- respuesta: 1.07985259
+  tolerancia: 0.02
+pistas:
+- es: Calcula aparte la parte ganada y la raíz.
+  en: Work out the share won and the root separately.
+explicacion:
+  es: $0{,}6 + 1 · 0{,}4799 ≈ 1{,}0799$ ([[busqueda-montecarlo|búsqueda de Montecarlo]]).
+  en: $0{,}6 + 1 · 0{,}4799 ≈ 1{,}0799$ ([[busqueda-montecarlo|Monte Carlo tree search]]).

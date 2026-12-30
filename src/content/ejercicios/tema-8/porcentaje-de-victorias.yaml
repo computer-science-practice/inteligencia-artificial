@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- busqueda-montecarlo
+enunciado:
+  es: Una jugada se ha probado $40$ veces y se han ganado $26$ partidas. ¿Qué parte se ha ganado, $\dfrac{w}{n}$?
+  en: A move has been tried $40$ times and $26$ games have been won. What share has been won, $\dfrac{w}{n}$?
+casillas:
+- respuesta: 0.65
+explicacion:
+  es: $\dfrac{26}{40} = 0{,}65$ ([[busqueda-montecarlo|búsqueda de Montecarlo]]).
+  en: $\dfrac{26}{40} = 0{,}65$ ([[busqueda-montecarlo|Monte Carlo tree search]]).

@@ -1,0 +1,25 @@
+tipo: test
+dificultad: baja
+conceptos:
+- expectiminimax
+enunciado:
+  es: ¿Verdadero o falso? Con nodos de azar solo importa el orden de los valores de las hojas, no cuánto
+    se diferencian.
+  en: True or false? With chance nodes only the order of the leaf values matters, not how much they differ.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+explicacion:
+  es: 'Se hacen medias: un valor enorme pesa aunque salga poco ([[expectiminimax|expectiminimax]]).'
+  en: 'Averages are taken: a huge value weighs even if it comes up rarely ([[expectiminimax|expectiminimax]]).'

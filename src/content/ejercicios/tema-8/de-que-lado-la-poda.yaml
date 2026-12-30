@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- poda-alfa-beta
+- orden-de-jugadas
+enunciado:
+  es: Dos personas podan el mismo árbol, una de izquierda a derecha y otra de derecha a izquierda. ¿Qué
+    coincide **siempre**?
+  en: Two people prune the same tree, one from left to right and the other from right to left. What **always**
+    matches?
+opciones:
+- texto:
+    es: El valor de cada nodo
+    en: The value of each node
+  porque:
+    es: En los cortados solo se sabe un tope.
+    en: For the cut ones only a limit is known.
+- texto:
+    es: Las ramas que se cortan
+    en: The branches that are cut
+  porque:
+    es: También dependen del orden.
+    en: They depend on the order too.
+- texto:
+    es: El valor de la raíz
+    en: The value of the root
+  correcta: true
+  porque:
+    es: Es el de minimax, se mire en el orden que se mire.
+    en: It is minimax's, whatever the order.
+- texto:
+    es: El número de hojas miradas
+    en: The number of leaves looked at
+  porque:
+    es: Depende del orden.
+    en: It depends on the order.
+pistas:
+- es: ¿Qué cambia el orden, el resultado o el trabajo?
+  en: What does the order change, the result or the work?
+explicacion:
+  es: El orden cambia el trabajo, no el resultado ([[orden-de-jugadas|orden de las jugadas]]).
+  en: The order changes the work, not the result ([[orden-de-jugadas|move ordering]]).

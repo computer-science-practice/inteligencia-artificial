@@ -1,0 +1,28 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- expectiminimax
+enunciado:
+  es: 'Dos nodos de azar con ramas de $0{,}5$: `B` da $4$ y $6$; `C` da $1$ y $8$. Un programa eleva al
+    cuadrado todas las hojas antes de decidir. ¿A cuál va sin elevar y a cuál va al elevar?'
+  en: 'Two chance nodes with branches of $0{,}5$: `B` gives $4$ and $6$; `C` gives $1$ and $8$. A program
+    squares every leaf before deciding. Which one does it go to without squaring and which one when squaring?'
+columnas:
+- es: Sin elevar
+  en: Without squaring
+- es: Al cuadrado
+  en: Squared
+filas:
+- - ?B
+  - ?C
+casillas:
+- texto
+- texto
+pistas:
+- es: Calcula las dos medias, antes y después.
+  en: Work out both averages, before and after.
+explicacion:
+  es: Antes, $5$ frente a $4{,}5$; después, $26$ frente a $32{,}5$. El orden de las hojas no ha cambiado,
+    pero la jugada sí ([[expectiminimax|expectiminimax]]).
+  en: Before, $5$ against $4{,}5$; afterwards, $26$ against $32{,}5$. The order of the leaves has not
+    changed, but the move has ([[expectiminimax|expectiminimax]]).

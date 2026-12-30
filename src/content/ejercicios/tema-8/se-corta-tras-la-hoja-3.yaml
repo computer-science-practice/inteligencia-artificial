@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- poda-alfa-beta
+enunciado:
+  es: La raíz es MAX y su primer hijo vale $7$. El segundo, que es MIN, tiene las hojas $7$ y $2$, en
+    ese orden. ¿Cuántas de esas dos se miran?
+  en: The root is MAX and its first child is worth $7$. The second, which is MIN, has leaves $7$ and $2$,
+    in that order. How many of those two are looked at?
+casillas:
+- respuesta: 1
+explicacion:
+  es: 'Tras la primera, α $= 7$ y β $= 7$. Como α ≥ β, se corta: basta una ([[poda-alfa-beta|poda alfa-beta]]).'
+  en: 'After the first, α $= 7$ and β $= 7$. Since α ≥ β, the search is cut: one is enough ([[poda-alfa-beta|alpha-beta
+    pruning]]).'

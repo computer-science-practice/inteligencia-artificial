@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-montecarlo
+- evaluacion-de-posiciones
+enunciado:
+  es: ¿Por qué alfa-beta funciona peor en el go que en el ajedrez?
+  en: Why does alpha-beta work worse in go than in chess?
+opciones:
+- texto:
+    es: El go tiene azar y el ajedrez no
+    en: Go has chance and chess does not
+  porque:
+    es: Ninguno de los dos lo tiene.
+    en: Neither has.
+- texto:
+    es: El go no es un juego de suma cero
+    en: Go is not a zero-sum game
+  porque:
+    es: Uno gana y otro pierde.
+    en: One wins and the other loses.
+- texto:
+    es: Hay muchas más jugadas y cuesta evaluar
+    en: There are many more moves and evaluating is hard
+  correcta: true
+  porque:
+    es: Unas $250$ por turno, y sin material que contar.
+    en: About $250$ per turn, and no material to count.
+- texto:
+    es: En el go no hay información perfecta
+    en: Go does not have perfect information
+  porque:
+    es: Se ve todo el tablero.
+    en: The whole board is visible.
+pistas:
+- es: Piensa en el número de hijos y en las hojas cortadas.
+  en: Think of the number of children and of the cut leaves.
+explicacion:
+  es: Por eso se estima jugando ([[busqueda-montecarlo|búsqueda de Montecarlo]]).
+  en: That is why it is estimated by playing ([[busqueda-montecarlo|Monte Carlo tree search]]).

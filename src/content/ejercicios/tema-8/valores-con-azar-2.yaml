@@ -1,0 +1,53 @@
+tipo: arbol-juego
+dificultad: media
+conceptos:
+- expectiminimax
+- nodo-de-azar
+enunciado:
+  es: Escribe el valor de cada nodo. En los nodos de azar, las ramas tienen probabilidad $0{,}8$; $0{,}2$,
+    de izquierda a derecha.
+  en: Write the value of each node. At chance nodes, the branches have probability $0{,}8$; $0{,}2$, from
+    left to right.
+arbol:
+  t: max
+  h:
+  - t: azar
+    h:
+    - t: min
+      h:
+      - v: 3
+      - v: 0
+      n: D
+    - t: min
+      h:
+      - v: 1
+      - v: 3
+      n: E
+    p:
+    - 0.8
+    - 0.2
+    n: B
+  - t: azar
+    h:
+    - t: min
+      h:
+      - v: 4
+      - v: 3
+      n: F
+    - t: min
+      h:
+      - v: 2
+      - v: 0
+      n: G
+    p:
+    - 0.8
+    - 0.2
+    n: C
+  n: A
+pide: valores
+pistas:
+- es: 'Los círculos son de azar: haz la media con las probabilidades.'
+  en: 'The circles are chance: take the average with the probabilities.'
+explicacion:
+  es: 'Raíz: $2{,}4$, hacia `C`. Los nodos de azar valen $0{,}2$ y $2{,}4$ ([[expectiminimax|expectiminimax]]).'
+  en: 'Root: $2{,}4$, towards `C`. The chance nodes are worth $0{,}2$ and $2{,}4$ ([[expectiminimax|expectiminimax]]).'

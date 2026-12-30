@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- expectiminimax
+enunciado:
+  es: 'MAX elige entre $6$ puntos seguros y lanzar una moneda: $14$ si sale cara y $0$ si sale cruz. ¿Cuánto
+    vale la raíz?'
+  en: 'MAX chooses between a sure $6$ points and tossing a coin: $14$ for heads and $0$ for tails. What
+    is the root worth?'
+casillas:
+- respuesta: 7
+explicacion:
+  es: La moneda vale $0{,}5 · 14 + 0{,}5 · 0 = 7$, más que $6$ ([[expectiminimax|expectiminimax]]).
+  en: The coin is worth $0{,}5 · 14 + 0{,}5 · 0 = 7$, more than $6$ ([[expectiminimax|expectiminimax]]).

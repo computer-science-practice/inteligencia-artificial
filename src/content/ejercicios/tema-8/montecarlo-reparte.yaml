@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-montecarlo
+enunciado:
+  es: ¿Qué pasaría en la búsqueda de Montecarlo con $c = 0$ en la nota UCB?
+  en: What would happen in Monte Carlo search with $c = 0$ in the UCB score?
+opciones:
+- texto:
+    es: Probaría todas las jugadas el mismo número de veces
+    en: It would try all the moves the same number of times
+  porque:
+    es: Eso pasa más bien con $c$ enorme.
+    en: That happens rather with a huge $c$.
+- texto:
+    es: Insistiría en lo que ha ido bien y no probaría más
+    en: It would insist on what went well and try nothing else
+  correcta: true
+  porque:
+    es: Una mala racha descartaría una buena jugada.
+    en: A bad streak would discard a good move.
+- texto:
+    es: Daría el mismo resultado que minimax con menos trabajo
+    en: It would give the same result as minimax with less work
+  porque:
+    es: Seguiría siendo una estimación.
+    en: It would still be an estimate.
+- texto:
+    es: Elegiría siempre la jugada que menos se ha probado
+    en: It would always choose the least tried move
+  porque:
+    es: Esa parte es justo la que desaparece.
+    en: That is precisely the part that disappears.
+pistas:
+- es: ¿Qué parte de la fórmula desaparece?
+  en: Which part of the formula disappears?
+explicacion:
+  es: $c$ reparte entre aprovechar y explorar ([[busqueda-montecarlo|búsqueda de Montecarlo]]).
+  en: $c$ balances exploiting and exploring ([[busqueda-montecarlo|Monte Carlo tree search]]).

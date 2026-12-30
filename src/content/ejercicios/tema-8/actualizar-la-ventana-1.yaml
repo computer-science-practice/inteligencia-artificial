@@ -1,0 +1,24 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- alfa-y-beta
+enunciado:
+  es: En un nodo MAX hay α $= 4$ y β $= 9$. Un hijo devuelve $6$. ¿Cuánto valen después, y se corta?
+  en: At a MAX node, α $= 4$ and β $= 9$. A child returns $6$. What are they afterwards, and is the search
+    cut?
+columnas:
+- α
+- β
+- es: Se corta (sí/no)
+  en: Cut (yes/no)
+filas:
+- - ?6
+  - ?9
+  - ?no
+casillas:
+- num
+- num
+- texto
+explicacion:
+  es: En un nodo MAX solo cambia α, que sube. Sigue habiendo ventana ([[alfa-y-beta|alfa y beta]]).
+  en: At a MAX node only α changes, and rises. There is still a window ([[alfa-y-beta|alpha and beta]]).

@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- orden-de-jugadas
+enunciado:
+  es: Con $b = 30$, un programa mira $30^3 = 27000$ hojas por segundo. En $900$ segundos, ¿a qué profundidad
+    llega con minimax, y a cuál con alfa-beta en el mejor orden, tomando $b^{m/2}$ hojas?
+  en: With $b = 30$, a program looks at $30^3 = 27000$ leaves per second. In $900$ seconds, what depth
+    does it reach with minimax, and what with alpha-beta in the best order, taking $b^{m/2}$ leaves?
+casillas:
+- nombre:
+    es: minimax
+    en: minimax
+  respuesta: 5
+- nombre:
+    es: alfa-beta
+    en: alpha-beta
+  respuesta: 10
+pistas:
+- es: $900 = 30^2$.
+  en: $900 = 30^2$.
+explicacion:
+  es: '$30^3 · 30^2 = 30^5$ hojas: $m = 5$ y, con $\dfrac{m}{2} = 5$, $m = 10$ ([[orden-de-jugadas|orden
+    de las jugadas]]).'
+  en: '$30^3 · 30^2 = 30^5$ leaves: $m = 5$ and, with $\dfrac{m}{2} = 5$, $m = 10$ ([[orden-de-jugadas|move
+    ordering]]).'

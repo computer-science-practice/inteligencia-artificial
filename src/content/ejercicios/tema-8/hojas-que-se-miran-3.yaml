@@ -1,0 +1,59 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- poda-alfa-beta
+enunciado:
+  es: '¿Cuántas hojas mira la poda alfa-beta y cuánto vale la raíz?
+
+
+    La poda va de izquierda a derecha y corta en cuanto α ≥ β.'
+  en: 'How many leaves does alpha-beta pruning look at and what is the root worth?
+
+
+    Pruning goes from left to right and cuts as soon as α ≥ β.'
+figura:
+  diagrama:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 2
+        - v: 5
+        - v: 11
+        n: B
+      - t: min
+        h:
+        - v: 12
+        - v: 15
+        - v: 13
+        n: C
+      - t: min
+        h:
+        - v: 14
+        - v: 9
+        - v: 4
+        n: D
+      n: A
+    niveles:
+    - MAX
+    - MIN
+casillas:
+- nombre:
+    es: hojas
+    en: leaves
+  respuesta: 8
+- nombre:
+    es: raíz
+    en: root
+  respuesta: 12
+pistas:
+- es: El primer nodo se mira entero.
+  en: The first node is looked at in full.
+- es: En los otros, para en cuanto una hoja no supere lo mejor hasta ahora.
+  en: In the others, stop as soon as a leaf does not beat the best so far.
+explicacion:
+  es: Mira $2$, $5$, $11$, $12$, $15$, $13$, $14$, $9$, y corta en `D` ([[poda-alfa-beta|poda alfa-beta]]).
+  en: It looks at $2$, $5$, $11$, $12$, $15$, $13$, $14$, $9$, and cuts at `D` ([[poda-alfa-beta|alpha-beta
+    pruning]]).

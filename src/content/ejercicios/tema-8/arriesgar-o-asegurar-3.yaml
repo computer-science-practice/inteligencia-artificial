@@ -1,0 +1,26 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- expectiminimax
+enunciado:
+  es: 'MAX puede asegurar $8$ puntos o arriesgarse: $12$ con probabilidad $0{,}75$ y $0$ si no. ¿Qué hace
+    y cuánto espera ganar?'
+  en: 'MAX can make sure of $8$ points or take a risk: $12$ with probability $0{,}75$ and $0$ otherwise.
+    What does it do and how much does it expect to win?'
+columnas:
+- es: Asegura o arriesga
+  en: Safe or risk
+- es: Valor esperado
+  en: Expected value
+filas:
+- - ?arriesga|arriesgar|risk
+  - ?9
+casillas:
+- texto
+- num
+pistas:
+- es: Calcula lo que vale de media arriesgarse.
+  en: Work out what taking the risk is worth on average.
+explicacion:
+  es: Arriesgarse vale $0{,}75 · 12 = 9$, más que $8$ ([[expectiminimax|expectiminimax]]).
+  en: Taking the risk is worth $0{,}75 · 12 = 9$, more than $8$ ([[expectiminimax|expectiminimax]]).

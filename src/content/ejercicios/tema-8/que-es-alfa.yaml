@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- alfa-y-beta
+enunciado:
+  es: ¿Qué es α?
+  en: What is α?
+opciones:
+- texto:
+    es: El valor exacto del nodo actual
+    en: The exact value of the current node
+  porque:
+    es: Aún no se conoce.
+    en: It is not known yet.
+- texto:
+    es: Lo mejor que MIN tiene ya asegurado
+    en: The best MIN already has guaranteed
+  porque:
+    es: Eso es β.
+    en: That is β.
+- texto:
+    es: La profundidad a la que se corta
+    en: The depth at which the search is cut
+  porque:
+    es: No mide niveles.
+    en: It does not measure levels.
+- texto:
+    es: Lo mejor que MAX tiene ya asegurado
+    en: The best MAX already has guaranteed
+  correcta: true
+  porque:
+    es: Por eso solo sube.
+    en: That is why it only rises.
+explicacion:
+  es: Cambia en los nodos MAX ([[alfa-y-beta|alfa y beta]]).
+  en: It changes at MAX nodes ([[alfa-y-beta|alpha and beta]]).

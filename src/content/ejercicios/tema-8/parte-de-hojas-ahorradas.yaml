@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- poda-alfa-beta
+enunciado:
+  es: Un árbol completo tiene $4$ jugadas por nodo y profundidad $5$. La poda ha mirado $384$ hojas. ¿Qué
+    **porcentaje** de las hojas se ha ahorrado?
+  en: A complete tree has $4$ moves per node and depth $5$. Pruning looked at $384$ leaves. What **percentage**
+    of the leaves was saved?
+casillas:
+- respuesta: 62.5
+pistas:
+- es: ¿Cuántas hojas hay en total?
+  en: How many leaves are there in all?
+explicacion:
+  es: Hay $4^5 = 1024$. Se ha mirado el $37{,}5$ % y se ahorra el $62{,}5$ % ([[poda-alfa-beta|poda alfa-beta]]).
+  en: There are $4^5 = 1024$. It looked at $37{,}5$% and saves $62{,}5$% ([[poda-alfa-beta|alpha-beta
+    pruning]]).

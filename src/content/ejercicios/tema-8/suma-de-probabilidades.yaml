@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- nodo-de-azar
+enunciado:
+  es: 'Un nodo de azar tiene tres ramas: $10$ con probabilidad $0{,}2$; $4$ con probabilidad $0{,}5$;
+    y $-2$ con el resto. ¿Cuánto vale?'
+  en: 'A chance node has three branches: $10$ with probability $0{,}2$; $4$ with probability $0{,}5$;
+    and $-2$ with the rest. What is it worth?'
+casillas:
+- respuesta: 3.4
+pistas:
+- es: Las tres probabilidades suman $1$.
+  en: The three probabilities add up to $1$.
+explicacion:
+  es: 'El resto es $0{,}3$: $2 + 2 - 0{,}6 = 3{,}4$ ([[nodo-de-azar|nodo de azar]]).'
+  en: 'The rest is $0{,}3$: $2 + 2 - 0{,}6 = 3{,}4$ ([[nodo-de-azar|chance node]]).'

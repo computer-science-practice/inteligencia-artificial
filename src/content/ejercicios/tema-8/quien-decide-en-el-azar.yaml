@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nodo-de-azar
+enunciado:
+  es: ¿Quién elige la rama en un nodo de azar?
+  en: Who chooses the branch at a chance node?
+opciones:
+- texto:
+    es: MIN, que toma la peor
+    en: MIN, which takes the worst
+  porque:
+    es: Eso es un nodo MIN.
+    en: That is a MIN node.
+- texto:
+    es: El que tiró la última vez
+    en: Whoever rolled last time
+  porque:
+    es: Nadie controla el dado.
+    en: Nobody controls the die.
+- texto:
+    es: 'Nadie: va por probabilidad'
+    en: 'Nobody: it goes by probability'
+  correcta: true
+  porque:
+    es: Por eso se hace la media.
+    en: That is why the average is taken.
+- texto:
+    es: MAX, que toma la mejor
+    en: MAX, which takes the best
+  porque:
+    es: Eso es un nodo MAX.
+    en: That is a MAX node.
+explicacion:
+  es: Su valor es la media con las probabilidades ([[nodo-de-azar|nodo de azar]]).
+  en: Its value is the average with the probabilities ([[nodo-de-azar|chance node]]).

@@ -1,0 +1,24 @@
+tipo: test
+dificultad: baja
+conceptos:
+- alfa-y-beta
+enunciado:
+  es: ¿Verdadero o falso? Mientras se mira un nodo, α solo puede subir y β solo puede bajar.
+  en: True or false? While a node is being looked at, α can only rise and β can only drop.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+explicacion:
+  es: Por eso la ventana solo se estrecha ([[alfa-y-beta|alfa y beta]]).
+  en: That is why the window only gets narrower ([[alfa-y-beta|alpha and beta]]).

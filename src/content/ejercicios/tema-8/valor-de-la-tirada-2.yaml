@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- nodo-de-azar
+enunciado:
+  es: Un nodo de azar tiene hijos que valen $10$, $0$, $5$, con probabilidades $0{,}2$; $0{,}5$; $0{,}3$.
+    ¿Cuánto vale?
+  en: A chance node has children worth $10$, $0$, $5$, with probabilities $0{,}2$; $0{,}5$; $0{,}3$. What
+    is it worth?
+casillas:
+- respuesta: 3.5
+explicacion:
+  es: $0{,}2 · 10 + 0{,}5 · 0 + 0{,}3 · 5 = 3{,}5$ ([[nodo-de-azar|nodo de azar]]).
+  en: $0{,}2 · 10 + 0{,}5 · 0 + 0{,}3 · 5 = 3{,}5$ ([[nodo-de-azar|chance node]]).

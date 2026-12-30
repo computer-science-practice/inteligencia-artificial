@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- orden-de-jugadas
+enunciado:
+  es: Con minimax, en un minuto se llega a $6$ niveles. ¿A cuántos se llega, más o menos, con alfa-beta
+    y el **mejor** orden?
+  en: With minimax, $6$ levels are reached in one minute. Roughly how many are reached with alpha-beta
+    and the **best** order?
+casillas:
+- respuesta: 12
+pistas:
+- es: $b^{m/2} = b^6$.
+  en: $b^{m/2} = b^6$.
+explicacion:
+  es: Con $m = 12$ se miran unas $b^{12/2} = b^6$ hojas, las mismas ([[orden-de-jugadas|orden de las jugadas]]).
+  en: With $m = 12$ about $b^{12/2} = b^6$ leaves are looked at, the same ([[orden-de-jugadas|move ordering]]).
