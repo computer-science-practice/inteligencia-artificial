@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- representacion-del-conocimiento
+enunciado:
+  es: ¿Cuál es la gran ventaja de escribir lo que se sabe con lógica?
+  en: What is the great advantage of writing down what is known with logic?
+opciones:
+- texto:
+    es: Cualquiera la entiende sin estudiar
+    en: Anyone understands it without studying
+  porque:
+    es: Hay que saber leerla.
+    en: You have to know how to read it.
+- texto:
+    es: Deduce siempre muy deprisa
+    en: It always deduces very fast
+  porque:
+    es: Puede ser muy lenta.
+    en: It can be very slow.
+- texto:
+    es: Acepta bien las excepciones
+    en: It handles exceptions well
+  porque:
+    es: Es uno de sus problemas.
+    en: That is one of its problems.
+- texto:
+    es: Lo que se deduce es seguro
+    en: What is deduced is certain
+  correcta: true
+  porque:
+    es: Si lo escrito es verdad.
+    en: If what is written is true.
+explicacion:
+  es: Precisa y sin dos lecturas ([[representacion-del-conocimiento|representación del conocimiento]]).
+  en: Precise and with a single reading ([[representacion-del-conocimiento|knowledge representation]]).

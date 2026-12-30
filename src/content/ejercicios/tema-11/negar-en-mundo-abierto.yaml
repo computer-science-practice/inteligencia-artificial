@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mundo-abierto-y-cerrado
+enunciado:
+  es: 'Con mundo abierto se pregunta: "¿qué obras **no** están en la sala 2?". De `Niebla` no consta ninguna
+    sala. ¿Cuándo puede salir en la respuesta?'
+  en: 'With an open world we ask: "which works are **not** in room 2?" No room is on record for `Niebla`.
+    When can it appear in the answer?'
+opciones:
+- texto:
+    es: Si se deduce que no puede estar ahí
+    en: If it is deduced that it cannot be there
+  correcta: true
+  porque:
+    es: Por ejemplo, si consta otra sala y solo puede estar en una.
+    en: For example, if another room is on record and it can only be in one.
+- texto:
+    es: Siempre, porque no consta que esté en la 2
+    en: Always, because it is not on record as being in 2
+  porque:
+    es: Eso es mundo cerrado.
+    en: That is a closed world.
+- texto:
+    es: Cuando se pregunte dos veces y salga lo mismo
+    en: When it is asked twice with the same result
+  porque:
+    es: Repetir no añade datos.
+    en: Repeating adds no data.
+- texto:
+    es: Nunca, porque en un mundo abierto no se puede negar nada
+    en: Never, because nothing can be denied in an open world
+  porque:
+    es: Se puede, si se deduce.
+    en: It can, if it is deduced.
+pistas:
+- es: '"No consta" y "se sabe que no" son cosas distintas.'
+  en: '"Not on record" and "known not to" are different things.'
+explicacion:
+  es: Para decir "no" hace falta una razón ([[mundo-abierto-y-cerrado|mundo abierto]]).
+  en: To say "no" you need a reason ([[mundo-abierto-y-cerrado|open world]]).

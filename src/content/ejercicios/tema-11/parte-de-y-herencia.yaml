@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- red-semantica
+- herencia
+enunciado:
+  es: '"Volante **es parte de** coche" y "coche: pesa 1200 kg". ¿Hereda el volante el peso?'
+  en: '"Steering wheel **is part of** car" and "car: weighs 1200 kg". Does the steering wheel inherit
+    the weight?'
+opciones:
+- texto:
+    es: 'Sí: el volante está debajo del coche en la red'
+    en: 'Yes: the steering wheel is below the car in the network'
+  porque:
+    es: No basta con que haya una flecha.
+    en: Having an arrow is not enough.
+- texto:
+    es: Sí, salvo que el volante tenga escrito su propio peso
+    en: Yes, unless the steering wheel has its own weight written
+  porque:
+    es: Sin escribirlo, simplemente no se sabe.
+    en: Without writing it, it is simply not known.
+- texto:
+    es: No, porque el peso es un número y no se hereda
+    en: No, because weight is a number and is not inherited
+  porque:
+    es: Los números sí se heredan.
+    en: Numbers are inherited.
+- texto:
+    es: 'No: las propiedades solo bajan por "es un" y "ejemplar de"'
+    en: 'No: properties only come down through "is a" and "instance of"'
+  correcta: true
+  porque:
+    es: Un volante no es una clase de coche.
+    en: A steering wheel is not a kind of car.
+pistas:
+- es: ¿Es verdad que "todo volante es un coche"?
+  en: Is it true that "every steering wheel is a car"?
+explicacion:
+  es: Cada relación tiene sus propias consecuencias ([[red-semantica|red semántica]]).
+  en: Each relation has its own consequences ([[red-semantica|semantic network]]).

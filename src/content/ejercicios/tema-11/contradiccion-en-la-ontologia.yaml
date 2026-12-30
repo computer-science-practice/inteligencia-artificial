@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ontologia
+enunciado:
+  es: Las clases "ciudad" y "persona" son disjuntas, y "nació en" llega a una ciudad. Alguien escribe
+    (`Iria`, nació en, `Vera`) y (`Vera`, ejemplar de, persona). ¿Qué hace el razonador?
+  en: The classes "city" and "person" are disjoint, and "was born in" reaches a city. Someone writes (`Iria`,
+    was born in, `Vera`) and (`Vera`, instance of, person). What does the reasoner do?
+opciones:
+- texto:
+    es: 'Avisa: `Vera` sería ciudad y persona'
+    en: 'It warns: `Vera` would be a city and a person'
+  correcta: true
+  porque:
+    es: Hay dos cosas con el mismo nombre.
+    en: There are two things with the same name.
+- texto:
+    es: Supone que hay dos `Vera` distintas
+    en: It assumes there are two different `Vera`s
+  porque:
+    es: Con el mismo identificador, son la misma.
+    en: With the same identifier, they are the same.
+- texto:
+    es: Borra la segunda tripleta, por ser la última
+    en: It deletes the second triple, for being the last
+  porque:
+    es: No decide cuál está mal.
+    en: It does not decide which is wrong.
+- texto:
+    es: Nada, porque no se ha escrito que `Vera` sea ciudad
+    en: Nothing, because nobody wrote that `Vera` is a city
+  porque:
+    es: Se deduce del rango.
+    en: It is deduced from the range.
+pistas:
+- es: ¿Qué se deduce de la primera tripleta?
+  en: What is deduced from the first triple?
+explicacion:
+  es: La ciudad y la persona necesitan identificadores distintos ([[ontologia|ontología]]).
+  en: The city and the person need different identifiers ([[ontologia|ontology]]).

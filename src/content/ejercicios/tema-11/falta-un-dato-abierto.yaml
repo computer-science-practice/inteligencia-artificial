@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mundo-abierto-y-cerrado
+enunciado:
+  es: Un grafo de conocimiento no dice que `Iria` tenga hermanos. Con mundo abierto, ¿qué se contesta
+    a "¿tiene hermanos?"?
+  en: A knowledge graph does not say that `Iria` has siblings. With an open world, what is the answer
+    to "does Iria have siblings?"
+opciones:
+- texto:
+    es: 'No'
+    en: 'No'
+  porque:
+    es: Eso sería con mundo cerrado.
+    en: That would be with a closed world.
+- texto:
+    es: Sí
+    en: 'Yes'
+  porque:
+    es: Nada lo dice.
+    en: Nothing says so.
+- texto:
+    es: No se sabe
+    en: It is not known
+  correcta: true
+  porque:
+    es: Puede faltar el dato.
+    en: The data may be missing.
+- texto:
+    es: La pregunta está mal hecha
+    en: The question is badly put
+  porque:
+    es: Es una pregunta normal.
+    en: It is a normal question.
+explicacion:
+  es: Que no conste no quiere decir que no tenga ([[mundo-abierto-y-cerrado|mundo abierto]]).
+  en: Not being on record does not mean there are none ([[mundo-abierto-y-cerrado|open world]]).

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- red-semantica
+- representacion-del-conocimiento
+enunciado:
+  es: ¿Qué fórmula dice lo mismo que la flecha "gallina **es un** ave"?
+  en: Which formula says the same as the arrow "hen **is a** bird"?
+opciones:
+- texto:
+    es: La fórmula $\text{Ave}(\text{gallina})$, sin variables
+    en: The formula $\text{Bird}(\text{hen})$, without variables
+  porque:
+    es: Trata a la gallina como un individuo.
+    en: It treats the hen as an individual.
+- texto:
+    es: La fórmula $∃x \, (\text{Gallina}(x) ∧ \text{Ave}(x))$
+    en: The formula $∃x \, (\text{Hen}(x) ∧ \text{Bird}(x))$
+  porque:
+    es: Solo dice que hay alguna.
+    en: It only says there is one.
+- texto:
+    es: La fórmula $∀x \, (\text{Gallina}(x) → \text{Ave}(x))$
+    en: The formula $∀x \, (\text{Hen}(x) → \text{Bird}(x))$
+  correcta: true
+  porque:
+    es: Todas las gallinas lo son.
+    en: All hens are.
+- texto:
+    es: La fórmula $∀x \, (\text{Ave}(x) → \text{Gallina}(x))$
+    en: The formula $∀x \, (\text{Bird}(x) → \text{Hen}(x))$
+  porque:
+    es: Hay aves que no son gallinas.
+    en: Some birds are not hens.
+pistas:
+- es: ¿De cuántas gallinas habla la flecha?
+  en: How many hens does the arrow talk about?
+explicacion:
+  es: '"Es un" es una implicación para todas ([[red-semantica|red semántica]]).'
+  en: '"Is a" is an implication for all of them ([[red-semantica|semantic network]]).'

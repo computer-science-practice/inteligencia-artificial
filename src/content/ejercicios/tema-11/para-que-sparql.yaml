@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tripleta
+enunciado:
+  es: ¿Para qué sirve SPARQL?
+  en: What is SPARQL for?
+opciones:
+- texto:
+    es: Para dar direcciones a las páginas
+    en: To give addresses to pages
+  porque:
+    es: Eso es otra cosa.
+    en: That is something else.
+- texto:
+    es: Para demostrar teoremas de lógica
+    en: To prove logic theorems
+  porque:
+    es: No es su trabajo.
+    en: That is not its job.
+- texto:
+    es: Para buscar tripletas que encajen con un patrón
+    en: To look for triples that fit a pattern
+  correcta: true
+  porque:
+    es: Es el lenguaje de consulta.
+    en: It is the query language.
+- texto:
+    es: Para dibujar redes semánticas en la pantalla
+    en: To draw semantic networks on the screen
+  porque:
+    es: No dibuja nada.
+    en: It draws nothing.
+explicacion:
+  es: Es a las tripletas lo que SQL a las tablas ([[tripleta|tripleta]]).
+  en: It is to triples what SQL is to tables ([[tripleta|triple]]).

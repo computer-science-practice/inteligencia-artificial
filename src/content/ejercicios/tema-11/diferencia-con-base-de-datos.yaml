@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- base-de-conocimiento
+enunciado:
+  es: ¿Qué puede hacer una base de conocimiento que una base de datos corriente no hace?
+  en: What can a knowledge base do that an ordinary database does not?
+opciones:
+- texto:
+    es: Hacer copias de seguridad
+    en: Make backups
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Guardar varios millones de hechos distintos
+    en: Store several million different facts
+  porque:
+    es: Las dos pueden.
+    en: Both can.
+- texto:
+    es: Borrar un dato equivocado
+    en: Delete a wrong piece of data
+  porque:
+    es: Las dos pueden.
+    en: Both can.
+- texto:
+    es: Contestar con algo que nadie escribió
+    en: Answer with something nobody wrote
+  correcta: true
+  porque:
+    es: Lo deduce.
+    en: It deduces it.
+explicacion:
+  es: Responde también con lo que se sigue de lo guardado ([[base-de-conocimiento|base de conocimiento]]).
+  en: It also answers with what follows from what is stored ([[base-de-conocimiento|knowledge base]]).

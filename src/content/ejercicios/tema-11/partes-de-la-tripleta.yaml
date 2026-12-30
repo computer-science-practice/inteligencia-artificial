@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tripleta
+enunciado:
+  es: En la tripleta (`Marea`, autora, `Iria`), ¿cuál es la relación?
+  en: In the triple (`Marea`, author, `Iria`), which is the relation?
+opciones:
+- texto:
+    es: autora
+    en: author
+  correcta: true
+  porque:
+    es: Une las otras dos partes.
+    en: It joins the other two parts.
+- texto:
+    es: '`Marea`'
+    en: '`Marea`'
+  porque:
+    es: Es el sujeto.
+    en: It is the subject.
+- texto:
+    es: '`Iria`'
+    en: '`Iria`'
+  porque:
+    es: Es el objeto.
+    en: It is the object.
+- texto:
+    es: No tiene ninguna
+    en: It has none
+  porque:
+    es: Siempre hay tres partes.
+    en: There are always three parts.
+explicacion:
+  es: Sujeto, relación y objeto, en ese orden ([[tripleta|tripleta]]).
+  en: Subject, relation and object, in that order ([[tripleta|triple]]).

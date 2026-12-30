@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- herencia
+enunciado:
+  es: '"Ave" vuela: sí. "Pingüino" es un ave y vuela: no. "Pingüino mecánico" es un pingüino y vuela:
+    sí. `Pip` es un pingüino mecánico, y en su nodo pone vuela: no, porque está estropeado. ¿Vuela `Pip`?'
+  en: '"Bird" flies: yes. "Penguin" is a bird and flies: no. "Mechanical penguin" is a penguin and flies:
+    yes. `Pip` is a mechanical penguin, and its node says flies: no, because it is broken. Does `Pip`
+    fly?'
+opciones:
+- texto:
+    es: No, porque los pingüinos no vuelan
+    en: No, because penguins do not fly
+  porque:
+    es: La respuesta es esa, pero no el motivo.
+    en: That is the answer, but not the reason.
+- texto:
+    es: Sí, porque es un ave
+    en: Yes, because it is a bird
+  porque:
+    es: Es el valor más lejano.
+    en: It is the farthest value.
+- texto:
+    es: No, porque lo dice su propio nodo
+    en: No, because its own node says so
+  correcta: true
+  porque:
+    es: Es el más cercano.
+    en: It is the closest.
+- texto:
+    es: Sí, porque es un pingüino mecánico
+    en: Yes, because it is a mechanical penguin
+  porque:
+    es: Hay algo más cerca.
+    en: There is something closer.
+pistas:
+- es: Se mira primero el propio nodo.
+  en: The node itself is looked at first.
+explicacion:
+  es: Las excepciones se pueden encadenar ([[herencia|herencia]]).
+  en: Exceptions can be chained ([[herencia|inheritance]]).

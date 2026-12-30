@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ontologia
+enunciado:
+  es: ¿Qué tiene una ontología que no tiene una red semántica cualquiera?
+  en: What does an ontology have that just any semantic network does not?
+opciones:
+- texto:
+    es: Dibujos de cada concepto
+    en: Drawings of each concept
+  porque:
+    es: No hacen falta.
+    en: They are not needed.
+- texto:
+    es: Un significado acordado
+    en: An agreed meaning
+  correcta: true
+  porque:
+    es: Se sabe qué dice cada relación.
+    en: It is clear what each relation says.
+- texto:
+    es: Flechas en lugar de simples líneas
+    en: Arrows instead of plain lines
+  porque:
+    es: Las dos las tienen.
+    en: Both have them.
+- texto:
+    es: Más de cien conceptos
+    en: More than a hundred concepts
+  porque:
+    es: El tamaño no cuenta.
+    en: Size does not count.
+explicacion:
+  es: Por eso se puede compartir entre programas ([[ontologia|ontología]]).
+  en: That is why it can be shared between programs ([[ontologia|ontology]]).

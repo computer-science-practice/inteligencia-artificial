@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- ontologia
+enunciado:
+  es: '"Está en" es transitiva y se ha escrito: jarrón está en vitrina, vitrina está en sala, sala está
+    en planta y planta está en museo. ¿Cuántas tripletas **nuevas** se deducen?'
+  en: '"Is in" is transitive and we have written: vase is in cabinet, cabinet is in room, room is in floor
+    and floor is in museum. How many **new** triples are deduced?'
+casillas:
+- respuesta: 6
+pistas:
+- es: El jarrón está en todo lo que viene después de la vitrina.
+  en: The vase is in everything that comes after the cabinet.
+explicacion:
+  es: '$3$ del jarrón, $2$ de la vitrina y $1$ de la sala: $3 + 2 + 1 = 6$ ([[ontologia|ontología]]).'
+  en: '$3$ for the vase, $2$ for the cabinet and $1$ for the room: $3 + 2 + 1 = 6$ ([[ontologia|ontology]]).'

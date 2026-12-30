@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mundo-abierto-y-cerrado
+enunciado:
+  es: En la lista de vuelos de hoy de un aeropuerto no aparece ninguno a Oslo. Con mundo cerrado, ¿qué
+    se contesta a "¿hay vuelo a Oslo hoy?"?
+  en: In an airport's list of today's flights there is none to Oslo. With a closed world, what is the
+    answer to "is there a flight to Oslo today?"
+opciones:
+- texto:
+    es: 'No'
+    en: 'No'
+  correcta: true
+  porque:
+    es: Lo que no está, es falso.
+    en: Whatever is not there is false.
+- texto:
+    es: Depende del día
+    en: It depends on the day
+  porque:
+    es: Se pregunta por hoy.
+    en: The question is about today.
+- texto:
+    es: No se sabe
+    en: It is not known
+  porque:
+    es: Eso sería con mundo abierto.
+    en: That would be with an open world.
+- texto:
+    es: Sí
+    en: 'Yes'
+  porque:
+    es: No está en la lista.
+    en: It is not on the list.
+explicacion:
+  es: 'Aquí tiene sentido: la lista está completa ([[mundo-abierto-y-cerrado|mundo cerrado]]).'
+  en: 'Here it makes sense: the list is complete ([[mundo-abierto-y-cerrado|closed world]]).'

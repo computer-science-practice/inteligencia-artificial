@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- herencia
+enunciado:
+  es: '`Nico` es ejemplar de "socio" y también de "miembro de un grupo". Los socios pagan entrada: no;
+    los grupos: sí. ¿Paga entrada `Nico`?'
+  en: '`Nico` is an instance of "member" and also of "group visitor". Members pay for a ticket: no; groups:
+    yes. Does `Nico` pay for a ticket?'
+opciones:
+- texto:
+    es: No, porque la clase "socio" se ha escrito primero
+    en: No, because the class "member" was written first
+  porque:
+    es: El orden de escribir no debería contar.
+    en: The order of writing should not count.
+- texto:
+    es: Sí, porque una afirmación siempre gana a una negación
+    en: Yes, because a claim always beats a denial
+  porque:
+    es: No hay ninguna regla así.
+    en: There is no such rule.
+- texto:
+    es: Las dos cosas a la vez, porque hereda de las dos
+    en: Both at once, because it inherits from both
+  porque:
+    es: Una propiedad tiene un solo valor.
+    en: A property has a single value.
+- texto:
+    es: 'La herencia no lo decide: los dos valores están igual de cerca'
+    en: 'Inheritance does not decide: both values are equally close'
+  correcta: true
+  porque:
+    es: Hace falta otro criterio.
+    en: Another criterion is needed.
+pistas:
+- es: ¿A qué distancia está cada valor?
+  en: How far away is each value?
+explicacion:
+  es: Con dos padres puede haber conflictos; en el tema 13 se ve un orden para mirarlos ([[herencia|herencia]]).
+  en: With two parents there can be conflicts; topic 13 shows an order in which to look at them ([[herencia|inheritance]]).

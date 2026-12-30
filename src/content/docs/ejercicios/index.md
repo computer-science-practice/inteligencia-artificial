@@ -25,3 +25,7 @@ tabla, escribes un número o completas un árbol de juego. En los números se ad
 8. [Poda alfa-beta y juegos con azar](tema-8/) · [examen](tema-8/examen/)
 9. [Problemas con restricciones](tema-9/) · [examen](tema-9/examen/)
 10. [Planificación](tema-10/) · [examen](tema-10/examen/)
+
+## Representar lo que se sabe
+
+11. [Lógica, redes semánticas y ontologías](tema-11/) · [examen](tema-11/examen/)

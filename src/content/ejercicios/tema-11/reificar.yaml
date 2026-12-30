@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tripleta
+enunciado:
+  es: Se quiere decir que `Marea` estuvo en la sala 2 **entre mayo y julio**. Una tripleta (`Marea`, está
+    en, sala 2) no tiene sitio para las fechas. ¿Qué se hace?
+  en: We want to say that `Marea` was in room 2 **from May to July**. A triple (`Marea`, is in, room 2)
+    has no place for the dates. What is done?
+opciones:
+- texto:
+    es: Escribir las fechas dentro del nombre de la obra
+    en: Write the dates inside the name of the work
+  porque:
+    es: Cada estancia sería otra obra.
+    en: Each stay would be another work.
+- texto:
+    es: Usar una tripleta con cinco partes en lugar de tres
+    en: Use a triple with five parts instead of three
+  porque:
+    es: Dejaría de ser una tripleta.
+    en: It would no longer be a triple.
+- texto:
+    es: Escribir (`Marea`, desde, mayo) y (`Marea`, hasta, julio)
+    en: Write (`Marea`, from, May) and (`Marea`, until, July)
+  porque:
+    es: Con dos estancias no se sabría cuál es cuál.
+    en: With two stays you could not tell which is which.
+- texto:
+    es: Crear un nodo "estancia" unido a la obra, la sala y las fechas
+    en: Create a "stay" node joined to the work, the room and the dates
+  correcta: true
+  porque:
+    es: Lo que pasó se convierte en una cosa más.
+    en: What happened becomes one more thing.
+pistas:
+- es: ¿Y si la obra estuvo dos veces en salas distintas?
+  en: What if the work was in different rooms on two occasions?
+explicacion:
+  es: Un hecho con más de dos participantes se parte alrededor de un nodo nuevo ([[tripleta|tripleta]]).
+  en: A fact with more than two participants is split around a new node ([[tripleta|triple]]).

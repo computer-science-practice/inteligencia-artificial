@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- tripleta
+enunciado:
+  es: 'Las tripletas son: (`Marea`, autora, `Iria`), (`Niebla`, autora, `Iria`), (`Faro`, autora, `Olga`),
+    (`Marea`, sala, 2), (`Faro`, sala, 2) y (`Niebla`, sala, 3). ¿Cuántas obras encajan con los **dos**
+    patrones a la vez: (`?x`, autora, `Iria`) y (`?x`, sala, 2)?'
+  en: 'The triples are: (`Marea`, author, `Iria`), (`Niebla`, author, `Iria`), (`Faro`, author, `Olga`),
+    (`Marea`, room, 2), (`Faro`, room, 2) and (`Niebla`, room, 3). How many works fit **both** patterns
+    at once: (`?x`, author, `Iria`) and (`?x`, room, 2)?'
+casillas:
+- respuesta: 1
+pistas:
+- es: '`?x` tiene que ser la misma en los dos.'
+  en: '`?x` must be the same in both.'
+explicacion:
+  es: Solo `Marea` ([[tripleta|tripleta]]).
+  en: Only `Marea` ([[tripleta|triple]]).

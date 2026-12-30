@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ontologia
+enunciado:
+  es: ¿Cuál es la relación inversa de "es autora de"?
+  en: Which is the inverse relation of "is the author of"?
+opciones:
+- texto:
+    es: '"Tiene como autora a"'
+    en: '"Has as its author"'
+  correcta: true
+  porque:
+    es: Es la misma flecha al revés.
+    en: It is the same arrow the other way round.
+- texto:
+    es: '"Es amiga de"'
+    en: '"Is a friend of"'
+  porque:
+    es: No tiene relación.
+    en: It is unrelated.
+- texto:
+    es: '"Es autora de"'
+    en: '"Is the author of"'
+  porque:
+    es: Esa es la misma, no la inversa.
+    en: That is the same one, not the inverse.
+- texto:
+    es: '"No es autora de"'
+    en: '"Is not the author of"'
+  porque:
+    es: Eso es negarla.
+    en: That is denying it.
+explicacion:
+  es: Si una se cumple de A a B, la otra se cumple de B a A ([[ontologia|ontología]]).
+  en: If one holds from A to B, the other holds from B to A ([[ontologia|ontology]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mundo-abierto-y-cerrado
+enunciado:
+  es: En un grafo de conocimiento hay tres tripletas que dicen que tres libros son de `Iria`. ¿Qué se
+    puede contestar a "¿cuántos libros ha escrito `Iria`?"?
+  en: In a knowledge graph there are three triples saying that three books are by `Iria`. What can be
+    answered to "how many books has `Iria` written?"
+opciones:
+- texto:
+    es: Que no se puede saber absolutamente nada
+    en: That absolutely nothing can be known
+  porque:
+    es: Tres constan.
+    en: Three are on record.
+- texto:
+    es: Que constan tres; puede haber más
+    en: That three are on record; there may be more
+  correcta: true
+  porque:
+    es: Falta saber si la lista está completa.
+    en: We do not know whether the list is complete.
+- texto:
+    es: Que ha escrito tres como mucho
+    en: That `Iria` has written three at most
+  porque:
+    es: 'Es al revés: como poco, si son distintos.'
+    en: 'It is the other way round: at least, if they are different.'
+- texto:
+    es: Que ha escrito exactamente tres
+    en: That `Iria` has written exactly three
+  porque:
+    es: Eso supone un mundo cerrado.
+    en: That assumes a closed world.
+pistas:
+- es: ¿Puede faltar algún libro?
+  en: Could a book be missing?
+explicacion:
+  es: Contar necesita saber que no falta nada ([[mundo-abierto-y-cerrado|mundo abierto]]).
+  en: Counting requires knowing that nothing is missing ([[mundo-abierto-y-cerrado|open world]]).

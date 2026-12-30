@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- herencia
+enunciado:
+  es: '"Acuarela" admite $50$ lux y "óleo" no dice nada; las dos son "cuadro", que admite $200$. ¿Cuánto
+    admite un óleo?'
+  en: '"Watercolour" admits $50$ lux and "oil painting" says nothing; both are "picture", which admits
+    $200$. How much does an oil painting admit?'
+casillas:
+- respuesta: 200
+pistas:
+- es: ¿Se hereda de una clase hermana?
+  en: Do you inherit from a sister class?
+explicacion:
+  es: 'Solo se sube: el valor de la acuarela no le afecta ([[herencia|herencia]]).'
+  en: 'You only go up: the watercolour''s value does not affect it ([[herencia|inheritance]]).'

@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- base-de-conocimiento
+enunciado:
+  es: Un sistema aconseja sobre plantas y se quiere otro que aconseje sobre setas. ¿Qué se puede aprovechar
+    tal cual?
+  en: A system gives advice on plants and another is wanted for mushrooms. What can be reused as it is?
+opciones:
+- texto:
+    es: Ninguna de las dos
+    en: Neither
+  porque:
+    es: El motor sirve para cualquier tema.
+    en: The engine works for any subject.
+- texto:
+    es: La base de conocimiento
+    en: The knowledge base
+  porque:
+    es: Habla de plantas.
+    en: It talks about plants.
+- texto:
+    es: El motor de inferencia
+    en: The inference engine
+  correcta: true
+  porque:
+    es: No sabe nada de plantas.
+    en: It knows nothing about plants.
+- texto:
+    es: Las dos cosas
+    en: Both things
+  porque:
+    es: La base hay que rehacerla.
+    en: The base has to be redone.
+explicacion:
+  es: Por eso se guardan separados ([[base-de-conocimiento|base de conocimiento]]).
+  en: That is why they are kept separate ([[base-de-conocimiento|knowledge base]]).

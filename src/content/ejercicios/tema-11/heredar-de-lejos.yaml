@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- herencia
+enunciado:
+  es: Una red tiene $6$ niveles de "es un" encima de un ejemplar. La propiedad está escrita en el nivel
+    $2$ y en el $5$, contando desde el ejemplar. ¿Cuántos nodos se miran, contando el ejemplar, hasta
+    tener el valor?
+  en: A network has $6$ levels of "is a" above an instance. The property is written at levels $2$ and
+    $5$, counting from the instance. How many nodes are looked at, counting the instance, until the value
+    is found?
+casillas:
+- respuesta: 3
+pistas:
+- es: El ejemplar es el nivel $0$.
+  en: The instance is level $0$.
+explicacion:
+  es: El ejemplar, el nivel $1$ y el $2$, donde ya está ([[herencia|herencia]]).
+  en: The instance, level $1$ and level $2$, where it is found ([[herencia|inheritance]]).

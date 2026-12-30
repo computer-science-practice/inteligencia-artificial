@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- representacion-del-conocimiento
+enunciado:
+  es: ¿Qué dos cosas forman una representación del conocimiento?
+  en: What two things make up a knowledge representation?
+opciones:
+- texto:
+    es: Una base de datos y una copia
+    en: A database and a copy
+  porque:
+    es: Guardar no basta.
+    en: Storing is not enough.
+- texto:
+    es: Un robot y un sensor
+    en: A robot and a sensor
+  porque:
+    es: Eso es un agente físico.
+    en: That is a physical agent.
+- texto:
+    es: Una notación y una forma de deducir
+    en: A notation and a way of deducing
+  correcta: true
+  porque:
+    es: Escribir y sacar conclusiones.
+    en: Writing and drawing conclusions.
+- texto:
+    es: Un lenguaje de programación y un menú
+    en: A programming language and a menu
+  porque:
+    es: No es lo que importa.
+    en: That is not what matters.
+explicacion:
+  es: Sin inferencia solo habría datos guardados ([[representacion-del-conocimiento|representación del
+    conocimiento]]).
+  en: Without inference there would only be stored data ([[representacion-del-conocimiento|knowledge representation]]).

@@ -1,0 +1,24 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ontologia
+enunciado:
+  es: ¿Verdadero o falso? "Es más alto que" es una relación transitiva.
+  en: True or false? "Is taller than" is a transitive relation.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+explicacion:
+  es: Si Ana es más alta que Blas y Blas más que Celia, Ana es más alta que Celia ([[ontologia|ontología]]).
+  en: If Ana is taller than Blas and Blas taller than Celia, Ana is taller than Celia ([[ontologia|ontology]]).

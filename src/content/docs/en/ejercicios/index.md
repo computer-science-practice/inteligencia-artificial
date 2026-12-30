@@ -25,3 +25,7 @@ accepted. When there is a tie, the question says what to choose.
 8. [Alpha-beta pruning and games of chance](tema-8/) · [exam](tema-8/examen/)
 9. [Constraint satisfaction problems](tema-9/) · [exam](tema-9/examen/)
 10. [Planning](tema-10/) · [exam](tema-10/examen/)
+
+## Representing knowledge
+
+11. [Logic, semantic networks and ontologies](tema-11/) · [exam](tema-11/examen/)

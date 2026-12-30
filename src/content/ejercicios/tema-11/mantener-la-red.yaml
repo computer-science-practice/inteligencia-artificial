@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- herencia
+enunciado:
+  es: 'Hay $400$ acuarelas y cambia la norma: ahora admiten $40$ lux. En una red con herencia, ¿cuántos
+    valores hay que cambiar?'
+  en: 'There are $400$ watercolours and the rule changes: they now admit $40$ lux. In a network with inheritance,
+    how many values have to be changed?'
+casillas:
+- respuesta: 1
+pistas:
+- es: ¿Dónde está escrito el valor?
+  en: Where is the value written?
+explicacion:
+  es: Solo el de la clase; los ejemplares lo heredan ([[herencia|herencia]]).
+  en: Only the class's; the instances inherit it ([[herencia|inheritance]]).

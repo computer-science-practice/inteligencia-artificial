@@ -1,0 +1,114 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- herencia
+- red-semantica
+enunciado:
+  es: Según la red, ¿qué valor tiene la propiedad "patas" para `Pía`?
+  en: According to the network, what is the value of the property "legs" for `Pía`?
+figura:
+  diagrama:
+    tipo: conceptos
+    nodos:
+      animal:
+        en:
+        - 1.6
+        - 0
+        nombre: Animal
+      si1:
+        en:
+        - 3
+        - 0
+        nombre: sí|yes
+        forma: ovalo
+      ave:
+        en:
+        - 1
+        - 1
+        nombre: Ave|Bird
+      mam:
+        en:
+        - 3
+        - 1
+        nombre: Mamífero|Mammal
+      dos:
+        en:
+        - -0.2
+        - 0.6
+        nombre: '2'
+        forma: ovalo
+      vuela:
+        en:
+        - -0.4
+        - 1.3
+        nombre: sí|yes
+        forma: ovalo
+      cuatro:
+        en:
+        - 4
+        - 0.5
+        nombre: '4'
+        forma: ovalo
+      gal:
+        en:
+        - 0.7
+        - 2
+        nombre: Gallina|Hen
+      pato:
+        en:
+        - 1.9
+        - 2
+        nombre: Pato|Duck
+      vaca:
+        en:
+        - 3
+        - 2
+        nombre: Vaca|Cow
+      'no':
+        en:
+        - -0.4
+        - 2.3
+        nombre: 'no'
+        forma: ovalo
+      pia:
+        en:
+        - 0.7
+        - 3
+        nombre: Pía
+        forma: ejemplar
+      curro:
+        en:
+        - 1.9
+        - 3
+        nombre: Curro
+        forma: ejemplar
+      lola:
+        en:
+        - 3
+        - 3
+        nombre: Lola
+        forma: ejemplar
+    arcos:
+    - 'ave -> animal: es un|is a'
+    - 'mam -> animal: es un|is a'
+    - 'gal -> ave: es un|is a'
+    - 'pato -> ave: es un|is a'
+    - 'vaca -> mam: es un|is a'
+    - 'animal -> si1: respira|breathes'
+    - 'ave -> dos: patas|legs'
+    - 'ave -> vuela: vuela|flies'
+    - 'gal -> no: vuela|flies'
+    - 'mam -> cuatro: patas|legs'
+    - 'pia -> gal: ejemplar de|instance of'
+    - 'curro -> pato: ejemplar de|instance of'
+    - 'lola -> vaca: ejemplar de|instance of'
+    columna: 108
+    fila: 80
+respuestas:
+  es:
+  - '2'
+  en:
+  - '2'
+explicacion:
+  es: 'Se sube desde `Pía`: el primer nodo que lo dice es "ave" ([[herencia|herencia]]).'
+  en: Going up from `Pía`, the first node that says it is "bird" ([[herencia|inheritance]]).

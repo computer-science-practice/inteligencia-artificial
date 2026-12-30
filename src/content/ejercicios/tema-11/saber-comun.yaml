@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- representacion-del-conocimiento
+enunciado:
+  es: 'A un programa se le dice: "La copa no cabe en la caja porque es demasiado grande". ¿Por qué le
+    cuesta saber qué es lo grande?'
+  en: 'A program is told: "The cup does not fit in the box because it is too big". Why is it hard for
+    it to know what is big?'
+opciones:
+- texto:
+    es: Porque la frase tiene una falta de ortografía
+    en: Because the sentence has a spelling mistake
+  porque:
+    es: No la tiene.
+    en: It does not.
+- texto:
+    es: Porque no conoce la palabra "copa"
+    en: Because it does not know the word "cup"
+  porque:
+    es: Aunque la conociera, seguiría sin saberlo.
+    en: Even if it did, it would still not know.
+- texto:
+    es: Necesita saber cosas que nadie dice, por obvias
+    en: It needs to know things nobody says, because they are obvious
+  correcta: true
+  porque:
+    es: Lo grande no cabe en lo pequeño.
+    en: Big things do not fit in small ones.
+- texto:
+    es: Porque la frase es falsa
+    en: Because the sentence is false
+  porque:
+    es: Puede ser verdad.
+    en: It may be true.
+pistas:
+- es: ¿Qué sabemos nosotros de cajas y tamaños?
+  en: What do we know about boxes and sizes?
+explicacion:
+  es: 'Es el sentido común: muchísimo conocimiento que casi nunca se escribe ([[representacion-del-conocimiento|representación
+    del conocimiento]]).'
+  en: 'It is common sense: an enormous amount of knowledge that is hardly ever written down ([[representacion-del-conocimiento|knowledge
+    representation]]).'

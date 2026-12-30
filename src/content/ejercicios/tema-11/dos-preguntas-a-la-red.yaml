@@ -1,0 +1,111 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- herencia
+- red-semantica
+enunciado:
+  es: En esta red se añade `Rayo`, ejemplar de "furgoneta", sin nada más. ¿Cuántas ruedas y cuántas plazas
+    tiene?
+  en: '`Rayo`, an instance of "van", is added to this network, with nothing else. How many wheels and
+    how many seats does it have?'
+figura:
+  diagrama:
+    tipo: conceptos
+    nodos:
+      veh:
+        en:
+        - 1.7
+        - 0
+        nombre: Vehículo|Vehicle
+      r4:
+        en:
+        - 0.3
+        - 0
+        nombre: '4'
+        forma: ovalo
+      p5:
+        en:
+        - 3.1
+        - 0
+        nombre: '5'
+        forma: ovalo
+      moto:
+        en:
+        - 0.9
+        - 1
+        nombre: Moto|Motorbike
+      fur:
+        en:
+        - 2.7
+        - 1
+        nombre: Furgoneta|Van
+      r2:
+        en:
+        - -0.3
+        - 1
+        nombre: '2'
+        forma: ovalo
+      p3:
+        en:
+        - 4
+        - 1
+        nombre: '3'
+        forma: ovalo
+      cam:
+        en:
+        - 2.7
+        - 2
+        nombre: Camper|Campervan
+      si:
+        en:
+        - 1.5
+        - 2
+        nombre: sí|yes
+        forma: ovalo
+      p4:
+        en:
+        - 4
+        - 2
+        nombre: '4'
+        forma: ovalo
+      zum:
+        en:
+        - 0.9
+        - 3
+        nombre: Zumbido
+        forma: ejemplar
+      tra:
+        en:
+        - 2.7
+        - 3
+        nombre: Trasto
+        forma: ejemplar
+    arcos:
+    - 'moto -> veh: es un|is a'
+    - 'fur -> veh: es un|is a'
+    - 'cam -> fur: es un|is a'
+    - 'veh -> r4: ruedas|wheels'
+    - 'veh -> p5: plazas|seats'
+    - 'moto -> r2: ruedas|wheels'
+    - 'fur -> p3: plazas|seats'
+    - 'cam -> p4: plazas|seats'
+    - 'cam -> si: cama|bed'
+    - 'zum -> moto: ejemplar de|instance of'
+    - 'tra -> cam: ejemplar de|instance of'
+    columna: 112
+    fila: 80
+casillas:
+- nombre:
+    es: ruedas
+    en: wheels
+  respuesta: 4
+- nombre:
+    es: plazas
+    en: seats
+  respuesta: 3
+pistas:
+- es: Se sube, no se baja a "camper".
+  en: You go up, not down to "campervan".
+explicacion:
+  es: Las plazas las dice "furgoneta" y las ruedas, "vehículo" ([[herencia|herencia]]).
+  en: '"Van" gives the seats and "vehicle", the wheels ([[herencia|inheritance]]).'

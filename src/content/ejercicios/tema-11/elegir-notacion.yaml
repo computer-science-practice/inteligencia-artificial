@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- representacion-del-conocimiento
+- ontologia
+- red-semantica
+enunciado:
+  es: Diez hospitales de varios países quieren juntar sus datos de enfermedades y tratamientos y que un
+    programa saque conclusiones. ¿Qué conviene?
+  en: Ten hospitals in several countries want to join their data on diseases and treatments and have a
+    program draw conclusions. What is best?
+opciones:
+- texto:
+    es: Una red semántica distinta dibujada por cada hospital
+    en: A different semantic network drawn by each hospital
+  porque:
+    es: Las flechas no significarían lo mismo.
+    en: The arrows would not mean the same.
+- texto:
+    es: Un documento de texto muy completo escrito entre todos
+    en: A very complete text document written together
+  porque:
+    es: Un programa no deduce fácilmente de él.
+    en: A program does not easily deduce from it.
+- texto:
+    es: Diez hojas de cálculo, cada una con sus columnas
+    en: Ten spreadsheets, each with its own columns
+  porque:
+    es: Hay que entender cada una por separado.
+    en: Each has to be understood separately.
+- texto:
+    es: Una ontología común, con los datos en tripletas
+    en: A shared ontology, with the data as triples
+  correcta: true
+  porque:
+    es: Significado acordado y datos que se pueden unir.
+    en: Agreed meaning and data that can be joined.
+pistas:
+- es: Lo difícil es ponerse de acuerdo en el significado.
+  en: The hard part is agreeing on the meaning.
+explicacion:
+  es: Existen ontologías médicas con cientos de miles de conceptos ([[ontologia|ontología]]).
+  en: There are medical ontologies with hundreds of thousands of concepts ([[ontologia|ontology]]).

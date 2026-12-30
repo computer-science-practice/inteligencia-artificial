@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- red-semantica
+- ontologia
+enunciado:
+  es: En una red pone "cuadro **tiene** marco". ¿Por qué es un problema para un programa?
+  en: A network says "picture **has** frame". Why is this a problem for a program?
+opciones:
+- texto:
+    es: El marco tendría que ser un ejemplar y no una clase
+    en: The frame would have to be an instance and not a class
+  porque:
+    es: Eso no lo aclara.
+    en: That does not clear it up.
+- texto:
+    es: No se puede dibujar una flecha entre dos clases
+    en: An arrow cannot be drawn between two classes
+  porque:
+    es: Sí se puede.
+    en: It can.
+- texto:
+    es: '"Tiene" es una relación que ninguna notación admite'
+    en: '"Has" is a relation that no notation admits'
+  porque:
+    es: En una ontología se define.
+    en: In an ontology it is defined.
+- texto:
+    es: No dice si lo tienen todos, algunos o si pueden tenerlo
+    en: It does not say whether all have one, some do or they may
+  correcta: true
+  porque:
+    es: Cada lectura lleva a deducir cosas distintas.
+    en: Each reading leads to different deductions.
+pistas:
+- es: ¿Qué deduciría de un cuadro del que no se sabe nada más?
+  en: What would it deduce about a picture of which nothing else is known?
+explicacion:
+  es: Una ontología obliga a decir cuál de las tres es ([[ontologia|ontología]]).
+  en: An ontology forces you to say which of the three it is ([[ontologia|ontology]]).

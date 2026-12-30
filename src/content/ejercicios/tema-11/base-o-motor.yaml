@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- base-de-conocimiento
+enunciado:
+  es: Un sistema que aconseja sobre setas se equivoca con una especie nueva, que nadie había añadido.
+    ¿Qué hay que cambiar?
+  en: A system that gives advice on mushrooms is wrong about a new species that nobody had added. What
+    has to be changed?
+opciones:
+- texto:
+    es: Las dos cosas a la vez
+    en: Both at once
+  porque:
+    es: El motor no sabe de setas.
+    en: The engine knows nothing about mushrooms.
+- texto:
+    es: El ordenador, por otro más rápido
+    en: The computer, for a faster one
+  porque:
+    es: Llegaría antes al mismo error.
+    en: It would reach the same mistake sooner.
+- texto:
+    es: La base de conocimiento
+    en: The knowledge base
+  correcta: true
+  porque:
+    es: Falta conocimiento, no capacidad de deducir.
+    en: Knowledge is missing, not the ability to deduce.
+- texto:
+    es: El motor de inferencia
+    en: The inference engine
+  porque:
+    es: Deduce bien con lo que tiene.
+    en: It deduces well with what it has.
+pistas:
+- es: ¿Dónde está escrito lo que se sabe de cada especie?
+  en: Where is what is known about each species written?
+explicacion:
+  es: Separarlos deja corregir una parte sin tocar la otra ([[base-de-conocimiento|base de conocimiento]]).
+  en: Keeping them separate lets you correct one part without touching the other ([[base-de-conocimiento|knowledge
+    base]]).

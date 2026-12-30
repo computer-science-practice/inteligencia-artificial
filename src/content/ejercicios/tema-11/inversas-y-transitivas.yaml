@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- ontologia
+enunciado:
+  es: '"Contiene" es la inversa de "está en", que es transitiva. Se escribe: `cofre` está en `sótano`,
+    y `casa` contiene `sótano`. ¿Cuántas tripletas de "está en" hay en total, contando las deducidas?'
+  en: '"Contains" is the inverse of "is in", which is transitive. We write: `chest` is in `cellar`, and
+    `house` contains `cellar`. How many "is in" triples are there in all, counting those deduced?'
+casillas:
+- respuesta: 3
+pistas:
+- es: Convierte primero "contiene" en "está en".
+  en: First turn "contains" into "is in".
+explicacion:
+  es: Cofre en sótano; sótano en casa, por la inversa, y cofre en casa, por ser transitiva ([[ontologia|ontología]]).
+  en: Chest in cellar; cellar in house, by the inverse, and chest in house, because it is transitive ([[ontologia|ontology]]).

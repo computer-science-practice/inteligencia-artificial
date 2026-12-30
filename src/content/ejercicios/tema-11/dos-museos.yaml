@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- ontologia
+- tripleta
+enunciado:
+  es: Un museo usa "autora" y otro, "creado por". ¿Qué hace falta para buscar en los dos a la vez?
+  en: One museum uses "author" and another, "created by". What is needed to search both at once?
+opciones:
+- texto:
+    es: Que los dos usen el mismo ordenador
+    en: For both to use the same computer
+  porque:
+    es: No arregla los nombres.
+    en: It does not fix the names.
+- texto:
+    es: 'Nada: el programa se da cuenta solo'
+    en: 'Nothing: the program realises on its own'
+  porque:
+    es: Para él son dos palabras distintas.
+    en: To it they are two different words.
+- texto:
+    es: Decir que las dos relaciones significan lo mismo
+    en: Stating that both relations mean the same
+  correcta: true
+  porque:
+    es: Se escribe una vez y sirve para todo.
+    en: It is written once and works for everything.
+- texto:
+    es: Que uno de los dos borre sus datos y use los del otro
+    en: For one of the two to delete its data and use the other's
+  porque:
+    es: No hace falta perder nada.
+    en: Nothing needs to be lost.
+pistas:
+- es: El problema es de vocabulario.
+  en: The problem is one of vocabulary.
+explicacion:
+  es: Una ontología puede unir vocabularios ([[ontologia|ontología]]).
+  en: An ontology can join vocabularies ([[ontologia|ontology]]).

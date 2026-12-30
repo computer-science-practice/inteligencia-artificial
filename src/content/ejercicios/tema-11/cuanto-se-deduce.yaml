@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- ontologia
+enunciado:
+  es: '"Es más antigua que" es transitiva. Se escribe que `A` lo es de `B`, `B` de `C`, `C` de `D` y `D`
+    de `E`, y nada más. ¿Cuántas tripletas hay en total, contando las que se deducen?'
+  en: '"Is older than" is transitive. We write that `A` is so of `B`, `B` of `C`, `C` of `D` and `D` of
+    `E`, and nothing else. How many triples are there in all, counting those deduced?'
+casillas:
+- respuesta: 10
+pistas:
+- es: Con $5$ cosas en fila, ¿cuántas parejas hay?
+  en: With $5$ things in a row, how many pairs are there?
+explicacion:
+  es: 'Una por pareja: $\dfrac{5 · 4}{2} = 10$; se escriben $4$ y se deducen $6$ ([[ontologia|ontología]]).'
+  en: 'One per pair: $\dfrac{5 · 4}{2} = 10$; $4$ are written and $6$ deduced ([[ontologia|ontology]]).'

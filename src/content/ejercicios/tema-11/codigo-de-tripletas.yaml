@@ -1,0 +1,23 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- tripleta
+enunciado:
+  es: ¿Qué escribe este programa?
+  en: What does this program print?
+figura:
+  codigo:
+    es: "h = [(\"A\", \"junto\", \"B\"), (\"B\", \"junto\", \"C\"),\n     (\"A\", \"piso\", 1), (\"C\"\
+      , \"piso\", 1)]\nprint(sum(r == \"junto\" for (s, r, o) in h\n          if s == \"A\" or o == \"\
+      A\"))"
+    en: "h = [(\"A\", \"next\", \"B\"), (\"B\", \"next\", \"C\"),\n     (\"A\", \"floor\", 1), (\"C\"\
+      , \"floor\", 1)]\nprint(sum(r == \"next\" for (s, r, o) in h\n          if s == \"A\" or o == \"\
+      A\"))"
+casillas:
+- respuesta: 1
+pistas:
+- es: Primero, las tripletas en las que sale `A`.
+  en: First, the triples where `A` appears.
+explicacion:
+  es: '`A` sale en dos, y solo una es de vecindad ([[tripleta|tripleta]]).'
+  en: '`A` appears in two, and only one is about adjacency ([[tripleta|triple]]).'

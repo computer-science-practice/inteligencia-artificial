@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ontologia
+enunciado:
+  es: En una ontología, "enseña a" llega a una **persona**. Una cuidadora escribe (`Olga`, enseña a, `Truco`),
+    y `Truco` es un perro. "Perro" y "persona" **no** se han declarado disjuntas. ¿Qué hace el razonador?
+  en: In an ontology, "teaches" reaches a **person**. A keeper writes (`Olga`, teaches, `Truco`), and
+    `Truco` is a dog. "Dog" and "person" have **not** been declared disjoint. What does the reasoner do?
+opciones:
+- texto:
+    es: Deduce que `Olga` es un perro, igual que `Truco`
+    en: It deduces that `Olga` is a dog, like `Truco`
+  porque:
+    es: No hay nada que lo diga.
+    en: Nothing says so.
+- texto:
+    es: Deduce que `Truco` es también una persona, sin avisar
+    en: It deduces that `Truco` is also a person, without warning
+  correcta: true
+  porque:
+    es: El rango sirve para deducir, no para prohibir.
+    en: The range is for deducing, not for forbidding.
+- texto:
+    es: Rechaza la tripleta, porque el objeto no es una persona
+    en: It rejects the triple, because the object is not a person
+  porque:
+    es: Así trabajaría una base de datos.
+    en: A database would work that way.
+- texto:
+    es: Avisa de que hay una contradicción en la base
+    en: It warns that there is a contradiction in the base
+  porque:
+    es: Nada dice que un perro no pueda ser persona.
+    en: Nothing says a dog cannot be a person.
+pistas:
+- es: Con mundo abierto, el razonador solo sabe lo que se le dice.
+  en: With an open world, the reasoner only knows what it is told.
+explicacion:
+  es: Si se declaran disjuntas, entonces sí aparece la contradicción ([[ontologia|ontología]]).
+  en: If they are declared disjoint, then the contradiction does appear ([[ontologia|ontology]]).

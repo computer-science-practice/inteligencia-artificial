@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- mundo-abierto-y-cerrado
+enunciado:
+  es: ¿En cuál de estos casos conviene el mundo **abierto**?
+  en: In which of these cases is the **open** world better?
+opciones:
+- texto:
+    es: Los libros prestados ahora por la biblioteca
+    en: The books currently lent by the library
+  porque:
+    es: Se apuntan todos.
+    en: They are all recorded.
+- texto:
+    es: Una lista de alergias que se va rellenando
+    en: A list of allergies being filled in
+  correcta: true
+  porque:
+    es: Que falte una no quiere decir que no la tenga.
+    en: A missing one does not mean it is not there.
+- texto:
+    es: Las plazas ya vendidas de un tren
+    en: The seats already sold on a train
+  porque:
+    es: La lista está completa.
+    en: The list is complete.
+- texto:
+    es: Las alumnas matriculadas en un curso
+    en: The students enrolled on a course
+  porque:
+    es: Quien no está, no está matriculada.
+    en: Whoever is not there is not enrolled.
+pistas:
+- es: ¿Dónde sería peligroso tomar "no consta" por "no"?
+  en: Where would it be dangerous to take "not on record" as "no"?
+explicacion:
+  es: Contestar "no tiene alergias" podría hacer daño ([[mundo-abierto-y-cerrado|mundo abierto]]).
+  en: Answering "no allergies" could cause harm ([[mundo-abierto-y-cerrado|open world]]).

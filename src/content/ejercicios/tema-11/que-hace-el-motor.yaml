@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- base-de-conocimiento
+enunciado:
+  es: ¿Qué hace el motor de inferencia?
+  en: What does the inference engine do?
+opciones:
+- texto:
+    es: Pregunta a los expertos
+    en: It asks the experts
+  porque:
+    es: Eso lo hace quien construye el sistema.
+    en: That is done by whoever builds the system.
+- texto:
+    es: Guarda los hechos conocidos
+    en: It stores the known facts
+  porque:
+    es: Eso es la base.
+    en: That is the base.
+- texto:
+    es: Deduce cosas a partir de la base
+    en: It deduces things from the base
+  correcta: true
+  porque:
+    es: Es la parte que razona.
+    en: It is the part that reasons.
+- texto:
+    es: Dibuja la red semántica
+    en: It draws the semantic network
+  porque:
+    es: El dibujo es para las personas.
+    en: The drawing is for people.
+explicacion:
+  es: Está separado de lo que se sabe ([[base-de-conocimiento|base de conocimiento]]).
+  en: It is separate from what is known ([[base-de-conocimiento|knowledge base]]).

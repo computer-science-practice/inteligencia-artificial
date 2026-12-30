@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tripleta
+enunciado:
+  es: ¿Para qué se da en la web una dirección única a cada cosa?
+  en: Why is each thing given a unique address on the web?
+opciones:
+- texto:
+    es: Para saber que se habla de lo mismo
+    en: To know that people mean the same thing
+  correcta: true
+  porque:
+    es: Aunque los datos sean de dos sitios.
+    en: Even if the data comes from two places.
+- texto:
+    es: Para poder cobrar por los datos
+    en: To be able to charge for the data
+  porque:
+    es: No es el motivo.
+    en: That is not the reason.
+- texto:
+    es: Para ocultar los nombres reales
+    en: To hide the real names
+  porque:
+    es: 'Al contrario: identifica.'
+    en: 'On the contrary: it identifies.'
+- texto:
+    es: Para que cargue más deprisa
+    en: So that it loads faster
+  porque:
+    es: No influye.
+    en: It makes no difference.
+explicacion:
+  es: Dos "Iria" podrían ser personas distintas ([[tripleta|tripleta]]).
+  en: Two "Iria"s could be different people ([[tripleta|triple]]).

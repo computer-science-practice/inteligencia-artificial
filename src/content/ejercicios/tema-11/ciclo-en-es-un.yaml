@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ontologia
+- red-semantica
+enunciado:
+  es: 'Alguien escribe: A es un B, B es un C y C es un A. ¿Qué se deduce?'
+  en: 'Someone writes: A is a B, B is a C and C is an A. What is deduced?'
+opciones:
+- texto:
+    es: Que no puede haber ningún ejemplar de ninguna de las tres
+    en: That there can be no instance of any of the three
+  porque:
+    es: 'Puede haberlos: serían de las tres.'
+    en: 'There can be: they would be in all three.'
+- texto:
+    es: Que las tres clases tienen los mismos ejemplares
+    en: That the three classes have the same instances
+  correcta: true
+  porque:
+    es: Cada una está dentro de las otras.
+    en: Each one is inside the others.
+- texto:
+    es: Que la base es contradictoria y no sirve
+    en: That the base is contradictory and useless
+  porque:
+    es: No hay contradicción, solo una rareza.
+    en: There is no contradiction, just an oddity.
+- texto:
+    es: Que A es la más general de las tres clases
+    en: That A is the most general of the three classes
+  porque:
+    es: Ninguna lo es más que otra.
+    en: None is more general than another.
+pistas:
+- es: Todo ejemplar de A lo es de B; sigue la cadena.
+  en: Every instance of A is one of B; follow the chain.
+explicacion:
+  es: 'Suele ser un error al escribir: tres nombres para lo mismo ([[ontologia|ontología]]).'
+  en: 'It is usually a mistake in writing: three names for the same thing ([[ontologia|ontology]]).'

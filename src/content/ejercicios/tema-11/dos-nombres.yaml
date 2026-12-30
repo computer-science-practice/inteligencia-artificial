@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mundo-abierto-y-cerrado
+- ontologia
+enunciado:
+  es: 'Una ontología dice que cada obra tiene **una** sola autora. Hay dos tripletas: (`Faro`, autora,
+    `Olga`) y (`Faro`, autora, `O_Rey`). Con mundo abierto, y sin decir que sean personas distintas, ¿qué
+    se deduce?'
+  en: 'An ontology says that each work has only **one** author. There are two triples: (`Faro`, author,
+    `Olga`) and (`Faro`, author, `O_Rey`). With an open world, and without saying they are different people,
+    what is deduced?'
+opciones:
+- texto:
+    es: Que hay un error, porque hay dos autoras
+    en: That there is a mistake, because there are two authors
+  porque:
+    es: No se sabe que sean dos.
+    en: It is not known that they are two.
+- texto:
+    es: Que `Olga` y `O_Rey` son la misma persona
+    en: That `Olga` and `O_Rey` are the same person
+  correcta: true
+  porque:
+    es: Dos nombres para una sola.
+    en: Two names for one.
+- texto:
+    es: Que solo vale la primera de las dos tripletas
+    en: That only the first of the two triples counts
+  porque:
+    es: Valen las dos.
+    en: Both count.
+- texto:
+    es: Que `Faro` son en realidad dos obras distintas
+    en: That `Faro` is actually two different works
+  porque:
+    es: Tiene un solo identificador.
+    en: It has a single identifier.
+pistas:
+- es: No se ha dicho que dos nombres distintos sean dos personas.
+  en: Nobody has said that two different names are two people.
+explicacion:
+  es: En una base de datos daría error; aquí, una conclusión ([[mundo-abierto-y-cerrado|mundo abierto]]).
+  en: In a database it would give an error; here, a conclusion ([[mundo-abierto-y-cerrado|open world]]).

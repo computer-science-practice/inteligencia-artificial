@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- red-semantica
+enunciado:
+  es: ¿Cuál de estas flechas es "ejemplar de"?
+  en: Which of these arrows is "instance of"?
+opciones:
+- texto:
+    es: De "galgo" a "perro"
+    en: From "greyhound" to "dog"
+  porque:
+    es: Es "es un".
+    en: It is "is a".
+- texto:
+    es: De "cola" a "perro"
+    en: From "tail" to "dog"
+  porque:
+    es: Es "parte de".
+    en: It is "part of".
+- texto:
+    es: De "el perro de Marta" a "perro"
+    en: From "Marta's dog" to "dog"
+  correcta: true
+  porque:
+    es: Es uno en concreto.
+    en: It is a particular one.
+- texto:
+    es: De "perro" a "mamífero"
+    en: From "dog" to "mammal"
+  porque:
+    es: Es "es un".
+    en: It is "is a".
+explicacion:
+  es: Un individuo con su clase ([[red-semantica|red semántica]]).
+  en: An individual with its class ([[red-semantica|semantic network]]).

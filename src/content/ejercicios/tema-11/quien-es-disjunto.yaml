@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ontologia
+enunciado:
+  es: Dos clases son disjuntas. ¿Qué quiere decir?
+  en: Two classes are disjoint. What does it mean?
+opciones:
+- texto:
+    es: Que nada puede ser de las dos a la vez
+    en: That nothing can be in both at once
+  correcta: true
+  porque:
+    es: Como persona y edificio.
+    en: Like person and building.
+- texto:
+    es: Que no tienen ningún ejemplar
+    en: That they have no instances
+  porque:
+    es: Pueden tener muchos.
+    en: They can have many.
+- texto:
+    es: Que tienen las mismas propiedades
+    en: That they have the same properties
+  porque:
+    es: No dice nada de eso.
+    en: It says nothing about that.
+- texto:
+    es: Que una es más general que la otra
+    en: That one is more general than the other
+  porque:
+    es: Eso es "es un".
+    en: That is "is a".
+explicacion:
+  es: Sirve para detectar errores ([[ontologia|ontología]]).
+  en: It is useful for detecting mistakes ([[ontologia|ontology]]).

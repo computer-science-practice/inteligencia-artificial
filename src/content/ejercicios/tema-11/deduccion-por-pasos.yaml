@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- representacion-del-conocimiento
+enunciado:
+  es: 'La base dice: toda acuarela es un cuadro, todo cuadro es una obra, toda obra está asegurada y `Niebla`
+    es una acuarela. Con lógica, ¿cuántas veces hay que aplicar una implicación para llegar a "`Niebla`
+    está asegurada"?'
+  en: 'The base says: every watercolour is a picture, every picture is a work, every work is insured and
+    `Niebla` is a watercolour. With logic, how many times must an implication be applied to reach "`Niebla`
+    is insured"?'
+casillas:
+- respuesta: 3
+pistas:
+- es: Escribe cada conclusión intermedia.
+  en: Write down each intermediate conclusion.
+explicacion:
+  es: Es un cuadro, es una obra y está asegurada. En la red, lo mismo es subir por tres nodos ([[representacion-del-conocimiento|representación
+    del conocimiento]]).
+  en: It is a picture, it is a work and it is insured. In the network, the same is going up through three
+    nodes ([[representacion-del-conocimiento|knowledge representation]]).

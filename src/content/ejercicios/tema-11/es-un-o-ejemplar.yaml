@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- red-semantica
+enunciado:
+  es: ¿Qué relación une "roble" con "árbol"?
+  en: Which relation joins "oak" to "tree"?
+opciones:
+- texto:
+    es: Ejemplar de
+    en: Instance of
+  porque:
+    es: Sería para un roble concreto.
+    en: That would be for a particular oak.
+- texto:
+    es: Es un
+    en: Is a
+  correcta: true
+  porque:
+    es: 'Todo roble es un árbol: son dos clases.'
+    en: 'Every oak is a tree: they are two classes.'
+- texto:
+    es: Tiene
+    en: Has
+  porque:
+    es: Un roble no tiene un árbol.
+    en: An oak does not have a tree.
+- texto:
+    es: Parte de
+    en: Part of
+  porque:
+    es: Un roble no es un trozo de árbol.
+    en: An oak is not a piece of tree.
+explicacion:
+  es: Clase con clase más general ([[red-semantica|red semántica]]).
+  en: Class with a more general class ([[red-semantica|semantic network]]).

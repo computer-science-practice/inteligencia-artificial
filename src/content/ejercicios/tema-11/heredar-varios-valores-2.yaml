@@ -1,0 +1,115 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- herencia
+- red-semantica
+enunciado:
+  es: Según la red, ¿qué valor tiene cada propiedad para `Zumbido`? Si no lo dice nadie, escribe `?`.
+  en: According to the network, what is the value of each property for `Zumbido`? If no node says, write
+    `?`.
+figura:
+  diagrama:
+    tipo: conceptos
+    nodos:
+      veh:
+        en:
+        - 1.7
+        - 0
+        nombre: Vehículo|Vehicle
+      r4:
+        en:
+        - 0.3
+        - 0
+        nombre: '4'
+        forma: ovalo
+      p5:
+        en:
+        - 3.1
+        - 0
+        nombre: '5'
+        forma: ovalo
+      moto:
+        en:
+        - 0.9
+        - 1
+        nombre: Moto|Motorbike
+      fur:
+        en:
+        - 2.7
+        - 1
+        nombre: Furgoneta|Van
+      r2:
+        en:
+        - -0.3
+        - 1
+        nombre: '2'
+        forma: ovalo
+      p3:
+        en:
+        - 4
+        - 1
+        nombre: '3'
+        forma: ovalo
+      cam:
+        en:
+        - 2.7
+        - 2
+        nombre: Camper|Campervan
+      si:
+        en:
+        - 1.5
+        - 2
+        nombre: sí|yes
+        forma: ovalo
+      p4:
+        en:
+        - 4
+        - 2
+        nombre: '4'
+        forma: ovalo
+      zum:
+        en:
+        - 0.9
+        - 3
+        nombre: Zumbido
+        forma: ejemplar
+      tra:
+        en:
+        - 2.7
+        - 3
+        nombre: Trasto
+        forma: ejemplar
+    arcos:
+    - 'moto -> veh: es un|is a'
+    - 'fur -> veh: es un|is a'
+    - 'cam -> fur: es un|is a'
+    - 'veh -> r4: ruedas|wheels'
+    - 'veh -> p5: plazas|seats'
+    - 'moto -> r2: ruedas|wheels'
+    - 'fur -> p3: plazas|seats'
+    - 'cam -> p4: plazas|seats'
+    - 'cam -> si: cama|bed'
+    - 'zum -> moto: ejemplar de|instance of'
+    - 'tra -> cam: ejemplar de|instance of'
+    columna: 112
+    fila: 80
+columnas:
+- es: ruedas
+  en: wheels
+- es: plazas
+  en: seats
+- es: cama
+  en: bed
+filas:
+- - ?2
+  - ?5
+  - ??|¿|¿?
+casillas: texto
+pistas:
+- es: Empieza en `Zumbido` y sube. Para en cuanto encuentres un valor.
+  en: Start at `Zumbido` and go up. Stop as soon as you find a value.
+explicacion:
+  es: Las ruedas las corrige "moto"; las plazas vienen de "vehículo", y de la cama no dice nada nadie
+    ([[herencia|herencia]]).
+  en: '"Motorbike" corrects the wheels; the seats come from "vehicle", and nobody says anything about
+    a bed ([[herencia|inheritance]]).'

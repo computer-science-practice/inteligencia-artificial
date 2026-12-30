@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- representacion-del-conocimiento
+- base-de-conocimiento
+enunciado:
+  es: Una base escrita en lógica clásica con $5000$ fórmulas tiene, sin que nadie lo sepa, una contradicción
+    en dos de ellas. ¿Qué pasa con las respuestas?
+  en: A base written in classical logic with $5000$ formulas has, unknown to anyone, a contradiction in
+    two of them. What happens to the answers?
+opciones:
+- texto:
+    es: Solo fallan las preguntas sobre esas dos fórmulas
+    en: Only questions about those two formulas fail
+  porque:
+    es: La lógica clásica no la aísla.
+    en: Classical logic does not isolate it.
+- texto:
+    es: El motor se niega a contestar a cualquier pregunta
+    en: The engine refuses to answer any question
+  porque:
+    es: No se da cuenta por sí solo.
+    en: It does not notice by itself.
+- texto:
+    es: Cualquier cosa se sigue de ella, también lo falso
+    en: Anything follows from it, including what is false
+  correcta: true
+  porque:
+    es: De una contradicción se deduce todo.
+    en: Everything is deduced from a contradiction.
+- texto:
+    es: Nada, porque son dos fórmulas de cinco mil
+    en: Nothing, because it is two formulas in five thousand
+  porque:
+    es: Basta con una contradicción.
+    en: One contradiction is enough.
+pistas:
+- es: ¿Qué se puede deducir de $p ∧ ¬p$?
+  en: What can be deduced from $p ∧ ¬p$?
+explicacion:
+  es: Por eso se comprueba que una base sea consistente antes de usarla ([[base-de-conocimiento|base de
+    conocimiento]]).
+  en: That is why a base is checked for consistency before being used ([[base-de-conocimiento|knowledge
+    base]]).

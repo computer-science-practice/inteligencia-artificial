@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ontologia
+enunciado:
+  es: ¿Cuál es el inconveniente más habitual de las ontologías grandes?
+  en: What is the most common drawback of large ontologies?
+opciones:
+- texto:
+    es: No pueden tener más de unos cientos de clases
+    en: They cannot have more than a few hundred classes
+  porque:
+    es: Las hay con cientos de miles.
+    en: Some have hundreds of thousands.
+- texto:
+    es: No permiten deducir nada que no esté escrito
+    en: They do not allow deducing anything not written
+  porque:
+    es: Para eso se hacen.
+    en: That is what they are made for.
+- texto:
+    es: Cuesta mucho acordarlas y mantenerlas al día
+    en: They are hard to agree on and to keep up to date
+  correcta: true
+  porque:
+    es: Es trabajo de muchas personas.
+    en: It is the work of many people.
+- texto:
+    es: Solo se pueden usar dentro de un mismo programa
+    en: They can only be used inside a single program
+  porque:
+    es: Se hacen para compartir.
+    en: They are made to be shared.
+pistas:
+- es: Piensa en quién decide lo que significa cada palabra.
+  en: Think about who decides what each word means.
+explicacion:
+  es: El problema suele ser de personas, no de ordenadores ([[ontologia|ontología]]).
+  en: The problem is usually about people, not computers ([[ontologia|ontology]]).

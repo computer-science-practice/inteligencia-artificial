@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- representacion-del-conocimiento
+- herencia
+enunciado:
+  es: Se escribe $∀x \, (\text{Ave}(x) → \text{Vuela}(x))$, $\text{Ave}(\text{pingu})$ y $¬\text{Vuela}(\text{pingu})$.
+    ¿Qué pasa?
+  en: We write $∀x \, (\text{Bird}(x) → \text{Flies}(x))$, $\text{Bird}(\text{pingu})$ and $¬\text{Flies}(\text{pingu})$.
+    What happens?
+opciones:
+- texto:
+    es: 'Nada: `pingu` es una excepción permitida'
+    en: 'Nothing: `pingu` is an allowed exception'
+  porque:
+    es: Un "para todo" no admite excepciones.
+    en: A "for all" admits no exceptions.
+- texto:
+    es: Se contradicen, y de ahí se deduce cualquier cosa
+    en: They contradict each other, and anything can be deduced from that
+  correcta: true
+  porque:
+    es: La base deja de servir.
+    en: The base becomes useless.
+- texto:
+    es: Gana la última, porque es más concreta
+    en: The last one wins, because it is more specific
+  porque:
+    es: Eso pasa con la herencia, no en lógica.
+    en: That happens with inheritance, not in logic.
+- texto:
+    es: Gana la primera, porque habla de todas
+    en: The first one wins, because it talks about all
+  porque:
+    es: Ninguna gana.
+    en: Neither wins.
+pistas:
+- es: ¿Puede ser verdad todo a la vez?
+  en: Can it all be true at once?
+explicacion:
+  es: Con herencia, el valor más cercano corrige al general sin contradicción ([[herencia|herencia]]).
+  en: With inheritance, the closest value corrects the general one without contradiction ([[herencia|inheritance]]).

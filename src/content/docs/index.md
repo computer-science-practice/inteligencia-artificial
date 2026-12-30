@@ -48,7 +48,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### Representar lo que se sabe
 
-11. Lógica, redes semánticas y ontologías
+11. [Lógica, redes semánticas y ontologías](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)
 12. Sistemas de reglas
 13. Marcos
 14. Razonar con casos y con modelos

@@ -1,0 +1,102 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- tripleta
+- red-semantica
+enunciado:
+  es: ¿Cuántas tripletas hacen falta para escribir toda esta red?
+  en: How many triples are needed to write this whole network?
+figura:
+  diagrama:
+    tipo: conceptos
+    nodos:
+      veh:
+        en:
+        - 1.7
+        - 0
+        nombre: Vehículo|Vehicle
+      r4:
+        en:
+        - 0.3
+        - 0
+        nombre: '4'
+        forma: ovalo
+      p5:
+        en:
+        - 3.1
+        - 0
+        nombre: '5'
+        forma: ovalo
+      moto:
+        en:
+        - 0.9
+        - 1
+        nombre: Moto|Motorbike
+      fur:
+        en:
+        - 2.7
+        - 1
+        nombre: Furgoneta|Van
+      r2:
+        en:
+        - -0.3
+        - 1
+        nombre: '2'
+        forma: ovalo
+      p3:
+        en:
+        - 4
+        - 1
+        nombre: '3'
+        forma: ovalo
+      cam:
+        en:
+        - 2.7
+        - 2
+        nombre: Camper|Campervan
+      si:
+        en:
+        - 1.5
+        - 2
+        nombre: sí|yes
+        forma: ovalo
+      p4:
+        en:
+        - 4
+        - 2
+        nombre: '4'
+        forma: ovalo
+      zum:
+        en:
+        - 0.9
+        - 3
+        nombre: Zumbido
+        forma: ejemplar
+      tra:
+        en:
+        - 2.7
+        - 3
+        nombre: Trasto
+        forma: ejemplar
+    arcos:
+    - 'moto -> veh: es un|is a'
+    - 'fur -> veh: es un|is a'
+    - 'cam -> fur: es un|is a'
+    - 'veh -> r4: ruedas|wheels'
+    - 'veh -> p5: plazas|seats'
+    - 'moto -> r2: ruedas|wheels'
+    - 'fur -> p3: plazas|seats'
+    - 'cam -> p4: plazas|seats'
+    - 'cam -> si: cama|bed'
+    - 'zum -> moto: ejemplar de|instance of'
+    - 'tra -> cam: ejemplar de|instance of'
+    columna: 112
+    fila: 80
+casillas:
+- respuesta: 11
+pistas:
+- es: ¿Qué es cada flecha?
+  en: What is each arrow?
+explicacion:
+  es: 'Una por flecha: $3$ de "es un", $2$ de "ejemplar de" y $6$ de propiedades ([[tripleta|tripleta]]).'
+  en: 'One per arrow: $3$ for "is a", $2$ for "instance of" and $6$ for properties ([[tripleta|triple]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ontologia
+enunciado:
+  es: En una ontología, "dirige" sale de una persona y llega a una empresa. Se escribe (`Naila`, dirige,
+    `Orilla`). ¿Qué se deduce?
+  en: In an ontology, "manages" leaves from a person and reaches a company. We write (`Naila`, manages,
+    `Orilla`). What is deduced?
+opciones:
+- texto:
+    es: Que `Naila` trabaja en otra empresa
+    en: That `Naila` works at another company
+  porque:
+    es: Nada lo dice.
+    en: Nothing says so.
+- texto:
+    es: Que `Naila` es una persona y `Orilla`, una empresa
+    en: That `Naila` is a person and `Orilla`, a company
+  correcta: true
+  porque:
+    es: Lo dicen el dominio y el rango.
+    en: The domain and the range say so.
+- texto:
+    es: Que `Orilla` dirige a `Naila`
+    en: That `Orilla` manages `Naila`
+  porque:
+    es: La relación no es simétrica.
+    en: The relation is not symmetric.
+- texto:
+    es: Nada, si no se escriben antes sus clases
+    en: Nothing, unless their classes are written first
+  porque:
+    es: El dominio y el rango las dan.
+    en: The domain and range give them.
+pistas:
+- es: Mira de dónde sale y a dónde llega la relación.
+  en: Look at where the relation leaves from and arrives.
+explicacion:
+  es: Las clases salen solas ([[ontologia|ontología]]).
+  en: The classes come for free ([[ontologia|ontology]]).

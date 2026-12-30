@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- ontologia
+enunciado:
+  es: ¿Cuál de estas relaciones se puede declarar transitiva?
+  en: Which of these relations can be declared transitive?
+opciones:
+- texto:
+    es: '"Es madre de"'
+    en: '"Is the mother of"'
+  porque:
+    es: La madre de mi madre es mi abuela.
+    en: My mother's mother is my grandmother.
+- texto:
+    es: '"Está al lado de"'
+    en: '"Is next to"'
+  porque:
+    es: Dos más allá ya no está al lado.
+    en: Two along is no longer next to.
+- texto:
+    es: '"Es amiga de"'
+    en: '"Is a friend of"'
+  porque:
+    es: Las amigas de mis amigas no siempre lo son.
+    en: My friends' friends are not always mine.
+- texto:
+    es: '"Es antepasada de"'
+    en: '"Is an ancestor of"'
+  correcta: true
+  porque:
+    es: La antepasada de mi antepasada lo es mía.
+    en: My ancestor's ancestor is mine.
+pistas:
+- es: Encadena la relación dos veces y mira si sigue siendo verdad.
+  en: Chain the relation twice and see whether it is still true.
+explicacion:
+  es: Si A lo es de B y B de C, A lo es de C ([[ontologia|ontología]]).
+  en: If A is so of B and B of C, A is so of C ([[ontologia|ontology]]).

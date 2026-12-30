@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- herencia
+enunciado:
+  es: 'Una clase general dice "precio: $10$" y una más concreta, "precio: $6$". Un ejemplar de la concreta
+    no dice nada. ¿Qué precio tiene?'
+  en: 'A general class says "price: $10$" and a more specific one, "price: $6$". An instance of the specific
+    one says nothing. What is its price?'
+casillas:
+- respuesta: 6
+explicacion:
+  es: Se usa el primero que se encuentra al subir ([[herencia|herencia]]).
+  en: The first one found on the way up is used ([[herencia|inheritance]]).

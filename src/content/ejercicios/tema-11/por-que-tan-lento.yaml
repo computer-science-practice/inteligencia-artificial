@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- representacion-del-conocimiento
+enunciado:
+  es: Un demostrador de lógica de predicados lleva una hora con "¿se sigue F de la base?" y no contesta.
+    ¿Qué se puede concluir?
+  en: A predicate logic prover has spent an hour on "does F follow from the base?" and does not answer.
+    What can be concluded?
+opciones:
+- texto:
+    es: 'Nada: si no se sigue, puede que no termine nunca'
+    en: 'Nothing: if it does not follow, it may never end'
+  correcta: true
+  porque:
+    es: Es un límite de la lógica de predicados.
+    en: It is a limit of predicate logic.
+- texto:
+    es: Que F se sigue, pero la demostración es larga
+    en: That F follows, but the proof is long
+  porque:
+    es: Tampoco se sabe.
+    en: That is not known either.
+- texto:
+    es: Que la base tiene alguna contradicción
+    en: That the base has some contradiction
+  porque:
+    es: Con una, sería fácil deducir F.
+    en: With one, deducing F would be easy.
+- texto:
+    es: Que F no se sigue, porque ya la habría encontrado
+    en: That F does not follow, because it would have found it
+  porque:
+    es: Puede faltarle un minuto.
+    en: It may be a minute away.
+pistas:
+- es: ¿Está garantizado que acabe cuando la respuesta es "no"?
+  en: Is it guaranteed to end when the answer is "no"?
+explicacion:
+  es: Por eso se usan notaciones con menos poder pero que siempre contestan ([[representacion-del-conocimiento|representación
+    del conocimiento]]).
+  en: That is why notations with less power that always answer are used ([[representacion-del-conocimiento|knowledge
+    representation]]).

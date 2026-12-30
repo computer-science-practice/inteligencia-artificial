@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- representacion-del-conocimiento
+enunciado:
+  es: ¿Por qué no se usa siempre la notación en la que se puede decir **más**?
+  en: Why not always use the notation in which you can say the **most**?
+opciones:
+- texto:
+    es: Porque solo admite hechos, sin reglas generales
+    en: Because it only admits facts, with no general rules
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Porque lo que se deduce con ella no es seguro
+    en: Because what is deduced with it is not certain
+  porque:
+    es: En lógica de predicados sí lo es.
+    en: In predicate logic it is.
+- texto:
+    es: Porque no se puede escribir en un ordenador
+    en: Because it cannot be written on a computer
+  porque:
+    es: Sí se puede.
+    en: It can.
+- texto:
+    es: Porque deducir con ella suele costar mucho más
+    en: Because deducing with it usually costs much more
+  correcta: true
+  porque:
+    es: Incluso puede no terminar.
+    en: It may not even end.
+pistas:
+- es: Piensa en el tiempo de respuesta.
+  en: Think about the response time.
+explicacion:
+  es: Se elige la más sencilla que baste ([[representacion-del-conocimiento|representación del conocimiento]]).
+  en: You choose the simplest one that is enough ([[representacion-del-conocimiento|knowledge representation]]).

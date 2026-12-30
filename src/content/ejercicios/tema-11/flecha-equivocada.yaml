@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- red-semantica
+enunciado:
+  es: 'Alguien dibuja: `Luna` es un gato; gato es un animal; animal es un concepto. Y concluye que `Luna`
+    es un concepto. ¿Dónde está el fallo?'
+  en: 'Someone draws: `Luna` is a cat; cat is an animal; animal is a concept. And concludes that `Luna`
+    is a concept. Where is the mistake?'
+opciones:
+- texto:
+    es: 'No hay ningún fallo: todo es un concepto'
+    en: 'There is no mistake: everything is a concept'
+  porque:
+    es: Una gata no es una idea.
+    en: A cat is not an idea.
+- texto:
+    es: '"Animal" es un ejemplar de "concepto", y eso no se hereda hacia abajo'
+    en: '"Animal" is an instance of "concept", and that is not inherited downwards'
+  correcta: true
+  porque:
+    es: Habla de la clase, no de cada animal.
+    en: It talks about the class, not about each animal.
+- texto:
+    es: '`Luna` no puede ser un gato, porque es un nombre propio'
+    en: '`Luna` cannot be a cat, because it is a proper name'
+  porque:
+    es: Es un ejemplar de gato.
+    en: It is an instance of cat.
+- texto:
+    es: '"Gato es un animal" es falso para algunos gatos'
+    en: '"A cat is an animal" is false for some cats'
+  porque:
+    es: Vale para todos.
+    en: It holds for all of them.
+pistas:
+- es: ¿Es cada animal un concepto, o lo es la clase?
+  en: Is each animal a concept, or is the class one?
+explicacion:
+  es: Mezclar "es un" y "ejemplar de" lleva a conclusiones absurdas ([[red-semantica|red semántica]]).
+  en: Mixing "is a" and "instance of" leads to absurd conclusions ([[red-semantica|semantic network]]).
