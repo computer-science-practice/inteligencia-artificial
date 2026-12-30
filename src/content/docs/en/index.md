@@ -26,6 +26,15 @@ Spanish. The content may also vary: compare it with the syllabus of your own cou
   with the definition, without leaving the page.
 - **Summary**: each topic on one page, for revision.
 - **[Python if you can already program](python/)**: just enough to read the examples.
+- **[Exercises](ejercicios/)**: between 60 and 100 per topic, easy, intermediate and hard, checked instantly. You follow algorithms in a
+  table, fill in game trees and do calculations. Each topic also has an exam.
+- **[Quick practice](practica-rapida/)**: random exercises one at a time, for when you have a
+  moment. You choose the topics and the level, and stop whenever you want.
+- **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
+  choose, without knowing which topic each one comes from.
+- **[Projects](proyectos/)**: four Python programs to write on your computer, with their tests and their solution.
+- **[Resources](recursos/)**: videos, open books and free tools.
+- **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
 Each topic builds on the previous ones, so it is best to follow the order.
 

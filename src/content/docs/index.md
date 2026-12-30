@@ -25,6 +25,15 @@ también puede variar: compáralo con la guía docente de tu asignatura.
   una ventanita con la definición, sin salir de la página.
 - **Resumen**: cada tema en una página, para repasar.
 - **[Python si ya sabes programar](python/)**: lo justo para leer los ejemplos.
+- **[Ejercicios](ejercicios/)**: entre 60 y 100 por tema, de nivel fácil, medio y difícil, con corrección al momento. Sigues algoritmos en una
+  tabla, rellenas árboles de juego y haces cálculos. Cada tema tiene además un examen.
+- **[Práctica rápida](practica-rapida/)**: ejercicios al azar de uno en uno, para un rato suelto.
+  Eliges los temas y el nivel, y lo dejas cuando quieras.
+- **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
+  elijas, sin saber de cuál es cada una.
+- **[Proyectos](proyectos/)**: cuatro programas en Python para hacer en tu ordenador, con sus pruebas y su solución.
+- **[Recursos](recursos/)**: vídeos, libros abiertos y herramientas gratuitas.
+- **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
 Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
