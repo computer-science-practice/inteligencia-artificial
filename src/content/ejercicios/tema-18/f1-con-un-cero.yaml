@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- precision-y-sensibilidad
+enunciado:
+  es: Un modelo tiene precisión $1$ y sensibilidad $0{,}02$. ¿Cuánto vale la **media** de las dos? ¿Y
+    **F1**? Usa hasta tres decimales.
+  en: A model has precision $1$ and recall $0{,}02$. What is the **average** of the two? And **F1**? Use
+    up to three decimals.
+casillas:
+- nombre:
+    es: media
+    en: average
+  respuesta: 0.51
+- nombre:
+    es: F1
+    en: F1
+  respuesta: 0.03921569
+pistas:
+- es: F1 es dos veces el producto entre la suma.
+  en: F1 is twice the product over the sum.
+explicacion:
+  es: '$\frac{2 · 1 · 0{,}02}{1 + 0{,}02} ≈ 0{,}039$: la media disimula que casi no encuentra nada; F1,
+    no ([[precision-y-sensibilidad|F1]]).'
+  en: '$\frac{2 · 1 · 0{,}02}{1 + 0{,}02} ≈ 0{,}039$: the average hides that it finds almost nothing;
+    F1 does not ([[precision-y-sensibilidad|F1]]).'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- clasificacion-y-regresion
+enunciado:
+  es: Los tres problemas siguientes tienen ejemplos con respuesta. ¿Cuál es de **regresión**?
+  en: The following three problems have examples with the answer. Which one is **regression**?
+opciones:
+- texto:
+    es: Si un tren llegará tarde o no
+    en: Whether a train will be late or not
+  porque:
+    es: Son dos clases.
+    en: There are two classes.
+- texto:
+    es: En qué andén, del $1$ al $9$, parará un tren
+    en: At which platform, from $1$ to $9$, a train will stop
+  porque:
+    es: El andén $9$ no es más que el $1$.
+    en: Platform $9$ is not more than platform $1$.
+- texto:
+    es: Cuántos minutos llegará tarde un tren
+    en: How many minutes late a train will be
+  correcta: true
+  porque:
+    es: Los minutos son una cantidad.
+    en: Minutes are an amount.
+- texto:
+    es: 'Ninguno: los tres son de clasificación'
+    en: 'None: all three are classification'
+  porque:
+    es: Uno pide una cantidad.
+    en: One asks for an amount.
+pistas:
+- es: ¿En cuál tiene sentido decir "se ha equivocado por poco"?
+  en: In which one does it make sense to say "it was wrong by a little"?
+explicacion:
+  es: Lo que decide no son las cifras, sino si es una cantidad ([[clasificacion-y-regresion|regresión]]).
+  en: What decides is not the figures but whether it is an amount ([[clasificacion-y-regresion|regression]]).

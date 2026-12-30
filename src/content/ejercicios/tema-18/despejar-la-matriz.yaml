@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- matriz-de-confusion
+- exactitud
+enunciado:
+  es: De $150$ ejemplos, $40$ eran sí. El modelo dijo sí $50$ veces y acertó en $30$ de ellas. ¿Cuántos
+    falsos negativos hay? ¿Y verdaderos negativos?
+  en: Of $150$ examples, $40$ were yes. The model said yes $50$ times and was right in $30$ of them. How
+    many false negatives are there? And true negatives?
+casillas:
+- nombre:
+    es: falsos negativos
+    en: false negatives
+  respuesta: 10
+- nombre:
+    es: verdaderos negativos
+    en: true negatives
+  respuesta: 90
+pistas:
+- es: Dibuja la matriz y rellénala con las sumas de filas y columnas.
+  en: Draw the matrix and fill it in using the row and column totals.
+explicacion:
+  es: VP $30$, FN $40 - 30 = 10$, FP $50 - 30 = 20$ y VN $150 - 60 = 90$ ([[matriz-de-confusion|matriz
+    de confusión]]).
+  en: TP $30$, FN $40 - 30 = 10$, FP $50 - 30 = 20$ and TN $150 - 60 = 90$ ([[matriz-de-confusion|confusion
+    matrix]]).

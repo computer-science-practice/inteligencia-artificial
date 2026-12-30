@@ -1,0 +1,46 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- sobreajuste
+enunciado:
+  es: 'Se entrena un modelo durante varias vueltas a los datos y se mide el error:
+
+
+    | vueltas | 1 | 2 | 3 | 4 | 5 | 6 |
+
+    |---|---|---|---|---|---|---|
+
+    | entrenamiento | $40$ | $28$ | $20$ | $14$ | $9$ | $5$ |
+
+    | validación | $42$ | $31$ | $25$ | $23$ | $26$ | $30$ |
+
+
+    ¿Tras cuántas vueltas conviene parar? ¿Cuánto vale entonces la diferencia entre los dos errores?'
+  en: 'A model is trained for several passes over the data and the error is measured:
+
+
+    | passes | 1 | 2 | 3 | 4 | 5 | 6 |
+
+    |---|---|---|---|---|---|---|
+
+    | training | $40$ | $28$ | $20$ | $14$ | $9$ | $5$ |
+
+    | validation | $42$ | $31$ | $25$ | $23$ | $26$ | $30$ |
+
+
+    After how many passes is it best to stop? What is the difference between the two errors then?'
+casillas:
+- nombre:
+    es: vueltas
+    en: passes
+  respuesta: 4
+- nombre:
+    es: diferencia
+    en: difference
+  respuesta: 9
+pistas:
+- es: Busca la validación más baja, no el entrenamiento más bajo.
+  en: Look for the lowest validation error, not the lowest training error.
+explicacion:
+  es: Desde la quinta, el entrenamiento sigue bajando pero la validación sube ([[sobreajuste|sobreajuste]]).
+  en: From the fifth on, training keeps going down but validation goes up ([[sobreajuste|overfitting]]).

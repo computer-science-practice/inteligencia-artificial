@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- errores-de-regresion
+enunciado:
+  es: 'Diez predicciones tienen un error absoluto medio de $2$. Se descubre que en una el dato real estaba
+    mal apuntado: su error, de $11$, era en realidad $1$. ¿Cuál es el error absoluto medio correcto?'
+  en: 'Ten predictions have a mean absolute error of $2$. It turns out that in one of them the real value
+    was written down wrong: its error, of $11$, was really $1$. What is the correct mean absolute error?'
+casillas:
+- respuesta: 1
+pistas:
+- es: Recupera primero la suma de los diez errores.
+  en: First recover the sum of the ten errors.
+explicacion:
+  es: Sumaban $20$; ahora, $20 - 11 + 1 = 10$, y la media es $1$ ([[errores-de-regresion|errores]]).
+  en: They added up to $20$; now, $20 - 11 + 1 = 10$, and the average is $1$ ([[errores-de-regresion|errors]]).

@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- precision-y-sensibilidad
+- matriz-de-confusion
+enunciado:
+  es: 'Puntuaciones de seis casos, y si eran sí o no:
+
+
+    | puntuación | $0{,}9$ | $0{,}8$ | $0{,}6$ | $0{,}55$ | $0{,}4$ | $0{,}1$ |
+
+    |---|---|---|---|---|---|---|
+
+    | **era** | sí | no | sí | no | sí | no |
+
+
+    El modelo dice "sí" si la puntuación es de **al menos** el umbral. ¿Cuánto valen la precisión y la
+    sensibilidad con el umbral en $0{,}6$? Usa hasta tres decimales.'
+  en: 'Scores of six cases, and whether they were yes or no:
+
+
+    | score | $0{,}9$ | $0{,}8$ | $0{,}6$ | $0{,}55$ | $0{,}4$ | $0{,}1$ |
+
+    |---|---|---|---|---|---|---|
+
+    | **was** | yes | no | yes | no | yes | no |
+
+
+    The model says "yes" if the score is **at least** the threshold. What are the precision and the recall
+    with the threshold at $0{,}6$? Use up to three decimals.'
+casillas:
+- nombre:
+    es: precisión
+    en: precision
+  respuesta: 0.66666667
+- nombre:
+    es: sensibilidad
+    en: recall
+  respuesta: 0.66666667
+pistas:
+- es: Dice "sí" a los tres primeros.
+  en: It says "yes" to the first three.
+explicacion:
+  es: Dos de los tres avisos son buenos, y encuentra dos de los tres que eran sí ([[precision-y-sensibilidad|precisión
+    y sensibilidad]]).
+  en: Two of the three warnings are right, and it finds two of the three that were yes ([[precision-y-sensibilidad|precision
+    and recall]]).

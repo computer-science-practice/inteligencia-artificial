@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- precision-y-sensibilidad
+enunciado:
+  es: En una fábrica había $20$ piezas rotas. Un modelo ha encontrado $19$ y se le han escapado $1$. ¿Cuál
+    es su **sensibilidad**?
+  en: In a factory there were $20$ broken parts. A model has found $19$ and missed $1$. What is its **recall**?
+casillas:
+- respuesta: 0.95
+explicacion:
+  es: 'De las rotas, las que encontró: $\frac{19}{20} = 0{,}95$ ([[precision-y-sensibilidad|sensibilidad]]).'
+  en: 'Of the broken ones, those it found: $\frac{19}{20} = 0{,}95$ ([[precision-y-sensibilidad|recall]]).'

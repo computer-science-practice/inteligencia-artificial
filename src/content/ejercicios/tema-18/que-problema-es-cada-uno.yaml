@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-aprendizaje
+- clasificacion-y-regresion
+enunciado:
+  es: Una empresa de autobuses tiene, de cada viaje, la línea, la hora, el tiempo que hacía y los minutos
+    de retraso. ¿Qué planteamiento **no** se puede hacer con esos datos?
+  en: A bus company has, for each trip, the route, the time of day, the weather and the minutes of delay.
+    Which approach **cannot** be done with this data?
+opciones:
+- texto:
+    es: Clasificar los viajes en puntuales y con retraso
+    en: Classifying the trips as on time or late
+  porque:
+    es: La etiqueta se saca de los minutos.
+    en: The label comes from the minutes.
+- texto:
+    es: Agrupar los viajes que se parecen entre sí
+    en: Grouping the trips that are alike
+  porque:
+    es: No hace falta ninguna etiqueta.
+    en: No label is needed.
+- texto:
+    es: Clasificar los viajes según si la gente quedó contenta
+    en: Classifying the trips by whether people were happy
+  correcta: true
+  porque:
+    es: 'Nadie ha apuntado eso: falta la etiqueta.'
+    en: 'Nobody has written that down: the label is missing.'
+- texto:
+    es: Adivinar los minutos de retraso con una regresión
+    en: Guessing the minutes of delay with regression
+  porque:
+    es: Los minutos están apuntados.
+    en: The minutes are written down.
+pistas:
+- es: Busca qué etiqueta necesita cada uno y si está en los datos.
+  en: Find which label each one needs and whether it is in the data.
+explicacion:
+  es: Con los mismos datos caben varios problemas, según la pregunta ([[tipos-de-aprendizaje|tipos de
+    aprendizaje]]).
+  en: Several problems fit the same data, depending on the question ([[tipos-de-aprendizaje|types of learning]]).

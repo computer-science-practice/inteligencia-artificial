@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- precision-y-sensibilidad
+enunciado:
+  es: Un filtro ha marcado $30$ mensajes como basura. De ellos, $18$ lo eran y $12$ no. ¿Cuál es su **precisión**?
+  en: A filter has marked $30$ messages as junk. Of them, $18$ were and $12$ were not. What is its **precision**?
+casillas:
+- respuesta: 0.6
+explicacion:
+  es: 'De los marcados, los que lo eran: $\frac{18}{30} = 0{,}6$ ([[precision-y-sensibilidad|precisión]]).'
+  en: 'Of those marked, the ones that were: $\frac{18}{30} = 0{,}6$ ([[precision-y-sensibilidad|precision]]).'

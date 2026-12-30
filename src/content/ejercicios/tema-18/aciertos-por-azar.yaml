@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- exactitud
+enunciado:
+  es: Un modelo reparte cartas entre cuatro clases igual de frecuentes y acierta el $30 \%$. ¿Es mejor
+    que responder al azar?
+  en: A model sorts letters into four equally frequent classes and gets $30 \%$ right. Is it better than
+    answering at random?
+opciones:
+- texto:
+    es: 'No se sabe: hace falta la matriz de confusión'
+    en: 'It is not known: you need the confusion matrix'
+  porque:
+    es: Basta con el número de clases.
+    en: The number of classes is enough.
+- texto:
+    es: 'Es igual: el azar siempre da el $30 \%$'
+    en: 'It is the same: chance always gives $30 \%$'
+  porque:
+    es: Depende de las clases.
+    en: It depends on the classes.
+- texto:
+    es: 'No: por debajo del $50 \%$ es peor que el azar'
+    en: 'No: below $50 \%$ it is worse than chance'
+  porque:
+    es: Eso es con dos clases.
+    en: That is with two classes.
+- texto:
+    es: 'Sí, un poco: al azar se acierta el $25 \%$'
+    en: 'Yes, a little: at random you get $25 \%$ right'
+  correcta: true
+  porque:
+    es: Una de cada cuatro.
+    en: One in four.
+pistas:
+- es: ¿Cuánto acertaría una respuesta al azar con cuatro clases iguales?
+  en: How often would a random answer be right with four equal classes?
+explicacion:
+  es: Una exactitud se compara siempre con una respuesta tonta ([[exactitud|exactitud]]).
+  en: An accuracy is always compared with a silly answer ([[exactitud|accuracy]]).

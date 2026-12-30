@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- errores-de-regresion
+enunciado:
+  es: Un modelo adivina el peso de unas cajas, en kilos. Su error cuadrático medio es $9$. ¿Qué quiere
+    decir ese $9$?
+  en: A model guesses the weight of some boxes, in kilos. Its mean squared error is $9$. What does that
+    $9$ mean?
+opciones:
+- texto:
+    es: Se equivoca en $9$ kilos de media en cada caja
+    en: It is wrong by $9$ kilos on average for each box
+  porque:
+    es: Eso sería el error absoluto.
+    en: That would be the absolute error.
+- texto:
+    es: 'Son kilos al cuadrado: su raíz, $3$, ya está en kilos'
+    en: 'They are squared kilos: its root, $3$, is in kilos'
+  correcta: true
+  porque:
+    es: La raíz se compara mejor con los pesos.
+    en: The root is easier to compare with the weights.
+- texto:
+    es: El peso que dice es $9$ veces mayor que el real
+    en: The weight it says is $9$ times larger than the real one
+  porque:
+    es: No es una proporción.
+    en: It is not a ratio.
+- texto:
+    es: Se equivoca en $9$ cajas de cada cien que pesa
+    en: It is wrong on $9$ boxes out of every hundred
+  porque:
+    es: No cuenta cajas.
+    en: It does not count boxes.
+pistas:
+- es: ¿Qué se ha elevado al cuadrado?
+  en: What was squared?
+explicacion:
+  es: Se mide en la unidad al cuadrado ([[errores-de-regresion|errores]]).
+  en: It is measured in the unit squared ([[errores-de-regresion|errors]]).

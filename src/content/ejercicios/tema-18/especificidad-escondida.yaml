@@ -1,0 +1,49 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- matriz-de-confusion
+- precision-y-sensibilidad
+enunciado:
+  es: 'Se cambian los papeles: ahora se busca la clase "no". La matriz, buscando "sí", era:
+
+
+    |  | dijo sí | dijo no |
+
+    |---|---|---|
+
+    | **era sí** | $30$ | $10$ |
+
+    | **era no** | $20$ | $140$ |
+
+
+    ¿Cuáles son la precisión y la sensibilidad **buscando "no"**? Usa hasta tres decimales.'
+  en: 'The roles are swapped: now the class being looked for is "no". The matrix, looking for "yes", was:
+
+
+    |  | said yes | said no |
+
+    |---|---|---|
+
+    | **was yes** | $30$ | $10$ |
+
+    | **was no** | $20$ | $140$ |
+
+
+    What are the precision and the recall **looking for "no"**? Use up to three decimals.'
+casillas:
+- nombre:
+    es: precisión
+    en: precision
+  respuesta: 0.93333333
+- nombre:
+    es: sensibilidad
+    en: recall
+  respuesta: 0.875
+pistas:
+- es: Los que eran "no" están en la segunda fila, y los que dijo "no", en la segunda columna.
+  en: Those that were "no" are in the second row, and those it said "no" to, in the second column.
+explicacion:
+  es: $\frac{140}{150} ≈ 0{,}933$ y $\frac{140}{160} = 0{,}875$. Las medidas dependen de qué clase se
+    llame positiva ([[matriz-de-confusion|matriz de confusión]]).
+  en: $\frac{140}{150} ≈ 0{,}933$ and $\frac{140}{160} = 0{,}875$. The measures depend on which class
+    is called positive ([[matriz-de-confusion|confusion matrix]]).

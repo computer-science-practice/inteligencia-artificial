@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrenamiento-y-prueba
+- validacion-cruzada
+enunciado:
+  es: Hay $100$ ejemplos, y solo $5$ son de la clase que se busca. Se hacen $5$ grupos al azar. ¿Qué conviene
+    cuidar?
+  en: There are $100$ examples, and only $5$ belong to the class being looked for. $5$ groups are made
+    at random. What should you take care of?
+opciones:
+- texto:
+    es: Que el último grupo sea mayor que los demás
+    en: That the last group is larger than the others
+  porque:
+    es: No arregla nada.
+    en: It fixes nothing.
+- texto:
+    es: Que los cinco estén en el mismo grupo
+    en: That all five are in the same group
+  porque:
+    es: Al validar con él, no habría ninguno para aprender.
+    en: When validating with it, there would be none left to learn from.
+- texto:
+    es: Quitar los cinco, porque son muy pocos
+    en: Removing the five, because they are too few
+  porque:
+    es: Son lo que se busca.
+    en: They are what is being looked for.
+- texto:
+    es: Que en cada grupo haya uno de esos cinco
+    en: That each group has one of those five
+  correcta: true
+  porque:
+    es: Si no, en algún grupo no se puede medir la sensibilidad.
+    en: Otherwise, in some group recall cannot be measured.
+pistas:
+- es: ¿Qué sensibilidad tendría un grupo sin ningún positivo?
+  en: What recall would a group without any positives have?
+explicacion:
+  es: Se mantiene la proporción de cada clase en todos los grupos ([[entrenamiento-y-prueba|reparto]]).
+  en: The proportion of each class is kept in all groups ([[entrenamiento-y-prueba|split]]).

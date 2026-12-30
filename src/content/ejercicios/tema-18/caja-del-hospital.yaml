@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- entrenamiento-y-prueba
+- sobreajuste
+enunciado:
+  es: Un modelo distingue radiografías de dos enfermedades con un $98 \%$ de aciertos, también en la prueba.
+    En otro hospital baja al $60 \%$. Resulta que las de cada enfermedad venían de un aparato distinto.
+    ¿Qué había aprendido?
+  en: A model tells apart X-rays of two diseases with $98 \%$ right answers, in the test too. In another
+    hospital it drops to $60 \%$. It turns out that those of each disease came from a different machine.
+    What had it learnt?
+opciones:
+- texto:
+    es: Las dos enfermedades, pero el otro hospital las llama de otra forma
+    en: The two diseases, but the other hospital calls them something else
+  porque:
+    es: El nombre no baja los aciertos así.
+    en: The name does not lower the results like that.
+- texto:
+    es: 'Los ejemplos de memoria: habría fallado ya en la prueba'
+    en: 'The examples by heart: it would have failed already in the test'
+  porque:
+    es: En la prueba acertaba.
+    en: It was right in the test.
+- texto:
+    es: 'Nada: un $98 \%$ sale por azar con solo dos clases posibles'
+    en: 'Nothing: $98 \%$ comes out by chance with only two possible classes'
+  porque:
+    es: Al azar sale un $50 \%$.
+    en: At random it gives $50 \%$.
+- texto:
+    es: A distinguir los aparatos, y la prueba tenía el mismo defecto
+    en: To tell the machines apart, and the test had the same flaw
+  correcta: true
+  porque:
+    es: Por eso la prueba no lo descubrió.
+    en: That is why the test did not find out.
+pistas:
+- es: ¿Qué tenían en común el entrenamiento y la prueba que no tiene el otro hospital?
+  en: What did the training and the test have in common that the other hospital does not?
+explicacion:
+  es: Una buena prueba tiene que parecerse al sitio donde se va a usar el modelo ([[entrenamiento-y-prueba|prueba]]).
+  en: A good test has to look like the place where the model will be used ([[entrenamiento-y-prueba|test]]).

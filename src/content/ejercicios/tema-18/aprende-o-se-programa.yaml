@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- aprendizaje-automatico
+- tipos-de-aprendizaje
+enunciado:
+  es: Una biblioteca quiere avisar cuando un préstamo pase de $21$ días, y también adivinar qué libros
+    se pedirán más el mes que viene. ¿Qué hace falta para cada cosa?
+  en: A library wants to warn when a loan goes over $21$ days, and also to guess which books will be most
+    requested next month. What does each need?
+opciones:
+- texto:
+    es: Aprendizaje para lo primero, y una regla escrita para lo segundo
+    en: Learning for the first, and a written rule for the second
+  porque:
+    es: Está al revés.
+    en: It is the wrong way round.
+- texto:
+    es: Una regla escrita para lo primero y otra también para lo segundo
+    en: A written rule for the first and another for the second too
+  porque:
+    es: Nadie sabe escribir la segunda.
+    en: Nobody can write the second one.
+- texto:
+    es: Aprendizaje supervisado para lo primero y también para lo segundo
+    en: Supervised learning for the first and also for the second
+  porque:
+    es: No hay nada que aprender en $21$ días.
+    en: There is nothing to learn in $21$ days.
+- texto:
+    es: Una regla escrita para lo primero, y aprendizaje para lo segundo
+    en: A written rule for the first, and learning for the second
+  correcta: true
+  porque:
+    es: La primera regla ya se sabe.
+    en: The first rule is already known.
+pistas:
+- es: ¿Cuál de las dos reglas podrías escribir ahora mismo?
+  en: Which of the two rules could you write right now?
+explicacion:
+  es: Se aprende lo que no se sabe escribir ([[aprendizaje-automatico|aprendizaje automático]]).
+  en: You learn what you cannot write down ([[aprendizaje-automatico|machine learning]]).

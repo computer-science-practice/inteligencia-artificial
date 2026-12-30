@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entrenamiento-y-prueba
+enunciado:
+  es: ¿Para qué sirven los datos de **validación**?
+  en: What is the **validation** data for?
+opciones:
+- texto:
+    es: Para elegir entre varios modelos
+    en: To choose between several models
+  correcta: true
+  porque:
+    es: Y sus opciones.
+    en: And their options.
+- texto:
+    es: Para ajustar cada modelo
+    en: To fit each model
+  porque:
+    es: Eso es el entrenamiento.
+    en: That is training.
+- texto:
+    es: Para publicar la nota final
+    en: To publish the final mark
+  porque:
+    es: Eso es la prueba.
+    en: That is the test.
+- texto:
+    es: Para corregir las etiquetas
+    en: To correct the labels
+  porque:
+    es: No cambian los datos.
+    en: They do not change the data.
+explicacion:
+  es: Ajustar, elegir y medir usan datos distintos ([[entrenamiento-y-prueba|validación]]).
+  en: Fitting, choosing and measuring use different data ([[entrenamiento-y-prueba|validation]]).

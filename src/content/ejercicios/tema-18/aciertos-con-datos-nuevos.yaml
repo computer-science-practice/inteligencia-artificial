@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- sobreajuste
+- entrenamiento-y-prueba
+enunciado:
+  es: Un modelo guarda los $1000$ ejemplos en una tabla. Si le preguntan por uno que tiene, responde bien;
+    si no, contesta al azar entre $4$ clases. ¿Qué porcentaje acierta en entrenamiento? ¿Y, más o menos,
+    con casos nuevos que no estén en la tabla?
+  en: A model keeps the $1000$ examples in a table. If asked about one it has, it answers correctly; if
+    not, it answers at random among $4$ classes. What percentage does it get right in training? And, roughly,
+    with new cases that are not in the table?
+casillas:
+- nombre:
+    es: entrenamiento
+    en: training
+  respuesta: 100
+- nombre:
+    es: nuevos
+    en: new
+  respuesta: 25
+pistas:
+- es: Los de entrenamiento están todos en la tabla.
+  en: The training ones are all in the table.
+explicacion:
+  es: 'Es el sobreajuste llevado al extremo: recordar no es aprender ([[sobreajuste|sobreajuste]]).'
+  en: 'It is overfitting taken to the extreme: remembering is not learning ([[sobreajuste|overfitting]]).'

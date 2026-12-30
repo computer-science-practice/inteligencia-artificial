@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clasificacion-y-regresion
+enunciado:
+  es: Adivinar el **precio** de un piso a partir de sus metros y su barrio, con miles de ventas anteriores,
+    es un problema de…
+  en: Guessing the **price** of a flat from its size and its district, with thousands of previous sales,
+    is a problem of…
+opciones:
+- texto:
+    es: clasificación
+    en: classification
+  porque:
+    es: El precio no es una clase.
+    en: The price is not a class.
+- texto:
+    es: refuerzo
+    en: reinforcement
+  porque:
+    es: No hay acciones ni premios.
+    en: There are no actions or rewards.
+- texto:
+    es: regresión
+    en: regression
+  correcta: true
+  porque:
+    es: La etiqueta es una cantidad.
+    en: The label is an amount.
+- texto:
+    es: agrupamiento
+    en: grouping
+  porque:
+    es: Sí hay etiquetas.
+    en: There are labels.
+explicacion:
+  es: Se adivina un número ([[clasificacion-y-regresion|regresión]]).
+  en: A number is guessed ([[clasificacion-y-regresion|regression]]).

@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- validacion-cruzada
+enunciado:
+  es: Entrenar un modelo tarda $3$ minutos. Hay $200$ ejemplos. ¿Cuántos minutos tarda una validación
+    cruzada con $k = 5$? ¿Y dejando fuera un solo ejemplo cada vez? (Cuenta solo entrenar, siempre $3$
+    minutos).
+  en: Training a model takes $3$ minutes. There are $200$ examples. How many minutes does a cross-validation
+    with $k = 5$ take? And leaving out just one example each time? (Count only training, always $3$ minutes).
+casillas:
+- nombre:
+    es: con 5
+    en: with 5
+  respuesta: 15
+- nombre:
+    es: dejando uno
+    en: leaving one
+  respuesta: 600
+pistas:
+- es: Se entrena una vez por grupo.
+  en: You train once per group.
+explicacion:
+  es: '$5 · 3 = 15$ y $200 · 3 = 600$ minutos, diez horas: por eso se suele usar $5$ o $10$ ([[validacion-cruzada|validación
+    cruzada]]).'
+  en: '$5 · 3 = 15$ and $200 · 3 = 600$ minutes, ten hours: that is why $5$ or $10$ is usually used ([[validacion-cruzada|cross-validation]]).'

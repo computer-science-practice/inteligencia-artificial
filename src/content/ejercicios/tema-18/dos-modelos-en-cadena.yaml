@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- precision-y-sensibilidad
+- matriz-de-confusion
+enunciado:
+  es: 'De $1000$ mensajes, $100$ son peligrosos. Un primer filtro rápido marca $90$ de los peligrosos
+    y $180$ de los buenos. Un segundo filtro mira solo los marcados: se queda con $81$ de los peligrosos
+    y $9$ de los buenos. ¿Cuáles son la precisión y la sensibilidad del conjunto?'
+  en: 'Of $1000$ messages, $100$ are dangerous. A first, quick filter marks $90$ of the dangerous ones
+    and $180$ of the good ones. A second filter looks only at the marked ones: it keeps $81$ of the dangerous
+    ones and $9$ of the good ones. What are the precision and the recall of the whole?'
+casillas:
+- nombre:
+    es: precisión
+    en: precision
+  respuesta: 0.9
+- nombre:
+    es: sensibilidad
+    en: recall
+  respuesta: 0.81
+pistas:
+- es: La sensibilidad se mide sobre los $100$ peligrosos, no sobre los $90$.
+  en: Recall is measured over the $100$ dangerous ones, not over the $90$.
+explicacion:
+  es: $\frac{81}{90} = 0{,}9$ y $\frac{81}{100} = 0{,}81$. Lo que pierde el primer filtro ya no se recupera
+    ([[precision-y-sensibilidad|sensibilidad]]).
+  en: $\frac{81}{90} = 0{,}9$ and $\frac{81}{100} = 0{,}81$. What the first filter loses is never recovered
+    ([[precision-y-sensibilidad|recall]]).

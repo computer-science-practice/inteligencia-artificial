@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sobreajuste
+enunciado:
+  es: Los errores de validación de cuatro modelos, del más simple al más complicado, son $30 \%$, $18
+    \%$, $21 \%$ y $33 \%$. ¿Cuál se elige?
+  en: The validation errors of four models, from the simplest to the most complicated, are $30 \%$, $18
+    \%$, $21 \%$ and $33 \%$. Which one is chosen?
+opciones:
+- texto:
+    es: El segundo
+    en: The second
+  correcta: true
+  porque:
+    es: Es el de menor error de validación.
+    en: It has the lowest validation error.
+- texto:
+    es: El cuarto
+    en: The fourth
+  porque:
+    es: Es el que peor va.
+    en: It is the one that does worst.
+- texto:
+    es: El tercero
+    en: The third
+  porque:
+    es: Ya empieza a sobreajustar.
+    en: It is already starting to overfit.
+- texto:
+    es: El primero
+    en: The first
+  porque:
+    es: Le falta modelo.
+    en: It is too simple.
+explicacion:
+  es: A partir del segundo, complicarlo empeora ([[sobreajuste|sobreajuste]]).
+  en: From the second one on, making it more complicated makes it worse ([[sobreajuste|overfitting]]).

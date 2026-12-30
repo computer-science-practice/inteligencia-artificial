@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-aprendizaje
+enunciado:
+  es: Un coche simulado prueba maniobras. Gana puntos si aparca y los pierde si choca. ¿Qué tipo de aprendizaje
+    es?
+  en: A simulated car tries out manoeuvres. It gains points if it parks and loses them if it crashes.
+    What type of learning is it?
+opciones:
+- texto:
+    es: No supervisado
+    en: Unsupervised
+  porque:
+    es: No agrupa datos.
+    en: It does not group data.
+- texto:
+    es: Por refuerzo
+    en: Reinforcement
+  correcta: true
+  porque:
+    es: Actúa y recibe premios.
+    en: It acts and receives rewards.
+- texto:
+    es: Clasificación
+    en: Classification
+  porque:
+    es: No pone etiquetas.
+    en: It does not give labels.
+- texto:
+    es: Supervisado
+    en: Supervised
+  porque:
+    es: Nadie le dice la maniobra buena.
+    en: Nobody tells it the right manoeuvre.
+explicacion:
+  es: Aprende de las consecuencias ([[tipos-de-aprendizaje|tipos de aprendizaje]]).
+  en: It learns from the consequences ([[tipos-de-aprendizaje|types of learning]]).

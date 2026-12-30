@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- precision-y-sensibilidad
+enunciado:
+  es: Un modelo tiene F1 $0{,}6$ y precisión $0{,}5$. ¿Cuál es su sensibilidad?
+  en: A model has F1 $0{,}6$ and precision $0{,}5$. What is its recall?
+casillas:
+- respuesta: 0.75
+pistas:
+- es: Llama $s$ a la sensibilidad y despeja en $\frac{2 · 0{,}5 · s}{0{,}5 + s} = 0{,}6$.
+  en: Call the recall $s$ and solve $\frac{2 · 0{,}5 · s}{0{,}5 + s} = 0{,}6$.
+explicacion:
+  es: $s = 0{,}3 + 0{,}6s$, así que $0{,}4s = 0{,}3$ y $s = 0{,}75$ ([[precision-y-sensibilidad|F1]]).
+  en: $s = 0{,}3 + 0{,}6s$, so $0{,}4s = 0{,}3$ and $s = 0{,}75$ ([[precision-y-sensibilidad|F1]]).

@@ -1,0 +1,53 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- matriz-de-confusion
+- exactitud
+enunciado:
+  es: 'Un modelo separa plátanos, peras y kiwis:
+
+
+    |  | dijo plátano | dijo pera | dijo kiwi |
+
+    |---|---|---|---|
+
+    | **plátano** | $18$ | $2$ | $0$ |
+
+    | **pera** | $3$ | $12$ | $5$ |
+
+    | **kiwi** | $1$ | $4$ | $15$ |
+
+
+    ¿Cuál es la exactitud? ¿Y la sensibilidad para las **peras**?'
+  en: 'A model sorts bananas, pears and kiwis:
+
+
+    |  | said banana | said pear | said kiwi |
+
+    |---|---|---|---|
+
+    | **banana** | $18$ | $2$ | $0$ |
+
+    | **pear** | $3$ | $12$ | $5$ |
+
+    | **kiwi** | $1$ | $4$ | $15$ |
+
+
+    What is the accuracy? And the recall for **pears**?'
+casillas:
+- nombre:
+    es: exactitud
+    en: accuracy
+  respuesta: 0.75
+- nombre:
+    es: sensibilidad
+    en: recall
+  respuesta: 0.6
+pistas:
+- es: Los aciertos están en la diagonal. Las peras de verdad son una fila.
+  en: The right answers are on the diagonal. The real pears are a row.
+explicacion:
+  es: '$\frac{45}{60} = 0{,}75$ y $\frac{12}{20} = 0{,}6$: las peras son lo que peor reconoce ([[matriz-de-confusion|matriz
+    de confusión]]).'
+  en: '$\frac{45}{60} = 0{,}75$ and $\frac{12}{20} = 0{,}6$: pears are what it recognises worst ([[matriz-de-confusion|confusion
+    matrix]]).'

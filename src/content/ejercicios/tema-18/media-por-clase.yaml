@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- exactitud
+- matriz-de-confusion
+enunciado:
+  es: Un modelo separa tornillos ($180$) y tuercas ($20$). Acierta $171$ tornillos y $10$ tuercas. ¿Cuál
+    es la exactitud? ¿Y la **media de las sensibilidades** de las dos clases?
+  en: A model sorts screws ($180$) and nuts ($20$). It gets $171$ screws and $10$ nuts right. What is
+    the accuracy? And the **average of the recalls** of the two classes?
+casillas:
+- nombre:
+    es: exactitud
+    en: accuracy
+  respuesta: 0.905
+- nombre:
+    es: media
+    en: average
+  respuesta: 0.725
+pistas:
+- es: Calcula por separado qué parte de cada clase acierta.
+  en: Work out separately what share of each class it gets right.
+explicacion:
+  es: '$\frac{181}{200} = 0{,}905$ y $\frac{0{,}95 + 0{,}5}{2} = 0{,}725$: la segunda deja ver que las
+    tuercas van mal ([[exactitud|exactitud]]).'
+  en: '$\frac{181}{200} = 0{,}905$ and $\frac{0{,}95 + 0{,}5}{2} = 0{,}725$: the second one shows that
+    nuts do badly ([[exactitud|accuracy]]).'

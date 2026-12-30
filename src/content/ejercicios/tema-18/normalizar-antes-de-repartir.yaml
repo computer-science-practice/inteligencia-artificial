@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- entrenamiento-y-prueba
+enunciado:
+  es: Se calcula la media de **todos** los datos, se resta a cada ejemplo y después se reparten en entrenamiento
+    y prueba. ¿Hay algún problema?
+  en: The average of **all** the data is worked out, subtracted from each example and then the data is
+    split into training and test. Is there a problem?
+opciones:
+- texto:
+    es: 'No: solo sería un problema si se hiciera después de repartir'
+    en: 'No: it would only be a problem if done after splitting'
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: 'No: la media no es la etiqueta, y no puede contar nada'
+    en: 'No: the average is not the label, and cannot give anything away'
+  porque:
+    es: Es poca información, pero se cuela.
+    en: It is little information, but it leaks in.
+- texto:
+    es: 'Sí: restar la media borra lo que distingue a los ejemplos'
+    en: 'Yes: subtracting the average erases what tells the examples apart'
+  porque:
+    es: Las diferencias no cambian.
+    en: The differences do not change.
+- texto:
+    es: 'Sí: la media lleva información de los datos de prueba'
+    en: 'Yes: the average carries information from the test data'
+  correcta: true
+  porque:
+    es: Se calcula solo con los de entrenamiento.
+    en: It is worked out only with the training data.
+pistas:
+- es: Todo lo que se **calcula** con los datos forma parte del entrenamiento.
+  en: Everything **worked out** from the data is part of the training.
+explicacion:
+  es: A la prueba se le resta la media del entrenamiento ([[entrenamiento-y-prueba|entrenamiento y prueba]]).
+  en: The training average is what gets subtracted from the test data ([[entrenamiento-y-prueba|training
+    and test]]).

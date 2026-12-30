@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- entrenamiento-y-prueba
+enunciado:
+  es: Hay $800$ ejemplos. Se reparten en $60 \%$ para entrenar, $20 \%$ para validar y $20 \%$ para probar.
+    ¿Cuántos son para entrenar?
+  en: There are $800$ examples. They are split into $60 \%$ for training, $20 \%$ for validation and $20
+    \%$ for testing. How many are for training?
+casillas:
+- respuesta: 480
+explicacion:
+  es: $800 · 0{,}6 = 480$; los otros dos grupos tienen $160$ cada uno ([[entrenamiento-y-prueba|reparto]]).
+  en: $800 · 0{,}6 = 480$; the other two groups have $160$ each ([[entrenamiento-y-prueba|split]]).

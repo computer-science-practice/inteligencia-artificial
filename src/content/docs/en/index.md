@@ -62,7 +62,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Learning from data
 
-18. Types of learning and how to evaluate them
+18. [Types of learning and how to evaluate them](temario/tema-18/) · [summary](resumen/tema-18/) · [exercises](ejercicios/tema-18/) · [exam](ejercicios/tema-18/examen/)
 19. Nearest neighbours and decision trees
 20. The perceptron and support vector machines
 21. Neural networks and deep learning

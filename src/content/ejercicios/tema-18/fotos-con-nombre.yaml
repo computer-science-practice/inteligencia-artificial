@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-aprendizaje
+enunciado:
+  es: Un programa aprende a reconocer flores con $5000$ fotos, cada una con el nombre de su flor. ¿Qué
+    tipo de aprendizaje es?
+  en: A program learns to recognise flowers with $5000$ photos, each with the name of its flower. What
+    type of learning is it?
+opciones:
+- texto:
+    es: No es aprendizaje
+    en: It is not learning
+  porque:
+    es: Ajusta un modelo a unos datos.
+    en: It fits a model to some data.
+- texto:
+    es: Supervisado
+    en: Supervised
+  correcta: true
+  porque:
+    es: El nombre es la etiqueta.
+    en: The name is the label.
+- texto:
+    es: Por refuerzo
+    en: Reinforcement
+  porque:
+    es: No actúa ni recibe premios.
+    en: It does not act or receive rewards.
+- texto:
+    es: No supervisado
+    en: Unsupervised
+  porque:
+    es: Sería sin los nombres.
+    en: That would be without the names.
+explicacion:
+  es: Cada ejemplo lleva la respuesta ([[tipos-de-aprendizaje|tipos de aprendizaje]]).
+  en: Each example comes with the answer ([[tipos-de-aprendizaje|types of learning]]).

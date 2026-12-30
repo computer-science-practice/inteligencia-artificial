@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- errores-de-regresion
+enunciado:
+  es: Un modelo dijo $20$ y $35$ grados. Fueron $22$ y $30$. ¿Cuál es el error absoluto medio?
+  en: A model said $20$ and $35$ degrees. They were $22$ and $30$. What is the mean absolute error?
+casillas:
+- respuesta: 3.5
+explicacion:
+  es: 'Los fallos son $2$ y $5$: $\frac{2 + 5}{2} = 3{,}5$ grados ([[errores-de-regresion|errores]]).'
+  en: 'The errors are $2$ and $5$: $\frac{2 + 5}{2} = 3{,}5$ degrees ([[errores-de-regresion|errors]]).'

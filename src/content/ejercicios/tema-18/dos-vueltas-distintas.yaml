@@ -1,0 +1,64 @@
+tipo: test
+dificultad: alta
+conceptos:
+- validacion-cruzada
+enunciado:
+  es: 'Dos modelos, en las mismas cinco vueltas de una validación cruzada:
+
+
+    | vuelta | 1 | 2 | 3 | 4 | 5 |
+
+    |---|---|---|---|---|---|
+
+    | A | $90$ | $70$ | $88$ | $72$ | $80$ |
+
+    | B | $82$ | $80$ | $81$ | $79$ | $78$ |
+
+
+    ¿Qué se puede decir (en porcentaje de aciertos)?'
+  en: 'Two models, in the same five rounds of a cross-validation:
+
+
+    | round | 1 | 2 | 3 | 4 | 5 |
+
+    |---|---|---|---|---|---|
+
+    | A | $90$ | $70$ | $88$ | $72$ | $80$ |
+
+    | B | $82$ | $80$ | $81$ | $79$ | $78$ |
+
+
+    What can be said (as a percentage of right answers)?'
+opciones:
+- texto:
+    es: B es mejor, porque su media es más alta
+    en: B is better, because its average is higher
+  porque:
+    es: Son iguales.
+    en: They are equal.
+- texto:
+    es: Tienen la misma media, y B es más regular
+    en: They have the same average, and B is steadier
+  correcta: true
+  porque:
+    es: Las dos medias son $80$.
+    en: Both averages are $80$.
+- texto:
+    es: 'No se pueden comparar: habría que usar otra $k$'
+    en: 'They cannot be compared: another $k$ would be needed'
+  porque:
+    es: Son las mismas vueltas.
+    en: They are the same rounds.
+- texto:
+    es: A es mejor, porque tiene la vuelta más alta
+    en: A is better, because it has the highest round
+  porque:
+    es: También la más baja.
+    en: It also has the lowest.
+pistas:
+- es: Calcula las dos medias y mira cuánto cambia cada uno.
+  en: Work out both averages and look at how much each one changes.
+explicacion:
+  es: Con la misma media, suele interesar el que depende menos de los datos que le toquen ([[validacion-cruzada|validación
+    cruzada]]).
+  en: With the same average, the one that depends less on the data it gets is usually better ([[validacion-cruzada|cross-validation]]).

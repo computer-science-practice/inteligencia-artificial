@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- precision-y-sensibilidad
+enunciado:
+  es: Un taller puede revisar $60$ coches al día. El modelo avisa con precisión $0{,}4$ y sensibilidad
+    $0{,}75$, y cada día llegan $40$ coches averiados. ¿Cuántos avisos da al día? ¿Cuántas revisiones
+    sobran o faltan (en número, sin signo)?
+  en: A garage can check $60$ cars a day. The model gives warnings with precision $0{,}4$ and recall $0{,}75$,
+    and $40$ faulty cars arrive each day. How many warnings does it give per day? How many checks are
+    left over or missing (as a number, without a sign)?
+casillas:
+- nombre:
+    es: avisos
+    en: warnings
+  respuesta: 75
+- nombre:
+    es: diferencia
+    en: difference
+  respuesta: 15
+pistas:
+- es: Con la sensibilidad salen las averías que encuentra; con la precisión, los avisos.
+  en: Recall gives you the faults it finds; precision, the warnings.
+explicacion:
+  es: 'Encuentra $40 · 0{,}75 = 30$, y avisa $\frac{30}{0{,}4} = 75$ veces: faltan $15$ revisiones ([[precision-y-sensibilidad|precisión
+    y sensibilidad]]).'
+  en: 'It finds $40 · 0{,}75 = 30$, and gives $\frac{30}{0{,}4} = 75$ warnings: $15$ checks are missing
+    ([[precision-y-sensibilidad|precision and recall]]).'

@@ -39,7 +39,7 @@ A full explanation of each topic in the subject.
 
 ## Learning from data
 
-18. Types of learning and how to evaluate them
+18. [Types of learning and how to evaluate them](tema-18/)
 19. Nearest neighbours and decision trees
 20. The perceptron and support vector machines
 21. Neural networks and deep learning

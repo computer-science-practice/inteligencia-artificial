@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz-de-confusion
+enunciado:
+  es: Un detector de humo busca fuegos. ¿Qué es un **falso negativo**?
+  en: A smoke detector looks for fires. What is a **false negative**?
+opciones:
+- texto:
+    es: No hay fuego ni suena
+    en: There is no fire and it does not go off
+  porque:
+    es: Es un verdadero negativo.
+    en: That is a true negative.
+- texto:
+    es: Hay fuego y no suena
+    en: There is a fire and it does not go off
+  correcta: true
+  porque:
+    es: Dijo "no", y se equivocó.
+    en: It said "no", and was wrong.
+- texto:
+    es: Suena y no hay fuego
+    en: It goes off and there is no fire
+  porque:
+    es: Es un falso positivo.
+    en: That is a false positive.
+- texto:
+    es: Hay fuego y suena
+    en: There is a fire and it goes off
+  porque:
+    es: Es un verdadero positivo.
+    en: That is a true positive.
+explicacion:
+  es: '"Negativo" es lo que dijo; "falso", que se equivocó ([[matriz-de-confusion|matriz de confusión]]).'
+  en: '"Negative" is what it said; "false", that it was wrong ([[matriz-de-confusion|confusion matrix]]).'

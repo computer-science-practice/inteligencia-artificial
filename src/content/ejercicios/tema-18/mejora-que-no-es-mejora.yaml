@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- exactitud
+- entrenamiento-y-prueba
+enunciado:
+  es: Con $50$ casos de prueba, el modelo nuevo acierta $41$ y el viejo, $40$. El equipo quiere cambiarlo
+    porque "sube un $2 \%$". ¿Qué le dirías?
+  en: With $50$ test cases, the new model gets $41$ right and the old one, $40$. The team wants to switch
+    because "it goes up $2 \%$". What would you tell them?
+opciones:
+- texto:
+    es: Que elijan otra prueba en la que el modelo nuevo gane por más
+    en: Choose another test where the new model wins by more
+  porque:
+    es: Eso es buscar la respuesta que se quiere.
+    en: That is looking for the answer you want.
+- texto:
+    es: 'Es un solo caso: hace falta probar con muchos más'
+    en: 'It is a single case: it has to be tested with many more'
+  correcta: true
+  porque:
+    es: Puede ser suerte.
+    en: It may be luck.
+- texto:
+    es: 'Que no cambien: el modelo viejo siempre es más seguro que el nuevo'
+    en: 'Do not switch: the old model is always safer than the new one'
+  porque:
+    es: No hay motivo para eso.
+    en: There is no reason for that.
+- texto:
+    es: 'Que cambien: cualquier mejora en la prueba es una mejora real'
+    en: 'Switch: any improvement in the test is a real improvement'
+  porque:
+    es: Con otros $50$ casos podría salir al revés.
+    en: With another $50$ cases it could be the other way round.
+pistas:
+- es: ¿A cuántos ejemplos equivale ese $2 \%$?
+  en: How many examples does that $2 \%$ amount to?
+explicacion:
+  es: Cuanto menor es la prueba, más pesa la casualidad ([[entrenamiento-y-prueba|prueba]]).
+  en: The smaller the test, the more chance matters ([[entrenamiento-y-prueba|test]]).

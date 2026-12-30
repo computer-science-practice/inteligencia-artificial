@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz-de-confusion
+enunciado:
+  es: Un arco de seguridad busca objetos de metal. Pita con una persona que no lleva ninguno. ¿Qué es?
+  en: A security gate looks for metal objects. It beeps with a person who is not carrying any. What is
+    it?
+opciones:
+- texto:
+    es: Un falso positivo
+    en: A false positive
+  correcta: true
+  porque:
+    es: Dijo "sí", y no era.
+    en: It said "yes", and it was not.
+- texto:
+    es: Un falso negativo
+    en: A false negative
+  porque:
+    es: Sería no pitar con metal.
+    en: That would be not beeping with metal.
+- texto:
+    es: Un verdadero positivo
+    en: A true positive
+  porque:
+    es: No había metal.
+    en: There was no metal.
+- texto:
+    es: Un verdadero negativo
+    en: A true negative
+  porque:
+    es: Sería no pitar.
+    en: That would be not beeping.
+explicacion:
+  es: Es una falsa alarma ([[matriz-de-confusion|matriz de confusión]]).
+  en: It is a false alarm ([[matriz-de-confusion|confusion matrix]]).

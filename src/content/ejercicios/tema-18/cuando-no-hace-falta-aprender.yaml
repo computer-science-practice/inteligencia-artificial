@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- aprendizaje-automatico
+enunciado:
+  es: ¿Para cuál de estas tareas **no** hace falta aprendizaje automático?
+  en: For which of these tasks is machine learning **not** needed?
+opciones:
+- texto:
+    es: Recomendar canciones según lo que ha escuchado alguien
+    en: Recommending songs according to what someone has listened to
+  porque:
+    es: Es distinta para cada persona.
+    en: It is different for each person.
+- texto:
+    es: Reconocer la letra de alguien en una nota escrita a mano
+    en: Recognising someone's writing in a handwritten note
+  porque:
+    es: Nadie sabe escribir esa regla.
+    en: Nobody can write that rule.
+- texto:
+    es: Pasar una temperatura de grados centígrados a Fahrenheit
+    en: Converting a temperature from Celsius to Fahrenheit
+  correcta: true
+  porque:
+    es: La regla se conoce.
+    en: The rule is known.
+- texto:
+    es: Avisar de compras con tarjeta que parezcan sospechosas
+    en: Warning of card purchases that look suspicious
+  porque:
+    es: La regla cambia cada poco.
+    en: The rule changes often.
+explicacion:
+  es: Si la regla se sabe, se escribe ([[aprendizaje-automatico|aprendizaje automático]]).
+  en: If the rule is known, you write it ([[aprendizaje-automatico|machine learning]]).

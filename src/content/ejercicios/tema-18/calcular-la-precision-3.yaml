@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- precision-y-sensibilidad
+enunciado:
+  es: Un filtro ha marcado $35$ mensajes como basura. De ellos, $14$ lo eran y $21$ no. ¿Cuál es su **precisión**?
+  en: A filter has marked $35$ messages as junk. Of them, $14$ were and $21$ were not. What is its **precision**?
+casillas:
+- respuesta: 0.4
+explicacion:
+  es: 'De los marcados, los que lo eran: $\frac{14}{35} = 0{,}4$ ([[precision-y-sensibilidad|precisión]]).'
+  en: 'Of those marked, the ones that were: $\frac{14}{35} = 0{,}4$ ([[precision-y-sensibilidad|precision]]).'

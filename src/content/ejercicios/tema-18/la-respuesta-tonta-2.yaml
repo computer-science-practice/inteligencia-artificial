@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- exactitud
+- precision-y-sensibilidad
+enunciado:
+  es: De 400 facturas, 12 son falsas. Un programa dice siempre "buena". ¿Qué exactitud tiene? ¿Y qué sensibilidad,
+    si se buscan las falsas?
+  en: Of 400 invoices, 12 are fake. A program always says "good". What is its accuracy? And its recall,
+    if the fake ones are what is being looked for?
+casillas:
+- nombre:
+    es: exactitud
+    en: accuracy
+  respuesta: 0.97
+- nombre:
+    es: sensibilidad
+    en: recall
+  respuesta: 0
+pistas:
+- es: No encuentra ninguna de las falsas.
+  en: It finds none of the fake ones.
+explicacion:
+  es: '$\frac{388}{400} = 0{,}97$ y $\frac{0}{12} = 0$: mucha exactitud y ninguna utilidad ([[exactitud|exactitud]]).'
+  en: '$\frac{388}{400} = 0{,}97$ and $\frac{0}{12} = 0$: high accuracy and no use at all ([[exactitud|accuracy]]).'

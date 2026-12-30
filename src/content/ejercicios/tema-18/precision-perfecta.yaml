@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- precision-y-sensibilidad
+enunciado:
+  es: Un modelo que busca $50$ billetes falsos avisa **una sola vez**, y acierta. ¿Cuánto valen su precisión
+    y su sensibilidad?
+  en: A model that looks for $50$ fake banknotes gives a warning **only once**, and is right. What are
+    its precision and its recall?
+casillas:
+- nombre:
+    es: precisión
+    en: precision
+  respuesta: 1
+- nombre:
+    es: sensibilidad
+    en: recall
+  respuesta: 0.02
+pistas:
+- es: En la precisión se divide entre los avisos; en la sensibilidad, entre los billetes falsos.
+  en: Precision divides by the warnings; recall, by the fake banknotes.
+explicacion:
+  es: '$\frac{1}{1} = 1$ y $\frac{1}{50} = 0{,}02$: por separado, cada una se puede engañar ([[precision-y-sensibilidad|precisión
+    y sensibilidad]]).'
+  en: '$\frac{1}{1} = 1$ and $\frac{1}{50} = 0{,}02$: on its own, each one can be fooled ([[precision-y-sensibilidad|precision
+    and recall]]).'

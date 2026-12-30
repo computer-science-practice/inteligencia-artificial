@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrenamiento-y-prueba
+enunciado:
+  es: 'Un equipo prueba $50$ modelos con los datos de prueba, se queda con el mejor y publica su resultado:
+    $94 \%$. ¿Qué cabe esperar con datos nuevos?'
+  en: 'A team tries $50$ models on the test data, keeps the best one and publishes its result: $94 \%$.
+    What can be expected with new data?'
+opciones:
+- texto:
+    es: El mismo $94 \%$, porque es la prueba
+    en: The same $94 \%$, because it is the test
+  porque:
+    es: Se ha usado para elegir.
+    en: It was used to choose.
+- texto:
+    es: El promedio de los cincuenta modelos
+    en: The average of the fifty models
+  porque:
+    es: No es lo que se usará.
+    en: That is not what will be used.
+- texto:
+    es: Más del $94 \%$, porque es el mejor
+    en: More than $94 \%$, because it is the best
+  porque:
+    es: No hay motivo para que mejore.
+    en: There is no reason for it to improve.
+- texto:
+    es: Probablemente algo menos del $94 \%$
+    en: Probably somewhat less than $94 \%$
+  correcta: true
+  porque:
+    es: En parte, ganó por suerte.
+    en: In part, it won by luck.
+pistas:
+- es: El mejor de cincuenta también es el que más suerte ha tenido.
+  en: The best of fifty is also the one that has been luckiest.
+explicacion:
+  es: Para elegir está la validación; la prueba, para el final ([[entrenamiento-y-prueba|validación]]).
+  en: Validation is for choosing; the test, for the end ([[entrenamiento-y-prueba|validation]]).

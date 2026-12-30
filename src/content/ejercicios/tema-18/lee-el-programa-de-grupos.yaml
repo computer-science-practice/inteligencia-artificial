@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- validacion-cruzada
+enunciado:
+  es: ¿Qué está **mal** en esta validación cruzada?
+  en: What is **wrong** with this cross-validation?
+figura:
+  codigo:
+    es: "notas = []\nfor grupo in range(5):\n    valida = datos[grupo::5]\n    modelo = aprende(datos)\n\
+      \    notas.append(mide(modelo, valida))\nprint(sum(notas) / 5)"
+    en: "marks = []\nfor fold in range(5):\n    held = data[fold::5]\n    model = learn(data)\n    marks.append(measure(model,\
+      \ held))\nprint(sum(marks) / 5)"
+opciones:
+- texto:
+    es: Divide entre $5$ y tendría que dividir entre los datos
+    en: It divides by $5$ and should divide by the data
+  porque:
+    es: Es la media de cinco notas.
+    en: It is the average of five marks.
+- texto:
+    es: Entrena cinco veces, y con una sola habría bastado
+    en: It trains five times, and once would have been enough
+  porque:
+    es: Hay que entrenar una vez por grupo.
+    en: You have to train once per group.
+- texto:
+    es: 'Los grupos se solapan: hay datos que se validan dos veces'
+    en: 'The groups overlap: some data is validated twice'
+  porque:
+    es: Cada uno empieza en un sitio y va de $5$ en $5$.
+    en: Each starts at a different place and goes in steps of $5$.
+- texto:
+    es: Aprende con todos los datos, también con los que valida
+    en: It learns from all the data, including the data used for validation
+  correcta: true
+  porque:
+    es: Falta quitar el grupo antes de aprender.
+    en: The group has to be removed before learning.
+pistas:
+- es: Mira con qué se llama a la función que aprende.
+  en: Look at what the learning function is called with.
+explicacion:
+  es: El resultado saldría demasiado bueno ([[validacion-cruzada|validación cruzada]]).
+  en: The result would come out too good ([[validacion-cruzada|cross-validation]]).

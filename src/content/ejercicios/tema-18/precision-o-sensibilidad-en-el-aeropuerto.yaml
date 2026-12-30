@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- precision-y-sensibilidad
+enunciado:
+  es: Un aeropuerto revisa a mano las maletas que marca una máquina. Se quiere que **no se escape ninguna**
+    peligrosa, aunque haya que abrir de más. ¿Qué medida manda?
+  en: An airport checks by hand the suitcases marked by a machine. It wants **no dangerous one to slip
+    through**, even if too many are opened. Which measure comes first?
+opciones:
+- texto:
+    es: La precisión
+    en: Precision
+  porque:
+    es: Mira las que se abren de más.
+    en: It looks at those opened unnecessarily.
+- texto:
+    es: El error absoluto medio
+    en: The mean absolute error
+  porque:
+    es: Es de regresión.
+    en: That is for regression.
+- texto:
+    es: La exactitud
+    en: Accuracy
+  porque:
+    es: Casi todas las maletas son normales.
+    en: Almost all suitcases are normal.
+- texto:
+    es: La sensibilidad
+    en: Recall
+  correcta: true
+  porque:
+    es: Cuántas de las peligrosas se encuentran.
+    en: How many of the dangerous ones are found.
+pistas:
+- es: '¿Qué error sale caro: abrir de más o dejar pasar una?'
+  en: 'Which error is expensive: opening too many or letting one through?'
+explicacion:
+  es: El error caro es el falso negativo ([[precision-y-sensibilidad|sensibilidad]]).
+  en: The expensive error is the false negative ([[precision-y-sensibilidad|recall]]).

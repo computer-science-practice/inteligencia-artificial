@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- validacion-cruzada
+enunciado:
+  es: En una validación cruzada con $k = 10$, ¿cuántas veces se entrena?
+  en: In a cross-validation with $k = 10$, how many times do you train?
+casillas:
+- respuesta: 10
+explicacion:
+  es: Una por grupo ([[validacion-cruzada|validación cruzada]]).
+  en: Once per group ([[validacion-cruzada|cross-validation]]).

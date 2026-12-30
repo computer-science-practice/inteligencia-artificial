@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- validacion-cruzada
+- entrenamiento-y-prueba
+enunciado:
+  es: Hay $500$ ejemplos. Se aparta el $20 \%$ para la prueba, y con el resto se hace validación cruzada
+    con $k = 4$ para elegir entre $6$ modelos. ¿Con cuántos ejemplos se entrena en cada vuelta? ¿Cuántas
+    veces se entrena para elegir?
+  en: There are $500$ examples. $20 \%$ is set aside for the test, and with the rest cross-validation
+    is done with $k = 4$ to choose among $6$ models. How many examples are used for training in each round?
+    How many trainings are done to choose?
+casillas:
+- nombre:
+    es: ejemplos
+    en: examples
+  respuesta: 300
+- nombre:
+    es: veces
+    en: times
+  respuesta: 24
+pistas:
+- es: La prueba se aparta antes y no entra en las vueltas.
+  en: The test is set aside first and does not take part in the rounds.
+explicacion:
+  es: '$400$ para las vueltas, en grupos de $100$: se aprende con $300$. Son $6 · 4 = 24$ entrenamientos,
+    y después uno más con el elegido y los $400$ ([[validacion-cruzada|validación cruzada]]).'
+  en: '$400$ for the rounds, in groups of $100$: $300$ are used to learn. That is $6 · 4 = 24$ trainings,
+    and then one more with the chosen one and all $400$ ([[validacion-cruzada|cross-validation]]).'

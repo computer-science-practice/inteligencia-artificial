@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrenamiento-y-prueba
+enunciado:
+  es: Se quiere adivinar la venta de helados de la **semana que viene** con los datos de tres años. ¿Cómo
+    se reparten?
+  en: The aim is to guess the ice cream sales of **next week** with three years of data. How is the data
+    split?
+opciones:
+- texto:
+    es: Se entrena con lo antiguo y se prueba con lo más reciente
+    en: Train with the old data and test with the most recent
+  correcta: true
+  porque:
+    es: Es como se va a usar.
+    en: That is how it will be used.
+- texto:
+    es: Se entrena con lo reciente y se prueba con lo más antiguo
+    en: Train with the recent data and test with the oldest
+  porque:
+    es: Es adivinar el pasado.
+    en: That is guessing the past.
+- texto:
+    es: Se entrena con todo y se prueba con la última semana
+    en: Train with everything and test with the last week
+  porque:
+    es: Esa semana ya la habría visto.
+    en: It would already have seen that week.
+- texto:
+    es: Al azar, para que cada grupo tenga días de los tres años
+    en: At random, so that each group has days from all three years
+  porque:
+    es: Aprendería de días posteriores a los que adivina.
+    en: It would learn from days after the ones it guesses.
+pistas:
+- es: En la prueba hay que copiar la situación real.
+  en: The test has to copy the real situation.
+explicacion:
+  es: Si se cuela el futuro, el resultado parece mejor de lo que es ([[entrenamiento-y-prueba|reparto]]).
+  en: If the future leaks in, the result looks better than it is ([[entrenamiento-y-prueba|split]]).

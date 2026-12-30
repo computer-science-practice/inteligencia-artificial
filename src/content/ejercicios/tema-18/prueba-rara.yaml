@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precision-y-sensibilidad
+enunciado:
+  es: Una enfermedad la tiene $1$ de cada $1000$ personas. Una prueba tiene sensibilidad $1$, y da positivo
+    por error al $2 \%$ de la gente sana. Se hace a $100 \, 000$ personas. ¿Qué **precisión** tiene, más
+    o menos?
+  en: A disease affects $1$ in every $1000$ people. A test has recall $1$, and gives a false positive
+    for $2 \%$ of healthy people. It is done on $100 \, 000$ people. What is its **precision**, roughly?
+opciones:
+- texto:
+    es: Cerca del $98 \%$
+    en: Close to $98 \%$
+  porque:
+    es: Es la parte de gente sana que sale bien.
+    en: That is the share of healthy people who come out right.
+- texto:
+    es: Cerca del $5 \%$
+    en: Close to $5 \%$
+  correcta: true
+  porque:
+    es: $100$ positivos buenos y $1998$ falsos.
+    en: $100$ true positives and $1998$ false ones.
+- texto:
+    es: Cerca del $100 \%$
+    en: Close to $100 \%$
+  porque:
+    es: Es la sensibilidad.
+    en: That is the recall.
+- texto:
+    es: Cerca del $50 \%$
+    en: Close to $50 \%$
+  porque:
+    es: Los falsos son casi veinte veces más.
+    en: There are almost twenty times as many false ones.
+pistas:
+- es: Calcula cuánta gente enferma y cuánta sana dan positivo.
+  en: Work out how many ill people and how many healthy people test positive.
+explicacion:
+  es: $\frac{100}{100 + 1998} ≈ 0{,}048$. Con una clase muy rara, los falsos positivos ganan ([[precision-y-sensibilidad|precisión]]).
+  en: $\frac{100}{100 + 1998} ≈ 0{,}048$. With a very rare class, false positives win ([[precision-y-sensibilidad|precision]]).

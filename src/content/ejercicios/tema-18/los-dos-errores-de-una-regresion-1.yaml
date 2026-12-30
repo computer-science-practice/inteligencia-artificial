@@ -1,0 +1,42 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- errores-de-regresion
+enunciado:
+  es: 'Lo que pasó y lo que dijo el modelo:
+
+
+    | **real** | $12$ | $15$ | $9$ | $20$ |
+
+    |---|---|---|---|---|
+
+    | **modelo** | $10$ | $15$ | $12$ | $15$ |
+
+
+    ¿Cuál es el error absoluto medio? ¿Y el error cuadrático medio?'
+  en: 'What happened and what the model said:
+
+
+    | **actual** | $12$ | $15$ | $9$ | $20$ |
+
+    |---|---|---|---|---|
+
+    | **model** | $10$ | $15$ | $12$ | $15$ |
+
+
+    What is the mean absolute error? And the mean squared error?'
+casillas:
+- nombre:
+    es: absoluto
+    en: absolute
+  respuesta: 2.5
+- nombre:
+    es: cuadrático
+    en: squared
+  respuesta: 9.5
+pistas:
+- es: Escribe las distancias; para el segundo, elévalas al cuadrado antes de hacer la media.
+  en: Write down the distances; for the second, square them before taking the average.
+explicacion:
+  es: 'Distancias: 2, 0, 3, 5. Suman 10; sus cuadrados, 38. Se divide entre 4 ([[errores-de-regresion|errores]]).'
+  en: 'Distances: 2, 0, 3, 5. They add up to 10; their squares, to 38. Divide by 4 ([[errores-de-regresion|errors]]).'

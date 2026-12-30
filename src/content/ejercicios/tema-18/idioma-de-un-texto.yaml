@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clasificacion-y-regresion
+enunciado:
+  es: Adivinar en qué **idioma** está un texto, con ejemplos ya marcados, es un problema de…
+  en: Guessing which **language** a text is in, with examples already marked, is a problem of…
+opciones:
+- texto:
+    es: clasificación
+    en: classification
+  correcta: true
+  porque:
+    es: Cada idioma es una clase.
+    en: Each language is a class.
+- texto:
+    es: agrupamiento
+    en: grouping
+  porque:
+    es: Los ejemplos ya están marcados.
+    en: The examples are already marked.
+- texto:
+    es: refuerzo
+    en: reinforcement
+  porque:
+    es: No hay premios.
+    en: There are no rewards.
+- texto:
+    es: regresión
+    en: regression
+  porque:
+    es: Un idioma no es un número.
+    en: A language is not a number.
+explicacion:
+  es: Se elige una clase entre varias ([[clasificacion-y-regresion|clasificación]]).
+  en: One class is chosen among several ([[clasificacion-y-regresion|classification]]).

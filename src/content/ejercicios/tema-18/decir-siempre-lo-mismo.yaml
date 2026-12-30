@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- exactitud
+enunciado:
+  es: De $200$ correos, $30$ son basura. Un programa dice siempre "no es basura". ¿Cuál es su exactitud?
+  en: Of $200$ emails, $30$ are junk. A program always says "it is not junk". What is its accuracy?
+casillas:
+- respuesta: 0.85
+explicacion:
+  es: 'Acierta $170$ de $200$ sin hacer nada: por eso la exactitud puede engañar ([[exactitud|exactitud]]).'
+  en: 'It gets $170$ out of $200$ right without doing anything: that is why accuracy can be misleading
+    ([[exactitud|accuracy]]).'

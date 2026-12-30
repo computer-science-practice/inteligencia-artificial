@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- matriz-de-confusion
+enunciado:
+  es: Un modelo tiene $25$ verdaderos positivos, $4$ falsos negativos, $6$ falsos positivos y $65$ verdaderos
+    negativos. ¿Cuántas veces se ha equivocado?
+  en: A model has $25$ true positives, $4$ false negatives, $6$ false positives and $65$ true negatives.
+    How many times was it wrong?
+casillas:
+- respuesta: 10
+explicacion:
+  es: 'Los falsos: $4 + 6 = 10$ ([[matriz-de-confusion|matriz de confusión]]).'
+  en: 'The false ones: $4 + 6 = 10$ ([[matriz-de-confusion|confusion matrix]]).'

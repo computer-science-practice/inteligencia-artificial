@@ -39,7 +39,7 @@ Explicación completa de cada tema de la asignatura.
 
 ## Aprender de los datos
 
-18. Tipos de aprendizaje y cómo se evalúan
+18. [Tipos de aprendizaje y cómo se evalúan](tema-18/)
 19. Vecinos más cercanos y árboles de decisión
 20. Perceptrón y máquinas de vectores de soporte
 21. Redes neuronales y aprendizaje profundo

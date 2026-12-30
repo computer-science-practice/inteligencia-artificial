@@ -1,0 +1,49 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- precision-y-sensibilidad
+- matriz-de-confusion
+enunciado:
+  es: 'Puntuaciones de ocho casos y lo que eran:
+
+
+    | puntuación | $0{,}95$ | $0{,}8$ | $0{,}7$ | $0{,}6$ | $0{,}5$ | $0{,}3$ | $0{,}2$ | $0{,}1$ |
+
+    |---|---|---|---|---|---|---|---|---|
+
+    | **era** | sí | sí | no | sí | no | no | sí | no |
+
+
+    Se dice "sí" si la puntuación es de al menos el umbral. Un falso negativo cuesta $5$, y un falso positivo,
+    $2$. ¿Qué cuestan los umbrales $0{,}8$, $0{,}6$ y $0{,}2$?'
+  en: 'Scores of eight cases and what they were:
+
+
+    | score | $0{,}95$ | $0{,}8$ | $0{,}7$ | $0{,}6$ | $0{,}5$ | $0{,}3$ | $0{,}2$ | $0{,}1$ |
+
+    |---|---|---|---|---|---|---|---|---|
+
+    | **was** | yes | yes | no | yes | no | no | yes | no |
+
+
+    "Yes" is said if the score is at least the threshold. A false negative costs $5$, and a false positive,
+    $2$. What do the thresholds $0{,}8$, $0{,}6$ and $0{,}2$ cost?'
+columnas:
+- es: 0,8
+  en: '0.8'
+- es: 0,6
+  en: '0.6'
+- es: 0,2
+  en: '0.2'
+filas:
+- - ?10
+  - ?7
+  - ?6
+casillas: num
+pistas:
+- es: Para cada umbral, cuenta los "sí" que quedan por debajo y los "no" que quedan por encima.
+  en: For each threshold, count the "yes" cases left below and the "no" cases left above.
+explicacion:
+  es: $2 · 5$; $1 · 5 + 1 · 2$, y $3 · 2$. Gana el más bajo, porque escaparse es lo caro ([[precision-y-sensibilidad|umbral]]).
+  en: $2 · 5$; $1 · 5 + 1 · 2$, and $3 · 2$. The lowest wins, because missing one is what is expensive
+    ([[precision-y-sensibilidad|threshold]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- precision-y-sensibilidad
+enunciado:
+  es: Un modelo avisa si su puntuación pasa de $0{,}7$. Se baja el umbral a $0{,}5$. ¿Qué **puede** pasar
+    con los falsos negativos y los falsos positivos?
+  en: A model gives a warning if its score is above $0{,}7$. The threshold is lowered to $0{,}5$. What
+    **can** happen to the false negatives and the false positives?
+opciones:
+- texto:
+    es: Los dos se quedan igual, porque el modelo que da las puntuaciones no cambia
+    en: Both stay the same, because the model that gives the scores does not change
+  porque:
+    es: Cambia lo que se dice con ellas.
+    en: What is said with them changes.
+- texto:
+    es: Los falsos negativos suben o siguen igual; los positivos bajan o siguen igual
+    en: False negatives go up or stay the same; false positives go down or stay the same
+  porque:
+    es: Eso es al subir el umbral.
+    en: That is when the threshold is raised.
+- texto:
+    es: Los falsos negativos bajan o siguen igual; los positivos suben o siguen igual
+    en: False negatives go down or stay the same; false positives go up or stay the same
+  correcta: true
+  porque:
+    es: Se dice "sí" más veces.
+    en: It says "yes" more often.
+- texto:
+    es: Los dos bajan siempre, porque el modelo se vuelve más exigente que antes
+    en: Both always go down, because the model becomes stricter than before
+  porque:
+    es: Se vuelve menos exigente.
+    en: It becomes less strict.
+pistas:
+- es: Los casos entre $0{,}5$ y $0{,}7$ pasan de "no" a "sí".
+  en: The cases between $0{,}5$ and $0{,}7$ go from "no" to "yes".
+explicacion:
+  es: La sensibilidad no puede bajar ([[precision-y-sensibilidad|precisión y sensibilidad]]).
+  en: Recall cannot go down ([[precision-y-sensibilidad|precision and recall]]).

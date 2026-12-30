@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- errores-de-regresion
+enunciado:
+  es: 'Dos modelos fallan así en cuatro días. A: $5$, $5$, $5$, $5$. B: $0$, $0$, $0$, $18$. ¿Cuál es
+    mejor según cada error?'
+  en: 'Two models have these errors over four days. A: $5$, $5$, $5$, $5$. B: $0$, $0$, $0$, $18$. Which
+    is better according to each error?'
+opciones:
+- texto:
+    es: A con los dos, porque no falla nunca por mucho
+    en: A with both, because it is never wrong by much
+  porque:
+    es: La media de B es $4{,}5$.
+    en: B's average is $4{,}5$.
+- texto:
+    es: A con el error absoluto medio, y B con el cuadrático
+    en: A with the mean absolute error, and B with the squared one
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+- texto:
+    es: B con los dos, porque acierta tres de los cuatro días
+    en: B with both, because it is right on three of the four days
+  porque:
+    es: El fallo de $18$ pesa mucho al cuadrado.
+    en: The error of $18$ weighs a lot when squared.
+- texto:
+    es: B con el error absoluto medio, y A con el cuadrático
+    en: B with the mean absolute error, and A with the squared one
+  correcta: true
+  porque:
+    es: $4{,}5 < 5$, pero $81 > 25$.
+    en: $4{,}5 < 5$, but $81 > 25$.
+pistas:
+- es: Calcula los dos errores de cada modelo.
+  en: Work out both errors for each model.
+explicacion:
+  es: El cuadrático castiga los fallos grandes ([[errores-de-regresion|errores]]).
+  en: The squared error punishes large errors ([[errores-de-regresion|errors]]).

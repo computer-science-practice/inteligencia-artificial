@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- precision-y-sensibilidad
+- exactitud
+enunciado:
+  es: Un modelo encuentra el $80 \%$ de los positivos y se equivoca en el $10 \%$ de los negativos. Se
+    probó con $100$ positivos y $100$ negativos. En la calle habrá $100$ positivos y $900$ negativos.
+    ¿Qué precisión tuvo en la prueba y cuál tendrá en la calle? Usa hasta tres decimales.
+  en: A model finds $80 \%$ of the positives and is wrong on $10 \%$ of the negatives. It was tested with
+    $100$ positives and $100$ negatives. In the real world there will be $100$ positives and $900$ negatives.
+    What precision did it have in the test and what will it have in the real world? Use up to three decimals.
+casillas:
+- nombre:
+    es: prueba
+    en: test
+  respuesta: 0.88888889
+- nombre:
+    es: calle
+    en: real world
+  respuesta: 0.47058824
+pistas:
+- es: La sensibilidad no cambia; el número de falsos positivos, sí.
+  en: Recall does not change; the number of false positives does.
+explicacion:
+  es: $\frac{80}{80 + 10} ≈ 0{,}889$ y $\frac{80}{80 + 90} ≈ 0{,}471$. La prueba tiene que parecerse a
+    la realidad ([[precision-y-sensibilidad|precisión]]).
+  en: $\frac{80}{80 + 10} ≈ 0{,}889$ and $\frac{80}{80 + 90} ≈ 0{,}471$. The test has to look like reality
+    ([[precision-y-sensibilidad|precision]]).

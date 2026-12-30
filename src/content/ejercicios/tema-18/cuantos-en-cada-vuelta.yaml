@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- validacion-cruzada
+enunciado:
+  es: Hay $60$ ejemplos y se hace validación cruzada con $k = 6$. ¿Con cuántos se entrena en cada vuelta?
+  en: There are $60$ examples and cross-validation is done with $k = 6$. How many are used for training
+    in each round?
+casillas:
+- respuesta: 50
+explicacion:
+  es: 'Cada grupo tiene $10$: se deja uno y se aprende con los otros cinco ([[validacion-cruzada|validación
+    cruzada]]).'
+  en: 'Each group has $10$: one is left out and the other five are used to learn ([[validacion-cruzada|cross-validation]]).'

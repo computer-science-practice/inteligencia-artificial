@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- aprendizaje-automatico
+enunciado:
+  es: ¿Cuándo se puede decir que un modelo ha aprendido?
+  en: When can you say that a model has learnt?
+opciones:
+- texto:
+    es: Si acierta con casos que no había visto
+    en: If it gets right cases it had not seen
+  correcta: true
+  porque:
+    es: Es lo que importa.
+    en: That is what matters.
+- texto:
+    es: Si tarda poco en responder
+    en: If it takes little time to answer
+  porque:
+    es: Puede responder mal.
+    en: It may answer wrongly.
+- texto:
+    es: Si su regla es muy complicada
+    en: If its rule is very complicated
+  porque:
+    es: Suele ser mala señal.
+    en: It is usually a bad sign.
+- texto:
+    es: Si recuerda todos sus ejemplos
+    en: If it remembers all its examples
+  porque:
+    es: Eso lo hace una tabla.
+    en: A table does that.
+explicacion:
+  es: Por eso se guarda una parte de los datos ([[aprendizaje-automatico|aprendizaje automático]]).
+  en: That is why part of the data is kept aside ([[aprendizaje-automatico|machine learning]]).

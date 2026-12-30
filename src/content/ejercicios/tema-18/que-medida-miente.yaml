@@ -1,0 +1,64 @@
+tipo: test
+dificultad: alta
+conceptos:
+- exactitud
+- precision-y-sensibilidad
+enunciado:
+  es: 'Dos modelos buscan $20$ averías entre $1000$ máquinas:
+
+
+    |  | VP | FN | FP | VN |
+
+    |---|---|---|---|---|
+
+    | A | $2$ | $18$ | $1$ | $979$ |
+
+    | B | $17$ | $3$ | $40$ | $940$ |
+
+
+    Dejar pasar una avería es mucho peor que revisar una máquina buena. ¿Qué modelo conviene?'
+  en: 'Two models look for $20$ faults among $1000$ machines:
+
+
+    |  | TP | FN | FP | TN |
+
+    |---|---|---|---|---|
+
+    | A | $2$ | $18$ | $1$ | $979$ |
+
+    | B | $17$ | $3$ | $40$ | $940$ |
+
+
+    Letting a fault through is much worse than checking a good machine. Which model is better?'
+opciones:
+- texto:
+    es: A, porque su precisión es mayor
+    en: A, because its precision is higher
+  porque:
+    es: Cierto, pero solo avisa tres veces.
+    en: True, but it only gives three warnings.
+- texto:
+    es: A, porque su exactitud es mayor
+    en: A, because its accuracy is higher
+  porque:
+    es: $0{,}981$ frente a $0{,}957$, pero se le escapan $18$.
+    en: $0{,}981$ against $0{,}957$, but it misses $18$.
+- texto:
+    es: B, aunque su exactitud sea menor
+    en: B, even though its accuracy is lower
+  correcta: true
+  porque:
+    es: Encuentra $17$ de $20$.
+    en: It finds $17$ out of $20$.
+- texto:
+    es: 'Da igual: los dos pasan de $0{,}95$'
+    en: 'It makes no difference: both are over $0{,}95$'
+  porque:
+    es: 'Decir siempre "no" también: $0{,}98$.'
+    en: 'So does always saying "no": $0{,}98$.'
+pistas:
+- es: Mira cuántas averías se le escapan a cada uno.
+  en: Look at how many faults each one misses.
+explicacion:
+  es: Con $20$ casos entre $1000$, la exactitud no dice casi nada ([[exactitud|exactitud]]).
+  en: With $20$ cases among $1000$, accuracy says almost nothing ([[exactitud|accuracy]]).

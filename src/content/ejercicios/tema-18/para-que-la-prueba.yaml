@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entrenamiento-y-prueba
+enunciado:
+  es: ¿Para qué se guardan los datos de **prueba**?
+  en: What is the **test** data kept for?
+opciones:
+- texto:
+    es: Para elegir el mejor entre varios modelos
+    en: To choose the best among several models
+  porque:
+    es: Para eso está la validación.
+    en: That is what validation is for.
+- texto:
+    es: Para entrenar otra vez si el modelo sale mal
+    en: To train again if the model comes out badly
+  porque:
+    es: Dejarían de ser nuevos.
+    en: They would no longer be new.
+- texto:
+    es: Para sustituir los ejemplos que falten
+    en: To replace missing examples
+  porque:
+    es: No es su función.
+    en: That is not their job.
+- texto:
+    es: Para medir al final cómo va con datos nuevos
+    en: To measure at the end how it does with new data
+  correcta: true
+  porque:
+    es: Una sola vez.
+    en: Only once.
+explicacion:
+  es: Si se usan antes, la nota final ya no es de fiar ([[entrenamiento-y-prueba|prueba]]).
+  en: If they are used earlier, the final mark can no longer be trusted ([[entrenamiento-y-prueba|test]]).

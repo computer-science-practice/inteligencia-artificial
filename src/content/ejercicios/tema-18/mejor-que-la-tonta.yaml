@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- errores-de-regresion
+enunciado:
+  es: Los valores reales son $4$, $6$, $8$ y $14$. El modelo dijo $5$, $5$, $9$ y $11$. La respuesta tonta
+    dice siempre la media de los reales. ¿Qué error cuadrático medio tiene cada uno?
+  en: The real values are $4$, $6$, $8$ and $14$. The model said $5$, $5$, $9$ and $11$. The silly answer
+    always says the average of the real values. What is the mean squared error of each?
+casillas:
+- nombre:
+    es: modelo
+    en: model
+  respuesta: 3
+- nombre:
+    es: tonta
+    en: silly
+  respuesta: 14
+pistas:
+- es: La media de los reales es $8$.
+  en: The average of the real values is $8$.
+explicacion:
+  es: '$\frac{1 + 1 + 1 + 9}{4} = 3$ y $\frac{16 + 4 + 0 + 36}{4} = 14$: el modelo ha aprendido algo ([[errores-de-regresion|errores]]).'
+  en: '$\frac{1 + 1 + 1 + 9}{4} = 3$ and $\frac{16 + 4 + 0 + 36}{4} = 14$: the model has learnt something
+    ([[errores-de-regresion|errors]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrenamiento-y-prueba
+enunciado:
+  es: Se han sacado diez fotos seguidas a cada pájaro, y las fotos se reparten al azar entre entrenamiento
+    y prueba. ¿Qué problema hay?
+  en: Ten photos in a row were taken of each bird, and the photos are split at random between training
+    and test. What is the problem?
+opciones:
+- texto:
+    es: 'Ninguno: cada foto es un ejemplo distinto y está en un solo grupo'
+    en: 'None: each photo is a different example and is in a single group'
+  porque:
+    es: Son casi iguales.
+    en: They are almost identical.
+- texto:
+    es: 'Repartir al azar está mal siempre: se hace por orden de fecha'
+    en: 'Splitting at random is always wrong: it is done by order of date'
+  porque:
+    es: Al azar suele estar bien.
+    en: At random is usually fine.
+- texto:
+    es: 'El mismo pájaro está en los dos grupos: la prueba sale demasiado bien'
+    en: 'The same bird is in both groups: the test comes out too well'
+  correcta: true
+  porque:
+    es: No son casos nuevos de verdad.
+    en: They are not really new cases.
+- texto:
+    es: 'Hay demasiadas fotos: el modelo tardará más y acertará menos'
+    en: 'There are too many photos: the model will take longer and get fewer right'
+  porque:
+    es: Tener datos no hace fallar más.
+    en: Having data does not cause more errors.
+pistas:
+- es: Piensa si la prueba es de casos no vistos.
+  en: Think about whether the test is about unseen cases.
+explicacion:
+  es: Hay que repartir **pájaros**, no fotos ([[entrenamiento-y-prueba|entrenamiento y prueba]]).
+  en: You have to split **birds**, not photos ([[entrenamiento-y-prueba|training and test]]).

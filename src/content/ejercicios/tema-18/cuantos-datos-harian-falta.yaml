@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- entrenamiento-y-prueba
+- precision-y-sensibilidad
+enunciado:
+  es: Uno de cada $50$ correos es peligroso. Se quieren al menos $30$ peligrosos en la prueba, que es
+    el $20 \%$ de los datos, con la misma proporción en cada grupo. ¿Cuántos correos hacen falta en total,
+    como poco?
+  en: One in every $50$ emails is dangerous. At least $30$ dangerous ones are wanted in the test, which
+    is $20 \%$ of the data, with the same proportion in each group. How many emails are needed in total,
+    at least?
+casillas:
+- respuesta: 7500
+pistas:
+- es: Calcula primero cuántos correos tiene que tener la prueba.
+  en: First work out how many emails the test has to have.
+explicacion:
+  es: 'La prueba necesita $30 · 50 = 1500$, y eso es la quinta parte: $1500 · 5 = 7500$ ([[entrenamiento-y-prueba|reparto]]).'
+  en: 'The test needs $30 · 50 = 1500$, and that is a fifth: $1500 · 5 = 7500$ ([[entrenamiento-y-prueba|split]]).'

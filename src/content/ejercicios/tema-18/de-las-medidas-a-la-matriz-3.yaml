@@ -1,0 +1,37 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- matriz-de-confusion
+- precision-y-sensibilidad
+enunciado:
+  es: Se prueba un modelo con 1000 casos. El 5 % son positivos. La sensibilidad es $0{,}6$ y la precisión,
+    $0{,}3$. Rellena la matriz de confusión.
+  en: A model is tested with 1000 cases. 5% are positive. The recall is $0{,}6$ and the precision, $0{,}3$.
+    Fill in the confusion matrix.
+columnas:
+- ''
+- es: dijo sí
+  en: said yes
+- es: dijo no
+  en: said no
+filas:
+- - es: era sí
+    en: was yes
+  - ?30
+  - ?20
+- - es: era no
+    en: was no
+  - ?70
+  - ?880
+casillas: num
+titulos: true
+pistas:
+- es: 'Empieza por los positivos: 5 % de 1000. Con la sensibilidad salen los VP; con la precisión, cuántas
+    veces dijo "sí".'
+  en: 'Start with the positives: 5% of 1000. Recall gives you the TP; precision, how many times it said
+    "yes".'
+explicacion:
+  es: Positivos, 50. VP, $50 · 0{,}6 = 30$. Avisos, $\frac{30}{0{,}3} = 100$. El resto sale restando ([[matriz-de-confusion|matriz
+    de confusión]]).
+  en: Positives, 50. TP, $50 · 0{,}6 = 30$. Warnings, $\frac{30}{0{,}3} = 100$. The rest comes from subtracting
+    ([[matriz-de-confusion|confusion matrix]]).

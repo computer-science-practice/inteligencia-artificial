@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- precision-y-sensibilidad
+- matriz-de-confusion
+enunciado:
+  es: Dos modelos revisan los mismos $100$ casos, con $20$ positivos. Cada uno encuentra $12$, y $8$ de
+    ellos los encuentran los dos. Se avisa si avisa **alguno**. ¿Cuál es la sensibilidad de los dos juntos?
+  en: Two models check the same $100$ cases, with $20$ positives. Each one finds $12$, and $8$ of them
+    are found by both. A warning is given if **either** warns. What is the recall of the two together?
+casillas:
+- respuesta: 0.8
+pistas:
+- es: Cuenta los que encuentra al menos uno, sin repetir.
+  en: Count those found by at least one, without repeating.
+explicacion:
+  es: $12 + 12 - 8 = 16$ de $20$. La sensibilidad sube de $0{,}6$ a $0{,}8$, pero también se juntan sus
+    falsas alarmas ([[precision-y-sensibilidad|sensibilidad]]).
+  en: $12 + 12 - 8 = 16$ out of $20$. Recall goes up from $0{,}6$ to $0{,}8$, but their false alarms are
+    joined too ([[precision-y-sensibilidad|recall]]).

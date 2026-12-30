@@ -1,0 +1,49 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- matriz-de-confusion
+- precision-y-sensibilidad
+enunciado:
+  es: 'Un modelo tiene esta matriz de confusión:
+
+
+    |  | dijo sí | dijo no |
+
+    |---|---|---|
+
+    | **era sí** | $9$ | $21$ |
+
+    | **era no** | $1$ | $69$ |
+
+
+    Cada falso negativo cuesta 4 euros y cada falso positivo, 20. ¿Cuánto cuestan los errores del modelo?
+    ¿Y cuánto costaría decir **siempre "no"**?'
+  en: 'A model has this confusion matrix:
+
+
+    |  | said yes | said no |
+
+    |---|---|---|
+
+    | **was yes** | $9$ | $21$ |
+
+    | **was no** | $1$ | $69$ |
+
+
+    Each false negative costs 4 euros and each false positive, 20. How much do the model''s errors cost?
+    And how much would it cost to **always say "no"**?'
+casillas:
+- nombre:
+    es: modelo
+    en: model
+  respuesta: 104
+- nombre:
+    es: siempre no
+    en: always no
+  respuesta: 120
+pistas:
+- es: Si dice siempre "no", todos los que eran sí son falsos negativos.
+  en: If it always says "no", all those that were yes are false negatives.
+explicacion:
+  es: $21 · 4 + 1 · 20 = 104$ y $30 · 4 = 120$ ([[matriz-de-confusion|matriz de confusión]]).
+  en: $21 · 4 + 1 · 20 = 104$ and $30 · 4 = 120$ ([[matriz-de-confusion|confusion matrix]]).

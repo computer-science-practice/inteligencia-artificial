@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-aprendizaje
+enunciado:
+  es: Una tienda quiere saber qué grupos de clientes hay según lo que compran. Nadie los ha definido.
+    ¿Qué tipo de aprendizaje es?
+  en: A shop wants to know what groups of customers there are according to what they buy. Nobody has defined
+    them. What type of learning is it?
+opciones:
+- texto:
+    es: No supervisado
+    en: Unsupervised
+  correcta: true
+  porque:
+    es: No hay etiquetas.
+    en: There are no labels.
+- texto:
+    es: Por refuerzo
+    en: Reinforcement
+  porque:
+    es: No hay premios.
+    en: There are no rewards.
+- texto:
+    es: Regresión
+    en: Regression
+  porque:
+    es: Es un tipo de supervisado.
+    en: It is a kind of supervised learning.
+- texto:
+    es: Supervisado
+    en: Supervised
+  porque:
+    es: Harían falta los grupos ya puestos.
+    en: The groups would have to be given already.
+explicacion:
+  es: Se busca estructura en los datos ([[tipos-de-aprendizaje|tipos de aprendizaje]]).
+  en: You look for structure in the data ([[tipos-de-aprendizaje|types of learning]]).

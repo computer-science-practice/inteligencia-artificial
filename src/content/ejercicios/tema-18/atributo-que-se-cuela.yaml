@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrenamiento-y-prueba
+- ejemplos-atributos-y-etiqueta
+enunciado:
+  es: Se quiere adivinar, al matricularse, si alguien **aprobará** el curso. ¿Qué atributo hay que quitar?
+  en: The aim is to guess, on enrolment, whether someone will **pass** the course. Which attribute has
+    to be removed?
+opciones:
+- texto:
+    es: La nota del último examen del curso
+    en: The mark in the last exam of the course
+  correcta: true
+  porque:
+    es: Al matricularse no se sabe.
+    en: It is not known on enrolment.
+- texto:
+    es: Las asignaturas que ha elegido
+    en: The subjects they have chosen
+  porque:
+    es: Se saben al matricularse.
+    en: They are known on enrolment.
+- texto:
+    es: La nota media del año anterior
+    en: The average mark of the previous year
+  porque:
+    es: Se conoce antes.
+    en: It is known beforehand.
+- texto:
+    es: Si trabaja mientras estudia
+    en: Whether they work while studying
+  porque:
+    es: Se puede preguntar al matricularse.
+    en: It can be asked on enrolment.
+pistas:
+- es: Pregúntate qué se sabe en el momento de adivinar.
+  en: Ask yourself what is known at the moment of guessing.
+explicacion:
+  es: Con ese atributo, el modelo acertaría en las pruebas y no serviría de verdad ([[entrenamiento-y-prueba|entrenamiento
+    y prueba]]).
+  en: With that attribute, the model would do well in the tests and be no use in reality ([[entrenamiento-y-prueba|training
+    and test]]).

@@ -1,0 +1,68 @@
+tipo: test
+dificultad: media
+conceptos:
+- sobreajuste
+- entrenamiento-y-prueba
+enunciado:
+  es: 'Tres modelos dan estos errores:
+
+
+    | modelo | entrenamiento | validación |
+
+    |---|---|---|
+
+    | A | $19 \%$ | $20 \%$ |
+
+    | B | $8 \%$ | $12 \%$ |
+
+    | C | $1 \%$ | $24 \%$ |
+
+
+    ¿Cuál se elige y qué le pasa a C?'
+  en: 'Three models give these errors:
+
+
+    | model | training | validation |
+
+    |---|---|---|
+
+    | A | $19 \%$ | $20 \%$ |
+
+    | B | $8 \%$ | $12 \%$ |
+
+    | C | $1 \%$ | $24 \%$ |
+
+
+    Which one is chosen and what is wrong with C?'
+opciones:
+- texto:
+    es: A; C sobreajusta
+    en: A; C overfits
+  porque:
+    es: 'La diferencia pequeña no basta: B falla menos.'
+    en: 'The small difference is not enough: B fails less.'
+- texto:
+    es: C; no le pasa nada
+    en: C; nothing is wrong with it
+  porque:
+    es: Ese $1 \%$ es de memoria.
+    en: That $1 \%$ is learnt by heart.
+- texto:
+    es: B; C subajusta
+    en: B; C underfits
+  porque:
+    es: El que se queda corto es A.
+    en: The one that falls short is A.
+- texto:
+    es: B; C sobreajusta
+    en: B; C overfits
+  correcta: true
+  porque:
+    es: B tiene la validación más baja.
+    en: B has the lowest validation error.
+pistas:
+- es: Se elige con la validación.
+  en: You choose with validation.
+explicacion:
+  es: A es demasiado simple, y C, demasiado complicado ([[sobreajuste|sobreajuste]]).
+  en: A is too simple, and C, too complicated ([[sobreajuste|overfitting]]).

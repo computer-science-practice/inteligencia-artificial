@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- validacion-cruzada
+enunciado:
+  es: En una validación cruzada con $k = 8$, ¿cuántas veces se usa cada ejemplo para **aprender**? ¿Y
+    para **validar**?
+  en: In a cross-validation with $k = 8$, how many times is each example used for **learning**? And for
+    **validation**?
+casillas:
+- nombre:
+    es: aprender
+    en: learning
+  respuesta: 7
+- nombre:
+    es: validar
+    en: validation
+  respuesta: 1
+pistas:
+- es: Cada ejemplo está en un solo grupo.
+  en: Each example is in a single group.
+explicacion:
+  es: Se valida una vez, cuando toca su grupo, y se aprende en las otras siete ([[validacion-cruzada|validación
+    cruzada]]).
+  en: It is used for validation once, when its group comes up, and for learning in the other seven ([[validacion-cruzada|cross-validation]]).

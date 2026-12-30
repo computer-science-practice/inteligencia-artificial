@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- exactitud
+- precision-y-sensibilidad
+enunciado:
+  es: De 1000 facturas, 20 son falsas. Un programa dice siempre "buena". ¿Qué exactitud tiene? ¿Y qué
+    sensibilidad, si se buscan las falsas?
+  en: Of 1000 invoices, 20 are fake. A program always says "good". What is its accuracy? And its recall,
+    if the fake ones are what is being looked for?
+casillas:
+- nombre:
+    es: exactitud
+    en: accuracy
+  respuesta: 0.98
+- nombre:
+    es: sensibilidad
+    en: recall
+  respuesta: 0
+pistas:
+- es: No encuentra ninguna de las falsas.
+  en: It finds none of the fake ones.
+explicacion:
+  es: '$\frac{980}{1000} = 0{,}98$ y $\frac{0}{20} = 0$: mucha exactitud y ninguna utilidad ([[exactitud|exactitud]]).'
+  en: '$\frac{980}{1000} = 0{,}98$ and $\frac{0}{20} = 0$: high accuracy and no use at all ([[exactitud|accuracy]]).'

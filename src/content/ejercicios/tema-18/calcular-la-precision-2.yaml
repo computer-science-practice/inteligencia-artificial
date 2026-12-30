@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- precision-y-sensibilidad
+enunciado:
+  es: Un filtro ha marcado $10$ mensajes como basura. De ellos, $9$ lo eran y $1$ no. ¿Cuál es su **precisión**?
+  en: A filter has marked $10$ messages as junk. Of them, $9$ were and $1$ were not. What is its **precision**?
+casillas:
+- respuesta: 0.9
+explicacion:
+  es: 'De los marcados, los que lo eran: $\frac{9}{10} = 0{,}9$ ([[precision-y-sensibilidad|precisión]]).'
+  en: 'Of those marked, the ones that were: $\frac{9}{10} = 0{,}9$ ([[precision-y-sensibilidad|precision]]).'

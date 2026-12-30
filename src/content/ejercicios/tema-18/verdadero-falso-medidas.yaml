@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precision-y-sensibilidad
+- exactitud
+enunciado:
+  es: Marca si cada frase es verdadera o falsa.
+  en: Mark whether each sentence is true or false.
+opciones:
+- texto:
+    es: F F1 es siempre la media de las otras dos
+    en: F1 is always the average of the other two
+  correcta: true
+  porque:
+    es: Solo si son iguales; si no, es menor.
+    en: Only if they are equal; otherwise, it is lower.
+- texto:
+    es: V Con los mismos datos, pueden subir la precisión y la sensibilidad y bajar la exactitud
+    en: With the same data, precision and recall can go up and accuracy go down
+  correcta: true
+  porque:
+    es: 'De $1$ VP y $4$ FP a $3$ VP y $7$ FP: dos aciertos más y tres errores más.'
+    en: 'From $1$ TP and $4$ FP to $3$ TP and $7$ FP: two more right answers and three more errors.'
+- texto:
+    es: V Decir siempre "sí" da una sensibilidad de $1$
+    en: Always saying "yes" gives a recall of $1$
+  correcta: true
+  porque:
+    es: No se escapa ninguno.
+    en: None slips through.
+- texto:
+    es: F F1 cambia si hay más verdaderos negativos
+    en: F1 changes if there are more true negatives
+  correcta: true
+  porque:
+    es: 'No los usa: por eso sirve con clases raras.'
+    en: 'It does not use them: that is why it is useful with rare classes.'
+pistas:
+- es: Para la segunda, prueba con un modelo que da pocos avisos y otro que da el doble.
+  en: For the second, try a model that gives few warnings and another that gives twice as many.
+explicacion:
+  es: Cada medida mira una parte de la matriz ([[precision-y-sensibilidad|precisión y sensibilidad]]).
+  en: Each measure looks at one part of the matrix ([[precision-y-sensibilidad|precision and recall]]).

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- validacion-cruzada
+- entrenamiento-y-prueba
+enunciado:
+  es: Hay $50$ ejemplos y $10 \, 000$ atributos. Se eligen, con los $50$, los diez atributos que más se
+    parecen a la etiqueta, y **después** se hace validación cruzada con esos diez. Sale un $95 \%$. ¿Qué
+    pasa?
+  en: There are $50$ examples and $10 \, 000$ attributes. The ten attributes that look most like the label
+    are chosen, using all $50$, and **then** cross-validation is done with those ten. It gives $95 \%$.
+    What is going on?
+opciones:
+- texto:
+    es: 'Nada: la validación cruzada garantiza que cada ejemplo se valida una vez'
+    en: 'Nothing: cross-validation guarantees that each example is validated once'
+  porque:
+    es: Pero ya habían influido antes.
+    en: But they had already had an influence.
+- texto:
+    es: 'Los grupos de validación ya se usaron para elegir: el $95 \%$ no es de fiar'
+    en: 'The validation groups were already used to choose: the $95 \%$ cannot be trusted'
+  correcta: true
+  porque:
+    es: Entre tantos, diez se parecen por casualidad.
+    en: Among so many, ten are alike by chance.
+- texto:
+    es: 'Que diez atributos son pocos: con los diez mil saldría un resultado mejor'
+    en: 'Ten attributes are too few: with all ten thousand the result would be better'
+  porque:
+    es: Con $50$ ejemplos, sobreajustaría más.
+    en: With $50$ examples, it would overfit more.
+- texto:
+    es: Que hay que usar dejar uno fuera, porque cincuenta ejemplos son muy pocos
+    en: You have to leave one out, because fifty examples are very few
+  porque:
+    es: La trampa seguiría ahí.
+    en: The trap would still be there.
+pistas:
+- es: ¿Se ha tomado alguna decisión mirando los datos que después validan?
+  en: Was any decision made by looking at the data that is later used for validation?
+explicacion:
+  es: La elección tiene que repetirse dentro de cada vuelta, solo con lo que toca aprender ([[validacion-cruzada|validación
+    cruzada]]).
+  en: The choice has to be repeated inside each round, only with the data used for learning ([[validacion-cruzada|cross-validation]]).

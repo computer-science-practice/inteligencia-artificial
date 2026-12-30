@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- precision-y-sensibilidad
+enunciado:
+  es: En una fábrica había $40$ piezas rotas. Un modelo ha encontrado $30$ y se le han escapado $10$.
+    ¿Cuál es su **sensibilidad**?
+  en: In a factory there were $40$ broken parts. A model has found $30$ and missed $10$. What is its **recall**?
+casillas:
+- respuesta: 0.75
+explicacion:
+  es: 'De las rotas, las que encontró: $\frac{30}{40} = 0{,}75$ ([[precision-y-sensibilidad|sensibilidad]]).'
+  en: 'Of the broken ones, those it found: $\frac{30}{40} = 0{,}75$ ([[precision-y-sensibilidad|recall]]).'

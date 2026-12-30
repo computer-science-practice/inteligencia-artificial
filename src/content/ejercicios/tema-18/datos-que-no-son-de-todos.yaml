@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- aprendizaje-automatico
+- entrenamiento-y-prueba
+enunciado:
+  es: Una aplicación aprende a reconocer voces con grabaciones de personas de $20$ a $40$ años, y en la
+    prueba, de las mismas edades, acierta el $96 \%$. La usará gente de todas las edades. ¿Qué falta?
+  en: An app learns to recognise voices with recordings of people aged $20$ to $40$, and in the test,
+    with the same ages, it gets $96 \%$ right. People of all ages will use it. What is missing?
+opciones:
+- texto:
+    es: Más voces de $20$ a $40$ años para subir del $96 \%$
+    en: More voices aged $20$ to $40$ to go above $96 \%$
+  porque:
+    es: Seguiría sin saber de las demás.
+    en: It would still know nothing about the others.
+- texto:
+    es: Voces de otras edades, al entrenar y al probar
+    en: Voices of other ages, in training and in testing
+  correcta: true
+  porque:
+    es: El $96 \%$ solo vale para quienes están en los datos.
+    en: The $96 \%$ only holds for those in the data.
+- texto:
+    es: 'Nada: la prueba se hizo con datos no vistos'
+    en: 'Nothing: the test was done with unseen data'
+  porque:
+    es: Pero del mismo grupo de personas.
+    en: But from the same group of people.
+- texto:
+    es: Validación cruzada, que arregla cualquier reparto
+    en: Cross-validation, which fixes any split
+  porque:
+    es: No añade a quien no está.
+    en: It does not add those who are not there.
+pistas:
+- es: ¿A quién representan los datos?
+  en: Who does the data represent?
+explicacion:
+  es: Los datos tienen que parecerse a quienes lo van a usar. En el tema 25 se vuelve a esto ([[aprendizaje-automatico|aprendizaje
+    automático]]).
+  en: The data has to look like those who are going to use it. Topic 25 comes back to this ([[aprendizaje-automatico|machine
+    learning]]).

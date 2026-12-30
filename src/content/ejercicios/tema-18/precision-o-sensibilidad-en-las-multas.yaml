@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- precision-y-sensibilidad
+enunciado:
+  es: Un sistema pone multas automáticas sin que nadie las revise. Multar a quien no ha hecho nada es
+    lo peor que puede pasar. ¿Qué medida manda?
+  en: A system issues automatic fines without anyone checking them. Fining someone who has done nothing
+    is the worst that can happen. Which measure comes first?
+opciones:
+- texto:
+    es: La precisión
+    en: Precision
+  correcta: true
+  porque:
+    es: Cuántas de las multas son buenas.
+    en: How many of the fines are right.
+- texto:
+    es: La exactitud
+    en: Accuracy
+  porque:
+    es: No distingue los dos errores.
+    en: It does not tell the two errors apart.
+- texto:
+    es: La sensibilidad
+    en: Recall
+  porque:
+    es: Mira las infracciones que se escapan.
+    en: It looks at the offences that slip through.
+- texto:
+    es: El número de multas
+    en: The number of fines
+  porque:
+    es: No dice cuántas son buenas.
+    en: It does not say how many are right.
+pistas:
+- es: El error caro es un falso positivo. ¿En qué denominador está?
+  en: The expensive error is a false positive. Which denominator is it in?
+explicacion:
+  es: Los falsos positivos bajan la precisión ([[precision-y-sensibilidad|precisión]]).
+  en: False positives lower precision ([[precision-y-sensibilidad|precision]]).

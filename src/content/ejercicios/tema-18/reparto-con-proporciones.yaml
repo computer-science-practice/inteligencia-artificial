@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- entrenamiento-y-prueba
+enunciado:
+  es: Hay $240$ setas comestibles y $60$ venenosas. Se guarda el $20 \%$ para la prueba, con la misma
+    proporción de cada clase. ¿Cuántas venenosas van a la prueba? ¿Y comestibles?
+  en: There are $240$ edible mushrooms and $60$ poisonous ones. $20 \%$ is kept for the test, with the
+    same proportion of each class. How many poisonous ones go to the test? And edible ones?
+casillas:
+- nombre:
+    es: venenosas
+    en: poisonous
+  respuesta: 12
+- nombre:
+    es: comestibles
+    en: edible
+  respuesta: 48
+pistas:
+- es: Aplica el $20 \%$ a cada clase por separado.
+  en: Apply the $20 \%$ to each class separately.
+explicacion:
+  es: $60$ en total, con una venenosa de cada cinco, igual que en los datos ([[entrenamiento-y-prueba|reparto]]).
+  en: $60$ in total, with one poisonous in every five, just as in the data ([[entrenamiento-y-prueba|split]]).

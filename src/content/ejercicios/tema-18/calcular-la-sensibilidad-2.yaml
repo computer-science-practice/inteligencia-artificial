@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- precision-y-sensibilidad
+enunciado:
+  es: En una fábrica había $25$ piezas rotas. Un modelo ha encontrado $12$ y se le han escapado $13$.
+    ¿Cuál es su **sensibilidad**?
+  en: In a factory there were $25$ broken parts. A model has found $12$ and missed $13$. What is its **recall**?
+casillas:
+- respuesta: 0.48
+explicacion:
+  es: 'De las rotas, las que encontró: $\frac{12}{25} = 0{,}48$ ([[precision-y-sensibilidad|sensibilidad]]).'
+  en: 'Of the broken ones, those it found: $\frac{12}{25} = 0{,}48$ ([[precision-y-sensibilidad|recall]]).'

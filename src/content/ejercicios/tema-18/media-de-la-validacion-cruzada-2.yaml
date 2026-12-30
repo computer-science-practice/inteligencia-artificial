@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- validacion-cruzada
+enunciado:
+  es: En una validación cruzada, los aciertos de cada vuelta, sobre 50 ejemplos, son 41, 38, 44, 37, 40.
+    ¿Qué **porcentaje** de aciertos da la validación cruzada? ¿Y cuántos puntos hay entre la mejor vuelta
+    y la peor?
+  en: In a cross-validation, the right answers in each round, out of 50 examples, are 41, 38, 44, 37,
+    40. What **percentage** of right answers does the cross-validation give? And how many points are there
+    between the best round and the worst?
+casillas:
+- nombre:
+    es: media (%)
+    en: average (%)
+  respuesta: 80
+- nombre:
+    es: diferencia
+    en: difference
+  respuesta: 14
+pistas:
+- es: Suma los aciertos y divide entre todos los ejemplos validados.
+  en: Add up the right answers and divide by all the validated examples.
+explicacion:
+  es: '$\frac{200}{250} = 0{,}8$. De 74 % a 88 %: una sola división podría engañar ([[validacion-cruzada|validación
+    cruzada]]).'
+  en: '$\frac{200}{250} = 0{,}8$. From 74% to 88%: a single split could be misleading ([[validacion-cruzada|cross-validation]]).'

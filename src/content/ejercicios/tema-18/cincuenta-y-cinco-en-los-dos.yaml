@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sobreajuste
+enunciado:
+  es: Con dos clases igual de frecuentes, un modelo acierta el $55 \%$ en entrenamiento y el $54 \%$ en
+    validación. ¿Qué le pasa?
+  en: With two equally frequent classes, a model gets $55 \%$ right in training and $54 \%$ in validation.
+    What is wrong with it?
+opciones:
+- texto:
+    es: 'Nada: va muy bien'
+    en: 'Nothing: it does very well'
+  porque:
+    es: Es casi como tirar una moneda.
+    en: It is almost like tossing a coin.
+- texto:
+    es: Sobreajuste
+    en: Overfitting
+  porque:
+    es: En entrenamiento iría bien.
+    en: It would do well in training.
+- texto:
+    es: Subajuste
+    en: Underfitting
+  correcta: true
+  porque:
+    es: Es demasiado simple y falla en los dos.
+    en: It is too simple and fails in both.
+- texto:
+    es: Tiene demasiados datos
+    en: It has too much data
+  porque:
+    es: Eso no hace fallar.
+    en: That does not cause failure.
+explicacion:
+  es: Casi no ha aprendido nada ([[sobreajuste|subajuste]]).
+  en: It has learnt almost nothing ([[sobreajuste|underfitting]]).

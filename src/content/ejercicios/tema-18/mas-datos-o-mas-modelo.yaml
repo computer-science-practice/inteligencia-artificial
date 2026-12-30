@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- sobreajuste
+enunciado:
+  es: Un modelo tiene $35 \%$ de error en entrenamiento y $36 \%$ en validación. ¿Qué es más probable
+    que ayude?
+  en: A model has $35 \%$ error in training and $36 \%$ in validation. What is most likely to help?
+opciones:
+- texto:
+    es: Conseguir diez veces más ejemplos del mismo tipo
+    en: Getting ten times more examples of the same kind
+  porque:
+    es: Con los que tiene ya no puede.
+    en: It cannot cope with the ones it has.
+- texto:
+    es: Usar un modelo todavía más simple que este
+    en: Using a model even simpler than this one
+  porque:
+    es: Iría peor.
+    en: It would do worse.
+- texto:
+    es: Parar el entrenamiento antes de que se complique
+    en: Stopping the training before it gets complicated
+  porque:
+    es: Eso es contra el sobreajuste.
+    en: That is against overfitting.
+- texto:
+    es: Un modelo más complicado, o atributos mejores
+    en: A more complicated model, or better attributes
+  correcta: true
+  porque:
+    es: Ni siquiera aprende los ejemplos.
+    en: It does not even learn the examples.
+pistas:
+- es: Los dos errores son altos y parecidos.
+  en: Both errors are high and similar.
+explicacion:
+  es: Es subajuste ([[sobreajuste|subajuste]]).
+  en: It is underfitting ([[sobreajuste|underfitting]]).

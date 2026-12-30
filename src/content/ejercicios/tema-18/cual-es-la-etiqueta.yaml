@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ejemplos-atributos-y-etiqueta
+enunciado:
+  es: Una granja apunta de cada vaca la edad, el peso, la comida y los litros de leche. Quiere adivinar
+    los **litros**. ¿Cuál es la etiqueta?
+  en: A farm records for each cow its age, weight, food and litres of milk. It wants to guess the **litres**.
+    What is the label?
+opciones:
+- texto:
+    es: Cada una de las vacas
+    en: Each of the cows
+  porque:
+    es: Son los ejemplos.
+    en: They are the examples.
+- texto:
+    es: Los litros de leche
+    en: The litres of milk
+  correcta: true
+  porque:
+    es: Es lo que se quiere adivinar.
+    en: It is what is to be guessed.
+- texto:
+    es: El peso
+    en: The weight
+  porque:
+    es: Aunque sea un número, es un atributo.
+    en: Even though it is a number, it is an attribute.
+- texto:
+    es: La edad
+    en: The age
+  porque:
+    es: Es un atributo.
+    en: It is an attribute.
+explicacion:
+  es: Lo demás son atributos ([[ejemplos-atributos-y-etiqueta|etiqueta]]).
+  en: The rest are attributes ([[ejemplos-atributos-y-etiqueta|label]]).

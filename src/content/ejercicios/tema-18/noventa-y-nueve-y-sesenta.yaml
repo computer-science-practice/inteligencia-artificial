@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sobreajuste
+enunciado:
+  es: Un modelo acierta el $99 \%$ en entrenamiento y el $61 \%$ en validación. ¿Qué le pasa?
+  en: A model gets $99 \%$ right in training and $61 \%$ in validation. What is wrong with it?
+opciones:
+- texto:
+    es: Sobreajuste
+    en: Overfitting
+  correcta: true
+  porque:
+    es: Se ha aprendido los ejemplos.
+    en: It has learnt the examples by heart.
+- texto:
+    es: Le faltan etiquetas
+    en: It lacks labels
+  porque:
+    es: Sin ellas no habría porcentajes.
+    en: Without them there would be no percentages.
+- texto:
+    es: Subajuste
+    en: Underfitting
+  porque:
+    es: Fallaría también en entrenamiento.
+    en: It would also fail in training.
+- texto:
+    es: 'Nada: es lo normal'
+    en: 'Nothing: that is normal'
+  porque:
+    es: La diferencia es enorme.
+    en: The difference is huge.
+explicacion:
+  es: Va muy bien con lo visto y mal con lo nuevo ([[sobreajuste|sobreajuste]]).
+  en: It does very well with what it has seen and badly with what is new ([[sobreajuste|overfitting]]).

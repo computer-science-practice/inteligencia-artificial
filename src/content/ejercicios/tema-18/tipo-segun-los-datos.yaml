@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-aprendizaje
+- ejemplos-atributos-y-etiqueta
+enunciado:
+  es: Un hospital tiene miles de historias clínicas, pero **nadie ha escrito el diagnóstico**. Quiere
+    un modelo que ponga el diagnóstico a gente nueva. ¿Qué hace falta primero?
+  en: A hospital has thousands of medical records, but **nobody has written down the diagnosis**. It wants
+    a model that gives the diagnosis to new people. What is needed first?
+opciones:
+- texto:
+    es: Que personal médico etiquete una parte de las historias
+    en: Medical staff to label part of the records
+  correcta: true
+  porque:
+    es: Sin etiquetas no se puede aprender a ponerlas.
+    en: Without labels you cannot learn to give them.
+- texto:
+    es: Usar refuerzo con pacientes hasta que el modelo acierte
+    en: Using reinforcement with patients until the model is right
+  porque:
+    es: Aprender fallando con personas no vale.
+    en: Learning by failing with people is not acceptable.
+- texto:
+    es: Agrupar las historias y llamar enfermedad a cada grupo
+    en: Grouping the records and calling each group a disease
+  porque:
+    es: Los grupos pueden ser por edad o por cualquier otra cosa.
+    en: The groups may be by age or by anything else.
+- texto:
+    es: Entrenar un supervisado con las historias tal como están
+    en: Training a supervised model with the records as they are
+  porque:
+    es: No hay etiqueta que aprender.
+    en: There is no label to learn.
+pistas:
+- es: ¿Qué columna le falta a la tabla?
+  en: Which column is missing from the table?
+explicacion:
+  es: Conseguir buenas etiquetas suele ser lo más caro ([[ejemplos-atributos-y-etiqueta|etiqueta]]).
+  en: Getting good labels is usually the most expensive part ([[ejemplos-atributos-y-etiqueta|label]]).
