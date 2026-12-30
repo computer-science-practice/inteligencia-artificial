@@ -1,0 +1,28 @@
+tipo: arbol
+raiz:
+  t: max
+  h:
+  - t: min
+    h:
+    - v: 6
+    - v: 9
+    - v: 8
+    n: B
+  - t: min
+    h:
+    - v: 4
+    - v: 13
+      quita: true
+    - v: 7
+      quita: true
+    n: C
+  - t: min
+    h:
+    - v: 12
+    - v: 7
+    - v: 10
+    n: D
+  n: A
+niveles:
+- MAX
+- MIN

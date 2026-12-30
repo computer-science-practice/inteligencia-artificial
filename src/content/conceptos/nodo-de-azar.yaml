@@ -1,0 +1,10 @@
+nombre: { es: "Nodo de azar", en: "Chance node" }
+tipo: definicion
+definicion:
+  es: "Nodo de un árbol de juego que nadie elige, como una tirada de dados. Vale la media de sus hijos, cada uno por su probabilidad."
+  en: "Node of a game tree that nobody chooses, such as a roll of dice. It is worth the average of its children, each times its probability."
+formula: "v = p_1 · v_1 + p_2 · v_2 + \\cdots + p_n · v_n"
+relacionados: [expectiminimax, arbol-de-juego, { id: estadistica/esperanza, nombre: { es: "valor esperado", en: "expected value" } }]
+errores:
+  - es: "Quedarse con el mayor o el menor de los hijos: nadie elige."
+    en: "Keeping the highest or lowest of the children: nobody chooses."

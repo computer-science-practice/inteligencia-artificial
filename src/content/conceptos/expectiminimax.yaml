@@ -1,0 +1,9 @@
+nombre: { es: "Expectiminimax", en: "Expectiminimax" }
+tipo: metodo
+definicion:
+  es: "Minimax con nodos de azar: el mayor en MAX, el menor en MIN y el valor esperado en los de azar."
+  en: "Minimax with chance nodes: the highest at MAX, the lowest at MIN and the expected value at chance ones."
+relacionados: [nodo-de-azar, minimax, evaluacion-de-posiciones]
+errores:
+  - es: "Pensar que solo importa el orden de los valores: con medias, importa cuánto se diferencian."
+    en: "Thinking that only the order of the values matters: with averages, how much they differ matters."

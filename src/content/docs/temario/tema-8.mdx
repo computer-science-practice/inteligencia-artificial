@@ -1,0 +1,180 @@
+---
+title: 'Tema 8. Poda alfa-beta y juegos con azar'
+description: 'Cómo llegar a la misma jugada que minimax mirando mucho menos árbol, y cómo jugar cuando además hay dados.'
+sidebar:
+  label: '8. Poda alfa-beta y juegos con azar'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+Vera ha vuelto al museo con un juego más grande. Tilo mira el árbol con minimax, y a la media hora Vera pregunta si se ha roto. Hay que mirar menos.
+
+¿Se puede dejar de mirar una rama **sin arriesgarse** a cambiar la jugada? Sí. Fíjate en este árbol:
+
+<Diagrama nombre="tema-8/poda" />
+
+En `B`, MIN deja $6$: MAX ya tiene $6$ asegurados. En `C`, la primera hoja es un $4$. MIN puede elegirla, así que `C` vale $4$ **o menos**. ¿Y las otras dos? Dan igual: por altas que sean, MAX no irá a `C`, porque ya tiene $6$ en `B`. No hace falta mirarlas.
+
+
+## La poda alfa-beta
+
+<Explica concepto="alfa-y-beta">
+
+Durante la búsqueda se llevan dos números, que se pasan de padres a hijos:
+
+- **α** (alfa): lo mejor que **MAX** tiene ya asegurado en el camino hasta aquí. Empieza en $-∞$ y solo sube en los nodos MAX.
+- **β** (beta): lo mejor que **MIN** tiene ya asegurado. Empieza en $∞$ y solo baja en los nodos MIN.
+
+</Explica>
+
+Entre los dos forman una ventana: el valor de un nodo solo importa si cae entre α y β.
+
+<Explica concepto="poda-alfa-beta">
+
+La **poda alfa-beta** es minimax, recorrido de izquierda a derecha, con una regla más: en cuanto **α ≥ β**, se dejan de mirar los demás hijos de ese nodo.
+
+Da **el mismo valor en la raíz y la misma jugada** que minimax. No es una aproximación.
+
+</Explica>
+
+<Recorrido nombre="tema-8/alfabeta" />
+
+La raíz vale $7$ y se juega hacia `D`, igual que con minimax. Se han mirado siete hojas en lugar de nueve.
+
+Los nodos en los que se corta **no** tienen su valor exacto: de `C` solo se sabe que vale $4$ o menos. Basta con eso para descartarlo.
+
+
+## El orden importa
+
+¿Y si en el mismo árbol MAX mirase primero `D` y, en cada nodo, MIN mirase primero su hoja más baja?
+
+<Diagrama nombre="tema-8/ordenado" />
+
+En cuanto `B` da $7$, basta una hoja en cada uno de los otros nodos. Se miran $5$ de $9$.
+
+
+<Explica concepto="orden-de-jugadas">
+
+La poda corta más cuanto antes se miran las **mejores jugadas** de cada jugador. Con $b$ jugadas y profundidad $m$:
+
+- en el peor orden no se corta nada: $b^m$ hojas, como minimax;
+- en el mejor orden, del orden de $b^{m/2}$ hojas.
+
+Con el mismo tiempo, se llega **al doble** de profundidad.
+
+</Explica>
+
+No se puede saber el mejor orden de antemano: haría falta conocer ya los valores. Pero se puede adivinar. En ajedrez se miran primero las capturas y los jaques. También se busca con **profundidad iterativa** (la del tema 3): la mejor jugada a $4$ niveles se mira la primera al buscar a $5$.
+
+
+```python
+arbol = [[6, 9, 8], [4, 13, 7], [12, 7, 10]]
+vistas = []
+
+def alfabeta(nodo, juega, alfa, beta):
+    if isinstance(nodo, int):
+        vistas.append(nodo)
+        return nodo
+    if juega == "MAX":
+        mejor = float("-inf")
+        for hijo in nodo:
+            valor = alfabeta(hijo, "MIN", alfa, beta)
+            mejor = max(mejor, valor)
+            alfa = max(alfa, mejor)
+            if alfa >= beta:
+                break           # MIN ya tiene algo mejor
+    else:
+        mejor = float("inf")
+        for hijo in nodo:
+            valor = alfabeta(hijo, "MAX", alfa, beta)
+            mejor = min(mejor, valor)
+            beta = min(beta, mejor)
+            if alfa >= beta:
+                break           # MAX ya tiene algo mejor
+    return mejor
+
+print(alfabeta(arbol, "MAX", float("-inf"), float("inf")))
+print(vistas)
+```
+
+```text
+7
+[6, 9, 8, 4, 12, 7, 10]
+```
+
+Otra ayuda es la **tabla de transposiciones**: una memoria con las posiciones ya calculadas. A la misma posición se llega muchas veces, con las jugadas en otro orden.
+
+## Cuando hay dados
+
+Vera saca un dado. Ahora, después de cada jugada, se tira, y según lo que salga se retiran más o menos fichas. ¿Quién "juega" en esa tirada? Nadie: el azar.
+
+<Explica concepto="nodo-de-azar">
+
+Un **nodo de azar** representa una tirada, un reparto o cualquier cosa que nadie elige. Tiene un hijo por resultado posible, cada uno con su **probabilidad**.
+
+Su valor es la **media** de los valores de los hijos, cada uno multiplicado por su probabilidad: el valor esperado.
+
+$$
+v = p_1 · v_1 + p_2 · v_2 + \cdots + p_n · v_n
+$$
+
+</Explica>
+
+<Explica concepto="expectiminimax">
+
+**Expectiminimax** es minimax con nodos de azar: en las hojas, la utilidad; en MAX, el mayor; en MIN, el menor, y en los nodos de azar, el valor esperado.
+
+</Explica>
+
+En este árbol, después de que MAX elija se lanza una moneda, y después juega MIN:
+
+<Diagrama nombre="tema-8/azar" />
+
+- `B`: $0{,}5 · 8 + 0{,}5 · 2 = 5$.
+- `C`: $0{,}5 · 4 + 0{,}5 · 4 = 4$.
+
+MAX va a `B`, y espera $5$ **de media**. En una partida concreta puede salir $8$ o $2$.
+
+
+Hay una diferencia importante con minimax. Allí solo contaba el **orden** de los valores. Con azar cuenta también **cuánto** se diferencian, porque se hacen medias. Si el $8$ fuera un $800$, el orden sería el mismo, pero la media de `B` cambiaría mucho. La función de evaluación tiene que medir bien.
+
+Con dados, el árbol crece todavía más: a cada nivel se le añaden los resultados posibles. Por eso no se suele mirar más de dos o tres turnos.
+
+## Jugar muchas partidas al azar
+
+En el **go** hay unas $250$ jugadas por turno y es muy difícil evaluar una posición a medias. Ni alfa-beta llega. La solución que funcionó es otra.
+
+<Explica concepto="busqueda-montecarlo">
+
+La **búsqueda de Montecarlo en árboles** (MCTS, por sus siglas en inglés) estima el valor de una posición **jugando** desde ella muchas partidas rápidas, casi al azar, y mirando cuántas se ganan. En cada vuelta:
+
+1. **selección**: se baja por el árbol hacia jugadas que van bien o que se han probado poco;
+2. **expansión**: se añade una posición nueva;
+3. **simulación**: se juega desde ahí hasta el final;
+4. **actualización**: se apunta el resultado en todos los nodos por los que se ha pasado.
+
+</Explica>
+
+Para elegir entre lo que va bien y lo poco probado se suele usar esta nota, llamada UCB:
+
+$$
+\frac{w}{n} + c · \sqrt{\frac{\ln N}{n}}
+$$
+
+$w$ son las partidas ganadas por esa jugada, $n$ las veces que se ha probado, $N$ las veces que se ha pasado por la posición y $c$, un número que se ajusta a mano. La primera parte premia lo que va bien; la segunda, lo que se ha mirado poco.
+
+En 2016, el programa AlphaGo ganó $4$ a $1$ a Lee Sedol, uno de los mejores jugadores de go del mundo. Unía esta búsqueda con redes neuronales (tema 21), que decían qué jugadas mirar y cómo iba la partida.
+
+## La revancha
+
+Con alfa-beta y un buen orden, Tilo mira el doble de lejos en el mismo tiempo, y Vera ya no tiene que esperar. Con el dado, en cambio, Tilo hace lo mejor posible y a veces pierde: juega bien **de media**. "Eso no vale", protesta Tilo cuando sale un seis. Vera ya ha encontrado un juego en el que puede ganar.
+
+## Para practicar
+
+- En el primer árbol, cambia el orden de las hojas de `D` para que también ahí se corte algo. ¿Se puede?
+- ¿Por qué nunca se corta nada en el primer hijo de la raíz de un árbol de dos niveles?
+- Dibuja un árbol de tres niveles en el que alfa-beta quite un nodo entero, con sus hojas.
+- Si la moneda del ejemplo diera cara tres veces de cada cuatro, ¿seguiría MAX yendo a `B`?

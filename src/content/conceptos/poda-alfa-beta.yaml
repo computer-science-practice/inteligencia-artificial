@@ -1,0 +1,10 @@
+nombre: { es: "Poda alfa-beta", en: "Alpha-beta pruning" }
+tipo: metodo
+definicion:
+  es: "Minimax que deja de mirar los hijos de un nodo en cuanto alfa es mayor o igual que beta. Da el mismo valor en la raíz y la misma jugada."
+  en: "Minimax that stops looking at a node's children as soon as alpha is greater than or equal to beta. It gives the same value at the root and the same move."
+formula: "α ≥ β"
+relacionados: [alfa-y-beta, minimax, orden-de-jugadas]
+errores:
+  - es: "Creer que es una aproximación: la raíz vale exactamente lo mismo."
+    en: "Believing it is an approximation: the root is worth exactly the same."

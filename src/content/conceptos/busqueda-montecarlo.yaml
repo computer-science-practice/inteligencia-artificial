@@ -1,0 +1,8 @@
+nombre: { es: "Búsqueda de Montecarlo en árboles", en: "Monte Carlo tree search" }
+tipo: metodo
+definicion:
+  es: "Estima el valor de cada jugada jugando muchas partidas rápidas desde ella. Cada vuelta tiene selección, expansión, simulación y actualización."
+  en: "It estimates the value of each move by playing many quick games from it. Each round has selection, expansion, simulation and update."
+formula: "\\frac{w}{n} + c · \\sqrt{\\frac{\\ln N}{n}}"
+alias: { es: ["MCTS", "UCB"], en: ["MCTS", "UCB"] }
+relacionados: [minimax, evaluacion-de-posiciones, arbol-de-juego]

@@ -1,0 +1,9 @@
+nombre: { es: "Alfa y beta", en: "Alpha and beta" }
+tipo: definicion
+definicion:
+  es: "Lo mejor que tienen ya asegurado MAX (alfa) y MIN (beta) en el camino hasta el nodo actual. Alfa solo sube y beta solo baja."
+  en: "The best that MAX (alpha) and MIN (beta) already have guaranteed on the path to the current node. Alpha only rises and beta only drops."
+relacionados: [poda-alfa-beta, minimax]
+errores:
+  - es: "Cambiar alfa en un nodo MIN: ahí se cambia beta."
+    en: "Changing alpha at a MIN node: beta is changed there."

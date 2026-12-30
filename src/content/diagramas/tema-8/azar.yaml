@@ -1,0 +1,42 @@
+tipo: arbol
+raiz:
+  t: max
+  h:
+  - t: azar
+    h:
+    - t: min
+      h:
+      - v: 8
+      - v: 10
+      n: D
+      v: '8'
+    - t: min
+      h:
+      - v: 2
+      - v: 5
+      n: E
+      v: '2'
+    n: B
+    v: '5'
+  - t: azar
+    h:
+    - t: min
+      h:
+      - v: 4
+      - v: 6
+      n: F
+      v: '4'
+    - t: min
+      h:
+      - v: 7
+      - v: 4
+      n: G
+      v: '4'
+    n: C
+    v: '4'
+  n: A
+  v: '5'
+niveles:
+- MAX
+- azar|chance
+- MIN

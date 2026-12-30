@@ -1,0 +1,175 @@
+---
+title: 'Topic 8. Alpha-beta pruning and games of chance'
+description: 'How to reach the same move as minimax while looking at much less of the tree, and how to play when there are dice as well.'
+sidebar:
+  label: '8. Alpha-beta pruning and games of chance'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+Vera has come back to the museum with a bigger game. Tilo looks at the tree with minimax, and half an hour later Vera asks whether it has broken down. It has to look at less.
+
+Can you stop looking at a branch **without risking** a change of move? Yes. Look at this tree:
+
+<Diagrama nombre="tema-8/poda" />
+
+At `B`, MIN leaves $6$: MAX already has $6$ guaranteed. At `C`, the first leaf is a $4$. MIN can choose it, so `C` is worth $4$ **or less**. And the other two? They make no difference: however high they are, MAX will not go to `C`, because it already has $6$ at `B`. There is no need to look at them.
+
+## Alpha-beta pruning
+
+<Explica concepto="alfa-y-beta">
+
+During the search two numbers are kept, and passed from parents to children:
+
+- **α** (alpha): the best that **MAX** already has guaranteed on the path to here. It starts at $-∞$ and only rises at MAX nodes.
+- **β** (beta): the best that **MIN** already has guaranteed. It starts at $∞$ and only drops at MIN nodes.
+
+</Explica>
+
+Together they form a window: the value of a node only matters if it falls between α and β.
+
+<Explica concepto="poda-alfa-beta">
+
+**Alpha-beta pruning** is minimax, carried out from left to right, with one more rule: as soon as **α ≥ β**, the remaining children of that node are not looked at.
+
+It gives **the same value at the root and the same move** as minimax. It is not an approximation.
+
+</Explica>
+
+<Recorrido nombre="tema-8/alfabeta" />
+
+The root is worth $7$ and the move is towards `D`, just as with minimax. Seven leaves have been looked at instead of nine.
+
+The nodes where the search is cut do **not** have their exact value: all we know about `C` is that it is worth $4$ or less. That is enough to discard it.
+
+## Order matters
+
+What if, in the same tree, MAX looked at `D` first and, at each node, MIN looked at its lowest leaf first?
+
+<Diagrama nombre="tema-8/ordenado" />
+
+As soon as `B` gives $7$, one leaf at each of the other nodes is enough. $5$ out of $9$ are looked at.
+
+<Explica concepto="orden-de-jugadas">
+
+Pruning cuts more the earlier each player's **best moves** are looked at. With $b$ moves and depth $m$:
+
+- in the worst order nothing is cut: $b^m$ leaves, like minimax;
+- in the best order, on the order of $b^{m/2}$ leaves.
+
+In the same time, you reach **twice** the depth.
+
+</Explica>
+
+The best order cannot be known in advance: you would already need to know the values. But it can be guessed. In chess, captures and checks are looked at first. **Iterative deepening** (from topic 3) is also used: the best move at $4$ levels is looked at first when searching at $5$.
+
+```python
+tree = [[6, 9, 8], [4, 13, 7], [12, 7, 10]]
+seen = []
+
+def alphabeta(node, plays, alpha, beta):
+    if isinstance(node, int):
+        seen.append(node)
+        return node
+    if plays == "MAX":
+        best = float("-inf")
+        for child in node:
+            value = alphabeta(child, "MIN", alpha, beta)
+            best = max(best, value)
+            alpha = max(alpha, best)
+            if alpha >= beta:
+                break           # MIN already has something better
+    else:
+        best = float("inf")
+        for child in node:
+            value = alphabeta(child, "MAX", alpha, beta)
+            best = min(best, value)
+            beta = min(beta, best)
+            if alpha >= beta:
+                break           # MAX already has something better
+    return best
+
+print(alphabeta(tree, "MAX", float("-inf"), float("inf")))
+print(seen)
+```
+
+```text
+7
+[6, 9, 8, 4, 12, 7, 10]
+```
+
+Another aid is the **transposition table**: a memory of the positions already computed. The same position is reached many times, with the moves in a different order.
+
+## When there are dice
+
+Vera takes out a die. Now, after each move, it is rolled, and depending on the result more or fewer counters are removed. Who "plays" in that roll? Nobody: chance does.
+
+<Explica concepto="nodo-de-azar">
+
+A **chance node** stands for a roll, a deal or anything nobody chooses. It has one child per possible result, each with its **probability**.
+
+Its value is the **average** of the children's values, each multiplied by its probability: the expected value.
+
+$$
+v = p_1 · v_1 + p_2 · v_2 + \cdots + p_n · v_n
+$$
+
+</Explica>
+
+<Explica concepto="expectiminimax">
+
+**Expectiminimax** is minimax with chance nodes: at the leaves, the utility; at MAX, the highest; at MIN, the lowest, and at chance nodes, the expected value.
+
+</Explica>
+
+In this tree, after MAX chooses a coin is tossed, and then MIN plays:
+
+<Diagrama nombre="tema-8/azar" />
+
+- `B`: $0{,}5 · 8 + 0{,}5 · 2 = 5$.
+- `C`: $0{,}5 · 4 + 0{,}5 · 4 = 4$.
+
+MAX goes to `B`, and expects $5$ **on average**. In a particular game it may get $8$ or $2$.
+
+There is an important difference from minimax. There, only the **order** of the values counted. With chance, **how much** they differ counts too, because averages are taken. If the $8$ were $800$, the order would be the same, but the average at `B` would change a lot. The evaluation function has to measure well.
+
+With dice, the tree grows even more: the possible results are added at each level. That is why people do not usually look more than two or three turns ahead.
+
+## Playing many random games
+
+In **go** there are about $250$ moves per turn and it is very hard to evaluate a half-finished position. Not even alpha-beta gets there. The solution that worked is a different one.
+
+<Explica concepto="busqueda-montecarlo">
+
+**Monte Carlo tree search** (MCTS) estimates the value of a position by **playing** many quick games from it, almost at random, and seeing how many are won. In each round:
+
+1. **selection**: it goes down the tree towards moves that are doing well or have been tried little;
+2. **expansion**: a new position is added;
+3. **simulation**: a game is played from there to the end;
+4. **update**: the result is written down in every node it has gone through.
+
+</Explica>
+
+To choose between what is doing well and what has been tried little, this score, called UCB, is often used:
+
+$$
+\frac{w}{n} + c · \sqrt{\frac{\ln N}{n}}
+$$
+
+$w$ is the games won with that move, $n$ the times it has been tried, $N$ the times the position has been gone through and $c$, a number adjusted by hand. The first part rewards what is doing well; the second, what has been looked at little.
+
+In 2016, the program AlphaGo beat Lee Sedol, one of the best go players in the world, $4$ to $1$. It combined this search with neural networks (topic 21), which said which moves to look at and how the game was going.
+
+## The rematch
+
+With alpha-beta and a good order, Tilo looks twice as far in the same time, and Vera no longer has to wait. With the die, on the other hand, Tilo does its best and sometimes loses: it plays well **on average**. "That's not fair," Tilo protests when a six comes up. Vera has finally found a game she can win.
+
+## To practise
+
+- In the first tree, change the order of the leaves of `D` so that something is cut there too. Is it possible?
+- Why is nothing ever cut at the first child of the root of a two-level tree?
+- Draw a three-level tree in which alpha-beta removes a whole node, with its leaves.
+- If the coin in the example came up heads three times out of four, would MAX still go to `B`?

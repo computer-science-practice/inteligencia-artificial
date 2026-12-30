@@ -1,0 +1,9 @@
+nombre: { es: "Orden de las jugadas", en: "Move ordering" }
+tipo: regla
+definicion:
+  es: "La poda corta más cuanto antes se miran las mejores jugadas. En el mejor orden mira del orden de b^(m/2) hojas en lugar de b^m."
+  en: "Pruning cuts more the earlier the best moves are looked at. In the best order it looks at on the order of b^(m/2) leaves instead of b^m."
+ejemplo:
+  es: "En ajedrez, mirar primero las capturas y los jaques."
+  en: "In chess, looking at captures and checks first."
+relacionados: [poda-alfa-beta, profundidad-iterativa]

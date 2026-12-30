@@ -1,0 +1,379 @@
+tipo: recorrido
+descripcion: Poda alfa-beta en un árbol de dos niveles|Alpha-beta pruning on a two-level tree
+columnas:
+- Nodo|Node
+- Llega|Receives
+- α
+- β
+pasos:
+- figura:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 6
+        - v: 9
+        - v: 8
+        n: B
+        marca: true
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+        - v: 7
+        n: C
+      - t: min
+        h:
+        - v: 12
+        - v: 7
+        - v: 10
+        n: D
+      n: A
+    niveles:
+    - MAX
+    - MIN
+  fila:
+  - B
+  - 6
+  - −∞
+  - '6'
+  texto: 'A `B` le llega $6$. MIN tiene asegurado $6$: baja β.|`B` receives $6$. MIN is guaranteed $6$:
+    β drops.'
+- figura:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 6
+        - v: 9
+        - v: 8
+        n: B
+        marca: true
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+        - v: 7
+        n: C
+      - t: min
+        h:
+        - v: 12
+        - v: 7
+        - v: 10
+        n: D
+      n: A
+    niveles:
+    - MAX
+    - MIN
+  fila:
+  - B
+  - 9
+  - −∞
+  - '6'
+  texto: A `B` le llega $9$. No cambia nada.|`B` receives $9$. Nothing changes.
+- figura:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 6
+        - v: 9
+        - v: 8
+        n: B
+        marca: true
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+        - v: 7
+        n: C
+      - t: min
+        h:
+        - v: 12
+        - v: 7
+        - v: 10
+        n: D
+      n: A
+    niveles:
+    - MAX
+    - MIN
+  fila:
+  - B
+  - 8
+  - −∞
+  - '6'
+  texto: A `B` le llega $8$. No cambia nada.|`B` receives $8$. Nothing changes.
+- figura:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 6
+        - v: 9
+        - v: 8
+        n: B
+        v: 6
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+        - v: 7
+        n: C
+      - t: min
+        h:
+        - v: 12
+        - v: 7
+        - v: 10
+        n: D
+      n: A
+      marca: true
+    niveles:
+    - MAX
+    - MIN
+  fila:
+  - A
+  - 6
+  - '6'
+  - ∞
+  texto: 'A `A` le llega $6$ de `B`. MAX tiene asegurado $6$: sube α.|`A` receives $6$ from `B`. MAX is
+    guaranteed $6$: α rises.'
+- figura:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 6
+        - v: 9
+        - v: 8
+        n: B
+        v: 6
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+          quita: true
+        - v: 7
+          quita: true
+        n: C
+        marca: true
+      - t: min
+        h:
+        - v: 12
+        - v: 7
+        - v: 10
+        n: D
+      n: A
+    niveles:
+    - MAX
+    - MIN
+  fila:
+  - C
+  - 4
+  - '6'
+  - '4'
+  texto: 'A `C` le llega $4$. MIN tiene asegurado $4$: baja β. Como α ≥ β, se corta lo que queda.|`C`
+    receives $4$. MIN is guaranteed $4$: β drops. Since α ≥ β, the rest is cut.'
+- figura:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 6
+        - v: 9
+        - v: 8
+        n: B
+        v: 6
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+          quita: true
+        - v: 7
+          quita: true
+        n: C
+        v: 4
+      - t: min
+        h:
+        - v: 12
+        - v: 7
+        - v: 10
+        n: D
+      n: A
+      marca: true
+    niveles:
+    - MAX
+    - MIN
+  fila:
+  - A
+  - 4
+  - '6'
+  - ∞
+  texto: A `A` le llega $4$ de `C`. No cambia nada.|`A` receives $4$ from `C`. Nothing changes.
+- figura:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 6
+        - v: 9
+        - v: 8
+        n: B
+        v: 6
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+          quita: true
+        - v: 7
+          quita: true
+        n: C
+        v: 4
+      - t: min
+        h:
+        - v: 12
+        - v: 7
+        - v: 10
+        n: D
+        marca: true
+      n: A
+    niveles:
+    - MAX
+    - MIN
+  fila:
+  - D
+  - 12
+  - '6'
+  - '12'
+  texto: 'A `D` le llega $12$. MIN tiene asegurado $12$: baja β.|`D` receives $12$. MIN is guaranteed
+    $12$: β drops.'
+- figura:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 6
+        - v: 9
+        - v: 8
+        n: B
+        v: 6
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+          quita: true
+        - v: 7
+          quita: true
+        n: C
+        v: 4
+      - t: min
+        h:
+        - v: 12
+        - v: 7
+        - v: 10
+        n: D
+        marca: true
+      n: A
+    niveles:
+    - MAX
+    - MIN
+  fila:
+  - D
+  - 7
+  - '6'
+  - '7'
+  texto: 'A `D` le llega $7$. MIN tiene asegurado $7$: baja β.|`D` receives $7$. MIN is guaranteed $7$:
+    β drops.'
+- figura:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 6
+        - v: 9
+        - v: 8
+        n: B
+        v: 6
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+          quita: true
+        - v: 7
+          quita: true
+        n: C
+        v: 4
+      - t: min
+        h:
+        - v: 12
+        - v: 7
+        - v: 10
+        n: D
+        marca: true
+      n: A
+    niveles:
+    - MAX
+    - MIN
+  fila:
+  - D
+  - 10
+  - '6'
+  - '7'
+  texto: A `D` le llega $10$. No cambia nada.|`D` receives $10$. Nothing changes.
+- figura:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 6
+        - v: 9
+        - v: 8
+        n: B
+        v: 6
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+          quita: true
+        - v: 7
+          quita: true
+        n: C
+        v: 4
+      - t: min
+        h:
+        - v: 12
+        - v: 7
+        - v: 10
+        n: D
+        v: 7
+      n: A
+      marca: true
+    niveles:
+    - MAX
+    - MIN
+  fila:
+  - A
+  - 7
+  - '7'
+  - ∞
+  texto: 'A `A` le llega $7$ de `D`. MAX tiene asegurado $7$: sube α.|`A` receives $7$ from `D`. MAX is
+    guaranteed $7$: α rises.'
