@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- privacidad-en-la-ia
+enunciado:
+  es: Un hospital publica datos sin nombres, pero con código postal, fecha de nacimiento y sexo. ¿Es anónimo?
+  en: A hospital publishes data without names, but with postcode, date of birth and sex. Is it anonymous?
+opciones:
+- texto:
+    es: 'Sí: sin nombre ni apellidos no se puede saber quién es nadie'
+    en: 'Yes: without a name or surname nobody can be identified'
+  porque:
+    es: Se puede.
+    en: They can.
+- texto:
+    es: 'No: esos tres datos juntos señalan a menudo a una sola persona'
+    en: 'No: those three facts together often point to a single person'
+  correcta: true
+  porque:
+    es: Se cruzan con otra lista que tenga nombres.
+    en: They are matched with another list that has names.
+- texto:
+    es: Sí, siempre que se publique en un formato poco conocido
+    en: Yes, as long as it is published in a little-known format
+  porque:
+    es: El formato no protege.
+    en: The format does not protect.
+- texto:
+    es: No, porque ningún dato de un hospital se puede publicar nunca
+    en: No, because no hospital data can ever be published
+  porque:
+    es: Agrupado y bien protegido, sí.
+    en: Grouped and well protected, it can.
+pistas:
+- es: ¿Cuánta gente comparte contigo los tres datos?
+  en: How many people share all three facts with you?
+explicacion:
+  es: Se puede publicar la década y la provincia, por ejemplo ([[privacidad-en-la-ia|privacidad]]).
+  en: You can publish the decade and the province, for example ([[privacidad-en-la-ia|privacy]]).

@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- privacidad-en-la-ia
+enunciado:
+  es: En un pueblo de $3000$ habitantes se publican datos por año de nacimiento ($75$ años distintos,
+    repartidos por igual) y sexo (mitad y mitad). ¿Cuántas personas hay de media en cada grupo? ¿Y si
+    se añade una de $20$ profesiones, también por igual?
+  en: In a town of $3000$ people data is published by year of birth ($75$ different years, evenly shared)
+    and sex (half and half). How many people are there on average in each group? And if one of $20$ occupations
+    is added, also evenly?
+casillas:
+- nombre:
+    es: sin profesión
+    en: without occupation
+  respuesta: 20
+- nombre:
+    es: con profesión
+    en: with occupation
+  respuesta: 1
+pistas:
+- es: Multiplica los valores posibles para contar los grupos.
+  en: Multiply the possible values to count the groups.
+explicacion:
+  es: '$\frac{3000}{150} = 20$ y $\frac{3000}{3000} = 1$: con tres datos ya se señala a cada persona ([[privacidad-en-la-ia|privacidad]]).'
+  en: '$\frac{3000}{150} = 20$ and $\frac{3000}{3000} = 1$: with three facts each person is already identified
+    ([[privacidad-en-la-ia|privacy]]).'

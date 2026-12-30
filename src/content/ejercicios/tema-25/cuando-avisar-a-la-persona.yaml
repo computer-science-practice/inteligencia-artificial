@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- supervision-humana
+enunciado:
+  es: Un sistema revisa $5000$ solicitudes al mes y manda a una persona las que decide con menos de un
+    $80 \%$ de seguridad, el $12 \%$. Cada revisión lleva $10$ minutos. ¿Cuántas horas al mes hacen falta?
+  en: A system reviews $5000$ applications a month and sends to a person those it decides with less than
+    $80 \%$ confidence, $12 \%$ of them. Each review takes $10$ minutes. How many hours a month are needed?
+casillas:
+- respuesta: 100
+pistas:
+- es: Calcula primero cuántas llegan a la persona.
+  en: First work out how many reach the person.
+explicacion:
+  es: $600$ solicitudes por $10$ minutos son $6000$ minutos. Hay que contar con ese trabajo desde el principio,
+    y revisar también algunas de las "seguras" ([[supervision-humana|supervisión humana]]).
+  en: $600$ applications at $10$ minutes are $6000$ minutes. That work has to be planned for from the
+    start, and some of the "confident" ones reviewed too ([[supervision-humana|human oversight]]).

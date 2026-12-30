@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- privacidad-en-la-ia
+enunciado:
+  es: Una aplicación de linterna pide el nombre, la ubicación y los contactos. ¿Qué idea de privacidad
+    incumple?
+  en: A torch app asks for your name, location and contacts. Which privacy idea does it break?
+opciones:
+- texto:
+    es: Marcar lo que se ha hecho con IA
+    en: Marking what was made with AI
+  porque:
+    es: No crea nada.
+    en: It creates nothing.
+- texto:
+    es: Avisar de que se habla con una máquina
+    en: Telling people they are talking to a machine
+  porque:
+    es: No conversa.
+    en: It does not converse.
+- texto:
+    es: Recoger solo los datos que hacen falta
+    en: Collecting only the data that is needed
+  correcta: true
+  porque:
+    es: Para dar luz no necesita ninguno.
+    en: It needs none to give light.
+- texto:
+    es: Tener la misma precisión por grupos
+    en: Having the same precision by groups
+  porque:
+    es: No elige a nadie.
+    en: It chooses nobody.
+explicacion:
+  es: Lo que no se recoge no se puede perder ni robar ([[privacidad-en-la-ia|privacidad]]).
+  en: What is not collected cannot be lost or stolen ([[privacidad-en-la-ia|privacy]]).

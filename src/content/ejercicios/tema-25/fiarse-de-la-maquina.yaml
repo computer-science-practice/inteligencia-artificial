@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- supervision-humana
+enunciado:
+  es: El navegador del coche dice que siga recto, hay una señal de calle cortada, y quien conduce sigue
+    recto. ¿Cómo se llama eso?
+  en: The car's satnav says to go straight on, there is a road closed sign, and the driver goes straight
+    on. What is that called?
+opciones:
+- texto:
+    es: Supervisión humana
+    en: Human oversight
+  porque:
+    es: Supervisar sería parar.
+    en: Oversight would mean stopping.
+- texto:
+    es: Sesgo de automatización
+    en: Automation bias
+  correcta: true
+  porque:
+    es: Se fía de la máquina contra lo que ve.
+    en: They trust the machine against what they see.
+- texto:
+    es: Variable indirecta
+    en: Proxy variable
+  porque:
+    es: Eso es de los datos.
+    en: That is about data.
+- texto:
+    es: Alucinación
+    en: Hallucination
+  porque:
+    es: Eso le pasa a un modelo.
+    en: That happens to a model.
+explicacion:
+  es: Por eso hay que formar a quien supervisa ([[supervision-humana|supervisión humana]]).
+  en: That is why those who oversee have to be trained ([[supervision-humana|human oversight]]).

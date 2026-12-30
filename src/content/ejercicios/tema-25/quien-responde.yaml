@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- supervision-humana
+- reglamento-de-ia
+enunciado:
+  es: Un banco usa un sistema comprado que discrimina. "La culpa es del algoritmo", dice. ¿Qué se le contesta?
+  en: A bank uses a system it bought that discriminates. "It is the algorithm's fault", it says. What
+    is the answer?
+opciones:
+- texto:
+    es: Que solo responde quien lo hizo, porque el banco lo compró
+    en: That only whoever made it is accountable, because the bank bought it
+  porque:
+    es: Quien lo usa también tiene deberes.
+    en: Whoever uses it has duties too.
+- texto:
+    es: Que responde la persona rechazada, por no leer las condiciones
+    en: That the rejected person is accountable, for not reading the terms
+  porque:
+    es: Sufre el daño; no lo causa.
+    en: They suffer the harm; they do not cause it.
+- texto:
+    es: 'Que un programa no responde: responden quien lo hizo y quien lo usa'
+    en: 'That a program is not accountable: whoever made it and whoever uses it are'
+  correcta: true
+  porque:
+    es: El banco eligió usarlo y tenía que vigilarlo.
+    en: The bank chose to use it and had to keep an eye on it.
+- texto:
+    es: 'Que tiene razón: nadie decidió discriminar'
+    en: 'That it is right: nobody decided to discriminate'
+  porque:
+    es: El daño existe aunque no haya intención.
+    en: The harm exists even without intention.
+pistas:
+- es: ¿Quién podía haberlo evitado?
+  en: Who could have prevented it?
+explicacion:
+  es: Detrás de cada sistema hay decisiones de personas ([[supervision-humana|supervisión humana]]).
+  en: Behind every system there are decisions made by people ([[supervision-humana|human oversight]]).

@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- obligacion-de-transparencia
+enunciado:
+  es: Una tienda pone un asistente que contesta por escrito y parece una persona. ¿Qué tiene que hacer?
+  en: A shop installs an assistant that answers in writing and seems like a person. What does it have
+    to do?
+opciones:
+- texto:
+    es: Ponerle nombre de persona
+    en: Give it a person's name
+  porque:
+    es: Confundiría más.
+    en: It would confuse people more.
+- texto:
+    es: Pedir permiso a la policía
+    en: Ask the police for permission
+  porque:
+    es: No hace falta.
+    en: It is not needed.
+- texto:
+    es: Decir que es una IA
+    en: Say that it is an AI
+  correcta: true
+  porque:
+    es: No es evidente, así que se avisa.
+    en: It is not obvious, so people are told.
+- texto:
+    es: Nada, si contesta bien
+    en: Nothing, if it answers well
+  porque:
+    es: Hay que avisar igual.
+    en: People still have to be told.
+explicacion:
+  es: Quien habla tiene derecho a saber con qué habla ([[obligacion-de-transparencia|transparencia]]).
+  en: Whoever is talking has the right to know what they are talking to ([[obligacion-de-transparencia|transparency]]).

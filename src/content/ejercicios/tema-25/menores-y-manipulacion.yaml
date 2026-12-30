@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- practicas-prohibidas
+enunciado:
+  es: Un juguete que habla convence a niñas y niños pequeños para que hagan retos cada vez más **peligrosos**.
+    ¿En qué nivel está, según el Reglamento de IA?
+  en: A talking toy persuades small children to do more and more **dangerous** challenges. What level
+    is it at, according to the AI Act?
+opciones:
+- texto:
+    es: 'De transparencia: basta con decir que es una IA'
+    en: 'Transparency: it is enough to say that it is an AI'
+  porque:
+    es: El daño seguiría.
+    en: The harm would continue.
+- texto:
+    es: 'Mínimo: los juguetes no están en el reglamento'
+    en: 'Minimal: toys are not in the act'
+  porque:
+    es: Sí, si llevan IA.
+    en: They are, if they have AI.
+- texto:
+    es: 'Alto riesgo: se permite con documentación'
+    en: 'High risk: it is allowed with documentation'
+  porque:
+    es: Aprovecharse de alguien no se permite.
+    en: Taking advantage of somebody is not allowed.
+- texto:
+    es: 'Prohibido: se aprovecha de la edad para causar daño'
+    en: 'Prohibited: it takes advantage of age to cause harm'
+  correcta: true
+  porque:
+    es: No se arregla avisando.
+    en: Telling people does not fix it.
+pistas:
+- es: ¿Quién es vulnerable aquí? ¿Hay daño?
+  en: Who is vulnerable here? Is there harm?
+explicacion:
+  es: 'Edad, discapacidad o pobreza: aprovecharse de ellas para hacer daño no se permite ([[practicas-prohibidas|prácticas
+    prohibidas]]).'
+  en: 'Age, disability or poverty: taking advantage of them to cause harm is not allowed ([[practicas-prohibidas|prohibited
+    practices]]).'

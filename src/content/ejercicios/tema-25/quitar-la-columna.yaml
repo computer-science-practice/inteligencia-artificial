@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- variable-indirecta
+enunciado:
+  es: Una empresa quita el sexo de los datos para contratar, y el programa sigue eligiendo a menos mujeres.
+    ¿Qué es lo más probable?
+  en: A company removes sex from its hiring data, and the program still chooses fewer women. What is most
+    likely?
+opciones:
+- texto:
+    es: Falta volver a entrenarlo con más capas
+    en: It needs retraining with more layers
+  porque:
+    es: Aprendería lo mismo.
+    en: It would learn the same.
+- texto:
+    es: Otras columnas lo dejan adivinar, y aprendió de contratos injustos
+    en: Other columns give it away, and it learnt from unfair hiring
+  correcta: true
+  porque:
+    es: Por ejemplo, los nombres de equipos o pausas en el trabajo.
+    en: For example, names of teams or career breaks.
+- texto:
+    es: 'Sin esa columna ya no puede haber sesgo: será casualidad'
+    en: 'Without that column there can be no bias: it must be chance'
+  porque:
+    es: Sí puede haberlo.
+    en: There can be.
+- texto:
+    es: El programa ha buscado el sexo por su cuenta en internet
+    en: The program looked up the sex on the internet by itself
+  porque:
+    es: Solo ve sus datos.
+    en: It only sees its data.
+pistas:
+- es: ¿Qué más dicen los currículums, sin decirlo?
+  en: What else do CVs say, without saying it?
+explicacion:
+  es: Hay que mirar los resultados por grupos, no solo las columnas ([[variable-indirecta|variable indirecta]]).
+  en: You have to look at the results by groups, not only at the columns ([[variable-indirecta|proxy variable]]).

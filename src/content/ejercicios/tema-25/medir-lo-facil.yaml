@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- sesgo-de-un-modelo
+enunciado:
+  es: Para saber quién está más enfermo, un hospital entrena un modelo con lo que **gastó** cada paciente.
+    Quienes tienen menos dinero fueron menos al médico. ¿Qué pasará?
+  en: To find out who is most ill, a hospital trains a model on what each patient **spent**. Those with
+    less money went to the doctor less. What will happen?
+opciones:
+- texto:
+    es: Creerá que las personas con menos dinero están más sanas
+    en: It will believe that people with less money are healthier
+  correcta: true
+  porque:
+    es: Mide gasto, no enfermedad.
+    en: It measures spending, not illness.
+- texto:
+    es: Fallará por igual con todo el mundo
+    en: It will fail equally with everyone
+  porque:
+    es: Falla en contra de un grupo.
+    en: It fails against one group.
+- texto:
+    es: Acertará, porque quien está enfermo siempre gasta más
+    en: It will be right, because ill people always spend more
+  porque:
+    es: No quien no puede pagarlo.
+    en: Not if they cannot afford it.
+- texto:
+    es: No aprenderá nada, porque el dinero no es un número
+    en: It will learn nothing, because money is not a number
+  porque:
+    es: Sí lo es.
+    en: It is.
+pistas:
+- es: ¿Se ha medido lo que importa o algo parecido?
+  en: Has what matters been measured, or something similar?
+explicacion:
+  es: El dato fácil no era el que importaba ([[sesgo-de-un-modelo|sesgo]]).
+  en: The easy piece of data was not the one that mattered ([[sesgo-de-un-modelo|bias]]).

@@ -51,3 +51,4 @@ accepted. When there is a tie, the question says what to choose.
 ## AI today
 
 24. [Generative AI and language models](tema-24/) · [exam](tema-24/examen/)
+25. [Bias, ethics and law](tema-25/) · [exam](tema-25/examen/)

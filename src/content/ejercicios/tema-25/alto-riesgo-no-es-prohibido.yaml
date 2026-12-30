@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ia-de-alto-riesgo
+enunciado:
+  es: ¿Qué quiere decir que un sistema es de **alto riesgo**?
+  en: What does it mean that a system is **high risk**?
+opciones:
+- texto:
+    es: Que falla mucho
+    en: That it fails a lot
+  porque:
+    es: Se mira el daño posible, no cuánto falla.
+    en: What counts is the possible harm, not how often it fails.
+- texto:
+    es: Que solo lo puede usar la policía
+    en: That only the police can use it
+  porque:
+    es: Lo usan empresas, colegios, bancos…
+    en: Companies, schools and banks use them…
+- texto:
+    es: Que se permite, con muchas condiciones
+    en: That it is allowed, with many conditions
+  correcta: true
+  porque:
+    es: Riesgos, datos, registro, supervisión…
+    en: Risks, data, records, oversight…
+- texto:
+    es: Que está prohibido
+    en: That it is prohibited
+  porque:
+    es: Eso es el riesgo inaceptable.
+    en: That is unacceptable risk.
+explicacion:
+  es: Son usos que pueden cambiar la vida de alguien ([[ia-de-alto-riesgo|alto riesgo]]).
+  en: They are uses that can change somebody's life ([[ia-de-alto-riesgo|high risk]]).

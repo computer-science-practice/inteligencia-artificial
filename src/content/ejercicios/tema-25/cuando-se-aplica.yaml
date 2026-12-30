@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ia-de-alto-riesgo
+- obligacion-de-transparencia
+enunciado:
+  es: Es enero de 2027. Una empresa europea usa un asistente en su web sin decir que es una IA, y prepara
+    un sistema para contratar. Según las fechas revisadas en 2026, ¿qué es cierto?
+  en: It is January 2027. A European company uses an assistant on its website without saying it is an
+    AI, and is preparing a hiring system. According to the dates revised in 2026, what is true?
+opciones:
+- texto:
+    es: Nada del reglamento se aplica hasta diciembre de 2027
+    en: Nothing in the act applies until December 2027
+  porque:
+    es: Hay partes en vigor desde 2025.
+    en: Some parts have been in force since 2025.
+- texto:
+    es: Avisar es voluntario hasta agosto de 2028
+    en: Saying so is optional until August 2028
+  porque:
+    es: Esa fecha es para los productos.
+    en: That date is for products.
+- texto:
+    es: Avisar ya es obligatorio; lo de contratar, desde diciembre
+    en: Saying so is already compulsory; hiring rules, from December
+  correcta: true
+  porque:
+    es: La transparencia no se retrasó.
+    en: Transparency was not postponed.
+- texto:
+    es: Todo se aplica ya, también lo de contratar
+    en: Everything applies already, including hiring
+  porque:
+    es: Esa parte se retrasó.
+    en: That part was postponed.
+pistas:
+- es: La transparencia se aplica desde agosto de 2026.
+  en: Transparency applies from August 2026.
+explicacion:
+  es: Mientras tanto, el RGPD y las leyes contra la discriminación ya se aplican al contratar ([[ia-de-alto-riesgo|alto
+    riesgo]]).
+  en: Meanwhile, the GDPR and anti-discrimination laws already apply to hiring ([[ia-de-alto-riesgo|high
+    risk]]).

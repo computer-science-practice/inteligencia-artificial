@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- medidas-de-equidad
+enunciado:
+  es: Del grupo A, con $200$ personas, se ha elegido a $50$. ¿A cuántas de las $120$ del grupo B hay que
+    elegir para que haya **paridad**?
+  en: Of group A, with $200$ people, $50$ have been chosen. How many of the $120$ in group B have to be
+    chosen for there to be **parity**?
+casillas:
+- respuesta: 30
+pistas:
+- es: Paridad es la misma proporción en los dos.
+  en: Parity is the same proportion in both.
+explicacion:
+  es: $\frac{50}{200} = 0{,}25$ y $0{,}25 · 120 = 30$ ([[medidas-de-equidad|equidad]]).
+  en: $\frac{50}{200} = 0{,}25$ and $0{,}25 · 120 = 30$ ([[medidas-de-equidad|fairness]]).

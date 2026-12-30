@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- practicas-prohibidas
+enunciado:
+  es: Los topes por usar una IA prohibida son $35$ millones de euros y el $7 \%$ de la facturación mundial.
+    Para una pyme se aplica el **menor**. ¿Cuántos millones como máximo pagaría una pyme que factura $4$
+    millones? ¿Y una gran empresa que factura $300$?
+  en: The limits for using a prohibited AI are $35$ million euros and $7 \%$ of worldwide turnover. For
+    a small company the **lower** one applies. How many millions at most would a small company with a
+    turnover of $4$ million pay? And a large company with a turnover of $300$?
+casillas:
+- nombre:
+    es: pyme
+    en: small
+  respuesta: 0.28
+- nombre:
+    es: grande
+    en: large
+  respuesta: 35
+pistas:
+- es: Calcula el $7 \%$ en cada caso y compara.
+  en: Work out $7 \%$ in each case and compare.
+explicacion:
+  es: $0{,}07 · 4 = 0{,}28$, menor que $35$; $0{,}07 · 300 = 21$, y se aplica el mayor, $35$ ([[practicas-prohibidas|prácticas
+    prohibidas]]).
+  en: $0{,}07 · 4 = 0{,}28$, lower than $35$; $0{,}07 · 300 = 21$, and the higher one applies, $35$ ([[practicas-prohibidas|prohibited
+    practices]]).

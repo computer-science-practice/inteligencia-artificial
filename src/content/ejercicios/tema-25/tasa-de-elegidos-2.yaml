@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- medidas-de-equidad
+enunciado:
+  es: Un programa elige a 45 de las 60 personas del grupo A y a 12 de las 40 del grupo B. ¿Qué proporción
+    elige en cada grupo?
+  en: A program chooses 45 of the 60 people in group A and 12 of the 40 in group B. What proportion does
+    it choose in each group?
+casillas:
+- nombre:
+    es: A
+    en: A
+  respuesta: 0.75
+- nombre:
+    es: B
+    en: B
+  respuesta: 0.3
+explicacion:
+  es: '$\frac{45}{60} = 0{,}75$ y $\frac{12}{40} = 0{,}3$: no hay paridad ([[medidas-de-equidad|equidad]]).'
+  en: '$\frac{45}{60} = 0{,}75$ and $\frac{12}{40} = 0{,}3$: there is no parity ([[medidas-de-equidad|fairness]]).'

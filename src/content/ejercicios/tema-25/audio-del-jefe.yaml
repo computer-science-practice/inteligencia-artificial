@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contenido-sintetico
+enunciado:
+  es: 'Llega un audio con la voz de tu jefa: pide una transferencia urgente y secreta. ¿Qué haces?'
+  en: 'You receive an audio message with your boss''s voice: it asks for an urgent, secret bank transfer.
+    What do you do?'
+opciones:
+- texto:
+    es: 'La hago: la voz es la suya'
+    en: 'I do it: it is her voice'
+  porque:
+    es: Una voz se puede copiar.
+    en: A voice can be copied.
+- texto:
+    es: La hago si no se oye nada raro
+    en: I do it if nothing sounds odd
+  porque:
+    es: Pueden sonar perfectas.
+    en: They can sound perfect.
+- texto:
+    es: La llamo a su número de siempre
+    en: I call her on her usual number
+  correcta: true
+  porque:
+    es: Se comprueba por otro medio.
+    en: It is checked by another means.
+- texto:
+    es: Contesto al audio y pregunto si es ella
+    en: I reply to the message and ask if it is her
+  porque:
+    es: Contestaría quien lo ha mandado.
+    en: Whoever sent it would answer.
+explicacion:
+  es: Prisa, secreto y dinero son la señal ([[contenido-sintetico|ultrafalsificación]]).
+  en: Haste, secrecy and money are the sign ([[contenido-sintetico|deepfake]]).

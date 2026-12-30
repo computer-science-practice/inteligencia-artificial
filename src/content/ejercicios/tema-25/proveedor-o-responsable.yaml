@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- reglamento-de-ia
+enunciado:
+  es: Una empresa hace un programa para corregir exámenes y un instituto lo compra y lo usa. ¿Qué es cada
+    uno en el Reglamento de IA?
+  en: A company makes a program for marking exams and a school buys it and uses it. What is each one under
+    the AI Act?
+opciones:
+- texto:
+    es: Los dos son proveedores, porque los dos lo tienen
+    en: Both are providers, because both have it
+  porque:
+    es: Tenerlo no es hacerlo.
+    en: Having it is not making it.
+- texto:
+    es: La empresa, proveedora; el instituto, sin obligaciones
+    en: The company, provider; the school, with no obligations
+  porque:
+    es: También las tiene.
+    en: It has them too.
+- texto:
+    es: La empresa, responsable del despliegue; el instituto, proveedor
+    en: The company, deployer; the school, provider
+  porque:
+    es: Al revés.
+    en: The other way round.
+- texto:
+    es: La empresa, proveedora; el instituto, responsable del despliegue
+    en: The company, provider; the school, deployer
+  correcta: true
+  porque:
+    es: Una lo hace y el otro lo usa.
+    en: One makes it and the other uses it.
+pistas:
+- es: ¿Quién lo hace? ¿Quién lo usa en su trabajo?
+  en: Who makes it? Who uses it in their work?
+explicacion:
+  es: Comprar un sistema no quita las obligaciones ([[reglamento-de-ia|Reglamento de IA]]).
+  en: Buying a system does not remove the obligations ([[reglamento-de-ia|AI Act]]).

@@ -49,4 +49,4 @@ A full explanation of each topic in the subject.
 ## AI today
 
 24. [Generative AI and language models](tema-24/)
-25. Bias, ethics and law
+25. [Bias, ethics and law](tema-25/)

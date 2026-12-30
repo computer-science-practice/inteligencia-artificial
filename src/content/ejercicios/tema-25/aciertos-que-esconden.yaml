@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- sesgo-de-un-modelo
+- exactitud
+enunciado:
+  es: Un sistema acierta el $95 \%$ en un grupo de $900$ personas y el $60 \%$ en otro de $100$. ¿Cuál
+    es el porcentaje total de aciertos?
+  en: A system is right $95 \%$ of the time in a group of $900$ people and $60 \%$ in another of $100$.
+    What is the overall percentage of right answers?
+casillas:
+- respuesta: 91.5
+pistas:
+- es: Cuenta los aciertos de cada grupo y divide entre todas las personas.
+  en: Count the right answers in each group and divide by all the people.
+explicacion:
+  es: '$\frac{855 + 60}{1000} = 91{,}5 \%$: parece muy bueno y falla con cuatro de cada diez del grupo
+    pequeño ([[sesgo-de-un-modelo|sesgo]]).'
+  en: '$\frac{855 + 60}{1000} = 91{,}5 \%$: it looks very good and it fails with four out of ten in the
+    small group ([[sesgo-de-un-modelo|bias]]).'

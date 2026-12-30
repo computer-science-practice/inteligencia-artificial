@@ -49,4 +49,4 @@ A condensed version of each topic, for revision.
 ## AI today
 
 24. [Generative AI and language models](tema-24/)
-25. Bias, ethics and law
+25. [Bias, ethics and law](tema-25/)

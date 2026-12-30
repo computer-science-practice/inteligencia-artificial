@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sesgo-de-un-modelo
+enunciado:
+  es: Un programa que entiende la voz falla mucho con las personas mayores. Se entrenó con grabaciones
+    de estudiantes. ¿De dónde viene el sesgo?
+  en: A program that understands speech fails a lot with older people. It was trained with recordings
+    of students. Where does the bias come from?
+opciones:
+- texto:
+    es: De la ley, que no deja grabar a mayores
+    en: From the law, which forbids recording older people
+  porque:
+    es: No lo prohíbe.
+    en: It does not forbid it.
+- texto:
+    es: Del micrófono con el que se usa
+    en: From the microphone it is used with
+  porque:
+    es: Con estudiantes funciona.
+    en: It works with students.
+- texto:
+    es: De haber entrenado demasiadas épocas
+    en: From training for too many epochs
+  porque:
+    es: El fallo es de un grupo concreto.
+    en: The failure affects one specific group.
+- texto:
+    es: 'De los datos: faltan ejemplos de un grupo'
+    en: 'From the data: examples of one group are missing'
+  correcta: true
+  porque:
+    es: No ha oído casi voces mayores.
+    en: It has hardly heard any older voices.
+explicacion:
+  es: Se arregla recogiendo más voces ([[sesgo-de-un-modelo|sesgo]]).
+  en: It is fixed by collecting more voices ([[sesgo-de-un-modelo|bias]]).

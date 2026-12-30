@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- variable-indirecta
+enunciado:
+  es: Se quita la edad de los datos. ¿Cuál de estos sería una **variable indirecta** de la edad?
+  en: Age is removed from the data. Which of these would be a **proxy variable** for age?
+opciones:
+- texto:
+    es: La hora a la que se mandó la solicitud
+    en: The time the application was sent
+  porque:
+    es: Dice muy poco.
+    en: It says very little.
+- texto:
+    es: El número de solicitud
+    en: The application number
+  porque:
+    es: Es solo un orden.
+    en: It is only an order.
+- texto:
+    es: El color preferido
+    en: The favourite colour
+  porque:
+    es: No la deja adivinar.
+    en: It does not give it away.
+- texto:
+    es: El año en que se acabaron los estudios
+    en: The year of finishing school
+  correcta: true
+  porque:
+    es: Casi dice la edad.
+    en: It almost states the age.
+explicacion:
+  es: Lo quitado se puede adivinar por otro lado ([[variable-indirecta|variable indirecta]]).
+  en: What was removed can be guessed in another way ([[variable-indirecta|proxy variable]]).

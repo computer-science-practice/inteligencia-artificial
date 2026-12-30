@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reglamento-de-ia
+enunciado:
+  es: Según el Reglamento de IA, ¿de qué depende el nivel de riesgo?
+  en: According to the AI Act, what does the level of risk depend on?
+opciones:
+- texto:
+    es: De para qué se usa el sistema
+    en: What the system is used for
+  correcta: true
+  porque:
+    es: La misma técnica puede estar en dos niveles.
+    en: The same technique can be at two levels.
+- texto:
+    es: De lo que ha costado hacerlo
+    en: What it cost to make
+  porque:
+    es: Tampoco.
+    en: Nor that.
+- texto:
+    es: De cuántas capas tiene la red
+    en: How many layers the network has
+  porque:
+    es: No se cuenta eso.
+    en: That is not counted.
+- texto:
+    es: Del lenguaje en que está programado
+    en: The language it is written in
+  porque:
+    es: Da igual.
+    en: It does not matter.
+explicacion:
+  es: Más riesgo, más obligaciones ([[reglamento-de-ia|Reglamento de IA]]).
+  en: More risk, more obligations ([[reglamento-de-ia|AI Act]]).

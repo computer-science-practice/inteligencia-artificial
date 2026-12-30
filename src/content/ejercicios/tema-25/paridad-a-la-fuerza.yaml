@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- medidas-de-equidad
+enunciado:
+  es: En A hay $40$ aptas de $100$; en B, $12$ aptas de $100$. Hay que elegir a $30$ de cada grupo, y
+    se elige primero a las aptas. ¿Qué precisión sale en cada uno?
+  en: In A there are $40$ suitable people out of $100$; in B, $12$ out of $100$. $30$ from each group
+    have to be chosen, and the suitable ones are chosen first. What precision results in each?
+casillas:
+- nombre:
+    es: A
+    en: A
+  respuesta: 1
+- nombre:
+    es: B
+    en: B
+  respuesta: 0.4
+pistas:
+- es: En B no hay bastantes personas aptas para las $30$ plazas.
+  en: In B there are not enough suitable people for the $30$ places.
+explicacion:
+  es: Hay paridad, pero en B solo $12$ de las $30$ elegidas son aptas. A la vez, en A se quedan fuera
+    $10$ aptas ([[medidas-de-equidad|equidad]]).
+  en: There is parity, but in B only $12$ of the $30$ chosen are suitable. At the same time, $10$ suitable
+    people in A are left out ([[medidas-de-equidad|fairness]]).

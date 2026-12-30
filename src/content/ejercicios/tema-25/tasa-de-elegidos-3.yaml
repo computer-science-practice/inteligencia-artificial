@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- medidas-de-equidad
+enunciado:
+  es: Un programa elige a 24 de las 200 personas del grupo A y a 33 de las 150 del grupo B. ¿Qué proporción
+    elige en cada grupo?
+  en: A program chooses 24 of the 200 people in group A and 33 of the 150 in group B. What proportion
+    does it choose in each group?
+casillas:
+- nombre:
+    es: A
+    en: A
+  respuesta: 0.12
+- nombre:
+    es: B
+    en: B
+  respuesta: 0.22
+explicacion:
+  es: '$\frac{24}{200} = 0{,}12$ y $\frac{33}{150} = 0{,}22$: no hay paridad ([[medidas-de-equidad|equidad]]).'
+  en: '$\frac{24}{200} = 0{,}12$ and $\frac{33}{150} = 0{,}22$: there is no parity ([[medidas-de-equidad|fairness]]).'

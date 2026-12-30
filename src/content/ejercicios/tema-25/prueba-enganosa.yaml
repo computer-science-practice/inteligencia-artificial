@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- contenido-sintetico
+- precision-y-sensibilidad
+enunciado:
+  es: Un detector de textos escritos con IA acierta con el $95 \%$ de los que lo son y marca por error
+    el $5 \%$ de los que no. En un curso, $20$ de $400$ trabajos están hechos con IA. Si marca uno, ¿qué
+    probabilidad hay de que lo sea?
+  en: A detector of texts written with AI catches $95 \%$ of those that are and wrongly flags $5 \%$ of
+    those that are not. In a course, $20$ of $400$ essays are made with AI. If it flags one, what is the
+    probability that it is one?
+casillas:
+- respuesta: 0.5
+pistas:
+- es: Cuenta cuántos marca de cada tipo.
+  en: Count how many of each type it flags.
+explicacion:
+  es: 'Marca $19$ que lo son y $19$ que no: acusar solo con eso sería injusto la mitad de las veces ([[contenido-sintetico|ultrafalsificación]]).'
+  en: 'It flags $19$ that are and $19$ that are not: accusing on that alone would be unfair half the time
+    ([[contenido-sintetico|deepfake]]).'

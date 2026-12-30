@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- practicas-prohibidas
+- ia-de-alto-riesgo
+- obligacion-de-transparencia
+enunciado:
+  es: ¿Qué frases son verdad, según el Reglamento de IA?
+  en: Which statements are true, according to the AI Act?
+opciones:
+- texto:
+    es: F Medir las emociones del personal se permite si se le avisa
+    en: Measuring the staff's emotions is allowed if they are told
+  correcta: true
+  porque:
+    es: En el trabajo está prohibido.
+    en: At work it is prohibited.
+- texto:
+    es: F Cualquier uso de una red profunda es de alto riesgo
+    en: Any use of a deep network is high risk
+  correcta: true
+  porque:
+    es: Depende del uso.
+    en: It depends on the use.
+- texto:
+    es: V Un vídeo falso que parece real tiene que decir que lo es
+    en: A fake video that looks real has to say that it is one
+  correcta: true
+  porque:
+    es: Es transparencia.
+    en: That is transparency.
+- texto:
+    es: V Un sistema que decide a quién se admite en la universidad es de alto riesgo
+    en: A system that decides who is admitted to university is high risk
+  correcta: true
+  porque:
+    es: La educación está en la lista.
+    en: Education is on the list.
+pistas:
+- es: Para cada una, piensa a quién afecta y cuánto.
+  en: For each one, think who it affects and how much.
+explicacion:
+  es: El reglamento mira el daño posible ([[reglamento-de-ia|Reglamento de IA]]).
+  en: The act looks at the possible harm ([[reglamento-de-ia|AI Act]]).

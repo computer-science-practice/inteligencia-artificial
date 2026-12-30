@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- derechos-de-autor-e-ia
+enunciado:
+  es: En España, ¿quién puede ser autor o autora de una obra?
+  en: In Spain, who can be the author of a work?
+opciones:
+- texto:
+    es: El programa que la ha generado
+    en: The program that generated it
+  porque:
+    es: Un programa no es una persona.
+    en: A program is not a person.
+- texto:
+    es: Quien la publique primero
+    en: Whoever publishes it first
+  porque:
+    es: Publicar no es crear.
+    en: Publishing is not creating.
+- texto:
+    es: El ordenador en que se hizo
+    en: The computer it was made on
+  porque:
+    es: Tampoco.
+    en: Nor is that.
+- texto:
+    es: Una persona
+    en: A person
+  correcta: true
+  porque:
+    es: Hace falta creación humana.
+    en: Human creation is needed.
+explicacion:
+  es: Sin aportación creativa humana no hay autoría que proteger ([[derechos-de-autor-e-ia|derechos de
+    autor]]).
+  en: Without a human creative contribution there is no authorship to protect ([[derechos-de-autor-e-ia|copyright]]).

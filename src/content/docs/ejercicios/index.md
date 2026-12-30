@@ -51,3 +51,4 @@ tabla, escribes un número o completas un árbol de juego. En los números se ad
 ## La IA hoy
 
 24. [IA generativa y modelos de lenguaje](tema-24/) · [examen](tema-24/examen/)
+25. [Sesgos, ética y leyes](tema-25/) · [examen](tema-25/examen/)

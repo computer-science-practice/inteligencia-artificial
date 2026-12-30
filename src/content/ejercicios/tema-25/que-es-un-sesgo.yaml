@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sesgo-de-un-modelo
+enunciado:
+  es: ¿Cuándo tiene **sesgo** un modelo que decide sobre personas?
+  en: When does a model that decides about people have a **bias**?
+opciones:
+- texto:
+    es: Cuando comete algún error, por pequeño que sea
+    en: When it makes any mistake, however small
+  porque:
+    es: Todos los modelos fallan a veces.
+    en: All models fail sometimes.
+- texto:
+    es: Cuando falla más con un grupo que con otro
+    en: When it fails more with one group than another
+  correcta: true
+  porque:
+    es: Aunque nadie lo haya querido.
+    en: Even if nobody meant it to.
+- texto:
+    es: Cuando usa más de cien datos por persona
+    en: When it uses more than a hundred facts per person
+  porque:
+    es: La cantidad no lo decide.
+    en: The amount does not decide it.
+- texto:
+    es: Cuando tarda mucho en dar la respuesta
+    en: When it takes a long time to answer
+  porque:
+    es: Eso es lentitud.
+    en: That is slowness.
+explicacion:
+  es: Importa cómo se reparten los fallos ([[sesgo-de-un-modelo|sesgo]]).
+  en: What matters is how the mistakes are shared out ([[sesgo-de-un-modelo|bias]]).

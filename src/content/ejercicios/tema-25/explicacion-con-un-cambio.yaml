@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- explicar-un-modelo
+enunciado:
+  es: Te niegan una beca. ¿Cuál es una explicación que te sirva para **hacer algo**?
+  en: You are refused a grant. Which explanation helps you to **do something**?
+opciones:
+- texto:
+    es: '"El programa se entrenó con $50000$ solicitudes"'
+    en: '"The program was trained with $50000$ applications"'
+  porque:
+    es: Tampoco habla de ti.
+    en: That is not about you either.
+- texto:
+    es: '"El modelo tiene una exactitud del $92 \%$ en las pruebas"'
+    en: '"The model has an accuracy of $92 \%$ in the tests"'
+  porque:
+    es: No dice nada de tu caso.
+    en: It says nothing about your case.
+- texto:
+    es: '"La neurona $14$ de la capa $3$ se activó con fuerza"'
+    en: '"Neuron $14$ of layer $3$ fired strongly"'
+  porque:
+    es: Nadie lo entiende.
+    en: Nobody understands it.
+- texto:
+    es: '"Con dos asignaturas aprobadas más, te la habríamos dado"'
+    en: '"With two more passed subjects, we would have given it to you"'
+  correcta: true
+  porque:
+    es: Dice qué cambiaría el resultado.
+    en: It says what would change the result.
+pistas:
+- es: Busca la que habla de tu caso y de algo que puedes cambiar.
+  en: Look for the one about your case and something you can change.
+explicacion:
+  es: Es explicar con lo que tendría que ser distinto ([[explicar-un-modelo|explicar un modelo]]).
+  en: It explains through what would have to be different ([[explicar-un-modelo|explaining a model]]).

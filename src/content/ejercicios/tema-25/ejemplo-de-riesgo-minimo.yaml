@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reglamento-de-ia
+enunciado:
+  es: ¿Qué sistema es de riesgo **mínimo**?
+  en: Which system is of **minimal** risk?
+opciones:
+- texto:
+    es: El que mide emociones en la oficina
+    en: One that measures emotions at the office
+  porque:
+    es: Prohibido.
+    en: Prohibited.
+- texto:
+    es: El que decide a quién se contrata
+    en: One that decides who is hired
+  porque:
+    es: Es de alto riesgo.
+    en: It is high risk.
+- texto:
+    es: El que evalúa exámenes de acceso
+    en: One that marks entrance exams
+  porque:
+    es: Alto riesgo.
+    en: High risk.
+- texto:
+    es: El filtro de correo basura
+    en: A spam filter
+  correcta: true
+  porque:
+    es: No añade obligaciones.
+    en: It adds no obligations.
+explicacion:
+  es: La mayoría de los usos son así ([[reglamento-de-ia|Reglamento de IA]]).
+  en: Most uses are like that ([[reglamento-de-ia|AI Act]]).

@@ -1,0 +1,46 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- medidas-de-equidad
+enunciado:
+  es: 'Un programa reparte plazas entre dos grupos:
+
+
+    | grupo | aptas, elegidas | aptas, no elegidas | no aptas, elegidas | no aptas, no elegidas |
+
+    |---|---|---|---|---|
+
+    | A | 45 | 15 | 5 | 35 |
+
+    | B | 18 | 12 | 2 | 68 |
+
+
+    De las personas **aptas**, ¿qué proporción elige en cada grupo?'
+  en: 'A program gives out places in two groups:
+
+
+    | group | suitable, chosen | suitable, not chosen | unsuitable, chosen | unsuitable, not chosen |
+
+    |---|---|---|---|---|
+
+    | A | 45 | 15 | 5 | 35 |
+
+    | B | 18 | 12 | 2 | 68 |
+
+
+    Of the **suitable** people, what proportion does it choose in each group?'
+casillas:
+- nombre:
+    es: A
+    en: A
+  respuesta: 0.75
+- nombre:
+    es: B
+    en: B
+  respuesta: 0.6
+pistas:
+- es: Las no aptas no cuentan en esta medida.
+  en: Unsuitable people do not count in this measure.
+explicacion:
+  es: '$\frac{45}{60}$ y $\frac{18}{30}$: es la sensibilidad de cada grupo ([[medidas-de-equidad|equidad]]).'
+  en: '$\frac{45}{60}$ and $\frac{18}{30}$: it is the recall of each group ([[medidas-de-equidad|fairness]]).'

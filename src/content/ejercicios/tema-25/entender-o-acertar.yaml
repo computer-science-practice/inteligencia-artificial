@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- explicar-un-modelo
+enunciado:
+  es: 'Para decidir ayudas sociales hay dos modelos: un árbol de seis preguntas acierta el $87 \%$, y
+    una red profunda, el $88 \%$. ¿Cuál conviene?'
+  en: 'To decide on social benefits there are two models: a tree with six questions is right $87 \%$ of
+    the time, and a deep network, $88 \%$. Which is better?'
+opciones:
+- texto:
+    es: La red, con una explicación que se invente un asistente
+    en: The network, with an explanation made up by an assistant
+  porque:
+    es: Una explicación inventada engaña.
+    en: A made-up explanation deceives.
+- texto:
+    es: 'Ninguno: ningún modelo sirve si no llega al $100 \%$'
+    en: 'Neither: no model is useful unless it reaches $100 \%$'
+  porque:
+    es: Las personas tampoco llegan.
+    en: People do not reach it either.
+- texto:
+    es: 'La red: acertar más es siempre lo más importante'
+    en: 'The network: being right more often always matters most'
+  porque:
+    es: Aquí hay que poder dar razones.
+    en: Here you have to be able to give reasons.
+- texto:
+    es: 'El árbol: casi igual de bueno, y se puede explicar y reclamar'
+    en: 'The tree: almost as good, and it can be explained and challenged'
+  correcta: true
+  porque:
+    es: Un punto no compensa no saber por qué.
+    en: One point does not make up for not knowing why.
+pistas:
+- es: ¿Qué le dirás a alguien a quien se le niega la ayuda?
+  en: What will you tell somebody who is refused the benefit?
+explicacion:
+  es: Con radiografías y una diferencia grande, la respuesta podría ser otra ([[explicar-un-modelo|explicar
+    un modelo]]).
+  en: With X-rays and a large difference, the answer could be different ([[explicar-un-modelo|explaining
+    a model]]).

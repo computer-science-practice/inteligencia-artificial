@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- impacto-de-la-ia
+enunciado:
+  es: Clasificar un correo gasta $0{,}002$ unidades de energía con un modelo pequeño y $0{,}5$ con uno
+    enorme. Los dos aciertan casi igual. ¿Cuántas veces más gasta el enorme?
+  en: Classifying an email uses $0{,}002$ units of energy with a small model and $0{,}5$ with a huge one.
+    Both are right almost equally often. How many times more does the huge one use?
+casillas:
+- respuesta: 250
+pistas:
+- es: Divide un gasto entre el otro.
+  en: Divide one consumption by the other.
+explicacion:
+  es: $\frac{0{,}5}{0{,}002} = 250$. Si basta el pequeño, es el que hay que usar ([[impacto-de-la-ia|impacto]]).
+  en: $\frac{0{,}5}{0{,}002} = 250$. If the small one is enough, it is the one to use ([[impacto-de-la-ia|impact]]).

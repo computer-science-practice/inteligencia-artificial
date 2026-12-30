@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- explicar-un-modelo
+enunciado:
+  es: ¿Qué es una **caja negra**?
+  en: What is a **black box**?
+opciones:
+- texto:
+    es: Un modelo que siempre se equivoca
+    en: A model that is always wrong
+  porque:
+    es: Puede acertar mucho.
+    en: It can be right very often.
+- texto:
+    es: Un modelo que no deja ver por qué responde así
+    en: A model that does not show why it answers as it does
+  correcta: true
+  porque:
+    es: Como una red profunda.
+    en: Like a deep network.
+- texto:
+    es: Un modelo que solo dice sí o no
+    en: A model that only says yes or no
+  porque:
+    es: Un árbol también lo hace, y se entiende.
+    en: A tree does so too, and it can be understood.
+- texto:
+    es: Un modelo que se guarda en secreto por seguridad
+    en: A model kept secret for security
+  porque:
+    es: Puede ser público y no entenderse.
+    en: It can be public and still not be understood.
+explicacion:
+  es: El problema es no poder revisar el motivo ([[explicar-un-modelo|explicar un modelo]]).
+  en: The problem is not being able to review the reason ([[explicar-un-modelo|explaining a model]]).

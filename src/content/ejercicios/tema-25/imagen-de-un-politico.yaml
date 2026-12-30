@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- contenido-sintetico
+- obligacion-de-transparencia
+enunciado:
+  es: Un partido difunde un vídeo hecho con IA en el que un rival dice algo que nunca dijo, sin avisar.
+    ¿Qué incumple, como mínimo?
+  en: A party spreads a video made with AI in which a rival says something they never said, without saying
+    so. What does it break, at the very least?
+opciones:
+- texto:
+    es: La obligación de decir que es una ultrafalsificación
+    en: The obligation to say that it is a deepfake
+  correcta: true
+  porque:
+    es: Parece real y no lo es.
+    en: It looks real and is not.
+- texto:
+    es: 'Ninguna: en política todo vale'
+    en: 'None: anything goes in politics'
+  porque:
+    es: No hay esa excepción.
+    en: There is no such exception.
+- texto:
+    es: La supervisión humana, porque lo hizo una máquina
+    en: Human oversight, because a machine made it
+  porque:
+    es: Lo difunde gente que sabe lo que hace.
+    en: It is spread by people who know what they are doing.
+- texto:
+    es: La igualdad de oportunidades entre grupos
+    en: Equal opportunity between groups
+  porque:
+    es: Eso es de elegir personas.
+    en: That is about choosing people.
+pistas:
+- es: ¿Qué tendría que saber quien lo ve?
+  en: What should whoever sees it know?
+explicacion:
+  es: Y puede haber además otros delitos, como la calumnia ([[contenido-sintetico|ultrafalsificación]]).
+  en: And there may be other offences too, such as defamation ([[contenido-sintetico|deepfake]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- supervision-humana
+enunciado:
+  es: ¿Cuál de estas es supervisión humana de verdad?
+  en: Which of these is real human oversight?
+opciones:
+- texto:
+    es: Alguien firma cada viernes todas las decisiones de la semana
+    en: Somebody signs all the week's decisions every Friday
+  porque:
+    es: Ya se han aplicado, y no las mira.
+    en: They have already been applied, and are not looked at.
+- texto:
+    es: Un aviso en la web dice que el sistema puede fallar
+    en: A notice on the website says that the system may fail
+  porque:
+    es: Avisar no es supervisar.
+    en: Warning is not overseeing.
+- texto:
+    es: Una médica ve el resultado y sus motivos, y puede descartarlo
+    en: A doctor sees the result and its reasons, and can discard it
+  correcta: true
+  porque:
+    es: Entiende, decide y puede parar.
+    en: They understand, decide and can stop it.
+- texto:
+    es: Otro programa comprueba al primero
+    en: Another program checks the first one
+  porque:
+    es: No es una persona.
+    en: It is not a person.
+pistas:
+- es: Hace falta entender, tener tiempo y poder decir que no.
+  en: It takes understanding, time and the power to say no.
+explicacion:
+  es: Sin poder para cambiar la decisión es solo una firma ([[supervision-humana|supervisión humana]]).
+  en: Without the power to change the decision it is only a signature ([[supervision-humana|human oversight]]).

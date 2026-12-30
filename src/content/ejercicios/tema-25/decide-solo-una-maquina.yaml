@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- decision-automatizada
+enunciado:
+  es: Un programa te niega un crédito sin que nadie lo revise. ¿Qué puedes pedir, según el RGPD?
+  en: A program refuses you a loan without anybody reviewing it. What can you ask for, under the GDPR?
+opciones:
+- texto:
+    es: El código fuente completo
+    en: The complete source code
+  porque:
+    es: Tienes derecho a una explicación útil, no a eso.
+    en: You have the right to a useful explanation, not to that.
+- texto:
+    es: Que te den el crédito sin más
+    en: For them to give you the loan at once
+  porque:
+    es: Se puede revisar y seguir siendo no.
+    en: It can be reviewed and still be no.
+- texto:
+    es: Que borren el programa
+    en: For the program to be deleted
+  porque:
+    es: No llega a tanto.
+    en: It does not go that far.
+- texto:
+    es: Que intervenga una persona
+    en: For a person to step in
+  correcta: true
+  porque:
+    es: Y dar tu opinión y reclamar.
+    en: And give your opinion and complain.
+explicacion:
+  es: Una decisión importante no la toma solo una máquina ([[decision-automatizada|decisión automatizada]]).
+  en: An important decision is not made by a machine alone ([[decision-automatizada|automated decision]]).

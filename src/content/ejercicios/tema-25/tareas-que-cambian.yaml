@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- impacto-de-la-ia
+enunciado:
+  es: En una oficina, la IA hace en $1$ hora un informe que costaba $5$, pero hay que revisarlo $2$ horas.
+    Los informes son el $40 \%$ de una jornada de $40$ horas semanales. ¿Cuántas horas de trabajo humano
+    se ahorran a la semana, si la hora de la IA no necesita a nadie?
+  en: In an office, the AI writes in $1$ hour a report that used to take $5$, but it has to be reviewed
+    for $2$ hours. Reports are $40 \%$ of a $40$-hour week. How many hours of human work are saved per
+    week, if the AI's hour needs nobody?
+casillas:
+- respuesta: 9.6
+pistas:
+- es: Cada informe pasa de $5$ horas de una persona a $2$.
+  en: Each report goes from $5$ hours of a person's time to $2$.
+explicacion:
+  es: $16$ horas de informes se quedan en $6{,}4$. Cambia una parte del trabajo, no todo ([[impacto-de-la-ia|impacto]]).
+  en: $16$ hours of reports become $6{,}4$. Part of the job changes, not all of it ([[impacto-de-la-ia|impact]]).

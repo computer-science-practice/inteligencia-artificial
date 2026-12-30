@@ -72,5 +72,5 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### AI today
 
 24. [Generative AI and language models](temario/tema-24/) · [summary](resumen/tema-24/) · [exercises](ejercicios/tema-24/) · [exam](ejercicios/tema-24/examen/)
-25. Bias, ethics and law
+25. [Bias, ethics and law](temario/tema-25/) · [summary](resumen/tema-25/) · [exercises](ejercicios/tema-25/) · [exam](ejercicios/tema-25/examen/)
 

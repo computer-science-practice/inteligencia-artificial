@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ia-de-alto-riesgo
+- decision-automatizada
+- supervision-humana
+enunciado:
+  es: Una empresa usa una IA que **descarta** el $90 \%$ de los currículums; una persona solo ve el resto.
+    "Hay supervisión, porque decide una persona", dicen. ¿Qué falla?
+  en: A company uses an AI that **discards** $90 \%$ of the CVs; a person only sees the rest. "There is
+    oversight, because a person decides", they say. What is wrong?
+opciones:
+- texto:
+    es: 'Nada: basta con que una persona intervenga en algún momento'
+    en: 'Nothing: it is enough for a person to step in at some point'
+  porque:
+    es: Para el $90 \%$ no ha intervenido.
+    en: For $90 \%$ nobody did.
+- texto:
+    es: Que la persona tendría que ver menos currículums, no más
+    en: That the person should see fewer CVs, not more
+  porque:
+    es: Aún supervisaría menos.
+    en: They would oversee even less.
+- texto:
+    es: A las personas descartadas las ha rechazado solo la máquina
+    en: Those discarded were rejected by the machine alone
+  correcta: true
+  porque:
+    es: Nadie las ha mirado.
+    en: Nobody looked at them.
+- texto:
+    es: Que contratar con ayuda de una IA está prohibido siempre
+    en: That hiring with the help of an AI is always prohibited
+  porque:
+    es: Es de alto riesgo, no prohibido.
+    en: It is high risk, not prohibited.
+pistas:
+- es: Mira qué ha pasado con cada persona rechazada.
+  en: Look at what happened to each rejected person.
+explicacion:
+  es: Un filtro también decide ([[decision-automatizada|decisión automatizada]]).
+  en: A filter decides too ([[decision-automatizada|automated decision]]).

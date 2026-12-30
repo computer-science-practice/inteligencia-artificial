@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- practicas-prohibidas
+- privacidad-en-la-ia
+enunciado:
+  es: 'Una cadena de tiendas quiere: 1, contar cuánta gente entra; 2, saber si quien atiende sonríe; 3,
+    avisar al cliente de que le contesta una IA. ¿Qué hay que hacer con cada idea en la UE?'
+  en: 'A chain of shops wants to: 1, count how many people come in; 2, know whether the staff smile; 3,
+    tell customers that an AI is answering them. What should be done with each idea in the EU?'
+opciones:
+- texto:
+    es: 1, con un contador; 2, si es para dar un premio; 3, es obligatorio
+    en: 1, with a counter; 2, if it is to give a prize; 3, it is compulsory
+  porque:
+    es: El premio no es salud ni seguridad.
+    en: A prize is not health or safety.
+- texto:
+    es: 1, guardando las caras; 2, no se puede; 3, es voluntario
+    en: 1, by storing the faces; 2, it is not allowed; 3, it is optional
+  porque:
+    es: Guardar caras sobra para contar.
+    en: Storing faces is not needed for counting.
+- texto:
+    es: 1, no se puede; 2, avisando; 3, es voluntario
+    en: 1, it is not allowed; 2, by telling them; 3, it is optional
+  porque:
+    es: Contar sin identificar se puede.
+    en: Counting without identifying is allowed.
+- texto:
+    es: 1, con un contador sin caras; 2, no se puede; 3, es obligatorio
+    en: 1, with a counter without faces; 2, it is not allowed; 3, it is compulsory
+  correcta: true
+  porque:
+    es: Lo justo, prohibido y transparencia.
+    en: Only what is needed, prohibited and transparency.
+pistas:
+- es: Para la segunda, recuerda qué pasa con las emociones en el trabajo.
+  en: For the second, remember what happens with emotions at work.
+explicacion:
+  es: Cada uso se mira por separado ([[practicas-prohibidas|prácticas prohibidas]]).
+  en: Each use is looked at separately ([[practicas-prohibidas|prohibited practices]]).

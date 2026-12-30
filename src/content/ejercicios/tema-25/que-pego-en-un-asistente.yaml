@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- privacidad-en-la-ia
+enunciado:
+  es: ¿Qué se puede pegar sin problema en un asistente público de internet?
+  en: What can be pasted without a problem into a public assistant on the internet?
+opciones:
+- texto:
+    es: El informe médico de un familiar
+    en: A relative's medical report
+  porque:
+    es: Es un dato muy protegido.
+    en: It is highly protected data.
+- texto:
+    es: Las notas de una clase, con nombres
+    en: A class's marks, with names
+  porque:
+    es: También.
+    en: So is that.
+- texto:
+    es: Una receta sacada de un libro libre de derechos
+    en: A recipe from a book free of copyright
+  correcta: true
+  porque:
+    es: No tiene datos de nadie.
+    en: It has nobody's data.
+- texto:
+    es: La lista de clientes con sus teléfonos
+    en: The list of customers with their phone numbers
+  porque:
+    es: Son datos personales.
+    en: It is personal data.
+explicacion:
+  es: Lo que se pega sale de tu ordenador ([[privacidad-en-la-ia|privacidad]]).
+  en: What you paste leaves your computer ([[privacidad-en-la-ia|privacy]]).

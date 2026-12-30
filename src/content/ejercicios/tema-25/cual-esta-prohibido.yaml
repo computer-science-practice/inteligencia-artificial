@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- practicas-prohibidas
+enunciado:
+  es: ¿Cuál está **prohibido** en la Unión Europea?
+  en: Which is **prohibited** in the European Union?
+opciones:
+- texto:
+    es: Un programa que recomienda canciones
+    en: A program that recommends songs
+  porque:
+    es: Riesgo mínimo.
+    en: Minimal risk.
+- texto:
+    es: Un asistente que contesta en la web de una tienda
+    en: An assistant answering on a shop's website
+  porque:
+    es: Hay que avisar, y ya está.
+    en: You have to say so, and that is it.
+- texto:
+    es: Puntuar a la gente por su vida y negarle servicios
+    en: Scoring people on their lives and denying them services
+  correcta: true
+  porque:
+    es: Es puntuación social.
+    en: It is social scoring.
+- texto:
+    es: Un programa que ayuda a leer radiografías
+    en: A program that helps to read X-rays
+  porque:
+    es: Alto riesgo, permitido.
+    en: High risk, allowed.
+explicacion:
+  es: 'No se arregla con condiciones: no se puede hacer ([[practicas-prohibidas|prácticas prohibidas]]).'
+  en: 'Conditions do not fix it: it cannot be done ([[practicas-prohibidas|prohibited practices]]).'

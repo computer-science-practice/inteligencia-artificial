@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- medidas-de-equidad
+enunciado:
+  es: En A se elige a $54$ de $60$ personas aptas; en B, a $28$ de $40$. ¿A cuántas aptas **más** de B
+    hay que elegir para igualar las oportunidades?
+  en: In A, $54$ of $60$ suitable people are chosen; in B, $28$ of $40$. How many **more** suitable people
+    from B have to be chosen to equalise opportunity?
+casillas:
+- respuesta: 8
+pistas:
+- es: Calcula la proporción de A y aplícala a las $40$ de B.
+  en: Work out the proportion in A and apply it to the $40$ in B.
+explicacion:
+  es: $\frac{54}{60} = 0{,}9$; $0{,}9 · 40 = 36$, y $36 - 28 = 8$ ([[medidas-de-equidad|equidad]]).
+  en: $\frac{54}{60} = 0{,}9$; $0{,}9 · 40 = 36$, and $36 - 28 = 8$ ([[medidas-de-equidad|fairness]]).

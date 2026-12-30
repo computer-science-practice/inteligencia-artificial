@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- explicar-un-modelo
+- sobreajuste
+enunciado:
+  es: Un modelo distingue lobos de perros con un $96 \%$ de aciertos. Una explicación desde fuera enseña
+    que solo mira si hay **nieve** en la foto. ¿Qué se concluye?
+  en: A model tells wolves from dogs with $96 \%$ accuracy. An explanation from outside shows that it
+    only looks at whether there is **snow** in the photo. What do you conclude?
+opciones:
+- texto:
+    es: Ha aprendido un atajo de los datos y fallará con otras fotos
+    en: It has learnt a shortcut in the data and will fail with other photos
+  correcta: true
+  porque:
+    es: Un perro en la nieve sería un lobo.
+    en: A dog in the snow would be a wolf.
+- texto:
+    es: Hay que quitar los lobos de los datos de entrenamiento
+    en: Wolves must be removed from the training data
+  porque:
+    es: Hacen falta lobos sin nieve.
+    en: What is needed is wolves without snow.
+- texto:
+    es: 'Funciona: con un $96 \%$ da igual en qué se fije'
+    en: 'It works: with $96 \%$ it does not matter what it looks at'
+  porque:
+    es: Las pruebas tenían el mismo atajo.
+    en: The tests had the same shortcut.
+- texto:
+    es: La explicación tiene que estar mal, porque acierta mucho
+    en: The explanation must be wrong, because it is right so often
+  porque:
+    es: Se puede acertar por un mal motivo.
+    en: It can be right for a bad reason.
+pistas:
+- es: ¿Qué diría ante un perro que juega en la nieve?
+  en: What would it say about a dog playing in the snow?
+explicacion:
+  es: Explicar sirve también para encontrar fallos que la exactitud esconde ([[explicar-un-modelo|explicar
+    un modelo]]).
+  en: Explaining also helps to find faults that accuracy hides ([[explicar-un-modelo|explaining a model]]).

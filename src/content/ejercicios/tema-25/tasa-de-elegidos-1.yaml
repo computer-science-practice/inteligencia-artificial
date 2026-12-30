@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- medidas-de-equidad
+enunciado:
+  es: Un programa elige a 30 de las 120 personas del grupo A y a 18 de las 90 del grupo B. ¿Qué proporción
+    elige en cada grupo?
+  en: A program chooses 30 of the 120 people in group A and 18 of the 90 in group B. What proportion does
+    it choose in each group?
+casillas:
+- nombre:
+    es: A
+    en: A
+  respuesta: 0.25
+- nombre:
+    es: B
+    en: B
+  respuesta: 0.2
+explicacion:
+  es: '$\frac{30}{120} = 0{,}25$ y $\frac{18}{90} = 0{,}2$: no hay paridad ([[medidas-de-equidad|equidad]]).'
+  en: '$\frac{30}{120} = 0{,}25$ and $\frac{18}{90} = 0{,}2$: there is no parity ([[medidas-de-equidad|fairness]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- derechos-de-autor-e-ia
+enunciado:
+  es: Una empresa quiere entrenar un modelo con las fotos de una web. La web es pública, pero su autora
+    ha **reservado** el uso para entrenar IA. ¿Qué dice la norma europea?
+  en: A company wants to train a model with the photos on a website. The website is public, but its author
+    has **reserved** their use for training AI. What does European law say?
+opciones:
+- texto:
+    es: Que puede, si no enseña las fotos a nadie
+    en: That it can, if it shows the photos to nobody
+  porque:
+    es: El entrenamiento ya las usa.
+    en: Training already uses them.
+- texto:
+    es: Que puede, si cita a la autora al final
+    en: That it can, if it credits the author at the end
+  porque:
+    es: Citar no es tener permiso.
+    en: Crediting is not having permission.
+- texto:
+    es: Que no puede usarlas sin su permiso
+    en: That it cannot use them without permission
+  correcta: true
+  porque:
+    es: La reserva quita la excepción.
+    en: The reservation removes the exception.
+- texto:
+    es: Que puede, porque están en internet
+    en: That it can, because they are on the internet
+  porque:
+    es: Público no es libre.
+    en: Public does not mean free.
+pistas:
+- es: ¿Qué pueden hacer quienes tienen los derechos?
+  en: What can the owners of the rights do?
+explicacion:
+  es: Hay que mirar si hay reserva antes de coger los datos ([[derechos-de-autor-e-ia|derechos de autor]]).
+  en: You have to check for a reservation before taking the data ([[derechos-de-autor-e-ia|copyright]]).

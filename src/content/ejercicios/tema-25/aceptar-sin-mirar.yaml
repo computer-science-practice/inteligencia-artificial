@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- supervision-humana
+enunciado:
+  es: Una persona revisa $240$ decisiones por hora de un programa que casi siempre acierta. ¿Cuántos segundos
+    tiene para cada una?
+  en: A person reviews $240$ decisions per hour from a program that is almost always right. How many seconds
+    do they have for each one?
+casillas:
+- respuesta: 15
+pistas:
+- es: Una hora tiene $3600$ segundos.
+  en: An hour has $3600$ seconds.
+explicacion:
+  es: Con $15$ segundos y pocas sorpresas, acabará aceptándolo todo ([[supervision-humana|supervisión
+    humana]]).
+  en: With $15$ seconds and few surprises, they will end up accepting everything ([[supervision-humana|human
+    oversight]]).

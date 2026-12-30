@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- reglamento-de-ia
+- ia-de-alto-riesgo
+enunciado:
+  es: 'La misma red que ordena fotos se usa para: 1, ordenar las de tus vacaciones; 2, ordenar a quienes
+    piden un empleo. ¿Qué riesgo tiene cada uso?'
+  en: 'The same network that sorts photos is used to: 1, sort your holiday ones; 2, sort those applying
+    for a job. What risk does each use have?'
+opciones:
+- texto:
+    es: 1, mínimo; 2, mínimo
+    en: 1, minimal; 2, minimal
+  porque:
+    es: El segundo puede dejar a alguien sin trabajo.
+    en: The second can leave somebody without a job.
+- texto:
+    es: 1, alto; 2, alto
+    en: 1, high; 2, high
+  porque:
+    es: Las vacaciones no cambian la vida de nadie.
+    en: Holidays do not change anybody's life.
+- texto:
+    es: 1, mínimo; 2, alto
+    en: 1, minimal; 2, high
+  correcta: true
+  porque:
+    es: Contratar está en la lista de alto riesgo.
+    en: Hiring is on the high-risk list.
+- texto:
+    es: 1, de transparencia; 2, prohibido
+    en: 1, transparency; 2, prohibited
+  porque:
+    es: Contratar con ayuda de una IA se permite.
+    en: Hiring with the help of an AI is allowed.
+pistas:
+- es: Se mira el uso, no la red.
+  en: What counts is the use, not the network.
+explicacion:
+  es: Por eso no se puede decir "esta red es legal" sin saber para qué es ([[reglamento-de-ia|Reglamento
+    de IA]]).
+  en: That is why you cannot say "this network is legal" without knowing what it is for ([[reglamento-de-ia|AI
+    Act]]).

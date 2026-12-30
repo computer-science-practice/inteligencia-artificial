@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ia-de-alto-riesgo
+- medidas-de-equidad
+- supervision-humana
+enunciado:
+  es: Un hospital prueba un sistema que ordena las urgencias. ¿Qué dato es el **más** importante antes
+    de usarlo?
+  en: A hospital is testing a system that sorts emergencies. Which piece of information is **most** important
+    before using it?
+opciones:
+- texto:
+    es: El porcentaje total de aciertos con todos los pacientes
+    en: The overall percentage right with all patients
+  porque:
+    es: Esconde los casos graves, que son pocos.
+    en: It hides serious cases, which are few.
+- texto:
+    es: Si es más rápido que una persona en escribir el informe
+    en: Whether it writes the report faster than a person
+  porque:
+    es: La velocidad no basta.
+    en: Speed is not enough.
+- texto:
+    es: Cuántos casos graves deja atrás, por edades y sexos
+    en: How many serious cases it leaves behind, by age and sex
+  correcta: true
+  porque:
+    es: Es el error que más daño hace, y por grupos.
+    en: It is the most harmful mistake, and by groups.
+- texto:
+    es: Cuántos parámetros tiene la red y quién la entrenó
+    en: How many parameters the network has and who trained it
+  porque:
+    es: No dice si es segura.
+    en: It does not say whether it is safe.
+pistas:
+- es: ¿Qué error puede matar a alguien?
+  en: Which mistake can kill somebody?
+explicacion:
+  es: Se mira el peor error y a quién le toca ([[ia-de-alto-riesgo|alto riesgo]]).
+  en: You look at the worst mistake and who bears it ([[ia-de-alto-riesgo|high risk]]).

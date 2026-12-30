@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- sesgo-de-un-modelo
+enunciado:
+  es: Un programa manda más patrullas donde hubo más denuncias. Con más patrullas se detectan más faltas
+    en ese barrio, y el programa vuelve a aprender con esos datos. ¿Qué ocurre?
+  en: A program sends more patrols where there were more reports. With more patrols, more offences are
+    detected in that neighbourhood, and the program learns again with that data. What happens?
+opciones:
+- texto:
+    es: 'Se corrige solo: con más datos siempre se acierta más'
+    en: 'It corrects itself: more data always means more accuracy'
+  porque:
+    es: Son datos torcidos por el propio programa.
+    en: The data is skewed by the program itself.
+- texto:
+    es: 'Se refuerza solo: cada vez manda más al mismo sitio'
+    en: 'It reinforces itself: it sends more and more to the same place'
+  correcta: true
+  porque:
+    es: Las decisiones de hoy son los datos de mañana.
+    en: Today's decisions are tomorrow's data.
+- texto:
+    es: Se queda igual, porque el número de delitos no cambia
+    en: It stays the same, because the number of crimes does not change
+  porque:
+    es: Cambia lo que se detecta.
+    en: What is detected changes.
+- texto:
+    es: Al final reparte las patrullas por igual
+    en: In the end it shares out the patrols equally
+  porque:
+    es: Va al revés.
+    en: It goes the other way.
+pistas:
+- es: '¿Qué entra en los datos: lo que pasa o lo que se ve?'
+  en: 'What goes into the data: what happens or what is seen?'
+explicacion:
+  es: Hay que medir también donde no se mira ([[sesgo-de-un-modelo|sesgo]]).
+  en: You also have to measure where nobody is looking ([[sesgo-de-un-modelo|bias]]).

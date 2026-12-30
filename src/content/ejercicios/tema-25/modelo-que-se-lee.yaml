@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- explicar-un-modelo
+- arbol-de-decision
+enunciado:
+  es: ¿Qué modelo se entiende mejor sin ayuda?
+  en: Which model is easiest to understand without help?
+opciones:
+- texto:
+    es: Un árbol con cuatro preguntas
+    en: A tree with four questions
+  correcta: true
+  porque:
+    es: Se sigue con el dedo.
+    en: You can follow it with your finger.
+- texto:
+    es: Una red con doce capas
+    en: A network with twelve layers
+  porque:
+    es: Miles de pesos sin nombre.
+    en: Thousands of weights without names.
+- texto:
+    es: Un gran modelo de lenguaje
+    en: A large language model
+  porque:
+    es: Miles de millones de pesos.
+    en: Billions of weights.
+- texto:
+    es: La media de quinientos árboles
+    en: The average of five hundred trees
+  porque:
+    es: Cada uno se lee; todos, no.
+    en: Each one can be read; all of them, no.
+explicacion:
+  es: Si acierta casi lo mismo, es preferible ([[explicar-un-modelo|explicar un modelo]]).
+  en: If it is right almost as often, it is preferable ([[explicar-un-modelo|explaining a model]]).

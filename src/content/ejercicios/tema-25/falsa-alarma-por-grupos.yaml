@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- medidas-de-equidad
+- precision-y-sensibilidad
+enunciado:
+  es: Un sistema antifraude revisa $1000$ personas honradas de cada barrio. En uno marca por error a $20$
+    y en el otro, a $80$. En los dos detecta al $90 \%$ de los fraudes. ¿Qué se puede decir?
+  en: An anti-fraud system checks $1000$ honest people from each neighbourhood. In one it flags $20$ by
+    mistake and in the other, $80$. In both it detects $90 \%$ of the frauds. What can be said?
+opciones:
+- texto:
+    es: En el segundo barrio hay más fraude, y por eso marca a más gente
+    en: There is more fraud in the second neighbourhood, so it flags more people
+  porque:
+    es: Son personas honradas.
+    en: They are honest people.
+- texto:
+    es: Es justo, porque la sensibilidad es la misma
+    en: It is fair, because the recall is the same
+  porque:
+    es: Los otros errores también cuentan.
+    en: The other mistakes count too.
+- texto:
+    es: Detecta igual en los dos, pero molesta a cuatro veces más gente honrada en uno
+    en: It detects equally in both, but bothers four times as many honest people in one
+  correcta: true
+  porque:
+    es: $8 \%$ frente a $2 \%$.
+    en: $8 \%$ against $2 \%$.
+- texto:
+    es: Es justo, porque se ha revisado a la misma cantidad de gente
+    en: It is fair, because the same number of people were checked
+  porque:
+    es: Lo que importa es cómo se reparten los errores.
+    en: What matters is how the mistakes are shared out.
+pistas:
+- es: 'Hay dos tipos de error: mira los dos en cada barrio.'
+  en: 'There are two types of mistake: look at both in each neighbourhood.'
+explicacion:
+  es: Hay que elegir qué errores comparar, y a quién le hacen daño ([[medidas-de-equidad|equidad]]).
+  en: You have to choose which mistakes to compare, and whom they harm ([[medidas-de-equidad|fairness]]).

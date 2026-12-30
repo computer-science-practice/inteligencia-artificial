@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- medidas-de-equidad
+enunciado:
+  es: '"De las personas que devolverían el crédito, se lo damos a la misma proporción en todos los barrios."
+    ¿Qué medida es?'
+  en: '"Of the people who would repay the loan, we give it to the same proportion in all neighbourhoods."
+    Which measure is it?'
+opciones:
+- texto:
+    es: Igualdad de oportunidades
+    en: Equal opportunity
+  correcta: true
+  porque:
+    es: Solo mira a quienes lo devolverían.
+    en: It only looks at those who would repay it.
+- texto:
+    es: Exactitud
+    en: Accuracy
+  porque:
+    es: Cuenta todos los aciertos.
+    en: It counts all the right answers.
+- texto:
+    es: Paridad
+    en: Parity
+  porque:
+    es: Miraría a todas las personas que lo piden.
+    en: It would look at everyone who asks.
+- texto:
+    es: Misma precisión
+    en: Same precision
+  porque:
+    es: Miraría a quienes lo reciben.
+    en: It would look at those who receive it.
+pistas:
+- es: ¿De qué personas se calcula la proporción?
+  en: Of which people is the proportion calculated?
+explicacion:
+  es: Es la misma sensibilidad en cada grupo ([[medidas-de-equidad|equidad]]).
+  en: It is the same recall in each group ([[medidas-de-equidad|fairness]]).

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decision-automatizada
+enunciado:
+  es: Una compañía pone una nota de riesgo a cada persona, sin decidir nada. El banco, en la práctica,
+    niega siempre el crédito si la nota es baja. ¿Quién toma una decisión automatizada, según el Tribunal
+    de Justicia de la UE?
+  en: A company gives each person a risk score, without deciding anything. The bank, in practice, always
+    refuses the loan if the score is low. Who makes an automated decision, according to the EU Court of
+    Justice?
+opciones:
+- texto:
+    es: 'Nadie: poner una nota es solo informar'
+    en: 'Nobody: giving a score is only informing'
+  porque:
+    es: Si se sigue siempre, es la decisión.
+    en: If it is always followed, it is the decision.
+- texto:
+    es: Nadie, mientras un empleado pulse el botón final
+    en: Nobody, as long as an employee presses the final button
+  porque:
+    es: Pulsar sin valorar no cambia nada.
+    en: Pressing without assessing changes nothing.
+- texto:
+    es: También quien pone la nota, si de ella depende el resultado
+    en: Whoever gives the score too, if the result depends on it
+  correcta: true
+  porque:
+    es: La nota ya decide.
+    en: The score already decides.
+- texto:
+    es: Solo quien pide el crédito, por dar sus datos
+    en: Only whoever asks for the loan, for giving their data
+  porque:
+    es: Esa persona no decide nada.
+    en: That person decides nothing.
+pistas:
+- es: ¿Cambia algo la persona del banco?
+  en: Does the person at the bank change anything?
+explicacion:
+  es: Si no, habría un hueco por el que saltarse la ley ([[decision-automatizada|decisión automatizada]]).
+  en: Otherwise, there would be a loophole for getting around the law ([[decision-automatizada|automated
+    decision]]).

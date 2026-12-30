@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- practicas-prohibidas
+enunciado:
+  es: Una empresa de camiones pone un sistema que detecta si quien conduce se está **durmiendo**, y hace
+    sonar una alarma. ¿Está prohibido, como medir emociones en el trabajo?
+  en: A lorry company installs a system that detects whether the driver is **falling asleep**, and sounds
+    an alarm. Is it prohibited, like measuring emotions at work?
+opciones:
+- texto:
+    es: 'Sí: cualquier cámara dirigida a quien trabaja está prohibida'
+    en: 'Yes: any camera pointed at a worker is prohibited'
+  porque:
+    es: No hay una norma así.
+    en: There is no such rule.
+- texto:
+    es: Sí, salvo que también mida si está de buen humor
+    en: Yes, unless it also measures whether they are in a good mood
+  porque:
+    es: Eso sería lo prohibido.
+    en: That would be what is prohibited.
+- texto:
+    es: 'No: en una empresa de transporte no se aplica el reglamento'
+    en: 'No: the act does not apply to transport companies'
+  porque:
+    es: Se aplica a todas.
+    en: It applies to all of them.
+- texto:
+    es: 'No: es por seguridad, y el sueño no es una emoción'
+    en: 'No: it is for safety, and sleepiness is not an emotion'
+  correcta: true
+  porque:
+    es: Aun así hay que avisar y no usarlo para otra cosa.
+    en: Even so, people must be told and it must not be used for anything else.
+pistas:
+- es: ¿Para qué sirve? ¿Es una emoción?
+  en: What is it for? Is it an emotion?
+explicacion:
+  es: El fin cuenta tanto como la técnica ([[practicas-prohibidas|prácticas prohibidas]]).
+  en: The purpose counts as much as the technique ([[practicas-prohibidas|prohibited practices]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- medidas-de-equidad
+enunciado:
+  es: En el grupo A hay $50$ personas aptas y $50$ no aptas; en el B, $20$ aptas y $80$ no aptas. Un programa
+    **perfecto** elige justo a las aptas. ¿Qué cumple?
+  en: In group A there are $50$ suitable people and $50$ unsuitable; in B, $20$ suitable and $80$ unsuitable.
+    A **perfect** program chooses exactly the suitable ones. What does it meet?
+opciones:
+- texto:
+    es: Las tres medidas, porque no se equivoca nunca
+    en: All three measures, because it is never wrong
+  porque:
+    es: La paridad, no.
+    en: Not parity.
+- texto:
+    es: Ninguna, porque los grupos son distintos
+    en: None, because the groups are different
+  porque:
+    es: Las que miran a las aptas y a las elegidas, sí.
+    en: It meets those that look at the suitable and the chosen.
+- texto:
+    es: Igualdad de oportunidades y misma precisión, pero no paridad
+    en: Equal opportunity and same precision, but not parity
+  correcta: true
+  porque:
+    es: Elige el $50 \%$ y el $20 \%$.
+    en: It chooses $50 \%$ and $20 \%$.
+- texto:
+    es: Solo paridad, porque trata a todo el mundo igual
+    en: Only parity, because it treats everybody the same
+  porque:
+    es: Es justo la que no cumple.
+    en: That is exactly the one it does not meet.
+pistas:
+- es: Calcula las tres proporciones en cada grupo.
+  en: Work out the three proportions in each group.
+explicacion:
+  es: Sensibilidad y precisión son $1$ en los dos; las tasas, $0{,}5$ y $0{,}2$ ([[medidas-de-equidad|equidad]]).
+  en: Recall and precision are $1$ in both; the rates, $0{,}5$ and $0{,}2$ ([[medidas-de-equidad|fairness]]).

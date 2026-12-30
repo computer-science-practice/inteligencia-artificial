@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- practicas-prohibidas
+enunciado:
+  es: Una academia pone cámaras que detectan si cada estudiante se aburre. ¿Qué dice el Reglamento de
+    IA?
+  en: A school installs cameras that detect whether each student is bored. What does the AI Act say?
+opciones:
+- texto:
+    es: Es de riesgo mínimo
+    en: It is minimal risk
+  porque:
+    es: Son datos muy delicados.
+    en: It is very sensitive data.
+- texto:
+    es: Se permite si acierta mucho
+    en: It is allowed if it is right often
+  porque:
+    es: Acertar no lo cambia.
+    en: Being right does not change it.
+- texto:
+    es: Basta con avisar
+    en: Telling people is enough
+  porque:
+    es: Avisar no lo arregla.
+    en: Telling them does not fix it.
+- texto:
+    es: Está prohibido
+    en: It is prohibited
+  correcta: true
+  porque:
+    es: Reconocer emociones en clase no se permite.
+    en: Recognising emotions in class is not allowed.
+explicacion:
+  es: Solo se salvan los fines de salud o seguridad ([[practicas-prohibidas|prácticas prohibidas]]).
+  en: Only health or safety purposes are excepted ([[practicas-prohibidas|prohibited practices]]).
