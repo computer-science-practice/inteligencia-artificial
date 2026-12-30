@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- independencia-condicional
+enunciado:
+  es: Los días en que se venden más helados hay más rescates en la playa. ¿Qué red lo explica mejor?
+  en: On days when more ice creams are sold there are more rescues at the beach. Which network explains
+    it best?
+opciones:
+- texto:
+    es: Helados → calor ← rescates
+    en: Ice creams → heat ← rescues
+  porque:
+    es: No dan calor.
+    en: They do not make it hot.
+- texto:
+    es: Helados → rescates
+    en: Ice creams → rescues
+  porque:
+    es: El helado no hace que nadie se ahogue.
+    en: Ice cream does not make anyone drown.
+- texto:
+    es: Calor → helados y calor → rescates
+    en: Heat → ice creams and heat → rescues
+  correcta: true
+  porque:
+    es: Una causa común.
+    en: A common cause.
+- texto:
+    es: Rescates → helados
+    en: Rescues → ice creams
+  porque:
+    es: Tampoco al revés.
+    en: Not the other way either.
+pistas:
+- es: ¿Qué pasa un día frío?
+  en: What happens on a cold day?
+explicacion:
+  es: Si ya se sabe la temperatura, los helados no dicen nada de los rescates ([[independencia-condicional|independencia
+    condicional]]).
+  en: Once the temperature is known, ice creams say nothing about rescues ([[independencia-condicional|conditional
+    independence]]).

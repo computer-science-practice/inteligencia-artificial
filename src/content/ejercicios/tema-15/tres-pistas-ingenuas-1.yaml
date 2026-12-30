@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- bayes-ingenuo
+enunciado:
+  es: Una clase tiene probabilidad a priori $0{,}4$. Las probabilidades de tres pistas son $0{,}5$; $0{,}3$;
+    $0{,}8$ en esa clase, y $0{,}1$; $0{,}6$; $0{,}4$ en la otra. Se ven las tres. ¿Qué probabilidad tiene
+    la primera clase, con Bayes ingenuo y tres decimales?
+  en: A class has prior probability $0{,}4$. The probabilities of three clues are $0{,}5$; $0{,}3$; $0{,}8$
+    in that class, and $0{,}1$; $0{,}6$; $0{,}4$ in the other. All three are seen. What is the probability
+    of the first class, with naive Bayes and three decimals?
+casillas:
+- respuesta: 0.76923077
+  tolerancia: 0.01
+pistas:
+- es: Un producto de cuatro números para cada clase.
+  en: A product of four numbers for each class.
+- es: Divide el primero entre la suma.
+  en: Divide the first by the sum.
+explicacion:
+  es: '$0{,}048$ frente a $0{,}0144$: $\frac{0{,}048}{0{,}0624} ≈ 0{,}769$ ([[bayes-ingenuo|Bayes ingenuo]]).'
+  en: '$0{,}048$ against $0{,}0144$: $\frac{0{,}048}{0{,}0624} ≈ 0{,}769$ ([[bayes-ingenuo|naive Bayes]]).'

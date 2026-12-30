@@ -32,3 +32,7 @@ tabla, escribes un número o completas un árbol de juego. En los números se ad
 12. [Sistemas de reglas](tema-12/) · [examen](tema-12/examen/)
 13. [Marcos](tema-13/) · [examen](tema-13/examen/)
 14. [Razonar con casos y con modelos](tema-14/) · [examen](tema-14/examen/)
+
+## Razonar con dudas
+
+15. [Probabilidad y redes bayesianas](tema-15/) · [examen](tema-15/examen/)

@@ -1,0 +1,53 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- independencia-condicional
+- causas-que-compiten
+enunciado:
+  es: ¿Son independientes $B$ e $C$ sin saber nada de $A$? ¿Y si ya se conoce $A$? Escribe "sí" o "no".
+  en: Are $B$ and $C$ independent with nothing known about $A$? And if $A$ is already known? Write "yes"
+    or "no".
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 84
+    nodos:
+      A:
+        en:
+        - 1
+        - 0
+        nombre: A
+        forma: ovalo
+      B:
+        en:
+        - 0
+        - 1
+        nombre: B
+        forma: ovalo
+      C:
+        en:
+        - 2
+        - 1
+        nombre: C
+        forma: ovalo
+    arcos:
+    - A -> B
+    - A -> C
+columnas:
+- es: Sin saberla
+  en: Not knowing it
+- es: Sabiéndola
+  en: Knowing it
+filas:
+- - ?no
+  - ?sí|yes
+casillas: texto
+pistas:
+- es: 'Mira la forma: cadena, causa común o efecto común.'
+  en: 'Look at the shape: chain, common cause or common effect.'
+explicacion:
+  es: 'Es una causa común: al conocerla, los efectos ya no se dicen nada ([[independencia-condicional|independencia
+    condicional]]).'
+  en: 'It is a common cause: once known, the effects no longer say anything about each other ([[independencia-condicional|conditional
+    independence]]).'

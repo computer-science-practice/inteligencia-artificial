@@ -1,0 +1,63 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- inferencia-en-una-red
+- regla-de-bayes
+enunciado:
+  es: '$A$ y $B$ son sí o no. La tabla da la probabilidad de "sí".
+
+
+    Se ha visto que $B$ es **no**. ¿Cuánto vale $P(A \mid ¬B)$, con tres decimales?'
+  en: '$A$ and $B$ are yes or no. The table gives the probability of "yes".
+
+
+    $B$ has been seen to be **no**. What is $P(A \mid ¬B)$, with three decimals?'
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 84
+    nodos:
+      A:
+        en:
+        - 0
+        - 0
+        nombre: A
+        forma: ovalo
+      B:
+        en:
+        - 0
+        - 1
+        nombre: B
+        forma: ovalo
+    arcos:
+    - A -> B
+    tablas:
+    - en:
+      - 1.1
+      - 0
+      filas:
+      - - P(A)
+        - 0,25
+    - en:
+      - 1.25
+      - 1
+      cabecera:
+      - A
+      - P(B)
+      filas:
+      - - sí|yes
+        - 0,8
+      - - no|no
+        - 0,4
+casillas:
+- respuesta: 0.1
+  tolerancia: 0.01
+pistas:
+- es: Usa la probabilidad de que $B$ sea "no" en cada fila.
+  en: Use the probability that $B$ is "no" in each row.
+explicacion:
+  es: 'Con $A$: $0{,}25 · 0{,}2 = 0{,}05$. Sin $A$: $0{,}75 · 0{,}6 = 0{,}45$. Queda $\frac{0{,}05}{0{,}5}
+    ≈ 0{,}1$ ([[inferencia-en-una-red|inferencia]]).'
+  en: 'With $A$: $0{,}25 · 0{,}2 = 0{,}05$. Without $A$: $0{,}75 · 0{,}6 = 0{,}45$. That leaves $\frac{0{,}05}{0{,}5}
+    ≈ 0{,}1$ ([[inferencia-en-una-red|inference]]).'

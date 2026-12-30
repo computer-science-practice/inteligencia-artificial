@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- causas-que-compiten
+enunciado:
+  es: 'La lámpara no se enciende: o la bombilla está fundida o no hay luz en la casa. Se comprueba que
+    no hay luz en la casa. ¿Qué pasa con la sospecha sobre la bombilla?'
+  en: 'The lamp does not turn on: either the bulb has blown or there is no power in the house. You check
+    that there is no power. What happens to the suspicion about the bulb?'
+opciones:
+- texto:
+    es: Pasa a ser $1$
+    en: It becomes $1$
+  porque:
+    es: Sería estar seguro.
+    en: That would be certainty.
+- texto:
+    es: No cambia
+    en: It does not change
+  porque:
+    es: Antes era una de las dos explicaciones.
+    en: Before, it was one of the two explanations.
+- texto:
+    es: Baja
+    en: It goes down
+  correcta: true
+  porque:
+    es: El fallo ya está explicado.
+    en: The failure is already explained.
+- texto:
+    es: Sube
+    en: It goes up
+  porque:
+    es: Nada nuevo la señala.
+    en: Nothing new points to it.
+explicacion:
+  es: Las dos causas compiten ([[causas-que-compiten|causas que compiten]]).
+  en: The two causes compete ([[causas-que-compiten|competing causes]]).

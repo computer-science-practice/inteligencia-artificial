@@ -1,0 +1,75 @@
+tipo: test
+dificultad: media
+conceptos:
+- causas-que-compiten
+enunciado:
+  es: $A$ y $B$ son causas de $C$, y $C$ es causa de $D$. Se observa $D$, pero no $C$. ¿Son independientes
+    $A$ y $B$?
+  en: $A$ and $B$ are causes of $C$, and $C$ causes $D$. $D$ is observed, but not $C$. Are $A$ and $B$
+    independent?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 84
+    nodos:
+      A:
+        en:
+        - 0
+        - 0
+        nombre: A
+        forma: ovalo
+      B:
+        en:
+        - 2
+        - 0
+        nombre: B
+        forma: ovalo
+      C:
+        en:
+        - 1
+        - 1
+        nombre: C
+        forma: ovalo
+      D:
+        en:
+        - 1
+        - 2
+        nombre: D
+        forma: ovalo
+    arcos:
+    - A -> C
+    - B -> C
+    - C -> D
+opciones:
+- texto:
+    es: 'Sí: no hay flecha entre $A$ y $B$'
+    en: 'Yes: there is no arrow between $A$ and $B$'
+  porque:
+    es: Eso solo vale si no se sabe nada de abajo.
+    en: That only holds if nothing below is known.
+- texto:
+    es: 'No: $D$ da pistas sobre $C$'
+    en: 'No: $D$ gives clues about $C$'
+  correcta: true
+  porque:
+    es: Las causas compiten.
+    en: The causes compete.
+- texto:
+    es: 'Sí: $C$ no se ha visto'
+    en: 'Yes: $C$ has not been seen'
+  porque:
+    es: $D$ habla de $C$.
+    en: $D$ talks about $C$.
+- texto:
+    es: 'No: nunca lo son'
+    en: 'No: they never are'
+  porque:
+    es: Sin saber $C$ ni $D$, sí.
+    en: Without knowing $C$ or $D$, they are.
+pistas:
+- es: Ver humo es casi como ver fuego.
+  en: Seeing smoke is almost like seeing fire.
+explicacion:
+  es: Las quejas también hacen competir a la lluvia y al grupo ([[causas-que-compiten|causas que compiten]]).
+  en: Complaints also make the rain and the group compete ([[causas-que-compiten|competing causes]]).

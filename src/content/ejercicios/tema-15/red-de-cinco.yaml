@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- conjunta-de-una-red
+enunciado:
+  es: Una cadena $A → B → C → D → E$. $P(A) = 0{,}5$, y en cada paso el valor de sí o no **se mantiene**
+    con probabilidad $0{,}9$ y cambia con $0{,}1$. ¿Qué probabilidad hay de que las cinco sean sí?
+  en: A chain $A → B → C → D → E$. $P(A) = 0{,}5$, and at each step the yes or no value is **kept** with
+    probability $0{,}9$ and changes with $0{,}1$. What is the probability that all five are yes?
+casillas:
+- respuesta: 0.32805
+  tolerancia: 0.01
+pistas:
+- es: Un factor por nodo.
+  en: One factor per node.
+explicacion:
+  es: $0{,}5 · 0{,}9^4 ≈ 0{,}328$ ([[conjunta-de-una-red|producto de la red]]).
+  en: $0{,}5 · 0{,}9^4 ≈ 0{,}328$ ([[conjunta-de-una-red|network product]]).

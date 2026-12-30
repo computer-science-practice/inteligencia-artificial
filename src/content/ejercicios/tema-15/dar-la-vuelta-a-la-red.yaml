@@ -1,0 +1,30 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- red-bayesiana
+- regla-de-bayes
+enunciado:
+  es: En la red $A → B$, $P(A) = 0{,}4$, $P(B \mid A) = 0{,}5$ y $P(B \mid ¬A) = 0{,}1$. Se dibuja al
+    revés, $B → A$, y se quiere que diga lo mismo. ¿Qué dos números van en la tabla de $A$? (Tres decimales.)
+  en: In the network $A → B$, $P(A) = 0{,}4$, $P(B \mid A) = 0{,}5$ and $P(B \mid ¬A) = 0{,}1$. It is
+    drawn the other way round, $B → A$, and it has to say the same. Which two numbers go in the table
+    of $A$? (Three decimals.)
+casillas:
+- nombre:
+    es: $P(A \mid B)$
+    en: $P(A \mid B)$
+  respuesta: 0.76923077
+  tolerancia: 0.01
+- nombre:
+    es: $P(A \mid ¬B)$
+    en: $P(A \mid ¬B)$
+  respuesta: 0.27027027
+  tolerancia: 0.01
+pistas:
+- es: Es la regla de Bayes, dos veces.
+  en: It is Bayes' rule, twice.
+explicacion:
+  es: '$\frac{0{,}2}{0{,}26} ≈ 0{,}769$ y $\frac{0{,}2}{0{,}74} ≈ 0{,}270$. Las dos redes dan la misma
+    distribución: la flecha por sí sola no demuestra quién es la causa ([[red-bayesiana|red bayesiana]]).'
+  en: '$\frac{0{,}2}{0{,}26} ≈ 0{,}769$ and $\frac{0{,}2}{0{,}74} ≈ 0{,}270$. Both networks give the same
+    distribution: the arrow on its own does not prove which is the cause ([[red-bayesiana|Bayesian network]]).'

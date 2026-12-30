@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: Una pista es igual de probable haya avería o no. ¿Qué hace con la probabilidad de avería?
+  en: A clue is equally likely whether there is a fault or not. What does it do to the probability of
+    a fault?
+opciones:
+- texto:
+    es: La baja
+    en: It lowers it
+  porque:
+    es: Tendría que ser más probable sin avería.
+    en: It would have to be likelier without one.
+- texto:
+    es: La deja en $0{,}5$
+    en: It leaves it at $0{,}5$
+  porque:
+    es: Se queda como estaba.
+    en: It stays as it was.
+- texto:
+    es: No la cambia
+    en: It does not change it
+  correcta: true
+  porque:
+    es: No distingue un caso del otro.
+    en: It does not tell one case from the other.
+- texto:
+    es: La sube
+    en: It raises it
+  porque:
+    es: Tendría que ser más probable con avería.
+    en: It would have to be likelier with a fault.
+explicacion:
+  es: Una pista vale por la **diferencia** que marca ([[regla-de-bayes|regla de Bayes]]).
+  en: A clue is worth the **difference** it makes ([[regla-de-bayes|Bayes' rule]]).

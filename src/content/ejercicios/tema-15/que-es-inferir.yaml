@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inferencia-en-una-red
+enunciado:
+  es: ¿Qué es inferir en una red bayesiana?
+  en: What is inferring in a Bayesian network?
+opciones:
+- texto:
+    es: Calcular qué creer de algo sabiendo otras cosas
+    en: Working out what to believe knowing other things
+  correcta: true
+  porque:
+    es: A partir de las tablas.
+    en: From the tables.
+- texto:
+    es: Rellenar las tablas con datos
+    en: Filling in the tables with data
+  porque:
+    es: Eso es antes.
+    en: That comes before.
+- texto:
+    es: Dibujar las flechas entre las variables
+    en: Drawing the arrows between the variables
+  porque:
+    es: Eso es construir la red.
+    en: That is building the network.
+- texto:
+    es: Quitar las variables que casi nunca cambian
+    en: Removing the variables that hardly ever change
+  porque:
+    es: No es eso.
+    en: That is not it.
+explicacion:
+  es: Es contestar preguntas con la red ([[inferencia-en-una-red|inferencia]]).
+  en: It is answering questions with the network ([[inferencia-en-una-red|inference]]).

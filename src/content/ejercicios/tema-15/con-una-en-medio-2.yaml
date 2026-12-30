@@ -1,0 +1,76 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- inferencia-en-una-red
+enunciado:
+  es: Se observa $C$ y no se sabe nada de $B$. La tabla da la probabilidad de "sí". ¿Cuánto vale $P(A
+    \mid C)$, con tres decimales?
+  en: $C$ is observed and nothing is known about $B$. The table gives the probability of "yes". What is
+    $P(A \mid C)$, with three decimals?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 84
+    nodos:
+      A:
+        en:
+        - 0
+        - 0
+        nombre: A
+        forma: ovalo
+      B:
+        en:
+        - 0
+        - 1
+        nombre: B
+        forma: ovalo
+      C:
+        en:
+        - 0
+        - 2
+        nombre: C
+        forma: ovalo
+    arcos:
+    - A -> B
+    - B -> C
+    tablas:
+    - en:
+      - 1.1
+      - 0
+      filas:
+      - - P(A)
+        - 0,4
+    - en:
+      - 1.25
+      - 0.95
+      cabecera:
+      - A
+      - P(B)
+      filas:
+      - - sí|yes
+        - 0,7
+      - - no|no
+        - 0,2
+    - en:
+      - 1.25
+      - 2.05
+      cabecera:
+      - B
+      - P(C)
+      filas:
+      - - sí|yes
+        - 0,9
+      - - no|no
+        - 0,3
+casillas:
+- respuesta: 0.53333333
+  tolerancia: 0.01
+pistas:
+- es: Cuatro combinaciones de $A$ y $B$, con tres factores cada una.
+  en: Four combinations of $A$ and $B$, with three factors each.
+- es: Suma las dos con $A$ y divide entre las cuatro.
+  en: Add the two with $A$ and divide by all four.
+explicacion:
+  es: $\frac{0{,}252 + 0{,}036}{0{,}54} ≈ 0{,}533$ ([[inferencia-en-una-red|inferencia]]).
+  en: $\frac{0{,}252 + 0{,}036}{0{,}54} ≈ 0{,}533$ ([[inferencia-en-una-red|inference]]).

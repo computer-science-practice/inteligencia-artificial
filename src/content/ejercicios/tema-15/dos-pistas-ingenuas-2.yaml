@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- bayes-ingenuo
+enunciado:
+  es: El $50 \%$ de los mensajes son basura. Una palabra está en el $20 \%$ de la basura y en el $70 \%$
+    de los buenos; otra, en el $90 \%$ y en el $30 \%$. Llega un mensaje con las dos. Calcula el producto
+    de cada posibilidad.
+  en: $50 \%$ of messages are spam. One word is in $20 \%$ of the spam and in $70 \%$ of the good ones;
+    another, in $90 \%$ and in $30 \%$. A message arrives with both. Work out the product for each possibility.
+casillas:
+- nombre:
+    es: basura
+    en: spam
+  respuesta: 0.09
+  tolerancia: 0.01
+- nombre:
+    es: bueno
+    en: good
+  respuesta: 0.105
+  tolerancia: 0.01
+explicacion:
+  es: $0{,}5 · 0{,}2 · 0{,}9 = 0{,}09$ y $0{,}5 · 0{,}7 · 0{,}3 = 0{,}105$. Gana bueno ([[bayes-ingenuo|Bayes
+    ingenuo]]).
+  en: $0{,}5 · 0{,}2 · 0{,}9 = 0{,}09$ and $0{,}5 · 0{,}7 · 0{,}3 = 0{,}105$. Good wins ([[bayes-ingenuo|naive
+    Bayes]]).

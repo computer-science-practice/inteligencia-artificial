@@ -1,0 +1,30 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- causas-que-compiten
+- inferencia-en-una-red
+enunciado:
+  es: Una luz roja se enciende si y solo si falla la bomba **o** la válvula. Fallan con probabilidades
+    $0{,}1$ y $0{,}2$, sin influirse. La luz está encendida. ¿Qué probabilidad hay de que falle la bomba,
+    y cuál si además se sabe que la válvula está bien?
+  en: A red light turns on if and only if the pump **or** the valve fails. They fail with probabilities
+    $0{,}1$ and $0{,}2$, not influencing each other. The light is on. What is the probability that the
+    pump is failing, and what is it if you also know the valve is fine?
+casillas:
+- nombre:
+    es: solo la luz
+    en: light only
+  respuesta: 0.35714286
+  tolerancia: 0.01
+- nombre:
+    es: válvula bien
+    en: valve fine
+  respuesta: 1
+pistas:
+- es: La luz se enciende con probabilidad $1 - 0{,}9 · 0{,}8$.
+  en: The light turns on with probability $1 - 0{,}9 · 0{,}8$.
+explicacion:
+  es: '$\frac{0{,}1}{0{,}28} ≈ 0{,}357$. Sin la otra causa, solo queda esta: es como descartar a una sospechosa
+    ([[causas-que-compiten|causas que compiten]]).'
+  en: '$\frac{0{,}1}{0{,}28} ≈ 0{,}357$. Without the other cause, only this one is left: it is like ruling
+    out a suspect ([[causas-que-compiten|competing causes]]).'

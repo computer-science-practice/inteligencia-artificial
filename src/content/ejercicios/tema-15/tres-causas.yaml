@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: Una pieza viene de la máquina X ($50 \%$), de la Y ($30 \%$) o de la Z ($20 \%$). Salen defectuosas
+    el $1 \%$, el $2 \%$ y el $6 \%$. Una es defectuosa. ¿Qué probabilidad hay de que sea de la Z, con
+    tres decimales?
+  en: A part comes from machine X ($50 \%$), Y ($30 \%$) or Z ($20 \%$). $1 \%$, $2 \%$ and $6 \%$ come
+    out defective. One is defective. What is the probability that it is from Z, with three decimals?
+casillas:
+- respuesta: 0.52173913
+  tolerancia: 0.01
+pistas:
+- es: Un producto por máquina, y se divide entre la suma.
+  en: One product per machine, and divide by the sum.
+explicacion:
+  es: '$0{,}005$, $0{,}006$ y $0{,}012$: $\frac{0{,}012}{0{,}023} ≈ 0{,}522$. La que menos fabrica es
+    la más sospechosa ([[regla-de-bayes|regla de Bayes]]).'
+  en: '$0{,}005$, $0{,}006$ and $0{,}012$: $\frac{0{,}012}{0{,}023} ≈ 0{,}522$. The one that makes the
+    fewest is the most suspicious ([[regla-de-bayes|Bayes'' rule]]).'

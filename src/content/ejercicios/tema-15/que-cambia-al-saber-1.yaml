@@ -1,0 +1,63 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- independencia-condicional
+- causas-que-compiten
+enunciado:
+  es: ¿Qué variables son independientes de $A$ si **no** se sabe nada? ¿Y si se conoce $C$? (Si no hay
+    ninguna, escribe un guion.)
+  en: Which variables are independent of $A$ if **nothing** is known? And if $C$ is known? (If there are
+    none, write a dash.)
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 84
+    nodos:
+      A:
+        en:
+        - 1
+        - 0
+        nombre: A
+        forma: ovalo
+      B:
+        en:
+        - 1
+        - 1
+        nombre: B
+        forma: ovalo
+      C:
+        en:
+        - 0
+        - 2
+        nombre: C
+        forma: ovalo
+      D:
+        en:
+        - 2
+        - 2
+        nombre: D
+        forma: ovalo
+    arcos:
+    - A -> B
+    - B -> C
+    - B -> D
+columnas:
+- es: Sin saber nada
+  en: Knowing nothing
+- es: Sabiendo C
+  en: Knowing C
+filas:
+- - ?-
+  - ?-
+casillas: conjunto
+pistas:
+- es: Mira cada camino desde $A$, tramo a tramo.
+  en: Look at each path from $A$, stretch by stretch.
+- es: Un efecto común está cortado hasta que se conoce él o algo que venga de él.
+  en: A common effect is blocked until it, or something coming from it, is known.
+explicacion:
+  es: Todas cuelgan de $A$, y $C$ no está en medio de ningún camino ([[independencia-condicional|independencia
+    condicional]]).
+  en: All of them hang from $A$, and $C$ is not in the middle of any path ([[independencia-condicional|conditional
+    independence]]).

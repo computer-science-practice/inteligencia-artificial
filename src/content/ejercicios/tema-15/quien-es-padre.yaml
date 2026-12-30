@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- red-bayesiana
+enunciado:
+  es: 'En una red solo hay estas flechas: $X → Z$, $Y → Z$ y $Z → W$. ¿Quiénes son los padres de $Z$?'
+  en: 'A network has only these arrows: $X → Z$, $Y → Z$ and $Z → W$. Which are the parents of $Z$?'
+opciones:
+- texto:
+    es: Los nodos $X$, $Y$ y $W$
+    en: The nodes $X$, $Y$ and $W$
+  porque:
+    es: $W$ no apunta a $Z$.
+    en: $W$ does not point to $Z$.
+- texto:
+    es: El nodo $W$
+    en: The node $W$
+  porque:
+    es: Es su hijo.
+    en: It is its child.
+- texto:
+    es: Los nodos $X$ e $Y$
+    en: The nodes $X$ and $Y$
+  correcta: true
+  porque:
+    es: De ellos le llegan flechas.
+    en: Arrows reach it from them.
+- texto:
+    es: No tiene padres
+    en: It has no parents
+  porque:
+    es: Le llegan dos flechas.
+    en: Two arrows reach it.
+explicacion:
+  es: La tabla de $Z$ tiene cuatro filas, una por combinación de $X$ e $Y$ ([[red-bayesiana|red bayesiana]]).
+  en: The table of $Z$ has four rows, one per combination of $X$ and $Y$ ([[red-bayesiana|Bayesian network]]).

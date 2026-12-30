@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- red-bayesiana
+- distribucion-conjunta
+enunciado:
+  es: En una red de $20$ variables de sí o no, cada una tiene como mucho $3$ padres. Contando todas como
+    si tuvieran $3$, ¿cuántos números hacen falta para las tablas?
+  en: In a network of $20$ yes-or-no variables, each has at most $3$ parents. Counting them all as if
+    they had $3$, how many numbers do the tables need?
+casillas:
+- respuesta: 160
+pistas:
+- es: ¿Cuántas filas tiene cada nodo?
+  en: How many rows does each node have?
+explicacion:
+  es: '$20 · 2^3 = 160$, frente a más de un millón en la conjunta: $2^{20} = 1048576$ filas ([[red-bayesiana|red
+    bayesiana]]).'
+  en: '$20 · 2^3 = 160$, against over a million in the joint distribution: $2^{20} = 1048576$ rows ([[red-bayesiana|Bayesian
+    network]]).'

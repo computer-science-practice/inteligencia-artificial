@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- red-bayesiana
+enunciado:
+  es: Todas las variables son de sí o no. ¿Cuántos números hacen falta en total para las tablas de esta
+    red?
+  en: All the variables are yes or no. How many numbers are needed in all for the tables of this network?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 84
+    nodos:
+      A:
+        en:
+        - 1
+        - 0
+        nombre: A
+        forma: ovalo
+      B:
+        en:
+        - 0
+        - 1
+        nombre: B
+        forma: ovalo
+      C:
+        en:
+        - 1
+        - 1
+        nombre: C
+        forma: ovalo
+      D:
+        en:
+        - 2
+        - 1
+        nombre: D
+        forma: ovalo
+    arcos:
+    - A -> B
+    - A -> C
+    - A -> D
+casillas:
+- respuesta: 7
+explicacion:
+  es: 'Cada nodo necesita $2^k$, con $k$ padres: $1 + 2 + 2 + 2 = 7$ ([[red-bayesiana|red bayesiana]]).'
+  en: 'Each node needs $2^k$, with $k$ parents: $1 + 2 + 2 + 2 = 7$ ([[red-bayesiana|Bayesian network]]).'

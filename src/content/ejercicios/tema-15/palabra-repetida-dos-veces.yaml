@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- bayes-ingenuo
+enunciado:
+  es: Las palabras "premio" y "premios" aparecen casi siempre juntas. ¿Qué efecto tiene en Bayes ingenuo?
+  en: The words "prize" and "prizes" almost always appear together. What effect does it have on naive
+    Bayes?
+opciones:
+- texto:
+    es: Cuenta casi dos veces la misma pista
+    en: It counts almost the same clue twice
+  correcta: true
+  porque:
+    es: Las supone independientes.
+    en: It assumes they are independent.
+- texto:
+    es: 'Ninguno: solo se usa la primera'
+    en: 'None: only the first is used'
+  porque:
+    es: Se usan todas.
+    en: All are used.
+- texto:
+    es: Hace que el producto sea mayor que $1$
+    en: It makes the product greater than $1$
+  porque:
+    es: Todos los factores son como mucho $1$.
+    en: Every factor is at most $1$.
+- texto:
+    es: Las dos se anulan
+    en: The two cancel out
+  porque:
+    es: Apuntan al mismo lado.
+    en: They point the same way.
+pistas:
+- es: ¿Dan dos informaciones distintas?
+  en: Do they give two different pieces of information?
+explicacion:
+  es: Sale una probabilidad demasiado segura, aunque la clase suela ser la buena ([[bayes-ingenuo|Bayes
+    ingenuo]]).
+  en: The probability comes out too certain, although the class is usually the right one ([[bayes-ingenuo|naive
+    Bayes]]).

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: $P(T \mid M) = 0{,}9$, donde $T$ es "tos" y $M$, "está mala". ¿Qué dice?
+  en: $P(T \mid M) = 0{,}9$, where $T$ is "cough" and $M$, "is ill". What does it say?
+opciones:
+- texto:
+    es: De las personas malas, el $90 \%$ tose
+    en: Of the people who are ill, $90 \%$ cough
+  correcta: true
+  porque:
+    es: La condición va detrás de la barra.
+    en: The condition goes after the bar.
+- texto:
+    es: El $90 \%$ de la gente está mala
+    en: $90 \%$ of people are ill
+  porque:
+    es: No habla de todo el mundo.
+    en: It does not talk about everyone.
+- texto:
+    es: El $90 \%$ de la gente tose y está mala
+    en: $90 \%$ of people cough and are ill
+  porque:
+    es: Eso es que pasen las dos cosas.
+    en: That is both things happening.
+- texto:
+    es: De las que tosen, el $90 \%$ está mala
+    en: Of those who cough, $90 \%$ are ill
+  porque:
+    es: Eso es $P(M \mid T)$.
+    en: That is $P(M \mid T)$.
+explicacion:
+  es: Confundir las dos primeras es el error más común ([[regla-de-bayes|regla de Bayes]]).
+  en: Mixing up the first two is the commonest mistake ([[regla-de-bayes|Bayes' rule]]).

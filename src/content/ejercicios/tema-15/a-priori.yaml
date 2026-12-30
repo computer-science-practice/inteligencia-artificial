@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: ¿Qué es la probabilidad **a priori** de una avería?
+  en: What is the **prior** probability of a fault?
+opciones:
+- texto:
+    es: Lo que se cree después de verla
+    en: What is believed after seeing it
+  porque:
+    es: Esa es a posteriori.
+    en: That is the posterior.
+- texto:
+    es: Lo que se cree antes de ver la pista
+    en: What is believed before seeing the clue
+  correcta: true
+  porque:
+    es: El punto de partida.
+    en: The starting point.
+- texto:
+    es: La de la pista si hay avería
+    en: That of the clue if there is a fault
+  porque:
+    es: Esa es $P(E \mid H)$.
+    en: That is $P(E \mid H)$.
+- texto:
+    es: La de que no haya ninguna pista
+    en: That of there being no clue
+  porque:
+    es: No habla de la avería.
+    en: It does not talk about the fault.
+explicacion:
+  es: Bayes la convierte en a posteriori ([[regla-de-bayes|regla de Bayes]]).
+  en: Bayes turns it into the posterior ([[regla-de-bayes|Bayes' rule]]).

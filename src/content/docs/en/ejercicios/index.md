@@ -32,3 +32,7 @@ accepted. When there is a tie, the question says what to choose.
 12. [Rule-based systems](tema-12/) · [exam](tema-12/examen/)
 13. [Frames](tema-13/) · [exam](tema-13/examen/)
 14. [Reasoning with cases and with models](tema-14/) · [exam](tema-14/examen/)
+
+## Reasoning under uncertainty
+
+15. [Probability and Bayesian networks](tema-15/) · [exam](tema-15/examen/)

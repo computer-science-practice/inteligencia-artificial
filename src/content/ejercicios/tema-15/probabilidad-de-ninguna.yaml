@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- conjunta-de-una-red
+enunciado:
+  es: $A$ es causa de $B$, $C$ y $D$. $P(A) = 0{,}5$; cada una de las tres pasa con $0{,}8$ si $A$ y con
+    $0{,}1$ si no. ¿Qué probabilidad hay de que **no** pase ninguna de las tres?
+  en: $A$ causes $B$, $C$ and $D$. $P(A) = 0{,}5$; each of the three happens with $0{,}8$ if $A$ and with
+    $0{,}1$ if not. What is the probability that **none** of the three happens?
+casillas:
+- respuesta: 0.3685
+  tolerancia: 0.01
+pistas:
+- es: Separa los casos con $A$ y sin $A$.
+  en: Separate the cases with $A$ and without $A$.
+explicacion:
+  es: $0{,}5 · 0{,}2^3 + 0{,}5 · 0{,}9^3 = 0{,}004 + 0{,}3645 = 0{,}3685$ ([[conjunta-de-una-red|producto
+    de la red]]).
+  en: $0{,}5 · 0{,}2^3 + 0{,}5 · 0{,}9^3 = 0{,}004 + 0{,}3645 = 0{,}3685$ ([[conjunta-de-una-red|network
+    product]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- independencia-condicional
+- regla-de-bayes
+enunciado:
+  es: Dos personas dicen haber visto un coche rojo. ¿En qué caso vale **menos** el segundo testimonio?
+  en: Two people say they saw a red car. In which case is the second testimony worth **less**?
+opciones:
+- texto:
+    es: Si la segunda ve mejor que la primera
+    en: If the second sees better than the first
+  porque:
+    es: Valdría más.
+    en: It would be worth more.
+- texto:
+    es: Si las dos miraban desde sitios distintos
+    en: If the two were watching from different places
+  porque:
+    es: Son pistas separadas.
+    en: They are separate clues.
+- texto:
+    es: Si la segunda oyó antes a la primera
+    en: If the second heard the first one beforehand
+  correcta: true
+  porque:
+    es: Repite la misma pista.
+    en: It repeats the same clue.
+- texto:
+    es: Si no se conocen de nada
+    en: If they do not know each other
+  porque:
+    es: Nada las une, salvo el coche.
+    en: Nothing links them except the car.
+pistas:
+- es: ¿Cuándo dependen una de otra aunque ya se sepa el color?
+  en: When do they depend on each other even once the colour is known?
+explicacion:
+  es: Bayes supone que las pistas solo están unidas por la causa. Si no es así, cuenta dos veces ([[independencia-condicional|independencia
+    condicional]]).
+  en: Bayes assumes the clues are linked only through the cause. If not, it counts twice ([[independencia-condicional|conditional
+    independence]]).

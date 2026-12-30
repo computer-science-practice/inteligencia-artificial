@@ -33,7 +33,7 @@ A condensed version of each topic, for revision.
 
 ## Reasoning under uncertainty
 
-15. Probability and Bayesian networks
+15. [Probability and Bayesian networks](tema-15/)
 16. Fuzzy sets
 17. Fuzzy systems
 

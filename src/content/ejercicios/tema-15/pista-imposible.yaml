@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- bayes-ingenuo
+enunciado:
+  es: En los datos, la palabra "dinosaurio" no ha aparecido nunca en un mensaje bueno, y se le pone probabilidad
+    $0$. Llega un mensaje normal que la tiene. ¿Qué hace Bayes ingenuo?
+  en: In the data, the word "dinosaur" has never appeared in a good message, and it is given probability
+    $0$. A normal message arrives with it. What does naive Bayes do?
+opciones:
+- texto:
+    es: Lo da por basura, diga lo que diga el resto
+    en: It takes it for spam, whatever the rest says
+  correcta: true
+  porque:
+    es: Un $0$ anula todo el producto.
+    en: A $0$ cancels the whole product.
+- texto:
+    es: No hace caso de esa palabra
+    en: It ignores that word
+  porque:
+    es: La multiplica como las demás.
+    en: It multiplies it like the others.
+- texto:
+    es: Lo da por bueno, porque es una palabra rara
+    en: It takes it for good, because it is a rare word
+  porque:
+    es: Es justo lo contrario.
+    en: It is just the opposite.
+- texto:
+    es: Deja la probabilidad a priori
+    en: It leaves the prior probability
+  porque:
+    es: El producto de los buenos es $0$.
+    en: The product for the good ones is $0$.
+pistas:
+- es: ¿Cuánto vale un producto con un $0$?
+  en: What is a product with a $0$ worth?
+explicacion:
+  es: Por eso se cuenta cada palabra como si se hubiera visto al menos una vez ([[bayes-ingenuo|Bayes
+    ingenuo]]).
+  en: That is why each word is counted as if it had been seen at least once ([[bayes-ingenuo|naive Bayes]]).

@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- bayes-ingenuo
+enunciado:
+  es: El $30 \%$ de los mensajes son basura. Una palabra está en el $60 \%$ de la basura y en el $10 \%$
+    de los buenos; otra, en el $40 \%$ y en el $20 \%$. Llega un mensaje con las dos. Calcula el producto
+    de cada posibilidad.
+  en: $30 \%$ of messages are spam. One word is in $60 \%$ of the spam and in $10 \%$ of the good ones;
+    another, in $40 \%$ and in $20 \%$. A message arrives with both. Work out the product for each possibility.
+casillas:
+- nombre:
+    es: basura
+    en: spam
+  respuesta: 0.072
+  tolerancia: 0.01
+- nombre:
+    es: bueno
+    en: good
+  respuesta: 0.014
+  tolerancia: 0.01
+explicacion:
+  es: $0{,}3 · 0{,}6 · 0{,}4 = 0{,}072$ y $0{,}7 · 0{,}1 · 0{,}2 = 0{,}014$. Gana basura ([[bayes-ingenuo|Bayes
+    ingenuo]]).
+  en: $0{,}3 · 0{,}6 · 0{,}4 = 0{,}072$ and $0{,}7 · 0{,}1 · 0{,}2 = 0{,}014$. Spam wins ([[bayes-ingenuo|naive
+    Bayes]]).

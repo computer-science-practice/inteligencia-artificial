@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- distribucion-conjunta
+- independencia-condicional
+enunciado:
+  es: $P(A, B) = 0{,}3$, $P(A, ¬B) = 0{,}2$, $P(¬A, B) = 0{,}3$ y $P(¬A, ¬B) = 0{,}2$. ¿Son $A$ y $B$
+    independientes?
+  en: $P(A, B) = 0{,}3$, $P(A, ¬B) = 0{,}2$, $P(¬A, B) = 0{,}3$ and $P(¬A, ¬B) = 0{,}2$. Are $A$ and $B$
+    independent?
+opciones:
+- texto:
+    es: 'No: las cuatro no valen lo mismo'
+    en: 'No: the four are not equal'
+  porque:
+    es: No hace falta que lo valgan.
+    en: They do not need to be.
+- texto:
+    es: 'Sí: las cuatro suman exactamente $1$'
+    en: 'Yes: the four add up to exactly $1$'
+  porque:
+    es: Eso pasa siempre.
+    en: That always happens.
+- texto:
+    es: 'No: $P(A, B)$ es mayor que $P(A, ¬B)$'
+    en: 'No: $P(A, B)$ is greater than $P(A, ¬B)$'
+  porque:
+    es: Solo dice que $B$ es frecuente.
+    en: It only says that $B$ is frequent.
+- texto:
+    es: 'Sí: $P(B)$ vale $0{,}6$ con $A$ y sin $A$'
+    en: 'Yes: $P(B)$ is $0{,}6$ with $A$ and without $A$'
+  correcta: true
+  porque:
+    es: Saber $A$ no cambia nada.
+    en: Knowing $A$ changes nothing.
+pistas:
+- es: Compara $P(B \mid A)$ con $P(B)$.
+  en: Compare $P(B \mid A)$ with $P(B)$.
+explicacion:
+  es: $P(A) = 0{,}5$ y $P(B) = 0{,}6$, y $0{,}5 · 0{,}6 = 0{,}3$ ([[independencia-condicional|independencia]]).
+  en: $P(A) = 0{,}5$ and $P(B) = 0{,}6$, and $0{,}5 · 0{,}6 = 0{,}3$ ([[independencia-condicional|independence]]).

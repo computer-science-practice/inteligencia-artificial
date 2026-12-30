@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: $P(H) = 0{,}5$. La prueba X da positivo con $0{,}9$ si $H$ y con $0{,}8$ si no. La Y, con $0{,}4$
+    si $H$ y con $0{,}1$ si no. Si da positivo, ¿cuál cambia más lo que se cree?
+  en: $P(H) = 0{,}5$. Test X is positive with $0{,}9$ if $H$ and with $0{,}8$ if not. Y, with $0{,}4$
+    if $H$ and with $0{,}1$ if not. If positive, which changes the belief more?
+opciones:
+- texto:
+    es: Las dos por igual, porque se parte de $0{,}5$
+    en: Both equally, because you start from $0{,}5$
+  porque:
+    es: Depende de la prueba.
+    en: It depends on the test.
+- texto:
+    es: La X, porque acierta más a menudo si $H$
+    en: X, because it is right more often if $H$
+  porque:
+    es: También se equivoca mucho si no.
+    en: It is also often wrong if not.
+- texto:
+    es: 'La X: pasa de $0{,}5$ a $0{,}9$'
+    en: 'X: it goes from $0{,}5$ to $0{,}9$'
+  porque:
+    es: $0{,}9$ es $P(E \mid H)$, no el resultado.
+    en: $0{,}9$ is $P(E \mid H)$, not the result.
+- texto:
+    es: 'La Y: pasa de $0{,}5$ a $0{,}8$'
+    en: 'Y: it goes from $0{,}5$ to $0{,}8$'
+  correcta: true
+  porque:
+    es: Es cuatro veces más probable con $H$.
+    en: It is four times likelier with $H$.
+pistas:
+- es: Compara $\frac{P(E \mid H)}{P(E \mid ¬H)}$.
+  en: Compare $\frac{P(E \mid H)}{P(E \mid ¬H)}$.
+explicacion:
+  es: X llega solo a $\frac{0{,}9}{1{,}7} ≈ 0{,}529$. Importa la razón entre las dos probabilidades ([[regla-de-bayes|regla
+    de Bayes]]).
+  en: X only gets to $\frac{0{,}9}{1{,}7} ≈ 0{,}529$. What matters is the ratio between the two probabilities
+    ([[regla-de-bayes|Bayes' rule]]).

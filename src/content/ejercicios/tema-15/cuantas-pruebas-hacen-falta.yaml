@@ -1,0 +1,23 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: $P(H) = 0{,}01$. Una prueba da positivo con $0{,}9$ si $H$ y con $0{,}1$ si no, y se puede repetir
+    sin que unas influyan en otras. ¿Cuántos positivos seguidos hacen falta, como mínimo, para que $H$
+    pase de $0{,}95$?
+  en: $P(H) = 0{,}01$. A test is positive with $0{,}9$ if $H$ and with $0{,}1$ if not, and it can be repeated
+    with none influencing the others. How many positives in a row are needed, at least, for $H$ to exceed
+    $0{,}95$?
+casillas:
+- respuesta: 4
+pistas:
+- es: Cada positivo multiplica por $9$ la razón entre "sí" y "no".
+  en: Each positive multiplies the ratio of "yes" to "no" by $9$.
+- es: Se empieza con $1$ contra $99$.
+  en: You start at $1$ to $99$.
+explicacion:
+  es: $\frac{9^3}{99} ≈ 7{,}36$, que es $0{,}88$; $\frac{9^4}{99} ≈ 66{,}3$, que es $0{,}985$ ([[regla-de-bayes|regla
+    de Bayes]]).
+  en: $\frac{9^3}{99} ≈ 7{,}36$, which is $0{,}88$; $\frac{9^4}{99} ≈ 66{,}3$, which is $0{,}985$ ([[regla-de-bayes|Bayes'
+    rule]]).

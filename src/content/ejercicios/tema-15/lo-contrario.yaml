@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- red-bayesiana
+enunciado:
+  es: Una tabla dice $P(C \mid A) = 0{,}85$. ¿Cuánto vale $P(¬C \mid A)$?
+  en: A table says $P(C \mid A) = 0{,}85$. What is $P(¬C \mid A)$?
+casillas:
+- respuesta: 0.15
+explicacion:
+  es: Con la **misma** condición, las dos suman $1$. Por eso la tabla solo guarda una ([[red-bayesiana|red
+    bayesiana]]).
+  en: With the **same** condition, the two add up to $1$. That is why the table only stores one ([[red-bayesiana|Bayesian
+    network]]).

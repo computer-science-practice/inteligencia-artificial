@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- causas-que-compiten
+enunciado:
+  es: Una escuela admite a quien es buena en música **o** en deporte. En toda la ciudad, las dos cosas
+    son independientes. ¿Qué se verá **dentro** de la escuela?
+  en: A school admits anyone good at music **or** sport. In the city as a whole, the two things are independent.
+    What will be seen **inside** the school?
+opciones:
+- texto:
+    es: Que quien es buena en una suele ser buena en la otra
+    en: That those good at one are usually good at the other
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Que a quien no se le da bien la música casi siempre se le da bien el deporte
+    en: That those who are not good at music are almost always good at sport
+  correcta: true
+  porque:
+    es: Por algo entraron.
+    en: They got in for some reason.
+- texto:
+    es: Que la música hace que el deporte se dé peor
+    en: That music makes people worse at sport
+  porque:
+    es: Nadie ha cambiado al entrar.
+    en: Nobody has changed on getting in.
+- texto:
+    es: Que las dos cosas siguen siendo independientes, como en la ciudad
+    en: That the two are still independent, as in the city
+  porque:
+    es: Solo se mira a quien fue admitido.
+    en: Only those admitted are looked at.
+pistas:
+- es: '"Admitida" es un efecto común.'
+  en: '"Admitted" is a common effect.'
+explicacion:
+  es: Las causas compiten en cuanto se elige por el efecto. Muchos estudios se equivocan por esto ([[causas-que-compiten|causas
+    que compiten]]).
+  en: Causes compete as soon as you select by the effect. Many studies go wrong because of this ([[causas-que-compiten|competing
+    causes]]).

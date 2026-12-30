@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- red-bayesiana
+enunciado:
+  es: Se hace una red para averías de ascensores. Hay miles de partes de reparación y una técnica con
+    mucha experiencia. ¿Qué reparto es más razonable?
+  en: A network is being made for lift breakdowns. There are thousands of repair reports and a very experienced
+    technician. Which division is most reasonable?
+opciones:
+- texto:
+    es: Las flechas, al azar; los números, los partes
+    en: The arrows, at random; the numbers, the reports
+  porque:
+    es: Las flechas dicen qué influye en qué.
+    en: The arrows say what influences what.
+- texto:
+    es: Las flechas, los partes; los números, la técnica
+    en: The arrows, the reports; the numbers, the technician
+  porque:
+    es: Contar se le da mejor a los datos.
+    en: Data is better at counting.
+- texto:
+    es: Todo la técnica, para no mezclar
+    en: Everything the technician, so as not to mix
+  porque:
+    es: Se desaprovechan miles de datos.
+    en: Thousands of data go to waste.
+- texto:
+    es: Las flechas, la técnica; los números, los partes
+    en: The arrows, the technician; the numbers, the reports
+  correcta: true
+  porque:
+    es: Cada fuente en lo que mejor hace.
+    en: Each source for what it does best.
+pistas:
+- es: ¿Quién sabe qué causa qué? ¿Quién sabe cuántas veces?
+  en: Who knows what causes what? Who knows how often?
+explicacion:
+  es: Es lo habitual cuando se puede ([[red-bayesiana|red bayesiana]]).
+  en: That is the usual way when possible ([[red-bayesiana|Bayesian network]]).

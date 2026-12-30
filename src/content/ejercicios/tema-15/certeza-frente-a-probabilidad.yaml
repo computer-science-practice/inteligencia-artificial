@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: Una regla dice "si suena la alarma, hay fuego, con $0{,}9$". Alguien usa ese número como $P(F \mid
+    S)$, pero salió de contar cuántas veces suena cuando hay fuego. ¿Qué error comete?
+  en: A rule says "if the alarm goes off, there is a fire, with $0{,}9$". Someone uses that number as
+    $P(F \mid S)$, but it came from counting how often it goes off when there is a fire. What mistake
+    is made?
+opciones:
+- texto:
+    es: 'Ninguno: las dos valen siempre lo mismo'
+    en: 'None: the two are always equal'
+  porque:
+    es: Solo coinciden por casualidad.
+    en: They only match by chance.
+- texto:
+    es: Usa $P(S \mid F)$ como si fuera $P(F \mid S)$
+    en: Using $P(S \mid F)$ as if it were $P(F \mid S)$
+  correcta: true
+  porque:
+    es: Falta lo raro que es un fuego.
+    en: How rare a fire is has been left out.
+- texto:
+    es: Usa una probabilidad a priori como si fuera a posteriori
+    en: Using a prior as if it were a posterior
+  porque:
+    es: $0{,}9$ no es la de fuego a secas.
+    en: $0{,}9$ is not that of fire alone.
+- texto:
+    es: Tendría que haber restado de $1$
+    en: They should have subtracted from $1$
+  porque:
+    es: Eso daría la de que no suene.
+    en: That would give that of it not going off.
+pistas:
+- es: ¿Qué va detrás de la barra al contar así?
+  en: What goes after the bar when counting like that?
+explicacion:
+  es: Hace falta la regla de Bayes ([[regla-de-bayes|regla de Bayes]]).
+  en: Bayes' rule is needed ([[regla-de-bayes|Bayes' rule]]).

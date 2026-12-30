@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: $P(H) = 0{,}01$. Una prueba da positivo con probabilidad $0{,}99$ si $H$ es cierta y $0{,}02$ si
+    no. Se hace **dos** veces, sin que una influya en la otra, y las dos dan positivo. ¿Cuánto vale ahora
+    la probabilidad de $H$, con tres decimales?
+  en: $P(H) = 0{,}01$. A test comes out positive with probability $0{,}99$ if $H$ is true and $0{,}02$
+    if not. It is done **twice**, neither influencing the other, and both are positive. What is the probability
+    of $H$ now, with three decimals?
+casillas:
+- respuesta: 0.96116505
+  tolerancia: 0.01
+pistas:
+- es: El resultado de la primera es el punto de partida de la segunda.
+  en: The result of the first is the starting point of the second.
+- es: O multiplica las dos pruebas de una vez.
+  en: Or multiply both tests at once.
+explicacion:
+  es: $\frac{0{,}01 · 0{,}99^2}{0{,}01 · 0{,}99^2 + 0{,}99 · 0{,}02^2} ≈ 0{,}961$; con una sola era $0{,}333$
+    ([[regla-de-bayes|regla de Bayes]]).
+  en: $\frac{0{,}01 · 0{,}99^2}{0{,}01 · 0{,}99^2 + 0{,}99 · 0{,}02^2} ≈ 0{,}961$; with just one it was
+    $0{,}333$ ([[regla-de-bayes|Bayes' rule]]).

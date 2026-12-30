@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- bayes-ingenuo
+enunciado:
+  es: El $10 \%$ de los mensajes son basura. Una palabra está en el $80 \%$ de la basura y en el $20 \%$
+    de los buenos; otra, en el $70 \%$ y en el $10 \%$. Llega un mensaje con las dos. Calcula el producto
+    de cada posibilidad.
+  en: $10 \%$ of messages are spam. One word is in $80 \%$ of the spam and in $20 \%$ of the good ones;
+    another, in $70 \%$ and in $10 \%$. A message arrives with both. Work out the product for each possibility.
+casillas:
+- nombre:
+    es: basura
+    en: spam
+  respuesta: 0.056
+  tolerancia: 0.01
+- nombre:
+    es: bueno
+    en: good
+  respuesta: 0.018
+  tolerancia: 0.01
+explicacion:
+  es: $0{,}1 · 0{,}8 · 0{,}7 = 0{,}056$ y $0{,}9 · 0{,}2 · 0{,}1 = 0{,}018$. Gana basura ([[bayes-ingenuo|Bayes
+    ingenuo]]).
+  en: $0{,}1 · 0{,}8 · 0{,}7 = 0{,}056$ and $0{,}9 · 0{,}2 · 0{,}1 = 0{,}018$. Spam wins ([[bayes-ingenuo|naive
+    Bayes]]).

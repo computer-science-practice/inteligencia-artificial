@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: Se aplica Bayes con la pista X y luego con la Y, que no dependen entre sí una vez se conoce la hipótesis.
+    ¿Qué pasa si se hace al revés?
+  en: Bayes is applied with clue X and then with Y, which do not depend on each other once the hypothesis
+    is known. What happens if it is done the other way round?
+opciones:
+- texto:
+    es: Sale lo mismo
+    en: The result is the same
+  correcta: true
+  porque:
+    es: Se multiplican los mismos números.
+    en: The same numbers are multiplied.
+- texto:
+    es: Depende de la probabilidad a priori
+    en: It depends on the prior
+  porque:
+    es: Es igual para cualquiera.
+    en: It is the same for any.
+- texto:
+    es: Pesa más la primera
+    en: The first one weighs more
+  porque:
+    es: No hay preferencia.
+    en: There is no preference.
+- texto:
+    es: Pesa más la última
+    en: The last one weighs more
+  porque:
+    es: No hay preferencia.
+    en: There is no preference.
+pistas:
+- es: Escribe el producto final.
+  en: Write the final product.
+explicacion:
+  es: El orden de los factores no importa ([[regla-de-bayes|regla de Bayes]]).
+  en: The order of the factors does not matter ([[regla-de-bayes|Bayes' rule]]).

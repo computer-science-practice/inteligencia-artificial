@@ -1,0 +1,96 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- conjunta-de-una-red
+enunciado:
+  es: La tabla da la probabilidad de "sí". ¿Cuánto vale $P(¬A, B, ¬C, D)$, con cuatro decimales?
+  en: The table gives the probability of "yes". What is $P(¬A, B, ¬C, D)$, with four decimals?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 84
+    nodos:
+      A:
+        en:
+        - 0
+        - 0
+        nombre: A
+        forma: ovalo
+      B:
+        en:
+        - 2
+        - 0
+        nombre: B
+        forma: ovalo
+      C:
+        en:
+        - 1
+        - 1
+        nombre: C
+        forma: ovalo
+      D:
+        en:
+        - 1
+        - 2
+        nombre: D
+        forma: ovalo
+    arcos:
+    - A -> C
+    - B -> C
+    - C -> D
+    tablas:
+    - en:
+      - -0.8
+      - 0
+      filas:
+      - - P(A)
+        - 0,2
+    - en:
+      - 2.8
+      - 0
+      filas:
+      - - P(B)
+        - 0,6
+    - en:
+      - 2.6
+      - 1
+      cabecera:
+      - A
+      - B
+      - P(C)
+      filas:
+      - - sí|yes
+        - sí|yes
+        - 0,95
+      - - sí|yes
+        - no|no
+        - 0,8
+      - - no|no
+        - sí|yes
+        - 0,4
+      - - no|no
+        - no|no
+        - 0,05
+    - en:
+      - 2.4
+      - 2.2
+      cabecera:
+      - C
+      - P(D)
+      filas:
+      - - sí|yes
+        - 0,7
+      - - no|no
+        - 0,25
+casillas:
+- respuesta: 0.072
+  tolerancia: 0.01
+pistas:
+- es: Un factor por nodo, en la fila de los valores de sus padres.
+  en: One factor per node, in the row with its parents' values.
+- es: Si el nodo es "no", resta de $1$.
+  en: If the node is "no", subtract from $1$.
+explicacion:
+  es: $0{,}8 · 0{,}6 · 0{,}6 · 0{,}25 ≈ 0{,}072$ ([[conjunta-de-una-red|producto de la red]]).
+  en: $0{,}8 · 0{,}6 · 0{,}6 · 0{,}25 ≈ 0{,}072$ ([[conjunta-de-una-red|network product]]).

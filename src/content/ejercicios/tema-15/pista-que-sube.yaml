@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: Una pista es más probable si $H$ es cierta que si no lo es. ¿Qué hace con la probabilidad de $H$,
+    si no era ni $0$ ni $1$?
+  en: A clue is likelier if $H$ is true than if it is not. What does it do to the probability of $H$,
+    if it was neither $0$ nor $1$?
+opciones:
+- texto:
+    es: La baja
+    en: It lowers it
+  porque:
+    es: Sería al contrario.
+    en: That would be the opposite.
+- texto:
+    es: La hace $1$
+    en: It makes it $1$
+  porque:
+    es: Solo si fuera imposible sin $H$.
+    en: Only if it were impossible without $H$.
+- texto:
+    es: La deja igual
+    en: It leaves it the same
+  porque:
+    es: Solo si fuera igual de probable.
+    en: Only if it were equally likely.
+- texto:
+    es: La sube
+    en: It raises it
+  correcta: true
+  porque:
+    es: Apunta a $H$.
+    en: It points to $H$.
+explicacion:
+  es: Aunque la pista sea poco probable en los dos casos ([[regla-de-bayes|regla de Bayes]]).
+  en: Even if the clue is unlikely in both cases ([[regla-de-bayes|Bayes' rule]]).

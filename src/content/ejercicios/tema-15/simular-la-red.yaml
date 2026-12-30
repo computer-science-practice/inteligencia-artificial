@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- inferencia-en-una-red
+enunciado:
+  es: Se inventan $5000$ días siguiendo las tablas de una red. En $800$ hay cola, y de esos, en $440$
+    llueve. ¿Cuánto se estima que vale $P(\text{lluvia} \mid \text{cola})$?
+  en: $5000$ days are made up following the tables of a network. On $800$ there is a queue, and on $440$
+    of those it rains. What is the estimate of $P(\text{rain} \mid \text{queue})$?
+casillas:
+- respuesta: 0.55
+pistas:
+- es: Quédate solo con los días que cumplen lo que se sabe.
+  en: Keep only the days that satisfy what is known.
+explicacion:
+  es: $\frac{440}{800} = 0{,}55$. Los otros $4200$ días no sirven para esta pregunta ([[inferencia-en-una-red|inferencia]]).
+  en: $\frac{440}{800} = 0{,}55$. The other $4200$ days are no use for this question ([[inferencia-en-una-red|inference]]).

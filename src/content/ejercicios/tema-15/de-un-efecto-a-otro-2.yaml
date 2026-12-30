@@ -1,0 +1,77 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- inferencia-en-una-red
+- independencia-condicional
+enunciado:
+  es: Se observa $B$. La tabla da la probabilidad de "sí". ¿Cuánto vale $P(C \mid B)$, con tres decimales?
+  en: $B$ is observed. The table gives the probability of "yes". What is $P(C \mid B)$, with three decimals?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 84
+    nodos:
+      A:
+        en:
+        - 1
+        - 0
+        nombre: A
+        forma: ovalo
+      B:
+        en:
+        - 0
+        - 1
+        nombre: B
+        forma: ovalo
+      C:
+        en:
+        - 2
+        - 1
+        nombre: C
+        forma: ovalo
+    arcos:
+    - A -> B
+    - A -> C
+    tablas:
+    - en:
+      - 1.85
+      - 0
+      filas:
+      - - P(A)
+        - 0,5
+    - en:
+      - -1
+      - 1
+      cabecera:
+      - A
+      - P(B)
+      filas:
+      - - sí|yes
+        - 0,8
+      - - no|no
+        - 0,4
+    - en:
+      - 3
+      - 1
+      cabecera:
+      - A
+      - P(C)
+      filas:
+      - - sí|yes
+        - 0,6
+      - - no|no
+        - 0,3
+casillas:
+- respuesta: 0.5
+  tolerancia: 0.01
+pistas:
+- es: $B$ cambia lo que se cree de $A$, y eso cambia lo que se cree de $C$.
+  en: $B$ changes what is believed about $A$, and that changes what is believed about $C$.
+- es: Calcula primero $P(A \mid B)$.
+  en: Work out $P(A \mid B)$ first.
+explicacion:
+  es: $P(A \mid B) ≈ 0{,}667$, y $0{,}667 · 0{,}6 + 0{,}333 · 0{,}3 ≈ 0{,}5$. Sin saber $B$ era $0{,}45$
+    ([[inferencia-en-una-red|inferencia]]).
+  en: $P(A \mid B) ≈ 0{,}667$, and $0{,}667 · 0{,}6 + 0{,}333 · 0{,}3 ≈ 0{,}5$. Without knowing $B$ it
+    was $0{,}45$ ([[inferencia-en-una-red|inference]]).

@@ -33,7 +33,7 @@ Explicación completa de cada tema de la asignatura.
 
 ## Razonar con dudas
 
-15. Probabilidad y redes bayesianas
+15. [Probabilidad y redes bayesianas](tema-15/)
 16. Conjuntos difusos
 17. Sistemas difusos
 

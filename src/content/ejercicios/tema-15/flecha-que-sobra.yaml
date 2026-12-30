@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- red-bayesiana
+- independencia-condicional
+enunciado:
+  es: 'La tabla de $B$, con padre $A$, tiene los dos números iguales: $0{,}3$ y $0{,}3$. ¿Qué quiere decir?'
+  en: 'The table of $B$, with parent $A$, has two equal numbers: $0{,}3$ and $0{,}3$. What does it mean?'
+opciones:
+- texto:
+    es: 'Que la tabla está mal: tienen que sumar $1$'
+    en: 'That the table is wrong: they must add up to $1$'
+  porque:
+    es: Son condiciones distintas.
+    en: They are different conditions.
+- texto:
+    es: Que $A$ también tiene probabilidad $0{,}3$
+    en: That $A$ also has probability $0{,}3$
+  porque:
+    es: No dice nada de $A$.
+    en: It says nothing about $A$.
+- texto:
+    es: Que hay que dar la vuelta a la flecha
+    en: That the arrow must be reversed
+  porque:
+    es: Tampoco dependería.
+    en: It would not depend either.
+- texto:
+    es: 'Que $B$ no depende de $A$: la flecha sobra'
+    en: 'That $B$ does not depend on $A$: the arrow is superfluous'
+  correcta: true
+  porque:
+    es: Saber $A$ no cambia nada.
+    en: Knowing $A$ changes nothing.
+pistas:
+- es: Compara las dos filas.
+  en: Compare the two rows.
+explicacion:
+  es: Sin flecha, bastaría un número ([[red-bayesiana|red bayesiana]]).
+  en: With no arrow, one number would be enough ([[red-bayesiana|Bayesian network]]).

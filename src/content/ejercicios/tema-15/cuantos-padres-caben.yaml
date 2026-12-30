@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- red-bayesiana
+enunciado:
+  es: Un nodo tiene $12$ causas de sí o no. ¿Cuántas filas tiene su tabla?
+  en: A node has $12$ yes-or-no causes. How many rows does its table have?
+casillas:
+- respuesta: 4096
+pistas:
+- es: Una por combinación.
+  en: One per combination.
+explicacion:
+  es: '$2^{12} = 4096$: demasiadas para rellenarlas. Conviene agrupar causas en nodos intermedios ([[red-bayesiana|red
+    bayesiana]]).'
+  en: '$2^{12} = 4096$: too many to fill in. It is better to group causes into intermediate nodes ([[red-bayesiana|Bayesian
+    network]]).'

@@ -1,0 +1,23 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- conjunta-de-una-red
+enunciado:
+  es: ¿Qué escribe este programa?
+  en: What does this program print?
+figura:
+  codigo:
+    es: "pa, pb = 0.5, {1: 0.8, 0: 0.4}\n\ndef p(a, b):\n    x = pa if a else 1 - pa\n    y = pb[a] if\
+      \ b else 1 - pb[a]\n    return x * y\n\nprint(round(p(1, 0) / (p(1, 0) + p(0, 0)), 2))"
+    en: "pa, pb = 0.5, {1: 0.8, 0: 0.4}\n\ndef p(a, b):\n    x = pa if a else 1 - pa\n    y = pb[a] if\
+      \ b else 1 - pb[a]\n    return x * y\n\nprint(round(p(1, 0) / (p(1, 0) + p(0, 0)), 2))"
+casillas:
+- respuesta: 0.25
+pistas:
+- es: '`p(1, 0)` es la probabilidad de $A$ sí y $B$ no.'
+  en: '`p(1, 0)` is the probability of $A$ yes and $B$ no.'
+explicacion:
+  es: Calcula $P(A \mid ¬B) = \frac{0{,}5 · 0{,}2}{0{,}5 · 0{,}2 + 0{,}5 · 0{,}6} = \frac{0{,}1}{0{,}4}
+    = 0{,}25$ ([[conjunta-de-una-red|producto de la red]]).
+  en: It works out $P(A \mid ¬B) = \frac{0{,}5 · 0{,}2}{0{,}5 · 0{,}2 + 0{,}5 · 0{,}6} = \frac{0{,}1}{0{,}4}
+    = 0{,}25$ ([[conjunta-de-una-red|network product]]).

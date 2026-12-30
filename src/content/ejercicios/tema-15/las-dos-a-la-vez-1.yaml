@@ -1,0 +1,57 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- conjunta-de-una-red
+enunciado:
+  es: '$A$ y $B$ son sí o no. La tabla da la probabilidad de "sí".
+
+
+    ¿Cuánto vale la probabilidad de que $A$ y $B$ sean **las dos** sí?'
+  en: '$A$ and $B$ are yes or no. The table gives the probability of "yes".
+
+
+    What is the probability that $A$ and $B$ are **both** yes?'
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 84
+    nodos:
+      A:
+        en:
+        - 0
+        - 0
+        nombre: A
+        forma: ovalo
+      B:
+        en:
+        - 0
+        - 1
+        nombre: B
+        forma: ovalo
+    arcos:
+    - A -> B
+    tablas:
+    - en:
+      - 1.1
+      - 0
+      filas:
+      - - P(A)
+        - 0,3
+    - en:
+      - 1.25
+      - 1
+      cabecera:
+      - A
+      - P(B)
+      filas:
+      - - sí|yes
+        - 0,8
+      - - no|no
+        - 0,1
+casillas:
+- respuesta: 0.24
+  tolerancia: 0.01
+explicacion:
+  es: $P(A) · P(B \mid A) = 0{,}3 · 0{,}8 = 0{,}24$ ([[conjunta-de-una-red|producto de la red]]).
+  en: $P(A) · P(B \mid A) = 0{,}3 · 0{,}8 = 0{,}24$ ([[conjunta-de-una-red|network product]]).

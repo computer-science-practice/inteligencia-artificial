@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- independencia-condicional
+enunciado:
+  es: Se tira una moneda dos veces. ¿Qué relación tienen los dos resultados?
+  en: A coin is tossed twice. How are the two results related?
+opciones:
+- texto:
+    es: Son independientes
+    en: They are independent
+  correcta: true
+  porque:
+    es: Saber uno no dice nada del otro.
+    en: Knowing one says nothing about the other.
+- texto:
+    es: El primero es causa del segundo
+    en: The first causes the second
+  porque:
+    es: La moneda no tiene memoria.
+    en: The coin has no memory.
+- texto:
+    es: Tienen un efecto común
+    en: They have a common effect
+  porque:
+    es: No se ha hablado de ninguno.
+    en: None has been mentioned.
+- texto:
+    es: Si sale cara, después es más fácil que salga cruz
+    en: If heads comes up, tails is likelier next
+  porque:
+    es: Es un error muy común.
+    en: That is a very common mistake.
+explicacion:
+  es: En una red, serían dos nodos sin flecha ([[independencia-condicional|independencia]]).
+  en: In a network, they would be two nodes with no arrow ([[independencia-condicional|independence]]).

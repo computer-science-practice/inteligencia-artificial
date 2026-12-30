@@ -1,0 +1,88 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- causas-que-compiten
+- inferencia-en-una-red
+enunciado:
+  es: La tabla da la probabilidad de "sí". Calcula $P(A \mid C)$ y $P(A \mid C, B)$, con tres decimales.
+  en: The table gives the probability of "yes". Work out $P(A \mid C)$ and $P(A \mid C, B)$, with three
+    decimals.
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 84
+    nodos:
+      A:
+        en:
+        - 0
+        - 0
+        nombre: A
+        forma: ovalo
+      B:
+        en:
+        - 2
+        - 0
+        nombre: B
+        forma: ovalo
+      C:
+        en:
+        - 1
+        - 1
+        nombre: C
+        forma: ovalo
+    arcos:
+    - A -> C
+    - B -> C
+    tablas:
+    - en:
+      - -0.8
+      - 0
+      filas:
+      - - P(A)
+        - 0,3
+    - en:
+      - 2.8
+      - 0
+      filas:
+      - - P(B)
+        - 0,4
+    - en:
+      - 2.5
+      - 1.1
+      cabecera:
+      - A
+      - B
+      - P(C)
+      filas:
+      - - sí|yes
+        - sí|yes
+        - 0,9
+      - - sí|yes
+        - no|no
+        - 0,7
+      - - no|no
+        - sí|yes
+        - 0,6
+      - - no|no
+        - no|no
+        - 0,1
+casillas:
+- nombre:
+    es: $P(A \mid C)$
+    en: $P(A \mid C)$
+  respuesta: 0.52702703
+  tolerancia: 0.01
+- nombre:
+    es: $P(A \mid C, B)$
+    en: $P(A \mid C, B)$
+  respuesta: 0.39130435
+  tolerancia: 0.01
+pistas:
+- es: Para la primera, las cuatro combinaciones de $A$ y $B$. Para la segunda, solo las dos con $B$.
+  en: For the first, the four combinations of $A$ and $B$. For the second, only the two with $B$.
+explicacion:
+  es: '$\frac{0{,}234}{0{,}444} ≈ 0{,}527$ y $\frac{0{,}108}{0{,}276} ≈ 0{,}391$: $B$ ya explica $C$,
+    y $A$ pierde fuerza ([[causas-que-compiten|causas que compiten]]).'
+  en: '$\frac{0{,}234}{0{,}444} ≈ 0{,}527$ and $\frac{0{,}108}{0{,}276} ≈ 0{,}391$: $B$ already explains
+    $C$, and $A$ loses strength ([[causas-que-compiten|competing causes]]).'

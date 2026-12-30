@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: $P(H) = 0{,}02$, $P(E \mid H) = 0{,}95$ y $P(E \mid ¬H) = 0{,}1$. ¿Cuánto vale $P(H \mid E)$, con
+    tres decimales?
+  en: $P(H) = 0{,}02$, $P(E \mid H) = 0{,}95$ and $P(E \mid ¬H) = 0{,}1$. What is $P(H \mid E)$, with
+    three decimals?
+casillas:
+- respuesta: 0.16239316
+  tolerancia: 0.01
+pistas:
+- es: Calcula $P(H) · P(E \mid H)$ y $P(¬H) · P(E \mid ¬H)$.
+  en: Work out $P(H) · P(E \mid H)$ and $P(¬H) · P(E \mid ¬H)$.
+explicacion:
+  es: $\frac{0{,}019}{0{,}019 + 0{,}098} ≈ 0{,}162$ ([[regla-de-bayes|regla de Bayes]]).
+  en: $\frac{0{,}019}{0{,}019 + 0{,}098} ≈ 0{,}162$ ([[regla-de-bayes|Bayes' rule]]).

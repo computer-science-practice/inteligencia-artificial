@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: $P(H) = 0{,}3$, $P(E \mid H) = 0{,}6$ y $P(E \mid ¬H) = 0{,}15$. ¿Cuánto vale $P(H \mid E)$, con
+    tres decimales?
+  en: $P(H) = 0{,}3$, $P(E \mid H) = 0{,}6$ and $P(E \mid ¬H) = 0{,}15$. What is $P(H \mid E)$, with three
+    decimals?
+casillas:
+- respuesta: 0.63157895
+  tolerancia: 0.01
+pistas:
+- es: Calcula $P(H) · P(E \mid H)$ y $P(¬H) · P(E \mid ¬H)$.
+  en: Work out $P(H) · P(E \mid H)$ and $P(¬H) · P(E \mid ¬H)$.
+explicacion:
+  es: $\frac{0{,}18}{0{,}18 + 0{,}105} ≈ 0{,}632$ ([[regla-de-bayes|regla de Bayes]]).
+  en: $\frac{0{,}18}{0{,}18 + 0{,}105} ≈ 0{,}632$ ([[regla-de-bayes|Bayes' rule]]).

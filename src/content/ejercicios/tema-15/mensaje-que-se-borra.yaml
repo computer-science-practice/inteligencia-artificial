@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- inferencia-en-una-red
+enunciado:
+  es: Una cadena $A → B → C$ en la que cada paso mantiene el valor de sí o no con probabilidad $0{,}9$
+    y lo cambia con $0{,}1$. Se sabe que $A$ es sí. ¿Qué probabilidad hay de que $C$, dos pasos después,
+    sea sí?
+  en: A chain $A → B → C$ in which each step keeps the yes or no value with probability $0{,}9$ and changes
+    it with $0{,}1$. $A$ is known to be yes. What is the probability that $C$, two steps later, is yes?
+casillas:
+- respuesta: 0.82
+  tolerancia: 0.005
+pistas:
+- es: '$B$ no se conoce: puede haber cambiado dos veces.'
+  en: '$B$ is not known: it may have changed twice.'
+explicacion:
+  es: $0{,}9 · 0{,}9 + 0{,}1 · 0{,}1 = 0{,}82$. A cada paso se sabe menos, y al final se acerca a $0{,}5$
+    ([[inferencia-en-una-red|inferencia]]).
+  en: $0{,}9 · 0{,}9 + 0{,}1 · 0{,}1 = 0{,}82$. Less is known at each step, and in the end it approaches
+    $0{,}5$ ([[inferencia-en-una-red|inference]]).

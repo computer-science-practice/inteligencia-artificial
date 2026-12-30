@@ -55,7 +55,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### Razonar con dudas
 
-15. Probabilidad y redes bayesianas
+15. [Probabilidad y redes bayesianas](temario/tema-15/) · [resumen](resumen/tema-15/) · [ejercicios](ejercicios/tema-15/) · [examen](ejercicios/tema-15/examen/)
 16. Conjuntos difusos
 17. Sistemas difusos
 

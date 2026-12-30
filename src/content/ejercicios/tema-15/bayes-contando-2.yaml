@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: De 500 días, 50 tuvieron una avería. La alarma sonó en 40 de los días con avería y en 90 de los
+    días sin ella. Si ha sonado, ¿qué probabilidad hay de que haya una avería? (Tres decimales.)
+  en: Out of 500 days, 50 had a fault. The alarm went off on 40 of the days with a fault and on 90 of
+    the days without one. If it has gone off, what is the probability of a fault? (Three decimals.)
+casillas:
+- respuesta: 0.30769231
+  tolerancia: 0.01
+explicacion:
+  es: 'Sonó $40 + 90 = 130$ días y 40 tenían avería: $\frac{40}{130} ≈ 0{,}308$ ([[regla-de-bayes|regla
+    de Bayes]]).'
+  en: 'It went off on $40 + 90 = 130$ days and 40 had a fault: $\frac{40}{130} ≈ 0{,}308$ ([[regla-de-bayes|Bayes''
+    rule]]).'

@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- inferencia-en-una-red
+enunciado:
+  es: Al enumerar salen $0{,}06$ para "sí" y $0{,}14$ para "no". ¿Cuánto vale la probabilidad de "sí"?
+  en: Enumerating gives $0{,}06$ for "yes" and $0{,}14$ for "no". What is the probability of "yes"?
+casillas:
+- respuesta: 0.3
+explicacion:
+  es: $\frac{0{,}06}{0{,}2} = 0{,}3$. Así las dos suman $1$ ([[inferencia-en-una-red|inferencia]]).
+  en: $\frac{0{,}06}{0{,}2} = 0{,}3$. That way the two add up to $1$ ([[inferencia-en-una-red|inference]]).

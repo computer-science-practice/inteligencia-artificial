@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- bayes-ingenuo
+enunciado:
+  es: ¿Qué supone el clasificador bayesiano **ingenuo**?
+  en: What does the **naive** Bayes classifier assume?
+opciones:
+- texto:
+    es: Que todas las clases son igual de probables
+    en: That all classes are equally likely
+  porque:
+    es: Usa la probabilidad a priori.
+    en: It uses the prior probability.
+- texto:
+    es: Que solo hay una pista
+    en: That there is only one clue
+  porque:
+    es: Sirve para muchas.
+    en: It works for many.
+- texto:
+    es: Que las pistas son siempre ciertas
+    en: That clues are always true
+  porque:
+    es: Tienen su probabilidad.
+    en: They have their probability.
+- texto:
+    es: Que, sabida la clase, las pistas no dependen entre sí
+    en: That, given the class, clues do not depend on each other
+  correcta: true
+  porque:
+    es: Por eso basta con multiplicar.
+    en: That is why multiplying is enough.
+explicacion:
+  es: Casi nunca es verdad, y aun así funciona ([[bayes-ingenuo|Bayes ingenuo]]).
+  en: It is hardly ever true, and it works all the same ([[bayes-ingenuo|naive Bayes]]).

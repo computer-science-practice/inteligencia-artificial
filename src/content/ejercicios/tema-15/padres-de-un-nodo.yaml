@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- red-bayesiana
+enunciado:
+  es: Un nodo con $4$ padres, todos de sí o no. ¿Cuántas filas tiene su tabla?
+  en: A node with $4$ parents, all yes or no. How many rows does its table have?
+casillas:
+- respuesta: 16
+explicacion:
+  es: 'Una por combinación de los padres: $2^4 = 16$ ([[red-bayesiana|red bayesiana]]).'
+  en: 'One per combination of the parents: $2^4 = 16$ ([[red-bayesiana|Bayesian network]]).'

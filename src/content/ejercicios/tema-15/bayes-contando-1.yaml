@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: De 1000 días, 20 tuvieron una avería. La alarma sonó en 18 de los días con avería y en 98 de los
+    días sin ella. Si ha sonado, ¿qué probabilidad hay de que haya una avería? (Tres decimales.)
+  en: Out of 1000 days, 20 had a fault. The alarm went off on 18 of the days with a fault and on 98 of
+    the days without one. If it has gone off, what is the probability of a fault? (Three decimals.)
+casillas:
+- respuesta: 0.15517241
+  tolerancia: 0.01
+explicacion:
+  es: 'Sonó $18 + 98 = 116$ días y 18 tenían avería: $\frac{18}{116} ≈ 0{,}155$ ([[regla-de-bayes|regla
+    de Bayes]]).'
+  en: 'It went off on $18 + 98 = 116$ days and 18 had a fault: $\frac{18}{116} ≈ 0{,}155$ ([[regla-de-bayes|Bayes''
+    rule]]).'

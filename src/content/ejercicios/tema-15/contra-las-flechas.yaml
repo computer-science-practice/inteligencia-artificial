@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inferencia-en-una-red
+enunciado:
+  es: En la red "avería → humo" se ve humo. ¿Se puede calcular la probabilidad de avería?
+  en: In the network "fault → smoke", smoke is seen. Can the probability of a fault be calculated?
+opciones:
+- texto:
+    es: Sí, con la regla de Bayes
+    en: Yes, with Bayes' rule
+  correcta: true
+  porque:
+    es: Se puede preguntar en cualquier sentido.
+    en: You can ask in any direction.
+- texto:
+    es: Solo si no hay avería
+    en: Only if there is no fault
+  porque:
+    es: Eso es lo que no se sabe.
+    en: That is what is not known.
+- texto:
+    es: 'No: la flecha va hacia el humo'
+    en: 'No: the arrow goes towards the smoke'
+  porque:
+    es: La flecha dice qué influye, no qué se pregunta.
+    en: The arrow says what influences, not what is asked.
+- texto:
+    es: Solo si se da la vuelta a la flecha
+    en: Only if the arrow is reversed
+  porque:
+    es: No hace falta.
+    en: There is no need.
+explicacion:
+  es: 'Del efecto a la causa: diagnosticar ([[inferencia-en-una-red|inferencia]]).'
+  en: 'From effect to cause: diagnosing ([[inferencia-en-una-red|inference]]).'

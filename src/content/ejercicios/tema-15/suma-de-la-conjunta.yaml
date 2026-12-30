@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- distribucion-conjunta
+enunciado:
+  es: ¿Cuánto suman todas las filas de una distribución conjunta?
+  en: What do all the rows of a joint distribution add up to?
+casillas:
+- respuesta: 1
+explicacion:
+  es: Alguna de las combinaciones tiene que pasar ([[distribucion-conjunta|distribución conjunta]]).
+  en: One of the combinations has to happen ([[distribucion-conjunta|joint distribution]]).

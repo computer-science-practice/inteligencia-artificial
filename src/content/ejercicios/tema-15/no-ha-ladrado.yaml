@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: Un perro ladra el $95 \%$ de las noches en que entra alguien desconocido y el $10 \%$ de las demás.
+    Alguien entró, y se duda a partes iguales entre alguien desconocido y alguien de casa. El perro **no**
+    ladró. ¿Qué probabilidad hay de que fuera alguien de casa, con tres decimales?
+  en: A dog barks on $95 \%$ of the nights when a stranger comes in and on $10 \%$ of the rest. Someone
+    came in, and it is equally likely to be a stranger or one of the family. The dog did **not** bark.
+    What is the probability that it was one of the family, with three decimals?
+casillas:
+- respuesta: 0.94736842
+  tolerancia: 0.005
+pistas:
+- es: Que no pase algo también es una pista.
+  en: Something not happening is a clue too.
+explicacion:
+  es: $\frac{0{,}5 · 0{,}9}{0{,}5 · 0{,}9 + 0{,}5 · 0{,}05} = \frac{0{,}45}{0{,}475} ≈ 0{,}947$ ([[regla-de-bayes|regla
+    de Bayes]]).
+  en: $\frac{0{,}5 · 0{,}9}{0{,}5 · 0{,}9 + 0{,}5 · 0{,}05} = \frac{0{,}45}{0{,}475} ≈ 0{,}947$ ([[regla-de-bayes|Bayes'
+    rule]]).

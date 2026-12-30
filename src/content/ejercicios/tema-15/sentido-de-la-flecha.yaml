@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- red-bayesiana
+enunciado:
+  es: Fumar influye en la tos. ¿Cómo se dibuja, si las flechas van de causa a efecto?
+  en: Smoking influences coughing. How is it drawn, if arrows go from cause to effect?
+opciones:
+- texto:
+    es: Una flecha en cada sentido
+    en: One arrow each way
+  porque:
+    es: Sería un ciclo.
+    en: That would be a cycle.
+- texto:
+    es: 'Sin flecha: son independientes'
+    en: 'No arrow: they are independent'
+  porque:
+    es: Una influye en la otra.
+    en: One influences the other.
+- texto:
+    es: De fumar a tos
+    en: From smoking to coughing
+  correcta: true
+  porque:
+    es: La causa es la primera.
+    en: The cause comes first.
+- texto:
+    es: De tos a fumar
+    en: From coughing to smoking
+  porque:
+    es: Toser no hace fumar.
+    en: Coughing does not make you smoke.
+explicacion:
+  es: Y se puede preguntar en los dos sentidos ([[red-bayesiana|red bayesiana]]).
+  en: And you can ask both ways ([[red-bayesiana|Bayesian network]]).

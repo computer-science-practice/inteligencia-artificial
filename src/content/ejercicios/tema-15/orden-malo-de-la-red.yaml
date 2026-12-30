@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- red-bayesiana
+enunciado:
+  es: 'Alguien dibuja la red al revés: "quejas → cola → lluvia" y, además, de cola a grupo. Para que siga
+    diciendo la verdad, ¿qué flecha hay que añadir?'
+  en: 'Someone draws the network backwards: "complaints → queue → rain" and also from queue to group.
+    For it to go on telling the truth, which arrow must be added?'
+opciones:
+- texto:
+    es: Una entre quejas y lluvia
+    en: One between complaints and rain
+  porque:
+    es: La cola ya las separa.
+    en: The queue already separates them.
+- texto:
+    es: Una entre lluvia y grupo
+    en: One between rain and group
+  correcta: true
+  porque:
+    es: Con cola conocida, las dos compiten.
+    en: With the queue known, the two compete.
+- texto:
+    es: Una entre quejas y grupo
+    en: One between complaints and group
+  porque:
+    es: La cola ya las separa.
+    en: The queue already separates them.
+- texto:
+    es: 'Ninguna: con esas tres basta'
+    en: 'None: those three are enough'
+  porque:
+    es: Diría que, con cola, lluvia y grupo son independientes.
+    en: It would say that, with a queue, rain and group are independent.
+pistas:
+- es: ¿Qué pasa con las dos causas cuando ya se ve la cola?
+  en: What happens to the two causes once the queue is seen?
+explicacion:
+  es: De causa a efecto salen redes con menos flechas ([[red-bayesiana|red bayesiana]]).
+  en: Going from cause to effect gives networks with fewer arrows ([[red-bayesiana|Bayesian network]]).

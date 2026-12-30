@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: De 2000 días, 100 tuvieron una avería. La alarma sonó en 70 de los días con avería y en 190 de los
+    días sin ella. Si ha sonado, ¿qué probabilidad hay de que haya una avería? (Tres decimales.)
+  en: Out of 2000 days, 100 had a fault. The alarm went off on 70 of the days with a fault and on 190
+    of the days without one. If it has gone off, what is the probability of a fault? (Three decimals.)
+casillas:
+- respuesta: 0.26923077
+  tolerancia: 0.01
+explicacion:
+  es: 'Sonó $70 + 190 = 260$ días y 70 tenían avería: $\frac{70}{260} ≈ 0{,}269$ ([[regla-de-bayes|regla
+    de Bayes]]).'
+  en: 'It went off on $70 + 190 = 260$ days and 70 had a fault: $\frac{70}{260} ≈ 0{,}269$ ([[regla-de-bayes|Bayes''
+    rule]]).'

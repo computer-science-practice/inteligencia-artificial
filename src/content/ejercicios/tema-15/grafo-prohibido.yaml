@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- red-bayesiana
+enunciado:
+  es: ¿Qué flechas **no** puede tener una red bayesiana?
+  en: Which arrows can a Bayesian network **not** have?
+opciones:
+- texto:
+    es: Las flechas $A → B$ y $A → C$
+    en: The arrows $A → B$ and $A → C$
+  porque:
+    es: Una causa común.
+    en: A common cause.
+- texto:
+    es: Las flechas $A → C$ y $B → C$
+    en: The arrows $A → C$ and $B → C$
+  porque:
+    es: Dos causas de un efecto.
+    en: Two causes of one effect.
+- texto:
+    es: Las flechas $A → B$, $B → C$ y $C → A$
+    en: The arrows $A → B$, $B → C$ and $C → A$
+  correcta: true
+  porque:
+    es: Forman un ciclo.
+    en: They form a cycle.
+- texto:
+    es: Las flechas $A → B$, $B → C$ y $A → C$
+    en: The arrows $A → B$, $B → C$ and $A → C$
+  porque:
+    es: No vuelve a $A$.
+    en: It does not return to $A$.
+explicacion:
+  es: Nada puede ser causa de sí mismo ([[red-bayesiana|red bayesiana]]).
+  en: Nothing can be its own cause ([[red-bayesiana|Bayesian network]]).

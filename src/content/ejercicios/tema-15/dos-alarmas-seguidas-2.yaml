@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: $P(H) = 0{,}2$. Una prueba da positivo con probabilidad $0{,}7$ si $H$ es cierta y $0{,}3$ si no.
+    Se hace **dos** veces, sin que una influya en la otra, y las dos dan positivo. ¿Cuánto vale ahora
+    la probabilidad de $H$, con tres decimales?
+  en: $P(H) = 0{,}2$. A test comes out positive with probability $0{,}7$ if $H$ is true and $0{,}3$ if
+    not. It is done **twice**, neither influencing the other, and both are positive. What is the probability
+    of $H$ now, with three decimals?
+casillas:
+- respuesta: 0.57647059
+  tolerancia: 0.01
+pistas:
+- es: El resultado de la primera es el punto de partida de la segunda.
+  en: The result of the first is the starting point of the second.
+- es: O multiplica las dos pruebas de una vez.
+  en: Or multiply both tests at once.
+explicacion:
+  es: $\frac{0{,}2 · 0{,}7^2}{0{,}2 · 0{,}7^2 + 0{,}8 · 0{,}3^2} ≈ 0{,}576$; con una sola era $0{,}368$
+    ([[regla-de-bayes|regla de Bayes]]).
+  en: $\frac{0{,}2 · 0{,}7^2}{0{,}2 · 0{,}7^2 + 0{,}8 · 0{,}3^2} ≈ 0{,}576$; with just one it was $0{,}368$
+    ([[regla-de-bayes|Bayes' rule]]).

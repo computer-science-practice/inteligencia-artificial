@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: Un detector da positivo con $0{,}8$ si hay avería y con $0{,}2$ si no. Tras un positivo, la probabilidad
+    de avería es exactamente $0{,}5$. ¿Cuánto valía antes?
+  en: A detector is positive with $0{,}8$ if there is a fault and with $0{,}2$ if not. After a positive,
+    the probability of a fault is exactly $0{,}5$. What was it before?
+casillas:
+- respuesta: 0.2
+pistas:
+- es: Que salga $0{,}5$ quiere decir que los dos productos son iguales.
+  en: A result of $0{,}5$ means that the two products are equal.
+explicacion:
+  es: $0{,}8h = 0{,}2(1 - h)$, así que $h = 0{,}2$ ([[regla-de-bayes|regla de Bayes]]).
+  en: $0{,}8h = 0{,}2(1 - h)$, so $h = 0{,}2$ ([[regla-de-bayes|Bayes' rule]]).

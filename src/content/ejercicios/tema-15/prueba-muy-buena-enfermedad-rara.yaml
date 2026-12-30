@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: Una enfermedad afecta a $1$ de cada $1000$ personas. La prueba acierta el $99 \%$ de las veces,
+    haya enfermedad o no. Alguien da positivo. ¿Qué es más probable?
+  en: A disease affects $1$ in every $1000$ people. The test is right $99 \%$ of the time, whether or
+    not there is a disease. Someone tests positive. What is most likely?
+opciones:
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: Están todos los datos.
+    en: All the data is there.
+- texto:
+    es: Que la tenga, con un $99 \%$
+    en: That they have it, with $99 \%$
+  porque:
+    es: Confunde $P(E \mid H)$ con $P(H \mid E)$.
+    en: It mixes up $P(E \mid H)$ and $P(H \mid E)$.
+- texto:
+    es: Que no tenga la enfermedad
+    en: That they do not have the disease
+  correcta: true
+  porque:
+    es: Hay muchas más personas sanas.
+    en: There are many more healthy people.
+- texto:
+    es: Las dos cosas por igual
+    en: Both equally
+  porque:
+    es: No sale $0{,}5$.
+    en: The result is not $0{,}5$.
+pistas:
+- es: De $100000$ personas, cuenta los positivos de cada tipo.
+  en: Out of $100000$ people, count the positives of each kind.
+explicacion:
+  es: '$99$ enfermas y $999$ sanas dan positivo: un $9 \%$ ([[regla-de-bayes|regla de Bayes]]).'
+  en: '$99$ ill and $999$ healthy people test positive: $9 \%$ ([[regla-de-bayes|Bayes'' rule]]).'

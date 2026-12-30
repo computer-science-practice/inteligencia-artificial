@@ -1,0 +1,76 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- inferencia-en-una-red
+enunciado:
+  es: La tabla da la probabilidad de "sí". ¿Cuánto vale $P(C)$ si no se sabe nada más?
+  en: The table gives the probability of "yes". What is $P(C)$ if nothing else is known?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 84
+    nodos:
+      A:
+        en:
+        - 0
+        - 0
+        nombre: A
+        forma: ovalo
+      B:
+        en:
+        - 2
+        - 0
+        nombre: B
+        forma: ovalo
+      C:
+        en:
+        - 1
+        - 1
+        nombre: C
+        forma: ovalo
+    arcos:
+    - A -> C
+    - B -> C
+    tablas:
+    - en:
+      - -0.8
+      - 0
+      filas:
+      - - P(A)
+        - 0,3
+    - en:
+      - 2.8
+      - 0
+      filas:
+      - - P(B)
+        - 0,3
+    - en:
+      - 2.5
+      - 1.1
+      cabecera:
+      - A
+      - B
+      - P(C)
+      filas:
+      - - sí|yes
+        - sí|yes
+        - 0,8
+      - - sí|yes
+        - no|no
+        - 0,5
+      - - no|no
+        - sí|yes
+        - 0,5
+      - - no|no
+        - no|no
+        - '0'
+casillas:
+- respuesta: 0.282
+  tolerancia: 0.01
+pistas:
+- es: 'Cuatro filas: multiplica en cada una y suma.'
+  en: 'Four rows: multiply in each one and add.'
+explicacion:
+  es: $0{,}072 + 0{,}105 + 0{,}105 + 0 = 0{,}282$ ([[inferencia-en-una-red|inferencia]]).
+  en: $0{,}072 + 0{,}105 + 0{,}105 + 0 = 0{,}282$ ([[inferencia-en-una-red|inference]]).

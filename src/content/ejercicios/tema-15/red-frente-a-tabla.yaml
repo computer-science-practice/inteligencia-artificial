@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- distribucion-conjunta
+- red-bayesiana
+enunciado:
+  es: ¿Por qué se usa una red bayesiana en lugar de la distribución conjunta entera?
+  en: Why use a Bayesian network instead of the whole joint distribution?
+opciones:
+- texto:
+    es: Admite ciclos
+    en: It allows cycles
+  porque:
+    es: Están prohibidos.
+    en: They are forbidden.
+- texto:
+    es: Da probabilidades mayores
+    en: It gives higher probabilities
+  porque:
+    es: Da las mismas.
+    en: It gives the same ones.
+- texto:
+    es: Necesita muchos menos números
+    en: It needs far fewer numbers
+  correcta: true
+  porque:
+    es: Solo guarda lo que depende de algo.
+    en: It only stores what depends on something.
+- texto:
+    es: No necesita ningún número
+    en: It needs no numbers
+  porque:
+    es: Cada nodo lleva su tabla.
+    en: Each node carries its table.
+explicacion:
+  es: Con la red se puede rehacer la tabla entera ([[distribucion-conjunta|distribución conjunta]]).
+  en: With the network the whole table can be rebuilt ([[distribucion-conjunta|joint distribution]]).

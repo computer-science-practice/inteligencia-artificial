@@ -1,0 +1,67 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- red-bayesiana
+- distribucion-conjunta
+enunciado:
+  es: Todas las variables son de sí o no. ¿Cuántos números necesita esta red? ¿Y la distribución conjunta,
+    sin contar la última fila, que sale restando?
+  en: All the variables are yes or no. How many numbers does this network need? And the joint distribution,
+    not counting the last row, which comes from subtracting?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 84
+    nodos:
+      A:
+        en:
+        - 0
+        - 0
+        nombre: A
+        forma: ovalo
+      B:
+        en:
+        - 2
+        - 0
+        nombre: B
+        forma: ovalo
+      C:
+        en:
+        - 0.6
+        - 1
+        nombre: C
+        forma: ovalo
+      D:
+        en:
+        - 2.6
+        - 1
+        nombre: D
+        forma: ovalo
+      E:
+        en:
+        - 1.6
+        - 2
+        nombre: E
+        forma: ovalo
+    arcos:
+    - A -> C
+    - B -> C
+    - B -> D
+    - C -> E
+    - D -> E
+casillas:
+- nombre:
+    es: red
+    en: network
+  respuesta: 12
+- nombre:
+    es: conjunta
+    en: joint
+  respuesta: 31
+pistas:
+- es: $2^k$ por nodo, con $k$ padres.
+  en: $2^k$ per node, with $k$ parents.
+explicacion:
+  es: 'Red: $1 + 1 + 4 + 2 + 4 = 12$. Conjunta: $2^5 - 1 = 31$ ([[red-bayesiana|red bayesiana]]).'
+  en: 'Network: $1 + 1 + 4 + 2 + 4 = 12$. Joint: $2^5 - 1 = 31$ ([[red-bayesiana|Bayesian network]]).'

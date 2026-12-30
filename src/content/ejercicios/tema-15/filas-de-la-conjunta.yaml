@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- distribucion-conjunta
+enunciado:
+  es: ¿Cuántas filas tiene la distribución conjunta de $10$ variables de sí o no?
+  en: How many rows does the joint distribution of $10$ yes-or-no variables have?
+casillas:
+- respuesta: 1024
+explicacion:
+  es: $2^{10} = 1024$ ([[distribucion-conjunta|distribución conjunta]]).
+  en: $2^{10} = 1024$ ([[distribucion-conjunta|joint distribution]]).

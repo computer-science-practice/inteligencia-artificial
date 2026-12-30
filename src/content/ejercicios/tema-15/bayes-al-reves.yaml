@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- regla-de-bayes
+enunciado:
+  es: Una prueba da **negativo**. $P(H) = 0{,}2$; la prueba da positivo con $0{,}9$ si $H$ y con $0{,}1$
+    si no. ¿Cuánto vale $P(H)$ después, con tres decimales?
+  en: A test comes out **negative**. $P(H) = 0{,}2$; the test is positive with $0{,}9$ if $H$ and with
+    $0{,}1$ if not. What is $P(H)$ afterwards, with three decimals?
+casillas:
+- respuesta: 0.02702703
+  tolerancia: 0.01
+pistas:
+- es: Usa la probabilidad de dar negativo en cada caso.
+  en: Use the probability of a negative in each case.
+explicacion:
+  es: $\frac{0{,}2 · 0{,}1}{0{,}2 · 0{,}1 + 0{,}8 · 0{,}9} = \frac{0{,}02}{0{,}74} ≈ 0{,}027$ ([[regla-de-bayes|regla
+    de Bayes]]).
+  en: $\frac{0{,}2 · 0{,}1}{0{,}2 · 0{,}1 + 0{,}8 · 0{,}9} = \frac{0{,}02}{0{,}74} ≈ 0{,}027$ ([[regla-de-bayes|Bayes'
+    rule]]).

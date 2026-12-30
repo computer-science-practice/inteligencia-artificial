@@ -1,0 +1,73 @@
+tipo: test
+dificultad: media
+conceptos:
+- inferencia-en-una-red
+enunciado:
+  es: Se pregunta $P(A \mid B)$. ¿Qué variables se pueden quitar antes de empezar?
+  en: You ask for $P(A \mid B)$. Which variables can be removed before starting?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 84
+    nodos:
+      A:
+        en:
+        - 0
+        - 0
+        nombre: A
+        forma: ovalo
+      B:
+        en:
+        - 2
+        - 0
+        nombre: B
+        forma: ovalo
+      C:
+        en:
+        - 1
+        - 1
+        nombre: C
+        forma: ovalo
+      D:
+        en:
+        - 1
+        - 2
+        nombre: D
+        forma: ovalo
+    arcos:
+    - A -> C
+    - B -> C
+    - C -> D
+opciones:
+- texto:
+    es: Las variables $B$ y $D$
+    en: The variables $B$ and $D$
+  porque:
+    es: $B$ es lo que se sabe.
+    en: $B$ is what is known.
+- texto:
+    es: Solo $D$
+    en: Only $D$
+  porque:
+    es: $C$ tampoco es antepasado.
+    en: $C$ is not an ancestor either.
+- texto:
+    es: Las variables $C$ y $D$
+    en: The variables $C$ and $D$
+  correcta: true
+  porque:
+    es: No se saben y no son antepasados de $A$ ni de $B$.
+    en: They are not known and are not ancestors of $A$ or $B$.
+- texto:
+    es: Ninguna
+    en: None
+  porque:
+    es: No todas hacen falta.
+    en: Not all are needed.
+pistas:
+- es: Solo cuentan la pregunta, lo que se sabe y sus antepasados.
+  en: Only the question, what is known and their ancestors count.
+explicacion:
+  es: 'Quedan $A$ y $B$, que son independientes: $P(A \mid B) = P(A)$ ([[inferencia-en-una-red|inferencia]]).'
+  en: '$A$ and $B$ are left, and they are independent: $P(A \mid B) = P(A)$ ([[inferencia-en-una-red|inference]]).'
