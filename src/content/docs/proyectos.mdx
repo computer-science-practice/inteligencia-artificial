@@ -1,0 +1,165 @@
+---
+title: 'Proyectos'
+description: Cuatro programas de Python a medias, con sus pruebas y una solución, sobre buscar caminos, reglas, lógica difusa y clasificar.
+tableOfContents: false
+---
+
+Los ejercicios comprueban si has entendido cada idea; los proyectos, si sabes convertirla en un programa. Cada uno viene **a medias**: están escritas las partes aburridas y faltan las que has aprendido aquí.
+
+No llevan nota ni se entregan. Hace falta Python 3.10 o posterior y nada más: no se instala ninguna biblioteca. Si no has usado Python, empieza por [Python si ya sabes programar](../python/).
+
+## Cómo se trabaja
+
+Abre la carpeta `codigo`. Cada función que falta tiene escrito qué recibe y qué devuelve, y una línea `raise NotImplementedError` que se quita al escribirla. Hazlas en orden y pasa las pruebas después de cada una: `[ok]` es que está bien, `[X]`, que da otra cosa, y `[ ]`, que aún no está escrita.
+
+```sh
+python3 pruebas.py
+```
+
+La carpeta `solucion` tiene el programa entero, para compararlo con el tuyo al final.
+
+## Proyecto 1. Un camino para Tilo
+
+*Temas 2–5*
+
+El museo es una cuadrícula con muros (`#`), suelo libre (`.`) y salas con gente, donde un número dice cuánto cuesta entrar. Tilo tiene que ir de la
+entrada, arriba a la izquierda, a la tienda, a la derecha.
+
+**Tu trabajo:** escribir las casillas vecinas, la búsqueda en anchura, la distancia de Manhattan y A\*. El programa dibuja los tres caminos: el que
+tiene menos pasos no es el más barato, y A\* encuentra lo mismo que el coste uniforme mirando menos casillas.
+
+**Para seguir:** añade dos ascensores, dos casillas lejanas unidas por un paso que cuesta 1. ¿Sigue siendo admisible la distancia de
+Manhattan? ¿Qué heurística pondrías?
+
+Cuando está terminado, el programa escribe esto:
+
+```text
+Anchura: 13 pasos, coste 27
+o o o o o o o o o o
+. # # # # . # # # o
+. # . . 9 . 9 . # o
+. # . # # . # . # o
+. . . # 5 5 5 9 . o
+. # . # . # # . # .
+. # . . . . . . # .
+. . . . . . . . . .
+
+Coste uniforme: 19 pasos, coste 19 y 42 casillas expandidas
+o . . 9 7 . . . . .
+o # # # # . # # # .
+o # . . 9 . 9 . # .
+o # . # # . # . # .
+o o o # 5 5 5 9 . o
+. # o # . # # . # o
+. # o o o o o o # o
+. . . . . . . o o o
+
+A*: 19 pasos, coste 19 y 36 casillas expandidas
+o . . 9 7 . . . . .
+o # # # # . # # # .
+o # . . 9 . 9 . # .
+o # . # # . # . # .
+o o o # 5 5 5 9 . o
+. # o # . # # . # o
+. # o o o o o o # o
+. . . . . . . o o o
+```
+
+**[Descargar el proyecto](proyecto-1.zip)** (ZIP, 20 pruebas)
+
+## Proyecto 2. Tilo recomienda
+
+*Temas 11–12*
+
+Un sistema de reglas pequeño, pero entero: lee reglas como `SI niños Y lluvia ENTONCES taller`, deduce hechos nuevos, comprueba un objetivo y explica
+sus respuestas.
+
+**Tu trabajo:** leer una regla, encontrar el conjunto conflicto, elegir cuál se dispara, encadenar hacia delante y hacia atrás, y explicar de dónde
+sale un hecho. Cuidado con las reglas que forman un círculo.
+
+**Para seguir:** permite condiciones negadas, como `NO lluvia`, con la hipótesis del mundo cerrado. ¿Puede cambiar el resultado según el orden en que
+se disparan las reglas?
+
+Cuando está terminado, el programa escribe esto:
+
+```text
+Datos: carrito lluvia
+Reglas disparadas: 1 4 2 6 7
+Deducido: ascensor niños recorrido_corto sin_escaleras taller
+
+recorrido_corto, por la regla 7
+  taller, por la regla 4
+    niños, por la regla 1
+      carrito, dato
+    lluvia, dato
+  ascensor, por la regla 6
+    sin_escaleras, por la regla 2
+      carrito, dato
+```
+
+**[Descargar el proyecto](proyecto-2.zip)** (ZIP, 21 pruebas)
+
+## Proyecto 3. El aire de la sala
+
+*Temas 16–17*
+
+Un deshumidificador que no se enciende y se apaga de golpe: con la humedad y las visitas, un sistema difuso de Mamdani decide su potencia. Los conjuntos y
+las cinco reglas ya están escritos.
+
+**Tu trabajo:** la pertenencia a un trapecio, fuzzificar, activar las reglas con el mínimo y el máximo, juntar las figuras y sacar el centroide. El
+programa escribe una tabla: la potencia cambia sin saltos.
+
+**Para seguir:** con pocas visitas sale algo más de potencia al 40 % de humedad que al 50 %. ¿Por qué? Después, cambia los conjuntos de la salida por números fijos (un sistema de Sugeno) y compara las dos tablas. ¿Cuál es más sencilla de
+calcular?
+
+Cuando está terminado, el programa escribe esto:
+
+```text
+Potencia según la humedad (filas) y las visitas (columnas)
+           0    10    20    30    40    50    60
+  20 %    15    15    15    15    15    15    15
+  30 %    15    15    15    15    15    15    15
+  40 %    17    17    31    31    31    31    31
+  50 %    15    15    36    50    50    50    50
+  60 %    41    41    54    69    69    69    69
+  70 %    50    50    64    85    85    85    85
+  80 %    50    50    64    85    85    85    85
+  90 %    50    50    64    85    85    85    85
+```
+
+**[Descargar el proyecto](proyecto-3.zip)** (ZIP, 18 pruebas)
+
+## Proyecto 4. ¿Óleo, acuarela o grabado?
+
+*Temas 18–19*
+
+El museo tiene 240 obras medidas: el brillo, el grosor de la pintura, el ancho y la técnica. Se quiere un clasificador de vecinos más cercanos que diga la
+técnica de una obra nueva. Los datos son inventados y están en un archivo CSV.
+
+**Tu trabajo:** normalizar, medir distancias, votar entre los vecinos, hacer la matriz de confusión y elegir $k$ con validación cruzada. Las obras
+apartadas para la prueba se miran una sola vez, al final.
+
+**Para seguir:** quita la normalización. ¿Cuánto baja la exactitud, y qué columna tiene la culpa? Después, quita esa columna.
+
+Cuando está terminado, el programa escribe esto:
+
+```text
+k   validación cruzada
+1   0.872
+3   0.883
+5   0.856
+9   0.878
+15  0.861
+31  0.833
+61  0.672
+
+Con k = 3, en las obras apartadas: 0.833
+  acuarela -> acuarela: 8
+  acuarela -> grabado: 4
+  grabado -> acuarela: 5
+  grabado -> grabado: 17
+  óleo -> acuarela: 1
+  óleo -> óleo: 25
+```
+
+**[Descargar el proyecto](proyecto-4.zip)** (ZIP, 16 pruebas)

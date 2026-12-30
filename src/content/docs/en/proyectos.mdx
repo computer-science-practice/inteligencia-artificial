@@ -1,0 +1,164 @@
+---
+title: 'Projects'
+description: Four half-written Python programs, with their tests and a solution, on finding routes, rules, fuzzy logic and classifying.
+tableOfContents: false
+---
+
+The exercises check whether you have understood each idea; the projects, whether you can turn it into a program. Each one comes **half written**: the boring parts are done and the ones you have learnt here are missing.
+
+They are not graded or handed in. You need Python 3.10 or later and nothing else: no library has to be installed. If you have not used Python, start with [Python if you can already program](../python/).
+
+## How to work
+
+Open the `code` folder. Each missing function says what it receives and what it returns, and has a line `raise NotImplementedError` that you remove when you write it. Do them in order and run the tests after each one: `[ok]` means it is right, `[X]`, that it gives something else, and `[ ]`, that it is not written yet.
+
+```sh
+python3 tests.py
+```
+
+The `solution` folder has the whole program, to compare with yours at the end.
+
+## Project 1. A route for Tilo
+
+*Topics 2–5*
+
+The museum is a grid with walls (`#`), free floor (`.`) and rooms with people, where a number says how much it costs to enter. Tilo has to go from the
+entrance, at the top left, to the shop, on the right.
+
+**Your job:** writing the neighbouring squares, breadth-first search, the Manhattan distance and A\*. The program draws the three routes: the one
+with fewest steps is not the cheapest, and A\* finds the same as uniform cost while looking at fewer squares.
+
+**To go further:** add two lifts, two distant squares joined by a step that costs 1. Is the Manhattan distance still admissible? Which heuristic
+would you use?
+
+When it is finished, the program prints this:
+
+```text
+Breadth-first: 13 steps, cost 27
+o o o o o o o o o o
+. # # # # . # # # o
+. # . . 9 . 9 . # o
+. # . # # . # . # o
+. . . # 5 5 5 9 . o
+. # . # . # # . # .
+. # . . . . . . # .
+. . . . . . . . . .
+
+Uniform cost: 19 steps, cost 19 and 42 squares expanded
+o . . 9 7 . . . . .
+o # # # # . # # # .
+o # . . 9 . 9 . # .
+o # . # # . # . # .
+o o o # 5 5 5 9 . o
+. # o # . # # . # o
+. # o o o o o o # o
+. . . . . . . o o o
+
+A*: 19 steps, cost 19 and 36 squares expanded
+o . . 9 7 . . . . .
+o # # # # . # # # .
+o # . . 9 . 9 . # .
+o # . # # . # . # .
+o o o # 5 5 5 9 . o
+. # o # . # # . # o
+. # o o o o o o # o
+. . . . . . . o o o
+```
+
+**[Download the project](project-1.zip)** (ZIP, 20 tests)
+
+## Project 2. Tilo recommends
+
+*Topics 11–12*
+
+A small but complete rule-based system: it reads rules such as `IF children AND rain THEN workshop`, deduces new facts, checks a goal and explains
+its answers.
+
+**Your job:** reading a rule, finding the conflict set, choosing which one fires, forward and backward chaining, and explaining where a fact comes
+from. Beware of rules that form a circle.
+
+**To go further:** allow negated conditions, such as `NOT rain`, with the closed-world assumption. Can the result change depending on the order in
+which the rules fire?
+
+When it is finished, the program prints this:
+
+```text
+Given: pram rain
+Rules fired: 1 4 2 6 7
+Deduced: children lift no_stairs short_route workshop
+
+short_route, by rule 7
+  workshop, by rule 4
+    children, by rule 1
+      pram, given
+    rain, given
+  lift, by rule 6
+    no_stairs, by rule 2
+      pram, given
+```
+
+**[Download the project](project-2.zip)** (ZIP, 21 tests)
+
+## Project 3. The air in the room
+
+*Topics 16–17*
+
+A dehumidifier that does not simply switch on and off: from the humidity and the visitors, a Mamdani fuzzy system decides its power. The sets and the
+five rules are already written.
+
+**Your job:** the membership of a trapezium, fuzzifying, activating the rules with the minimum and the maximum, joining the shapes and finding the
+centroid. The program prints a table: the power changes without jumps.
+
+**To go further:** with few visitors, slightly more power comes out at 40% humidity than at 50%. Why? Then replace the output sets with fixed numbers (a Sugeno system) and compare the two tables. Which is easier to calculate?
+
+When it is finished, the program prints this:
+
+```text
+Power by humidity (rows) and visitors (columns)
+           0    10    20    30    40    50    60
+  20 %    15    15    15    15    15    15    15
+  30 %    15    15    15    15    15    15    15
+  40 %    17    17    31    31    31    31    31
+  50 %    15    15    36    50    50    50    50
+  60 %    41    41    54    69    69    69    69
+  70 %    50    50    64    85    85    85    85
+  80 %    50    50    64    85    85    85    85
+  90 %    50    50    64    85    85    85    85
+```
+
+**[Download the project](project-3.zip)** (ZIP, 18 tests)
+
+## Project 4. Oil, watercolour or print?
+
+*Topics 18–19*
+
+The museum has 240 measured works: the shine, the thickness of the paint, the width and the technique. It wants a nearest-neighbour classifier that says
+the technique of a new work. The data is invented and is in a CSV file.
+
+**Your job:** normalising, measuring distances, voting among the neighbours, making the confusion matrix and choosing $k$ with cross-validation. The
+works set aside for testing are looked at only once, at the end.
+
+**To go further:** remove the normalisation. How much does the accuracy drop, and which column is to blame? Then remove that column.
+
+When it is finished, the program prints this:
+
+```text
+k   cross-validation
+1   0.872
+3   0.883
+5   0.856
+9   0.878
+15  0.861
+31  0.833
+61  0.672
+
+With k = 3, on the works set aside: 0.833
+  oil -> oil: 25
+  oil -> watercolour: 1
+  print -> print: 17
+  print -> watercolour: 5
+  watercolour -> print: 4
+  watercolour -> watercolour: 8
+```
+
+**[Download the project](project-4.zip)** (ZIP, 16 tests)
