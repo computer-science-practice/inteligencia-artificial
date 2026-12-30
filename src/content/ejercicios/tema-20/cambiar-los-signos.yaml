@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- frontera-lineal
+- perceptron
+enunciado:
+  es: Se cambian de signo los pesos y el sesgo de un perceptrón. ¿Qué pasa con un punto que **no** está
+    en la frontera?
+  en: The signs of a perceptron's weights and bias are flipped. What happens to a point that is **not**
+    on the boundary?
+opciones:
+- texto:
+    es: Pasa a estar en la frontera
+    en: It ends up on the boundary
+  porque:
+    es: La recta no se ha movido.
+    en: The line has not moved.
+- texto:
+    es: Recibe la misma respuesta
+    en: It gets the same answer
+  porque:
+    es: El signo de $z$ es otro.
+    en: The sign of $z$ is different.
+- texto:
+    es: Depende de sus coordenadas
+    en: It depends on its coordinates
+  porque:
+    es: Les pasa a todos.
+    en: It happens to all of them.
+- texto:
+    es: Recibe la respuesta contraria
+    en: It gets the opposite answer
+  correcta: true
+  porque:
+    es: $z$ cambia de signo.
+    en: $z$ changes sign.
+pistas:
+- es: ¿Qué signo tiene ahora $z$?
+  en: What sign does $z$ have now?
+explicacion:
+  es: La recta es la misma, con los lados cambiados ([[frontera-lineal|frontera lineal]]).
+  en: The line is the same, with the sides swapped ([[frontera-lineal|linear boundary]]).

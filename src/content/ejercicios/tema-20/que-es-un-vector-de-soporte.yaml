@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- maquina-de-vectores-de-soporte
+enunciado:
+  es: ¿Qué ejemplos son los **vectores de soporte**?
+  en: Which examples are the **support vectors**?
+opciones:
+- texto:
+    es: Todos los del entrenamiento
+    en: All those in the training set
+  porque:
+    es: Suelen ser unos pocos.
+    en: They are usually a few.
+- texto:
+    es: Los que están en el centro de su clase
+    en: Those at the centre of their class
+  porque:
+    es: No influyen.
+    en: They have no influence.
+- texto:
+    es: Los que tocan el borde de la franja
+    en: Those that touch the edge of the strip
+  correcta: true
+  porque:
+    es: Deciden dónde va la frontera.
+    en: They decide where the boundary goes.
+- texto:
+    es: Los más alejados de la frontera
+    en: Those farthest from the boundary
+  porque:
+    es: Se podrían quitar.
+    en: They could be removed.
+explicacion:
+  es: Si se quitan los demás, la frontera no se mueve ([[maquina-de-vectores-de-soporte|SVM]]).
+  en: If the others are removed, the boundary does not move ([[maquina-de-vectores-de-soporte|SVM]]).

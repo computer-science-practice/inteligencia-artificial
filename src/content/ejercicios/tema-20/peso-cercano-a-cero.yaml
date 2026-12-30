@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- perceptron
+enunciado:
+  es: Un perceptrón ya entrenado tiene un peso casi $0$ en la entrada "color". ¿Qué quiere decir?
+  en: A trained perceptron has a weight of almost $0$ on the input "colour". What does it mean?
+opciones:
+- texto:
+    es: Que el color es la entrada más importante
+    en: That colour is the most important input
+  porque:
+    es: Es al revés.
+    en: It is the opposite.
+- texto:
+    es: Que el color siempre hace que diga $0$
+    en: That colour always makes it say $0$
+  porque:
+    es: Eso lo haría un peso muy negativo.
+    en: A very negative weight would do that.
+- texto:
+    es: Que el color apenas influye en la respuesta
+    en: That colour hardly influences the answer
+  correcta: true
+  porque:
+    es: Suma casi nada.
+    en: It adds almost nothing.
+- texto:
+    es: Que falta el dato del color en los ejemplos
+    en: That the colour is missing in the examples
+  porque:
+    es: El dato puede estar.
+    en: The data may be there.
+explicacion:
+  es: Cuenta el tamaño del peso, con entradas parecidas ([[perceptron|perceptrón]]).
+  en: The size of the weight is what counts, with similar inputs ([[perceptron|perceptron]]).

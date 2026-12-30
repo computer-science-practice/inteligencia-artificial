@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- maquina-de-vectores-de-soporte
+- arbol-de-decision
+enunciado:
+  es: Las dos clases están separadas por una recta **inclinada**, $y = x$, con muchos ejemplos a los dos
+    lados. ¿Qué método la aprende con menos esfuerzo?
+  en: The two classes are separated by a **slanted** line, $y = x$, with many examples on both sides.
+    Which method learns it with the least effort?
+opciones:
+- texto:
+    es: Un árbol, con una sola pregunta sobre $x$
+    en: A tree, with a single question about $x$
+  porque:
+    es: Haría falta una escalera de cortes.
+    en: A staircase of cuts would be needed.
+- texto:
+    es: Los vecinos, que solo guardan la frontera
+    en: The neighbours, which only keep the boundary
+  porque:
+    es: Guardan todos los ejemplos.
+    en: They keep all the examples.
+- texto:
+    es: 'Una SVM lineal: es justo una recta'
+    en: 'A linear SVM: it is exactly a line'
+  correcta: true
+  porque:
+    es: Con dos pesos y un sesgo basta.
+    en: Two weights and a bias are enough.
+- texto:
+    es: Un árbol, con una pregunta sobre $x$ y otra sobre $y$
+    en: A tree, with one question about $x$ and another about $y$
+  porque:
+    es: Eso hace rectángulos.
+    en: That makes rectangles.
+pistas:
+- es: ¿Qué forma tiene la frontera de cada método?
+  en: What shape is each method's boundary?
+explicacion:
+  es: Si la frontera fuera "$x > 3$ e $y > 5$", ganaría el árbol ([[arbol-de-decision|árbol de decisión]]).
+  en: If the boundary were "$x > 3$ and $y > 5$", the tree would win ([[arbol-de-decision|decision tree]]).

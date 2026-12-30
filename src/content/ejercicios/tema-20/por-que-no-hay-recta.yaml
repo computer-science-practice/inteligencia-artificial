@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- linealmente-separable
+enunciado:
+  es: Se quiere $z > 0$ en $(0, 0)$ y $(1, 1)$, y $z ≤ 0$ en $(0, 1)$ y $(1, 0)$. ¿Qué contradicción sale?
+  en: We want $z > 0$ at $(0, 0)$ and $(1, 1)$, and $z ≤ 0$ at $(0, 1)$ and $(1, 0)$. What contradiction
+    comes out?
+opciones:
+- texto:
+    es: 'Ninguna: con $b = 1$, $w_1 = -1$ y $w_2 = -1$ se cumplen las cuatro'
+    en: 'None: with $b = 1$, $w_1 = -1$ and $w_2 = -1$ all four hold'
+  porque:
+    es: En $(1, 1)$ sale $-1$.
+    en: At $(1, 1)$ it gives $-1$.
+- texto:
+    es: $w_1$ tendría que ser igual a $w_2$, y entonces las dos entradas serían la misma
+    en: $w_1$ would have to equal $w_2$, and then the two inputs would be the same
+  porque:
+    es: Pueden ser iguales sin problema.
+    en: They can be equal without any problem.
+- texto:
+    es: $b$ tendría que ser mayor que $0$ y también menor o igual que $0$
+    en: $b$ would have to be greater than $0$ and also less than or equal to $0$
+  porque:
+    es: Sobre $b$ sola únicamente hay una condición, la de $(0, 0)$.
+    en: There is only one condition on $b$ alone, that of $(0, 0)$.
+- texto:
+    es: $w_1 + w_2 + 2b$ tendría que ser mayor que $0$ y también menor o igual
+    en: $w_1 + w_2 + 2b$ would have to be greater than $0$ and also less than or equal to it
+  correcta: true
+  porque:
+    es: Es la suma de cada pareja.
+    en: It is the sum of each pair.
+pistas:
+- es: Suma las dos condiciones de cada clase.
+  en: Add the two conditions of each class.
+explicacion:
+  es: $b + (w_1 + w_2 + b) > 0$ y $(w_1 + b) + (w_2 + b) ≤ 0$ son la misma suma ([[linealmente-separable|linealmente
+    separable]]).
+  en: $b + (w_1 + w_2 + b) > 0$ and $(w_1 + b) + (w_2 + b) ≤ 0$ are the same sum ([[linealmente-separable|linearly
+    separable]]).

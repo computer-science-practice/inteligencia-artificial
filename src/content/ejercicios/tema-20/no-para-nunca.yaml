@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- linealmente-separable
+- regla-del-perceptron
+enunciado:
+  es: Un perceptrón lleva mil vueltas y sigue fallando en cada una entre $2$ y $4$ ejemplos de $200$.
+    ¿Qué es lo más probable?
+  en: A perceptron has done a thousand passes and in each one it still gets between $2$ and $4$ examples
+    wrong out of $200$. What is most likely?
+opciones:
+- texto:
+    es: Que los datos no sean linealmente separables
+    en: That the data is not linearly separable
+  correcta: true
+  porque:
+    es: No parará nunca.
+    en: It will never stop.
+- texto:
+    es: Que falten unas pocas vueltas más para terminar
+    en: That a few more passes are needed to finish
+  porque:
+    es: Podría ser, pero mil son muchas para $200$ ejemplos.
+    en: It could be, but a thousand is a lot for $200$ examples.
+- texto:
+    es: Que haya empezado con los pesos a $0$
+    en: That it started with the weights at $0$
+  porque:
+    es: Es un comienzo normal.
+    en: That is a normal start.
+- texto:
+    es: Que la tasa de aprendizaje tenga que ser $1$
+    en: That the learning rate has to be $1$
+  porque:
+    es: Con cualquiera positiva acaba, si se puede.
+    en: With any positive one it finishes, if it is possible.
+pistas:
+- es: ¿Cuándo está garantizado que termina?
+  en: When is it guaranteed to finish?
+explicacion:
+  es: Con un límite de vueltas, se guarda la mejor frontera encontrada ([[linealmente-separable|linealmente
+    separable]]).
+  en: With a limit on the passes, the best boundary found is kept ([[linealmente-separable|linearly separable]]).

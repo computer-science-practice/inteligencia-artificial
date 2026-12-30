@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- maquina-de-vectores-de-soporte
+- frontera-lineal
+enunciado:
+  es: 'Solo hay dos ejemplos: $(0, 0)$, que tiene que decir $0$, y $(4, 2)$, que tiene que decir $1$.
+    La frontera de mayor margen se escribe $4x + 2y + b = 0$. ¿Cuánto vale $b$?'
+  en: 'There are only two examples: $(0, 0)$, which should say $0$, and $(4, 2)$, which should say $1$.
+    The boundary with the largest margin is written $4x + 2y + b = 0$. What is $b$?'
+casillas:
+- respuesta: -10
+pistas:
+- es: Pasa por el punto medio de los dos.
+  en: It goes through the midpoint of the two.
+explicacion:
+  es: 'El centro es $(2, 1)$: $8 + 2 + b = 0$, y $b = -10$. Los pesos $(4, 2)$ miran de un punto al otro
+    ([[maquina-de-vectores-de-soporte|SVM]]).'
+  en: 'The centre is $(2, 1)$: $8 + 2 + b = 0$, and $b = -10$. The weights $(4, 2)$ point from one to
+    the other ([[maquina-de-vectores-de-soporte|SVM]]).'

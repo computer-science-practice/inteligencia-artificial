@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- frontera-lineal
+enunciado:
+  es: La frontera es $x - y + 1 = 0$, y se dice $1$ si $z > 0$. ¿Qué se dice de $(1, 5)$?
+  en: The boundary is $x - y + 1 = 0$, and $1$ is said if $z > 0$. What is said of $(1, 5)$?
+casillas:
+- respuesta: 0
+explicacion:
+  es: $1 - 5 + 1 = -3$, que no es mayor que $0$ ([[frontera-lineal|frontera lineal]]).
+  en: $1 - 5 + 1 = -3$, which is not greater than $0$ ([[frontera-lineal|linear boundary]]).

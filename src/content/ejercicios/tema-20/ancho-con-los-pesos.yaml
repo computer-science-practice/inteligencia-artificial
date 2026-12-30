@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- margen
+- maquina-de-vectores-de-soporte
+enunciado:
+  es: En una SVM, los bordes de la franja son $6x + 8y - 3 = 1$ y $6x + 8y - 3 = -1$. ¿Cuánto mide de
+    ancho?
+  en: In an SVM, the edges of the strip are $6x + 8y - 3 = 1$ and $6x + 8y - 3 = -1$. How wide is it?
+casillas:
+- respuesta: 0.2
+pistas:
+- es: 'Un punto del borde tiene $z = 1$: calcula su distancia a la frontera $z = 0$.'
+  en: 'A point on the edge has $z = 1$: work out its distance to the boundary $z = 0$.'
+explicacion:
+  es: Cada borde está a $\frac{1}{\sqrt{36 + 64}} = 0{,}1$. Con pesos más pequeños, la franja sería más
+    ancha ([[margen|margen]]).
+  en: Each edge is at $\frac{1}{\sqrt{36 + 64}} = 0{,}1$. With smaller weights, the strip would be wider
+    ([[margen|margin]]).

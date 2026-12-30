@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-del-perceptron
+enunciado:
+  es: El perceptrón dice $1$, y era $1$. ¿Qué se hace con los pesos?
+  en: The perceptron says $1$, and it was $1$. What is done with the weights?
+opciones:
+- texto:
+    es: Se ponen todos a $0$
+    en: They are all set to $0$
+  porque:
+    es: Olvidaría lo aprendido.
+    en: It would forget what it learnt.
+- texto:
+    es: Se les resta la entrada
+    en: The input is subtracted from them
+  porque:
+    es: Eso es si dijo $1$ de más.
+    en: That is if it wrongly said $1$.
+- texto:
+    es: Se les suma la entrada
+    en: The input is added to them
+  porque:
+    es: Eso es si tenía que decir $1$ y dijo $0$.
+    en: That is if it should have said $1$ and said $0$.
+- texto:
+    es: Nada, se quedan igual
+    en: Nothing, they stay the same
+  correcta: true
+  porque:
+    es: Solo se corrige al fallar.
+    en: It is only corrected when wrong.
+explicacion:
+  es: $y - \hat{y} = 0$, y no hay corrección ([[regla-del-perceptron|regla del perceptrón]]).
+  en: $y - \hat{y} = 0$, and there is no correction ([[regla-del-perceptron|perceptron rule]]).

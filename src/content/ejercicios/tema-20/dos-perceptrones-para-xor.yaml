@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- perceptron
+- linealmente-separable
+enunciado:
+  es: Un perceptrón calcula "o" y otro, "y", con las mismas dos entradas. Un tercero recibe sus respuestas,
+    en ese orden, y tiene que dar el o exclusivo. ¿Qué pesos y sesgo le sirven?
+  en: One perceptron computes "or" and another, "and", with the same two inputs. A third one receives
+    their answers, in that order, and has to give exclusive or. Which weights and bias work for it?
+opciones:
+- texto:
+    es: Pesos $(1; 1)$ y sesgo $-0{,}5$
+    en: Weights $(1; 1)$ and bias $-0{,}5$
+  porque:
+    es: Diría $1$ también con las dos activas.
+    en: It would also say $1$ with both active.
+- texto:
+    es: Pesos $(1; -1)$ y sesgo $-0{,}5$
+    en: Weights $(1; -1)$ and bias $-0{,}5$
+  correcta: true
+  porque:
+    es: Dice $1$ con "o" activa e "y" inactiva.
+    en: It says $1$ with "or" active and "and" inactive.
+- texto:
+    es: Pesos $(-1; 1)$ y sesgo $0{,}5$
+    en: Weights $(-1; 1)$ and bias $0{,}5$
+  porque:
+    es: Dice $1$ con las dos a $0$.
+    en: It says $1$ with both at $0$.
+- texto:
+    es: 'Ninguno: el XOR no se puede hacer con perceptrones'
+    en: 'None: XOR cannot be done with perceptrons'
+  porque:
+    es: No con uno solo; con varios, sí.
+    en: Not with just one; with several, it can.
+pistas:
+- es: Al tercero le llegan $(0, 0)$, $(1, 0)$ o $(1, 1)$.
+  en: The third one receives $(0, 0)$, $(1, 0)$ or $(1, 1)$.
+explicacion:
+  es: '"Alguna, pero no las dos" sí se separa con una recta en las entradas nuevas ([[linealmente-separable|linealmente
+    separable]]).'
+  en: '"Some, but not both" can be separated by a line in the new inputs ([[linealmente-separable|linearly
+    separable]]).'

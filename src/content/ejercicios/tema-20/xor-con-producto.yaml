@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-nucleo
+- linealmente-separable
+enunciado:
+  es: Para el o exclusivo se añade la columna $x_1 x_2$. Los pesos son $w_1 = 2$, $w_2 = 2$ y $w_3$, y
+    el sesgo, $-1$. ¿Qué $w_3$ sirve?
+  en: For exclusive or, the column $x_1 x_2$ is added. The weights are $w_1 = 2$, $w_2 = 2$ and $w_3$,
+    and the bias, $-1$. Which $w_3$ works?
+opciones:
+- texto:
+    es: El valor $-2$
+    en: The value $-2$
+  porque:
+    es: Sale $1$ con las dos activas.
+    en: It gives $1$ with both active.
+- texto:
+    es: El valor $0$
+    en: The value $0$
+  porque:
+    es: Sería como no tener la columna.
+    en: It would be like not having the column.
+- texto:
+    es: El valor $4$
+    en: The value $4$
+  porque:
+    es: Sale $7$ con las dos activas.
+    en: It gives $7$ with both active.
+- texto:
+    es: El valor $-4$
+    en: The value $-4$
+  correcta: true
+  porque:
+    es: Con las dos activas, $2 + 2 - 4 - 1 = -1$.
+    en: With both active, $2 + 2 - 4 - 1 = -1$.
+pistas:
+- es: 'La columna solo influye cuando las dos valen $1$: $3 + w_3$ no puede pasar de $0$.'
+  en: 'The column only has an influence when both are $1$: $3 + w_3$ cannot be over $0$.'
+explicacion:
+  es: Sirve cualquier $w_3 ≤ -3$ ([[funcion-nucleo|función núcleo]]).
+  en: Any $w_3 ≤ -3$ works ([[funcion-nucleo|kernel function]]).

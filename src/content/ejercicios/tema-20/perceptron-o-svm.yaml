@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- maquina-de-vectores-de-soporte
+- regla-del-perceptron
+enunciado:
+  es: Dos modelos separan sin fallos los mismos ejemplos. La frontera del perceptrón pasa a $0{,}01$ de
+    uno de ellos; la de la SVM, a $0{,}8$ del más cercano. ¿Cuál fallará menos con casos nuevos, seguramente?
+  en: Two models separate the same examples without mistakes. The perceptron's boundary passes $0{,}01$
+    from one of them; the SVM's, $0{,}8$ from the nearest. Which will probably make fewer mistakes with
+    new cases?
+opciones:
+- texto:
+    es: 'La SVM: un caso parecido a los vistos sigue en su lado'
+    en: 'The SVM: a case similar to those seen stays on its side'
+  correcta: true
+  porque:
+    es: Hay margen.
+    en: There is a margin.
+- texto:
+    es: 'El perceptrón: está más ajustado a los ejemplos que ha visto'
+    en: 'The perceptron: it is a closer fit to the examples it has seen'
+  porque:
+    es: Eso no es una ventaja.
+    en: That is not an advantage.
+- texto:
+    es: 'No se puede saber nada: las dos fronteras son rectas'
+    en: 'Nothing can be known: both boundaries are lines'
+  porque:
+    es: Una deja más sitio.
+    en: One leaves more room.
+- texto:
+    es: 'Los dos igual: ninguno falla con los ejemplos de entrenamiento'
+    en: 'Both the same: neither is wrong with the training examples'
+  porque:
+    es: Importa lo que pasa con los nuevos.
+    en: What matters is what happens with new ones.
+pistas:
+- es: Imagina el ejemplo más cercano con una medida un poco distinta.
+  en: Imagine the nearest example with a slightly different measurement.
+explicacion:
+  es: Es la razón de buscar el mayor margen ([[maquina-de-vectores-de-soporte|SVM]]).
+  en: That is the reason for looking for the largest margin ([[maquina-de-vectores-de-soporte|SVM]]).

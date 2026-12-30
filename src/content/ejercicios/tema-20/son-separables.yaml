@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- linealmente-separable
+enunciado:
+  es: En una recta de números, los $A$ están en $1$, $2$ y $4$, y los $B$, en $7$ y $9$. ¿Son linealmente
+    separables?
+  en: On a number line, the $A$ are at $1$, $2$ and $4$, and the $B$, at $7$ and $9$. Are they linearly
+    separable?
+opciones:
+- texto:
+    es: 'No: hay más $A$ que $B$'
+    en: 'No: there are more $A$ than $B$'
+  porque:
+    es: El número no importa.
+    en: The number does not matter.
+- texto:
+    es: 'Sí: basta un corte entre $4$ y $7$'
+    en: 'Yes: a cut between $4$ and $7$ is enough'
+  correcta: true
+  porque:
+    es: Todos los $A$ quedan a un lado.
+    en: All the $A$ are on one side.
+- texto:
+    es: 'No: hacen falta dos cortes'
+    en: 'No: two cuts are needed'
+  porque:
+    es: No están mezclados.
+    en: They are not mixed.
+- texto:
+    es: Solo si se añade una columna
+    en: Only if a column is added
+  porque:
+    es: Ya lo son.
+    en: They already are.
+explicacion:
+  es: Con una sola entrada, la frontera es un punto ([[linealmente-separable|linealmente separable]]).
+  en: With a single input, the boundary is a point ([[linealmente-separable|linearly separable]]).

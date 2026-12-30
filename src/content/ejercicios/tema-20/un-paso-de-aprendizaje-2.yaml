@@ -1,0 +1,32 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- regla-del-perceptron
+enunciado:
+  es: 'Un perceptrón dice $1$ si $z > 0$ y $0$ si no.
+
+
+    Pesos $(0; 1)$, sesgo $-1$ y $η = 1$. Llega $(1; 1)$, que tiene que ser $1$. ¿Cuáles son los pesos
+    y el sesgo después?'
+  en: 'A perceptron says $1$ if $z > 0$ and $0$ otherwise.
+
+
+    Weights $(0; 1)$, bias $-1$ and $η = 1$. The input $(1; 1)$ arrives, which should be $1$. What are
+    the weights and the bias afterwards?'
+columnas:
+- $w_1$
+- $w_2$
+- $b$
+filas:
+- - ?1
+  - ?2
+  - ?0
+casillas: num
+pistas:
+- es: Calcula primero $z$ y lo que dice. El error es $y - \hat{y}$.
+  en: First work out $z$ and what it says. The error is $y - \hat{y}$.
+explicacion:
+  es: '$z = 0$, dice $0$ y el error es $1$: se suma la entrada a los pesos y se suma $1$ al sesgo ([[regla-del-perceptron|regla
+    del perceptrón]]).'
+  en: '$z = 0$, it says $0$ and the error is $1$: the input is added to the weights and $1$ is added to
+    the bias ([[regla-del-perceptron|perceptron rule]]).'

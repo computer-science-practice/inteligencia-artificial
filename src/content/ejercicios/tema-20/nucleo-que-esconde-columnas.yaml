@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- funcion-nucleo
+enunciado:
+  es: Con dos entradas, $K(x, y) = (x · y)^2$ equivale a usar las columnas $x_1^2$, $\sqrt{2} x_1 x_2$
+    y $x_2^2$. Para $x = (1, 3)$ e $y = (2, 1)$, ¿cuánto vale $K$? ¿Y la suma de los productos de esas
+    columnas?
+  en: With two inputs, $K(x, y) = (x · y)^2$ is equivalent to using the columns $x_1^2$, $\sqrt{2} x_1
+    x_2$ and $x_2^2$. For $x = (1, 3)$ and $y = (2, 1)$, what is $K$? And the sum of the products of those
+    columns?
+casillas:
+- nombre:
+    es: K
+    en: K
+  respuesta: 25
+- nombre:
+    es: con columnas
+    en: with columns
+  respuesta: 25
+pistas:
+- es: Las columnas de $x$ son $1$, $3\sqrt{2}$ y $9$; las de $y$, $4$, $2\sqrt{2}$ y $1$.
+  en: The columns of $x$ are $1$, $3\sqrt{2}$ and $9$; those of $y$, $4$, $2\sqrt{2}$ and $1$.
+explicacion:
+  es: '$(2 + 3)^2 = 25$ y $4 + 12 + 9 = 25$: el núcleo da lo mismo sin escribir las columnas ([[funcion-nucleo|función
+    núcleo]]).'
+  en: '$(2 + 3)^2 = 25$ and $4 + 12 + 9 = 25$: the kernel gives the same without writing the columns ([[funcion-nucleo|kernel
+    function]]).'

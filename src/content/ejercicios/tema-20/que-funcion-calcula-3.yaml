@@ -1,0 +1,30 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- perceptron
+enunciado:
+  es: 'Un perceptrón dice $1$ si $z > 0$ y $0$ si no.
+
+
+    Sus pesos son $(1; -1)$ y su sesgo, $-0{,}5$. ¿Qué dice con cada entrada?'
+  en: 'A perceptron says $1$ if $z > 0$ and $0$ otherwise.
+
+
+    Its weights are $(1; -1)$ and its bias, $-0{,}5$. What does it say with each input?'
+columnas:
+- (0; 0)
+- (0; 1)
+- (1; 0)
+- (1; 1)
+filas:
+- - ?0
+  - ?0
+  - ?1
+  - ?0
+casillas: num
+pistas:
+- es: Calcula $z$ para las cuatro y mira el signo.
+  en: Work out $z$ for all four and look at the sign.
+explicacion:
+  es: Los valores de $z$ son $-0{,}5$, $-1{,}5$, $0{,}5$, $-0{,}5$ ([[perceptron|perceptrón]]).
+  en: The values of $z$ are $-0{,}5$, $-1{,}5$, $0{,}5$, $-0{,}5$ ([[perceptron|perceptron]]).

@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- margen
+enunciado:
+  es: ¿A qué distancia está el punto $(2; 1)$ de la recta $5x + 12y - 4 = 0$?
+  en: How far is the point $(2; 1)$ from the line $5x + 12y - 4 = 0$?
+casillas:
+- respuesta: 1.38461538
+explicacion:
+  es: $\frac{|5 · 2 + 12 · 1 - 4|}{\sqrt{5^2 + 12^2}} = \frac{18}{13} ≈ 1{,}385$ ([[margen|margen]]).
+  en: $\frac{|5 · 2 + 12 · 1 - 4|}{\sqrt{5^2 + 12^2}} = \frac{18}{13} ≈ 1{,}385$ ([[margen|margin]]).

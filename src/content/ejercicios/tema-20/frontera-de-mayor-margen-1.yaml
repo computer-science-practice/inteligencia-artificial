@@ -1,0 +1,59 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- maquina-de-vectores-de-soporte
+- margen
+enunciado:
+  es: Los puntos llenos son `A` y los vacíos, `B`. La frontera de mayor margen es una recta $x = c$. ¿Cuánto
+    vale $c$? ¿Y el ancho de la franja?
+  en: The filled dots are `A` and the empty ones, `B`. The boundary with the largest margin is a line
+    $x = c$. What is $c$? And the width of the strip?
+figura:
+  grafica:
+    descripcion:
+      es: 'Clase A, llenos: (1; 1), (2; 3). Clase B, vacíos: (5; 3), (6; 1).'
+      en: 'Class A, filled: (1; 1), (2; 3). Class B, empty: (5; 3), (6; 1).'
+    x:
+    - 0
+    - 10
+    y:
+    - 0
+    - 8
+    puntos:
+    - x: 1
+      y: 1
+      color: 0
+    - x: 2
+      y: 3
+      color: 0
+    - x: 5
+      y: 3
+      color: 3
+      abierto: true
+    - x: 6
+      y: 1
+      color: 3
+      abierto: true
+    paso:
+    - 1
+    - 1
+    ejes:
+    - x
+    - y
+casillas:
+- nombre:
+    es: c
+    en: c
+  respuesta: 3.5
+- nombre:
+    es: ancho
+    en: width
+  respuesta: 3
+pistas:
+- es: Busca los puntos de cada clase que están más cerca de la otra, mirando solo la $x$.
+  en: Look for the points of each class that are nearest to the other, looking only at $x$.
+explicacion:
+  es: 'Los más próximos tienen $x = 2$ y $x = 5$: la frontera va en medio, y la franja mide $5 - 2 = 3$
+    ([[maquina-de-vectores-de-soporte|SVM]]).'
+  en: 'The nearest ones have $x = 2$ and $x = 5$: the boundary goes in the middle, and the strip measures
+    $5 - 2 = 3$ ([[maquina-de-vectores-de-soporte|SVM]]).'

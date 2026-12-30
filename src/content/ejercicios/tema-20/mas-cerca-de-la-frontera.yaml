@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- margen
+enunciado:
+  es: La frontera es $3x + 4y - 20 = 0$. ¿A qué distancia están $P = (2, 1)$ y $Q = (6, 3)$?
+  en: The boundary is $3x + 4y - 20 = 0$. How far away are $P = (2, 1)$ and $Q = (6, 3)$?
+casillas:
+- nombre:
+    es: P
+    en: P
+  respuesta: 2
+- nombre:
+    es: Q
+    en: Q
+  respuesta: 2
+pistas:
+- es: El denominador es $\sqrt{9 + 16} = 5$ en los dos casos.
+  en: The denominator is $\sqrt{9 + 16} = 5$ in both cases.
+explicacion:
+  es: '$\frac{|6 + 4 - 20|}{5} = 2$ y $\frac{|18 + 12 - 20|}{5} = 2$: a la misma distancia, uno a cada
+    lado ([[margen|margen]]).'
+  en: '$\frac{|6 + 4 - 20|}{5} = 2$ and $\frac{|18 + 12 - 20|}{5} = 2$: at the same distance, one on each
+    side ([[margen|margin]]).'

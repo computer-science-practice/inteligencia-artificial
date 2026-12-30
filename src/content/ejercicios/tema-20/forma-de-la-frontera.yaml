@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frontera-lineal
+enunciado:
+  es: Con **dos** entradas, ¿qué forma tiene la frontera de un perceptrón?
+  en: With **two** inputs, what shape is a perceptron's boundary?
+opciones:
+- texto:
+    es: Una curva
+    en: A curve
+  porque:
+    es: Es una suma, sin potencias.
+    en: It is a sum, without powers.
+- texto:
+    es: Una recta
+    en: A line
+  correcta: true
+  porque:
+    es: $w_1 x_1 + w_2 x_2 + b = 0$.
+    en: $w_1 x_1 + w_2 x_2 + b = 0$.
+- texto:
+    es: Un círculo
+    en: A circle
+  porque:
+    es: No mide distancias.
+    en: It does not measure distances.
+- texto:
+    es: Un escalón
+    en: A step
+  porque:
+    es: Eso lo hacen los árboles.
+    en: Trees do that.
+explicacion:
+  es: Con tres entradas es un plano, y con más, un hiperplano ([[frontera-lineal|frontera lineal]]).
+  en: With three inputs it is a plane, and with more, a hyperplane ([[frontera-lineal|linear boundary]]).

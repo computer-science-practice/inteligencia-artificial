@@ -1,0 +1,48 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- frontera-lineal
+enunciado:
+  es: Se dice `A` si $x + y < 6$, y `B` si no. Completa la tabla.
+  en: '`A` is said if $x + y < 6$, and `B` otherwise. Complete the table.'
+columnas:
+- x
+- y
+- es: clase
+  en: class
+- $x + y$
+- es: dice
+  en: says
+filas:
+- - '1'
+  - '2'
+  - A
+  - ?3
+  - ?A
+- - '4'
+  - '3'
+  - B
+  - ?7
+  - ?B
+- - '2'
+  - '5'
+  - A
+  - ?7
+  - ?B
+- - '5'
+  - '0'
+  - B
+  - ?5
+  - ?A
+- - '6'
+  - '2'
+  - B
+  - ?8
+  - ?B
+casillas: texto
+pistas:
+- es: Suma primero, y compara con $6$.
+  en: Add first, and compare with $6$.
+explicacion:
+  es: 'Acierta tres de cinco: fallan $(2, 5)$ y $(5, 0)$ ([[frontera-lineal|frontera lineal]]).'
+  en: 'It gets three out of five right: $(2, 5)$ and $(5, 0)$ are wrong ([[frontera-lineal|linear boundary]]).'

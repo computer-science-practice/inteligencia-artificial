@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- regla-del-perceptron
+enunciado:
+  es: 'Un perceptrón con pesos $(0{,}5; 0{,}2)$ y sesgo $0$ falla con la entrada $(1, 2)$: ha dicho $1$
+    y era $0$. Con $η = 0{,}1$, ¿cuánto vale $z$ para esa misma entrada **después** de corregir?'
+  en: 'A perceptron with weights $(0{,}5; 0{,}2)$ and bias $0$ is wrong with the input $(1, 2)$: it said
+    $1$ and it was $0$. With $η = 0{,}1$, what is $z$ for that same input **after** correcting?'
+casillas:
+- respuesta: 0.3
+pistas:
+- es: Los pesos nuevos son $0{,}4$ y $0$, y el sesgo, $-0{,}1$.
+  en: The new weights are $0{,}4$ and $0$, and the bias, $-0{,}1$.
+explicacion:
+  es: 'Antes era $0{,}9$ y ahora, $0{,}4 - 0{,}1 = 0{,}3$: ha bajado, pero todavía falla. Una corrección
+    no siempre basta ([[regla-del-perceptron|regla del perceptrón]]).'
+  en: 'Before it was $0{,}9$ and now, $0{,}4 - 0{,}1 = 0{,}3$: it has gone down, but it is still wrong.
+    One correction is not always enough ([[regla-del-perceptron|perceptron rule]]).'

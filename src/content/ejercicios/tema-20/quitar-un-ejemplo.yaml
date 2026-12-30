@@ -1,0 +1,88 @@
+tipo: test
+dificultad: media
+conceptos:
+- maquina-de-vectores-de-soporte
+enunciado:
+  es: En esta SVM, los bordes de la franja están en discontinua. ¿Qué ejemplo se puede quitar **sin**
+    que cambie la frontera?
+  en: In this SVM, the edges of the strip are dashed. Which example can be removed **without** the boundary
+    changing?
+figura:
+  grafica:
+    descripcion:
+      es: 'Clase A, llenos: (1, 6), (2, 4) y (4, 6). Clase B, vacíos: (5, 3) y (7, 2). La frontera es
+        y = x. Los bordes son y = x + 2, que toca (2, 4) y (4, 6), e y = x - 2, que toca (5, 3).'
+      en: 'Class A, filled: (1, 6), (2, 4) and (4, 6). Class B, empty: (5, 3) and (7, 2). The boundary
+        is y = x. The edges are y = x + 2, which touches (2, 4) and (4, 6), and y = x - 2, which touches
+        (5, 3).'
+    x:
+    - 0
+    - 8
+    y:
+    - 0
+    - 7
+    curvas:
+    - f: x
+      color: 2
+    - f: x + 2
+      color: 2
+      discontinua: true
+    - f: x - 2
+      color: 2
+      discontinua: true
+    puntos:
+    - x: 1
+      y: 6
+      color: 0
+    - x: 2
+      y: 4
+      color: 0
+    - x: 4
+      y: 6
+      color: 0
+    - x: 5
+      y: 3
+      color: 3
+      abierto: true
+    - x: 7
+      y: 2
+      color: 3
+      abierto: true
+    paso:
+    - 1
+    - 1
+    ejes:
+    - x
+    - y
+opciones:
+- texto:
+    es: Ninguno de los cinco
+    en: None of the five
+  porque:
+    es: Dos de ellos no influyen.
+    en: Two of them have no influence.
+- texto:
+    es: El $(2, 4)$
+    en: The one at $(2, 4)$
+  porque:
+    es: Está en el borde y sujeta la inclinación.
+    en: It is on the edge and holds the slope.
+- texto:
+    es: El $(5, 3)$
+    en: The one at $(5, 3)$
+  porque:
+    es: Es el único que sujeta ese lado.
+    en: It is the only one holding that side.
+- texto:
+    es: El $(7, 2)$
+    en: The one at $(7, 2)$
+  correcta: true
+  porque:
+    es: No toca la franja.
+    en: It does not touch the strip.
+pistas:
+- es: Busca los que no están en ninguna línea discontinua.
+  en: Look for those that are not on any dashed line.
+explicacion:
+  es: Tampoco cambiaría sin $(1, 6)$. Solo cuentan los vectores de soporte ([[maquina-de-vectores-de-soporte|SVM]]).
+  en: Nor would it change without $(1, 6)$. Only the support vectors count ([[maquina-de-vectores-de-soporte|SVM]]).

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-nucleo
+enunciado:
+  es: En el núcleo gaussiano se sube mucho $γ$. ¿Qué pasa con la influencia de cada ejemplo?
+  en: In the Gaussian kernel, $γ$ is raised a lot. What happens to the influence of each example?
+opciones:
+- texto:
+    es: Llega más lejos que antes
+    en: It reaches farther than before
+  porque:
+    es: Eso es al bajar $γ$.
+    en: That is when $γ$ is lowered.
+- texto:
+    es: Llega solo a los puntos muy cercanos
+    en: It only reaches very near points
+  correcta: true
+  porque:
+    es: $e^{-γ d^2}$ baja enseguida.
+    en: $e^{-γ d^2}$ drops at once.
+- texto:
+    es: Es la misma en todos los puntos
+    en: It is the same at all points
+  porque:
+    es: Depende de la distancia.
+    en: It depends on the distance.
+- texto:
+    es: Pasa a ser negativa
+    en: It becomes negative
+  porque:
+    es: Una potencia de $e$ es positiva.
+    en: A power of $e$ is positive.
+explicacion:
+  es: La frontera se retuerce alrededor de cada ejemplo ([[funcion-nucleo|función núcleo]]).
+  en: The boundary twists around each example ([[funcion-nucleo|kernel function]]).

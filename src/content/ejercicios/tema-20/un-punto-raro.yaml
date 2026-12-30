@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- margen-blando
+enunciado:
+  es: Dos nubes de puntos bien separadas, salvo un `A` que cae pegado a los `B`. Con $C$ enorme la franja
+    mide $0{,}1$, y con $C$ moderada, $2{,}3$ (con ese punto en el lado malo). ¿Cuál conviene, si se cree
+    que el punto está mal medido?
+  en: Two well-separated clouds of points, except for one `A` right next to the `B`. With a huge $C$ the
+    strip measures $0{,}1$, and with a moderate $C$, $2{,}3$ (with that point on the wrong side). Which
+    is better, if the point is thought to be badly measured?
+opciones:
+- texto:
+    es: 'La enorme: una buena frontera no puede fallar ningún ejemplo'
+    en: 'The huge one: a good boundary cannot get any example wrong'
+  porque:
+    es: En entrenamiento, sí puede.
+    en: In training, it can.
+- texto:
+    es: 'La enorme: cuanto más estrecha la franja, más seguras las respuestas'
+    en: 'The huge one: the narrower the strip, the surer the answers'
+  porque:
+    es: Es al revés.
+    en: It is the opposite.
+- texto:
+    es: 'La moderada: falla un ejemplo dudoso y deja más margen'
+    en: 'The moderate one: it gets a doubtful example wrong and leaves more margin'
+  correcta: true
+  porque:
+    es: No se tuerce por un dato malo.
+    en: It is not bent by one bad piece of data.
+- texto:
+    es: 'Da igual: la frontera es la misma en los dos casos'
+    en: 'It makes no difference: the boundary is the same in both cases'
+  porque:
+    es: Cambia mucho.
+    en: It changes a lot.
+pistas:
+- es: ¿Merece la pena estrechar todo por un solo punto?
+  en: Is it worth narrowing everything for a single point?
+explicacion:
+  es: Para eso está el margen blando ([[margen-blando|margen blando]]).
+  en: That is what the soft margin is for ([[margen-blando|soft margin]]).

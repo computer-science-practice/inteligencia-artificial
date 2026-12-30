@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- regla-del-perceptron
+- linealmente-separable
+enunciado:
+  es: Con $η = 1$ y todo a $0$, un perceptrón de **una** entrada ve, en orden, $x = 2$ (tiene que decir
+    $1$) y $x = -1$ (tiene que decir $0$). ¿Cuánto valen el peso y el sesgo cuando termina?
+  en: With $η = 1$ and everything at $0$, a perceptron with **one** input sees, in order, $x = 2$ (should
+    say $1$) and $x = -1$ (should say $0$). What are the weight and the bias when it finishes?
+casillas:
+- nombre:
+    es: peso
+    en: weight
+  respuesta: 2
+- nombre:
+    es: sesgo
+    en: bias
+  respuesta: 1
+pistas:
+- es: 'Después del primer ejemplo ya vale $w = 2$ y $b = 1$: comprueba el segundo.'
+  en: 'After the first example it is already $w = 2$ and $b = 1$: check the second.'
+explicacion:
+  es: $z = -2 + 1 = -1$, dice $0$ y acierta. En la segunda vuelta no hay fallos, y para ([[regla-del-perceptron|regla
+    del perceptrón]]).
+  en: $z = -2 + 1 = -1$, it says $0$ and is right. In the second pass there are no mistakes, and it stops
+    ([[regla-del-perceptron|perceptron rule]]).

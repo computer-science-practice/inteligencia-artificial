@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- linealmente-separable
+enunciado:
+  es: Con dos entradas de $0$ o $1$, ¿qué función **no** es linealmente separable?
+  en: With two inputs of $0$ or $1$, which function is **not** linearly separable?
+opciones:
+- texto:
+    es: El o exclusivo (XOR)
+    en: Exclusive or (XOR)
+  correcta: true
+  porque:
+    es: Las clases están en esquinas opuestas.
+    en: The classes are in opposite corners.
+- texto:
+    es: La conjunción (y)
+    en: Conjunction (and)
+  porque:
+    es: Basta pedir que las dos sumen más de $1{,}5$.
+    en: It is enough to require the two to add up to more than $1{,}5$.
+- texto:
+    es: La disyunción (o)
+    en: Disjunction (or)
+  porque:
+    es: Basta que sumen más de $0{,}5$.
+    en: It is enough for them to add up to more than $0{,}5$.
+- texto:
+    es: La negación de la primera
+    en: Negation of the first
+  porque:
+    es: La separa una recta vertical.
+    en: A vertical line separates it.
+explicacion:
+  es: Ninguna recta deja $(0, 1)$ y $(1, 0)$ a un lado y $(0, 0)$ y $(1, 1)$ al otro ([[linealmente-separable|linealmente
+    separable]]).
+  en: No line leaves $(0, 1)$ and $(1, 0)$ on one side and $(0, 0)$ and $(1, 1)$ on the other ([[linealmente-separable|linearly
+    separable]]).

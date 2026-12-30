@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-nucleo
+- sobreajuste
+enunciado:
+  es: Con $300$ ejemplos, el núcleo lineal acierta el $92 \%$ en validación y el gaussiano, el $92 \%$
+    también. ¿Cuál se elige?
+  en: With $300$ examples, the linear kernel gets $92 \%$ right in validation, and so does the Gaussian
+    one. Which one is chosen?
+opciones:
+- texto:
+    es: 'El gaussiano: una frontera curva siempre es mejor'
+    en: 'The Gaussian one: a curved boundary is always better'
+  porque:
+    es: Aquí no mejora nada.
+    en: Here it improves nothing.
+- texto:
+    es: 'El gaussiano: no tiene ninguna opción que ajustar'
+    en: 'The Gaussian one: it has no option to adjust'
+  porque:
+    es: Tiene $γ$, además de $C$.
+    en: It has $γ$, as well as $C$.
+- texto:
+    es: 'Ninguno: si empatan, los dos están mal entrenados'
+    en: 'Neither: if they tie, both are badly trained'
+  porque:
+    es: Empatar no es un error.
+    en: A tie is not a mistake.
+- texto:
+    es: 'El lineal: con el mismo acierto, el más sencillo'
+    en: 'The linear one: with the same result, the simpler one'
+  correcta: true
+  porque:
+    es: Es más rápido y se puede leer.
+    en: It is faster and can be read.
+pistas:
+- es: A igualdad de aciertos, ¿qué modelo conviene?
+  en: With equal results, which model is better?
+explicacion:
+  es: Lo curvo solo compensa si acierta más con casos nuevos ([[funcion-nucleo|función núcleo]]).
+  en: Curves only pay off if they do better with new cases ([[funcion-nucleo|kernel function]]).

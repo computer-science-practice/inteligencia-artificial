@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- maquina-de-vectores-de-soporte
+- vecinos-mas-cercanos
+enunciado:
+  es: Hay $50 \, 000$ ejemplos con $20$ atributos. Los vecinos guardan todo; una SVM con núcleo gaussiano,
+    solo sus $800$ vectores de soporte. ¿Cuántas veces menos distancias calcula la SVM para cada caso
+    nuevo?
+  en: There are $50 \, 000$ examples with $20$ attributes. The neighbours keep everything; an SVM with
+    a Gaussian kernel, only its $800$ support vectors. How many times fewer distances does the SVM work
+    out for each new case?
+casillas:
+- respuesta: 62.5
+pistas:
+- es: Una distancia por ejemplo guardado.
+  en: One distance per example stored.
+explicacion:
+  es: '$\frac{50 \, 000}{800} = 62{,}5$. Una SVM lineal ni siquiera los necesita: le bastan $20$ pesos
+    y un sesgo ([[maquina-de-vectores-de-soporte|SVM]]).'
+  en: '$\frac{50 \, 000}{800} = 62{,}5$. A linear SVM does not even need them: $20$ weights and a bias
+    are enough ([[maquina-de-vectores-de-soporte|SVM]]).'

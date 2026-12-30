@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- perceptron
+- exactitud
+enunciado:
+  es: Un perceptrón avisa de averías en un ascensor. En $1000$ días hubo $10$ averías, y el modelo aprendido
+    tiene todos los pesos a $0$ y sesgo $-1$. ¿Qué exactitud tiene, en tanto por ciento?
+  en: A perceptron warns of breakdowns in a lift. In $1000$ days there were $10$ breakdowns, and the learnt
+    model has all weights at $0$ and bias $-1$. What is its accuracy, as a percentage?
+casillas:
+- respuesta: 99
+pistas:
+- es: ¿Qué dice siempre un modelo con $z = -1$?
+  en: What does a model with $z = -1$ always say?
+explicacion:
+  es: 'Dice siempre que no hay avería: acierta $990$ días y no detecta ninguna. La exactitud sola engaña
+    ([[exactitud|exactitud]]).'
+  en: 'It always says there is no breakdown: it is right on $990$ days and detects none. Accuracy alone
+    is misleading ([[exactitud|accuracy]]).'

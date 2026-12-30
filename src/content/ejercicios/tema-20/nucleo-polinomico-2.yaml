@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funcion-nucleo
+enunciado:
+  es: ¿Cuánto vale el núcleo $K(x, y) = (x · y + 1)^{2}$ para $x = (3; 0)$ e $y = (1; 5)$?
+  en: What is the kernel $K(x, y) = (x · y + 1)^{2}$ for $x = (3; 0)$ and $y = (1; 5)$?
+casillas:
+- respuesta: 16
+pistas:
+- es: Primero, el producto escalar.
+  en: First, the dot product.
+explicacion:
+  es: $x · y = 3$, y $(3 + 1)^{2} = 16$ ([[funcion-nucleo|función núcleo]]).
+  en: $x · y = 3$, and $(3 + 1)^{2} = 16$ ([[funcion-nucleo|kernel function]]).

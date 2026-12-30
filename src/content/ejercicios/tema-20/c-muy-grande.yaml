@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- margen-blando
+enunciado:
+  es: En una SVM con margen blando, ¿qué pasa con una $C$ **muy grande**?
+  en: In a soft-margin SVM, what happens with a **very large** $C$?
+opciones:
+- texto:
+    es: Casi no se permiten fallos
+    en: Hardly any mistakes are allowed
+  correcta: true
+  porque:
+    es: El castigo es enorme.
+    en: The penalty is huge.
+- texto:
+    es: La frontera se hace curva
+    en: The boundary becomes curved
+  porque:
+    es: Eso depende del núcleo.
+    en: That depends on the kernel.
+- texto:
+    es: El margen es muy ancho
+    en: The margin is very wide
+  porque:
+    es: Tiende a ser estrecho.
+    en: It tends to be narrow.
+- texto:
+    es: Se ignoran casi todos los datos
+    en: Almost all the data is ignored
+  porque:
+    es: Se les hace demasiado caso.
+    en: It is paid too much attention.
+explicacion:
+  es: Se puede sobreajustar ([[margen-blando|margen blando]]).
+  en: It can overfit ([[margen-blando|soft margin]]).

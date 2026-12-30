@@ -1,0 +1,80 @@
+tipo: test
+dificultad: media
+conceptos:
+- linealmente-separable
+enunciado:
+  es: Los puntos llenos son `A` y los vacíos, `B`. ¿Son linealmente separables?
+  en: The filled dots are `A` and the empty ones, `B`. Are they linearly separable?
+figura:
+  grafica:
+    descripcion:
+      es: 'Clase A, llenos: (1, 1), (2, 4) y (5, 5). Clase B, vacíos: (3, 3), (5, 1) y (7, 2).'
+      en: 'Class A, filled: (1, 1), (2, 4) and (5, 5). Class B, empty: (3, 3), (5, 1) and (7, 2).'
+    x:
+    - 0
+    - 8
+    y:
+    - 0
+    - 6
+    puntos:
+    - x: 1
+      y: 1
+      color: 0
+    - x: 2
+      y: 4
+      color: 0
+    - x: 5
+      y: 5
+      color: 0
+    - x: 3
+      y: 3
+      color: 3
+      abierto: true
+    - x: 5
+      y: 1
+      color: 3
+      abierto: true
+    - x: 7
+      y: 2
+      color: 3
+      abierto: true
+    paso:
+    - 1
+    - 1
+    ejes:
+    - x
+    - y
+opciones:
+- texto:
+    es: 'No: hay el mismo número de cada clase'
+    en: 'No: there is the same number of each class'
+  porque:
+    es: Eso no importa.
+    en: That does not matter.
+- texto:
+    es: 'No: $(3, 3)$ está justo en medio de dos `A`'
+    en: 'No: $(3, 3)$ is right in the middle of two `A`'
+  correcta: true
+  porque:
+    es: Está en el segmento de $(1, 1)$ a $(5, 5)$.
+    en: It is on the segment from $(1, 1)$ to $(5, 5)$.
+- texto:
+    es: 'Sí: por la recta que pasa por $(3, 3)$ y $(7, 2)$'
+    en: 'Yes: with the line through $(3, 3)$ and $(7, 2)$'
+  porque:
+    es: $(1, 1)$ quedaría con los `B`.
+    en: $(1, 1)$ would be left with the `B`.
+- texto:
+    es: 'Sí: una recta vertical en $x = 2{,}5$'
+    en: 'Yes: a vertical line at $x = 2{,}5$'
+  porque:
+    es: $(5, 5)$ queda a la derecha.
+    en: $(5, 5)$ is on the right.
+pistas:
+- es: Une dos puntos de una clase y mira qué hay en medio.
+  en: Join two points of one class and look at what is in the middle.
+explicacion:
+  es: Si dos puntos están a un lado de una recta, todo el segmento que los une también ([[linealmente-separable|linealmente
+    separable]]).
+  en: If two points are on one side of a line, so is the whole segment joining them ([[linealmente-separable|linearly
+    separable]]).

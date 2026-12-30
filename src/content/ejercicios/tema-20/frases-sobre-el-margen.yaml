@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- maquina-de-vectores-de-soporte
+- margen-blando
+enunciado:
+  es: ¿Qué frases sobre las SVM son verdad?
+  en: Which statements about SVMs are true?
+opciones:
+- texto:
+    es: F Añadir ejemplos siempre mueve la frontera
+    en: Adding examples always moves the boundary
+  correcta: true
+  porque:
+    es: Solo si entran en la franja o caen en el lado malo.
+    en: Only if they enter the strip or fall on the wrong side.
+- texto:
+    es: V Con margen blando se admite algún ejemplo dentro de la franja
+    en: With a soft margin some examples are allowed inside the strip
+  correcta: true
+  porque:
+    es: A cambio de un castigo.
+    en: In exchange for a penalty.
+- texto:
+    es: V La frontera va por el centro de la franja
+    en: The boundary goes through the centre of the strip
+  correcta: true
+  porque:
+    es: Queda a la misma distancia de las dos clases.
+    en: It is at the same distance from both classes.
+- texto:
+    es: F Solo sirven si los datos son linealmente separables
+    en: They only work if the data is linearly separable
+  correcta: true
+  porque:
+    es: Están el margen blando y los núcleos.
+    en: There are the soft margin and kernels.
+pistas:
+- es: Piensa en qué ejemplos deciden dónde va la frontera.
+  en: Think about which examples decide where the boundary goes.
+explicacion:
+  es: Con esas dos ayudas se usan con datos reales ([[maquina-de-vectores-de-soporte|SVM]]).
+  en: With those two aids they are used with real data ([[maquina-de-vectores-de-soporte|SVM]]).

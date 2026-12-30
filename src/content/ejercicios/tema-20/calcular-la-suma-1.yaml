@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- perceptron
+enunciado:
+  es: Un perceptrón tiene pesos $(2; -1)$ y sesgo $3$. ¿Cuánto vale $z$ con la entrada $(1; 4)$?
+  en: A perceptron has weights $(2; -1)$ and bias $3$. What is $z$ with the input $(1; 4)$?
+casillas:
+- respuesta: 1
+explicacion:
+  es: $2 · 1 + (-1) · 4 + 3 = 1$ ([[perceptron|perceptrón]]).
+  en: $2 · 1 + (-1) · 4 + 3 = 1$ ([[perceptron|perceptron]]).

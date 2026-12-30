@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- frontera-lineal
+enunciado:
+  es: La frontera de un perceptrón es $2x + 3y - 12 = 0$. ¿En qué $x$ corta al eje horizontal? ¿Y en qué
+    $y$ al vertical?
+  en: A perceptron's boundary is $2x + 3y - 12 = 0$. At which $x$ does it cross the horizontal axis? And
+    at which $y$ the vertical one?
+casillas:
+- nombre:
+    es: x
+    en: x
+  respuesta: 6
+- nombre:
+    es: y
+    en: y
+  respuesta: 4
+pistas:
+- es: En el eje horizontal, $y = 0$.
+  en: On the horizontal axis, $y = 0$.
+explicacion:
+  es: '$2x = 12$ y $3y = 12$: con esos dos puntos ya se puede dibujar ([[frontera-lineal|frontera lineal]]).'
+  en: '$2x = 12$ and $3y = 12$: with those two points it can already be drawn ([[frontera-lineal|linear
+    boundary]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-del-perceptron
+enunciado:
+  es: Se entrena dos veces el mismo perceptrón con los mismos datos separables, pero en otro orden. ¿Qué
+    puede pasar?
+  en: The same perceptron is trained twice with the same separable data, but in a different order. What
+    can happen?
+opciones:
+- texto:
+    es: Que una de las dos falle algún ejemplo al terminar
+    en: One of the two gets some example wrong at the end
+  porque:
+    es: Solo termina cuando no falla.
+    en: It only finishes when there are no mistakes.
+- texto:
+    es: 'Nada: la frontera es siempre la misma'
+    en: 'Nothing: the boundary is always the same'
+  porque:
+    es: Eso le pasa a la SVM.
+    en: That is the SVM.
+- texto:
+    es: Que salgan dos fronteras distintas, las dos sin fallos
+    en: Two different boundaries come out, both without mistakes
+  correcta: true
+  porque:
+    es: Se queda con la primera que sirve.
+    en: It keeps the first one that works.
+- texto:
+    es: Que una de las dos veces no termine nunca
+    en: One of the two times it never finishes
+  porque:
+    es: Si son separables, siempre acaba.
+    en: If it is separable, it always finishes.
+pistas:
+- es: ¿Cuántas rectas separan los datos?
+  en: How many lines separate the data?
+explicacion:
+  es: La SVM, en cambio, busca una que es única ([[regla-del-perceptron|regla del perceptrón]]).
+  en: The SVM, in contrast, looks for one that is unique ([[regla-del-perceptron|perceptron rule]]).

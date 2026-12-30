@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- margen
+- normalizar
+enunciado:
+  es: Los ejemplos de dos clases son $(1, 0)$ y $(3, 0)$. Alguien multiplica por $10$ la primera columna
+    y dice que su SVM es mejor, porque la franja ha pasado de $2$ a $20$. ¿Es mejor?
+  en: The examples of two classes are $(1, 0)$ and $(3, 0)$. Somebody multiplies the first column by $10$
+    and says their SVM is better, because the strip has gone from $2$ to $20$. Is it better?
+opciones:
+- texto:
+    es: 'Sí: por eso conviene no normalizar nunca'
+    en: 'Yes: that is why it is best never to normalise'
+  porque:
+    es: Se normaliza para que ninguna columna mande.
+    en: You normalise so that no column dominates.
+- texto:
+    es: 'No: al multiplicar, los datos dejan de ser separables'
+    en: 'No: when multiplied, the data stops being separable'
+  porque:
+    es: Lo siguen siendo.
+    en: It still is.
+- texto:
+    es: 'Sí: un margen diez veces mayor aguanta errores diez veces mayores'
+    en: 'Yes: a margin ten times larger withstands errors ten times larger'
+  porque:
+    es: Los errores de medida también se multiplican.
+    en: Measurement errors are multiplied too.
+- texto:
+    es: 'No: los datos también se han alejado diez veces'
+    en: 'No: the data has also moved ten times farther apart'
+  correcta: true
+  porque:
+    es: Es la misma separación con otra unidad.
+    en: It is the same separation in another unit.
+pistas:
+- es: ¿Qué le pasa a un error de medida al multiplicar la columna?
+  en: What happens to a measurement error when the column is multiplied?
+explicacion:
+  es: Los márgenes solo se comparan con los datos en la misma escala ([[margen|margen]]).
+  en: Margins are only compared with data on the same scale ([[margen|margin]]).

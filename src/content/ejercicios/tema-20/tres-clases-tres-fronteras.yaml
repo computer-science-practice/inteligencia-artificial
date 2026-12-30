@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- maquina-de-vectores-de-soporte
+- frontera-lineal
+enunciado:
+  es: Se entrena una frontera por clase, "esta contra las demás". Para un caso salen $z = -0{,}4$ (perro),
+    $1{,}2$ (gato) y $0{,}3$ (conejo). ¿Qué se contesta?
+  en: One boundary is trained per class, "this one against the rest". For one case the results are $z
+    = -0{,}4$ (dog), $1{,}2$ (cat) and $0{,}3$ (rabbit). What is the answer?
+respuestas:
+  es:
+  - gato
+  en:
+  - cat
+pistas:
+- es: 'Dos dicen que sí: gana la más segura.'
+  en: 'Two say yes: the surest one wins.'
+explicacion:
+  es: El $z$ más alto es el de gato ([[maquina-de-vectores-de-soporte|SVM]]).
+  en: The highest $z$ is the cat's ([[maquina-de-vectores-de-soporte|SVM]]).

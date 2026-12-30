@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- maquina-de-vectores-de-soporte
+enunciado:
+  es: Una SVM entrenada con $10 \, 000$ ejemplos tiene $9400$ vectores de soporte. ¿Qué sugiere?
+  en: An SVM trained with $10 \, 000$ examples has $9400$ support vectors. What does it suggest?
+opciones:
+- texto:
+    es: Que las clases son linealmente separables con mucho margen
+    en: That the classes are linearly separable with a lot of margin
+  porque:
+    es: Entonces habría unos pocos.
+    en: Then there would be a few.
+- texto:
+    es: 'Que casi todo está dentro de la franja: separa mal o memoriza'
+    en: 'That almost everything is inside the strip: it separates badly or memorises'
+  correcta: true
+  porque:
+    es: Lo normal es que sean pocos.
+    en: Normally there are few.
+- texto:
+    es: Que quedan $600$ ejemplos mal etiquetados en los datos
+    en: That there are $600$ wrongly labelled examples in the data
+  porque:
+    es: Son los que quedan fuera de la franja.
+    en: Those are the ones outside the strip.
+- texto:
+    es: Que la frontera es excelente, porque usa casi todos los datos
+    en: That the boundary is excellent, because it uses almost all the data
+  porque:
+    es: Es al revés.
+    en: It is the opposite.
+pistas:
+- es: ¿Qué ejemplos son vectores de soporte cuando el margen es blando?
+  en: Which examples are support vectors when the margin is soft?
+explicacion:
+  es: Con margen blando, también lo son los que entran en la franja. Conviene revisar $C$, el núcleo y
+    los atributos ([[maquina-de-vectores-de-soporte|SVM]]).
+  en: With a soft margin, those that enter the strip are too. $C$, the kernel and the attributes should
+    be reviewed ([[maquina-de-vectores-de-soporte|SVM]]).

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- perceptron
+enunciado:
+  es: Un perceptrón usa la altura en **metros**, con peso $4$ y sesgo $-6$. Se pasa a dar la altura en
+    **centímetros**, sin volver a entrenar. ¿Qué peso hay que poner para que conteste lo mismo?
+  en: A perceptron uses height in **metres**, with weight $4$ and bias $-6$. Height is now given in **centimetres**,
+    without training again. What weight must be set for it to give the same answers?
+casillas:
+- respuesta: 0.04
+pistas:
+- es: El producto del peso por la entrada tiene que ser el mismo.
+  en: The product of the weight and the input has to be the same.
+explicacion:
+  es: La entrada es $100$ veces mayor, y el peso, $100$ veces menor; el sesgo no cambia. Un peso pequeño
+    no quiere decir que el dato importe poco, si no está normalizado ([[perceptron|perceptrón]]).
+  en: The input is $100$ times larger, and the weight, $100$ times smaller; the bias does not change.
+    A small weight does not mean that the data matters little, if it is not normalised ([[perceptron|perceptron]]).

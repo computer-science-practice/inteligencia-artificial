@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- margen-blando
+- maquina-de-vectores-de-soporte
+enunciado:
+  es: Una SVM suma, por cada ejemplo que falla, $C$ de castigo, y a la frontera le pone un coste de $5$
+    si la franja es estrecha y de $2$ si es ancha. La estrecha no falla ninguno y la ancha falla $2$.
+    ¿Con qué valor de $C$ da lo mismo una que otra?
+  en: An SVM adds a penalty of $C$ for each example it gets wrong, and the boundary has a cost of $5$
+    if the strip is narrow and $2$ if it is wide. The narrow one gets none wrong and the wide one gets
+    $2$ wrong. With which value of $C$ are they equal?
+casillas:
+- respuesta: 1.5
+pistas:
+- es: 'Iguala los dos totales: $5$ y $2 + 2C$.'
+  en: 'Make the two totals equal: $5$ and $2 + 2C$.'
+explicacion:
+  es: $2 + 2C = 5$. Con $C$ menor que $1{,}5$ gana la ancha, y con más, la estrecha ([[margen-blando|margen
+    blando]]).
+  en: $2 + 2C = 5$. With $C$ below $1{,}5$ the wide one wins, and above it, the narrow one ([[margen-blando|soft
+    margin]]).

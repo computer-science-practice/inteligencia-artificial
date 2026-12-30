@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funcion-nucleo
+enunciado:
+  es: ¿Cuánto vale el núcleo gaussiano $e^{-γ \, d(x, y)^2}$ si $x$ e $y$ son **iguales**?
+  en: What is the Gaussian kernel $e^{-γ \, d(x, y)^2}$ if $x$ and $y$ are **equal**?
+casillas:
+- respuesta: 1
+explicacion:
+  es: 'La distancia es $0$ y $e^0 = 1$: el parecido más alto ([[funcion-nucleo|función núcleo]]).'
+  en: 'The distance is $0$ and $e^0 = 1$: the highest similarity ([[funcion-nucleo|kernel function]]).'

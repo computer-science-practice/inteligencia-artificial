@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- margen
+enunciado:
+  es: El vector de soporte de cada clase está a $1{,}5$ de la frontera. ¿Cuánto mide de ancho la franja?
+  en: The support vector of each class is $1{,}5$ away from the boundary. How wide is the strip?
+casillas:
+- respuesta: 3
+explicacion:
+  es: $1{,}5$ por cada lado ([[margen|margen]]).
+  en: $1{,}5$ on each side ([[margen|margin]]).

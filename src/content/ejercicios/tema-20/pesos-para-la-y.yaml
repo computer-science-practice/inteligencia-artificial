@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- perceptron
+enunciado:
+  es: Se quiere un perceptrón que diga $1$ solo si **las dos** entradas (de $0$ o $1$) valen $1$. Los
+    pesos son $1$ y $1$. ¿Qué sesgo sirve?
+  en: We want a perceptron that says $1$ only if **both** inputs ($0$ or $1$) are $1$. The weights are
+    $1$ and $1$. Which bias works?
+opciones:
+- texto:
+    es: Un sesgo de $-0{,}5$
+    en: A bias of $-0{,}5$
+  porque:
+    es: Diría $1$ con una sola.
+    en: It would say $1$ with just one.
+- texto:
+    es: Un sesgo de $-2$
+    en: A bias of $-2$
+  porque:
+    es: Con las dos sale $0$, que no es mayor que $0$.
+    en: With both it gives $0$, which is not greater than $0$.
+- texto:
+    es: Un sesgo de $-1{,}5$
+    en: A bias of $-1{,}5$
+  correcta: true
+  porque:
+    es: '$z$: $-1{,}5$; $-0{,}5$; $-0{,}5$ y $0{,}5$.'
+    en: '$z$: $-1{,}5$; $-0{,}5$; $-0{,}5$ and $0{,}5$.'
+- texto:
+    es: Un sesgo de $0$
+    en: A bias of $0$
+  porque:
+    es: También con una sola.
+    en: Also with just one.
+pistas:
+- es: Con una sola activa, $1 + b$ no puede pasar de $0$; con las dos, $2 + b$ sí.
+  en: With just one active, $1 + b$ cannot be over $0$; with both, $2 + b$ must be.
+explicacion:
+  es: Vale cualquier $b$ con $-2 < b ≤ -1$ ([[perceptron|perceptrón]]).
+  en: Any $b$ with $-2 < b ≤ -1$ works ([[perceptron|perceptron]]).

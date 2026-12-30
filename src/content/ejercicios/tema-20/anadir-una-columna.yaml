@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funcion-nucleo
+- linealmente-separable
+enunciado:
+  es: En una recta, los `B` están en $-1$, $0$ y $1$, y los `A`, en $-4$, $-3$, $3$ y $4$. Se añade la
+    columna $x^2$. ¿Entre qué dos valores de $x^2$ hay que cortar?
+  en: On a line, the `B` are at $-1$, $0$ and $1$, and the `A`, at $-4$, $-3$, $3$ and $4$. The column
+    $x^2$ is added. Between which two values of $x^2$ do you have to cut?
+casillas:
+- nombre:
+    es: el menor
+    en: the smaller
+  respuesta: 1
+- nombre:
+    es: el mayor
+    en: the larger
+  respuesta: 9
+pistas:
+- es: Eleva al cuadrado los de cada clase.
+  en: Square those of each class.
+explicacion:
+  es: 'Los `B` quedan en $0$ y $1$, y los `A`, en $9$ y $16$: ahora basta un corte ([[funcion-nucleo|función
+    núcleo]]).'
+  en: 'The `B` are at $0$ and $1$, and the `A`, at $9$ and $16$: now one cut is enough ([[funcion-nucleo|kernel
+    function]]).'

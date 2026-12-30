@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-nucleo
+enunciado:
+  es: Los `A` forman un círculo pequeño alrededor de $(0, 0)$, y los `B`, un anillo grande que los rodea.
+    ¿Qué columna nueva los hace separables?
+  en: The `A` form a small circle around $(0, 0)$, and the `B`, a large ring around them. Which new column
+    makes them separable?
+opciones:
+- texto:
+    es: La suma de cuadrados, $x^2 + y^2$
+    en: The sum of squares, $x^2 + y^2$
+  correcta: true
+  porque:
+    es: Pequeña en los `A` y grande en los `B`.
+    en: Small for the `A` and large for the `B`.
+- texto:
+    es: La división, $\frac{x}{y}$
+    en: The division, $\frac{x}{y}$
+  porque:
+    es: Solo da la dirección.
+    en: It only gives the direction.
+- texto:
+    es: El doble de la primera, $2x$
+    en: Twice the first, $2x$
+  porque:
+    es: No aporta nada nuevo.
+    en: It adds nothing new.
+- texto:
+    es: La suma de las dos, $x + y$
+    en: The sum of the two, $x + y$
+  porque:
+    es: En el anillo toma todos los valores.
+    en: On the ring it takes all values.
+pistas:
+- es: ¿Qué distingue a los dos grupos? La distancia al centro.
+  en: What tells the two groups apart? The distance to the centre.
+explicacion:
+  es: Un corte en esa columna es un círculo en el dibujo original ([[funcion-nucleo|función núcleo]]).
+  en: A cut in that column is a circle in the original drawing ([[funcion-nucleo|kernel function]]).

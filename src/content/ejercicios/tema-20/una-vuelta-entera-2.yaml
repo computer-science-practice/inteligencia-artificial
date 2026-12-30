@@ -1,0 +1,46 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- regla-del-perceptron
+enunciado:
+  es: 'Un perceptrón dice $1$ si $z > 0$ y $0$ si no.
+
+
+    Pesos $(0; 0)$, sesgo $0$ y $η = 1$. Se dan los ejemplos en este orden. Escribe los pesos y el sesgo
+    **después** de cada uno.'
+  en: 'A perceptron says $1$ if $z > 0$ and $0$ otherwise.
+
+
+    Weights $(0; 0)$, bias $0$ and $η = 1$. The examples are given in this order. Write the weights and
+    the bias **after** each one.'
+columnas:
+- es: entrada
+  en: input
+- es: tiene que decir
+  en: should say
+- $w_1$
+- $w_2$
+- $b$
+filas:
+- - (0; 1)
+  - '1'
+  - ?0
+  - ?1
+  - ?1
+- - (1; 0)
+  - '0'
+  - ?-1
+  - ?1
+  - ?0
+- - (1; 1)
+  - '0'
+  - ?-1
+  - ?1
+  - ?0
+casillas: num
+pistas:
+- es: 'En cada fila: calcula $z$, mira si acierta y, si falla, suma o resta la entrada.'
+  en: 'In each row: work out $z$, see if it is right and, if it is wrong, add or subtract the input.'
+explicacion:
+  es: Los $z$ son $0$, $1$, $0$ y los errores, $1$, $-1$, $0$ ([[regla-del-perceptron|regla del perceptrón]]).
+  en: The $z$ are $0$, $1$, $0$ and the errors, $1$, $-1$, $0$ ([[regla-del-perceptron|perceptron rule]]).

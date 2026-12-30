@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- maquina-de-vectores-de-soporte
+- normalizar
+enunciado:
+  es: Se entrena una SVM con la edad (de $0$ a $100$) y los pasos diarios (de $0$ a $20 \, 000$), sin
+    normalizar. ¿Qué pasa?
+  en: An SVM is trained with age (from $0$ to $100$) and daily steps (from $0$ to $20 \, 000$), without
+    normalising. What happens?
+opciones:
+- texto:
+    es: 'Nada: los pesos arreglan la escala sin que haya que hacer nada'
+    en: 'Nothing: the weights fix the scale without having to do anything'
+  porque:
+    es: En la SVM, el tamaño de los pesos decide el margen.
+    en: In the SVM, the size of the weights decides the margin.
+- texto:
+    es: El margen se mide casi solo en pasos, y la edad apenas cuenta
+    en: The margin is measured almost only in steps, and age hardly counts
+  correcta: true
+  porque:
+    es: Las distancias las deciden los números grandes.
+    en: Large numbers decide the distances.
+- texto:
+    es: La edad manda, porque sus valores son más pequeños que los otros
+    en: Age dominates, because its values are smaller than the others
+  porque:
+    es: Es al revés.
+    en: It is the opposite.
+- texto:
+    es: 'No se puede entrenar: las dos columnas tienen que ir de $0$ a $1$'
+    en: 'It cannot be trained: both columns have to go from $0$ to $1$'
+  porque:
+    es: Se puede, pero sale peor.
+    en: It can, but it comes out worse.
+pistas:
+- es: El margen es una distancia.
+  en: The margin is a distance.
+explicacion:
+  es: Como con los vecinos, primero se normaliza ([[normalizar|normalizar]]).
+  en: As with the neighbours, you normalise first ([[normalizar|normalise]]).

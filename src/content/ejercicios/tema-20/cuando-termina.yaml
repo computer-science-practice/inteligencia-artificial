@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-del-perceptron
+- linealmente-separable
+enunciado:
+  es: ¿En qué caso está garantizado que la regla del perceptrón termina sin fallos?
+  en: In which case is the perceptron rule guaranteed to finish without mistakes?
+opciones:
+- texto:
+    es: Si los datos son linealmente separables
+    en: If the data is linearly separable
+  correcta: true
+  porque:
+    es: Encuentra alguna frontera.
+    en: It finds some boundary.
+- texto:
+    es: Si las entradas están normalizadas
+    en: If the inputs are normalised
+  porque:
+    es: Ayuda, pero no lo garantiza.
+    en: It helps, but does not guarantee it.
+- texto:
+    es: Si hay el mismo número de ejemplos de cada clase
+    en: If there is the same number of examples of each class
+  porque:
+    es: El equilibrio no lo garantiza.
+    en: Balance does not guarantee it.
+- texto:
+    es: Siempre, con vueltas suficientes
+    en: Always, with enough passes
+  porque:
+    es: Con XOR no acaba nunca.
+    en: With XOR it never finishes.
+explicacion:
+  es: Si no lo son, siempre queda algún fallo que corregir ([[linealmente-separable|linealmente separable]]).
+  en: If it is not, there is always some mistake left to correct ([[linealmente-separable|linearly separable]]).

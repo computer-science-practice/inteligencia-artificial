@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- maquina-de-vectores-de-soporte
+enunciado:
+  es: Hay que distinguir $6$ clases con "esta contra las demás". ¿Cuántas SVM se entrenan?
+  en: $6$ classes have to be told apart with "this one against the rest". How many SVMs are trained?
+casillas:
+- respuesta: 6
+pistas:
+- es: ¿Qué pregunta contesta cada una?
+  en: What question does each one answer?
+explicacion:
+  es: Una por clase, y gana la de $z$ más alto ([[maquina-de-vectores-de-soporte|SVM]]).
+  en: One per class, and the one with the highest $z$ wins ([[maquina-de-vectores-de-soporte|SVM]]).

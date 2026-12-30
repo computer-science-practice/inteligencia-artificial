@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- perceptron
+enunciado:
+  es: Un perceptrón recibe una imagen de $20 × 20$ puntos, uno por entrada. ¿Cuántos números tiene que
+    aprender?
+  en: A perceptron receives an image of $20 × 20$ dots, one per input. How many numbers does it have to
+    learn?
+casillas:
+- respuesta: 401
+pistas:
+- es: Un peso por entrada, y no te olvides del sesgo.
+  en: One weight per input, and do not forget the bias.
+explicacion:
+  es: $400$ pesos y un sesgo ([[perceptron|perceptrón]]).
+  en: $400$ weights and one bias ([[perceptron|perceptron]]).

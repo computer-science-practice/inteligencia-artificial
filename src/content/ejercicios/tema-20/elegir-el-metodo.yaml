@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- maquina-de-vectores-de-soporte
+- arbol-de-decision
+enunciado:
+  es: Un hospital quiere un clasificador para decidir qué pacientes pasan antes. Cada decisión tiene que
+    poder explicarse con frases a quien espera. La SVM con núcleo gaussiano acierta el $91 \%$ y un árbol
+    de cuatro preguntas, el $90 \%$. ¿Cuál encaja mejor?
+  en: A hospital wants a classifier to decide which patients go first. Every decision has to be explainable
+    in sentences to the person waiting. The SVM with a Gaussian kernel gets $91 \%$ right and a tree with
+    four questions, $90 \%$. Which one fits better?
+opciones:
+- texto:
+    es: 'El árbol: se lee como reglas y casi no pierde aciertos'
+    en: 'The tree: it reads as rules and hardly loses any right answers'
+  correcta: true
+  porque:
+    es: Cumple la condición.
+    en: It meets the condition.
+- texto:
+    es: 'La SVM: un punto más de aciertos es lo único que cuenta'
+    en: 'The SVM: one more point of right answers is all that counts'
+  porque:
+    es: Hay que poder explicarla.
+    en: It has to be explainable.
+- texto:
+    es: 'Ninguno: ningún clasificador llega al $100 \%$'
+    en: 'Neither: no classifier reaches $100 \%$'
+  porque:
+    es: Ninguno llega nunca.
+    en: None ever does.
+- texto:
+    es: 'La SVM: sus vectores de soporte explican cada decisión con frases'
+    en: 'The SVM: its support vectors explain each decision in sentences'
+  porque:
+    es: Son ejemplos y pesos, no reglas.
+    en: They are examples and weights, not rules.
+pistas:
+- es: ¿Qué condición pone el hospital, además de acertar?
+  en: What condition does the hospital set, besides being right?
+explicacion:
+  es: El mejor método depende también de para qué se usa ([[arbol-de-decision|árbol de decisión]]).
+  en: The best method also depends on what it is used for ([[arbol-de-decision|decision tree]]).

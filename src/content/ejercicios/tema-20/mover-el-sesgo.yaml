@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- regla-del-perceptron
+enunciado:
+  es: El sesgo vale $2$. El perceptrón dice $1$ y tenía que decir $0$. Con $η = 0{,}5$, ¿cuánto vale el
+    sesgo nuevo?
+  en: The bias is $2$. The perceptron says $1$ and should have said $0$. With $η = 0{,}5$, what is the
+    new bias?
+casillas:
+- respuesta: 1.5
+explicacion:
+  es: '$2 + 0{,}5 · (-1) = 1{,}5$: la próxima vez le costará más decir $1$ ([[regla-del-perceptron|regla
+    del perceptrón]]).'
+  en: '$2 + 0{,}5 · (-1) = 1{,}5$: next time it will be harder for it to say $1$ ([[regla-del-perceptron|perceptron
+    rule]]).'

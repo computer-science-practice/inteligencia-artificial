@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frontera-lineal
+enunciado:
+  es: ¿Qué punto está **en** la frontera $2x - y - 1 = 0$?
+  en: Which point is **on** the boundary $2x - y - 1 = 0$?
+opciones:
+- texto:
+    es: El punto $(0, 0)$
+    en: The point $(0, 0)$
+  porque:
+    es: Sale $-1$.
+    en: It gives $-1$.
+- texto:
+    es: El punto $(1, 2)$
+    en: The point $(1, 2)$
+  porque:
+    es: Sale $-1$.
+    en: It gives $-1$.
+- texto:
+    es: El punto $(3, 2)$
+    en: The point $(3, 2)$
+  porque:
+    es: Sale $3$.
+    en: It gives $3$.
+- texto:
+    es: El punto $(2, 3)$
+    en: The point $(2, 3)$
+  correcta: true
+  porque:
+    es: $4 - 3 - 1 = 0$.
+    en: $4 - 3 - 1 = 0$.
+explicacion:
+  es: Se prueba cada uno en la ecuación ([[frontera-lineal|frontera lineal]]).
+  en: Each one is tried in the equation ([[frontera-lineal|linear boundary]]).

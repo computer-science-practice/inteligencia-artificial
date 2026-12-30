@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- perceptron
+enunciado:
+  es: Un perceptrón tiene pesos $(0{,}5; 1)$ y sesgo $-2$. ¿Cuánto vale $z$ con la entrada $(4; 1)$?
+  en: A perceptron has weights $(0{,}5; 1)$ and bias $-2$. What is $z$ with the input $(4; 1)$?
+casillas:
+- respuesta: 1
+explicacion:
+  es: $0{,}5 · 4 + 1 · 1 - 2 = 1$ ([[perceptron|perceptrón]]).
+  en: $0{,}5 · 4 + 1 · 1 - 2 = 1$ ([[perceptron|perceptron]]).

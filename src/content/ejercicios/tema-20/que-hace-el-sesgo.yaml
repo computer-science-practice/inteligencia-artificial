@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- perceptron
+enunciado:
+  es: ¿Qué pasa al **subir** el sesgo de un perceptrón?
+  en: What happens when a perceptron's bias is **raised**?
+opciones:
+- texto:
+    es: La frontera gira
+    en: The boundary turns
+  porque:
+    es: Se desplaza; la giran los pesos.
+    en: It shifts; the weights turn it.
+- texto:
+    es: Dice $0$ con más facilidad
+    en: It says $0$ more easily
+  porque:
+    es: Eso es al bajarlo.
+    en: That is when it is lowered.
+- texto:
+    es: Dice $1$ con más facilidad
+    en: It says $1$ more easily
+  correcta: true
+  porque:
+    es: $z$ sube con cualquier entrada.
+    en: $z$ goes up with any input.
+- texto:
+    es: No cambia nada
+    en: Nothing changes
+  porque:
+    es: El sesgo se suma siempre.
+    en: The bias is always added.
+explicacion:
+  es: Es un empujón igual para todas las entradas ([[perceptron|perceptrón]]).
+  en: It is the same push for all inputs ([[perceptron|perceptron]]).

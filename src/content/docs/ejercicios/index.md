@@ -43,3 +43,4 @@ tabla, escribes un número o completas un árbol de juego. En los números se ad
 
 18. [Tipos de aprendizaje y cómo se evalúan](tema-18/) · [examen](tema-18/examen/)
 19. [Vecinos más cercanos y árboles de decisión](tema-19/) · [examen](tema-19/examen/)
+20. [Perceptrón y máquinas de vectores de soporte](tema-20/) · [examen](tema-20/examen/)

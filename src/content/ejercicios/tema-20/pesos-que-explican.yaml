@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- perceptron
+- normalizar
+enunciado:
+  es: 'Un perceptrón con entradas **normalizadas** decide si una casa se venderá en un mes: precio, $-3{,}2$;
+    terraza, $0{,}9$; color de la puerta, $0{,}02$; sesgo, $1{,}1$. ¿Qué se puede leer?'
+  en: 'A perceptron with **normalised** inputs decides whether a house will be sold within a month: price,
+    $-3{,}2$; terrace, $0{,}9$; colour of the door, $0{,}02$; bias, $1{,}1$. What can be read from it?'
+opciones:
+- texto:
+    es: Un precio alto empuja hacia "sí", porque su peso es el más grande
+    en: A high price pushes towards "yes", because its weight is the largest
+  porque:
+    es: Es negativo.
+    en: It is negative.
+- texto:
+    es: No se puede comparar nada, porque los pesos no suman $1$
+    en: Nothing can be compared, because the weights do not add up to $1$
+  porque:
+    es: No tienen que sumar $1$.
+    en: They do not have to add up to $1$.
+- texto:
+    es: El color de la puerta es lo que más importa, porque va el último
+    en: The colour of the door matters most, because it comes last
+  porque:
+    es: El orden no dice nada.
+    en: The order says nothing.
+- texto:
+    es: Un precio alto empuja hacia "no", y más de lo que ayuda la terraza
+    en: A high price pushes towards "no", and more than the terrace helps
+  correcta: true
+  porque:
+    es: $3{,}2$ es mayor que $0{,}9$.
+    en: $3{,}2$ is greater than $0{,}9$.
+pistas:
+- es: Mira el signo y el tamaño de cada peso.
+  en: Look at the sign and the size of each weight.
+explicacion:
+  es: Sin normalizar no se podrían comparar los tamaños ([[perceptron|perceptrón]]).
+  en: Without normalising, the sizes could not be compared ([[perceptron|perceptron]]).

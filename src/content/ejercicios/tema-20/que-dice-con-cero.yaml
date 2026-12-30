@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- perceptron
+enunciado:
+  es: 'Un perceptrón dice $1$ si $z > 0$ y $0$ si no.
+
+
+    Con una entrada sale $z = 0$. ¿Qué dice?'
+  en: 'A perceptron says $1$ if $z > 0$ and $0$ otherwise.
+
+
+    With one input the result is $z = 0$. What does it say?'
+casillas:
+- respuesta: 0
+explicacion:
+  es: $0$ no es mayor que $0$ ([[perceptron|perceptrón]]).
+  en: $0$ is not greater than $0$ ([[perceptron|perceptron]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- frontera-lineal
+enunciado:
+  es: Una frontera pasa por $(4, 0)$ y $(0, 2)$. ¿Qué ecuación tiene?
+  en: A boundary goes through $(4, 0)$ and $(0, 2)$. What is its equation?
+opciones:
+- texto:
+    es: La ecuación $x - 2y - 4 = 0$
+    en: The equation $x - 2y - 4 = 0$
+  porque:
+    es: Con $(0, 2)$ sale $-8$.
+    en: With $(0, 2)$ it gives $-8$.
+- texto:
+    es: La ecuación $4x + 2y = 0$
+    en: The equation $4x + 2y = 0$
+  porque:
+    es: Pasa por el origen.
+    en: It goes through the origin.
+- texto:
+    es: La ecuación $x + 2y - 4 = 0$
+    en: The equation $x + 2y - 4 = 0$
+  correcta: true
+  porque:
+    es: $4 - 4 = 0$ y $4 - 4 = 0$.
+    en: $4 - 4 = 0$ and $4 - 4 = 0$.
+- texto:
+    es: La ecuación $2x + y - 4 = 0$
+    en: The equation $2x + y - 4 = 0$
+  porque:
+    es: Con $(4, 0)$ sale $4$.
+    en: With $(4, 0)$ it gives $4$.
+pistas:
+- es: Prueba los dos puntos en cada ecuación.
+  en: Try both points in each equation.
+explicacion:
+  es: Los dos puntos tienen que dar $0$ ([[frontera-lineal|frontera lineal]]).
+  en: Both points have to give $0$ ([[frontera-lineal|linear boundary]]).

@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- funcion-nucleo
+- maquina-de-vectores-de-soporte
+enunciado:
+  es: Una SVM con núcleo $K(x, y) = (x · y + 1)^2$ calcula $z = K(x, p) - K(x, q) - 3$, con los vectores
+    de soporte $p = (1, 2)$ y $q = (2, 0)$. ¿Cuánto vale $z$ para $x = (1, 1)$?
+  en: An SVM with kernel $K(x, y) = (x · y + 1)^2$ computes $z = K(x, p) - K(x, q) - 3$, with the support
+    vectors $p = (1, 2)$ and $q = (2, 0)$. What is $z$ for $x = (1, 1)$?
+casillas:
+- respuesta: 4
+pistas:
+- es: Calcula por separado $K(x, p)$ y $K(x, q)$.
+  en: Work out $K(x, p)$ and $K(x, q)$ separately.
+explicacion:
+  es: '$(3 + 1)^2 - (2 + 1)^2 - 3 = 16 - 9 - 3 = 4 > 0$: dice $1$ ([[funcion-nucleo|función núcleo]]).'
+  en: '$(3 + 1)^2 - (2 + 1)^2 - 3 = 16 - 9 - 3 = 4 > 0$: it says $1$ ([[funcion-nucleo|kernel function]]).'

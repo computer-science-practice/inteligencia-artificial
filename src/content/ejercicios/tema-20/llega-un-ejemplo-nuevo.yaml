@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- maquina-de-vectores-de-soporte
+- margen
+enunciado:
+  es: La frontera de una SVM que no permite fallos es $x = 5$, y la franja va de $x = 3$ a $x = 7$. Se
+    añade un ejemplo de la clase de la **derecha** y se entrena otra vez. ¿Con cuál **cambia** la frontera?
+  en: The boundary of an SVM that allows no mistakes is $x = 5$, and the strip goes from $x = 3$ to $x
+    = 7$. An example of the class on the **right** is added and it is trained again. With which one does
+    the boundary **change**?
+opciones:
+- texto:
+    es: Con uno en $x = 40$
+    en: With one at $x = 40$
+  porque:
+    es: Está muy lejos, y no influye.
+    en: It is very far away, and has no influence.
+- texto:
+    es: Con los tres cambia
+    en: With all three it changes
+  porque:
+    es: Solo si entra en la franja.
+    en: Only if it enters the strip.
+- texto:
+    es: Con uno en $x = 8$
+    en: With one at $x = 8$
+  porque:
+    es: Está fuera de la franja y en su lado.
+    en: It is outside the strip and on its side.
+- texto:
+    es: Con uno en $x = 6$
+    en: With one at $x = 6$
+  correcta: true
+  porque:
+    es: Cae dentro de la franja.
+    en: It falls inside the strip.
+pistas:
+- es: ¿Cuándo deja de estar vacía la franja?
+  en: When does the strip stop being empty?
+explicacion:
+  es: Los datos fáciles, lejos de la frontera, no aportan nada a una SVM ([[maquina-de-vectores-de-soporte|SVM]]).
+  en: Easy data, far from the boundary, adds nothing to an SVM ([[maquina-de-vectores-de-soporte|SVM]]).

@@ -1,0 +1,40 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- margen-blando
+- sobreajuste
+enunciado:
+  es: 'Una SVM da estos aciertos:
+
+
+    | $C$ | $0{,}01$ | $1$ | $100$ | $10 \, 000$ |
+
+    |---|---|---|---|---|
+
+    | entrenamiento | $70 \%$ | $91 \%$ | $96 \%$ | $100 \%$ |
+
+    | validación | $69 \%$ | $90 \%$ | $84 \%$ | $73 \%$ |
+
+
+    ¿Qué valor de $C$ se elige?'
+  en: 'An SVM gives these percentages of right answers:
+
+
+    | $C$ | $0{,}01$ | $1$ | $100$ | $10 \, 000$ |
+
+    |---|---|---|---|---|
+
+    | training | $70 \%$ | $91 \%$ | $96 \%$ | $100 \%$ |
+
+    | validation | $69 \%$ | $90 \%$ | $84 \%$ | $73 \%$ |
+
+
+    Which value of $C$ is chosen?'
+casillas:
+- respuesta: 1
+pistas:
+- es: Manda la validación.
+  en: Validation decides.
+explicacion:
+  es: Con $0{,}01$ subajusta, y a partir de $100$ sobreajusta ([[margen-blando|margen blando]]).
+  en: With $0{,}01$ it underfits, and from $100$ on it overfits ([[margen-blando|soft margin]]).

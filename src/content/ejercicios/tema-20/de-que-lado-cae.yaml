@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- frontera-lineal
+enunciado:
+  es: La frontera es $x + y - 6 = 0$, y se dice $1$ si $z > 0$. ¿Qué se dice de $(4, 3)$?
+  en: The boundary is $x + y - 6 = 0$, and $1$ is said if $z > 0$. What is said of $(4, 3)$?
+casillas:
+- respuesta: 1
+explicacion:
+  es: $4 + 3 - 6 = 1 > 0$ ([[frontera-lineal|frontera lineal]]).
+  en: $4 + 3 - 6 = 1 > 0$ ([[frontera-lineal|linear boundary]]).

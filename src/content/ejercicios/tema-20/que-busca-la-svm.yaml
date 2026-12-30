@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- maquina-de-vectores-de-soporte
+enunciado:
+  es: De todas las rectas que separan dos clases, ¿cuál elige una SVM?
+  en: Of all the lines that separate two classes, which one does an SVM choose?
+opciones:
+- texto:
+    es: La más corta
+    en: The shortest one
+  porque:
+    es: Una recta no tiene longitud.
+    en: A line has no length.
+- texto:
+    es: La primera que encuentra
+    en: The first one it finds
+  porque:
+    es: Eso hace el perceptrón.
+    en: That is what the perceptron does.
+- texto:
+    es: La que pasa por el origen
+    en: The one through the origin
+  porque:
+    es: No tiene por qué.
+    en: It does not have to.
+- texto:
+    es: La de mayor margen
+    en: The one with the largest margin
+  correcta: true
+  porque:
+    es: Deja la franja más ancha.
+    en: It leaves the widest strip.
+explicacion:
+  es: Así queda sitio para los datos nuevos ([[maquina-de-vectores-de-soporte|SVM]]).
+  en: That leaves room for new data ([[maquina-de-vectores-de-soporte|SVM]]).

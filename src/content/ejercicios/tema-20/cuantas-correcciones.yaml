@@ -1,0 +1,38 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- regla-del-perceptron
+enunciado:
+  es: 'Un perceptrón dice $1$ si $z > 0$ y $0$ si no.
+
+
+    Todo empieza a $0$, con $η = 1$ y **una** entrada. Se repiten en orden $x = 1$ (tiene que decir $0$)
+    y $x = 3$ (tiene que decir $1$). ¿Cuántas correcciones se hacen en la primera vuelta? ¿Cuánto valen
+    el peso y el sesgo al acabarla?'
+  en: 'A perceptron says $1$ if $z > 0$ and $0$ otherwise.
+
+
+    Everything starts at $0$, with $η = 1$ and **one** input. $x = 1$ (should say $0$) and $x = 3$ (should
+    say $1$) are repeated in order. How many corrections are made in the first pass? What are the weight
+    and the bias at the end of it?'
+casillas:
+- nombre:
+    es: correcciones
+    en: corrections
+  respuesta: 1
+- nombre:
+    es: peso
+    en: weight
+  respuesta: 3
+- nombre:
+    es: sesgo
+    en: bias
+  respuesta: 1
+pistas:
+- es: 'Con $x = 1$, $z = 0$: ¿es un fallo?'
+  en: 'With $x = 1$, $z = 0$: is it a mistake?'
+explicacion:
+  es: $z = 0$ dice $0$ y acierta; con $x = 3$ también sale $0$ y falla. En la segunda vuelta, $x = 1$
+    dará $z = 4$ y volverá a fallar ([[regla-del-perceptron|regla del perceptrón]]).
+  en: $z = 0$ says $0$ and is right; with $x = 3$ it is also $0$ and is wrong. In the second pass, $x
+    = 1$ will give $z = 4$ and be wrong again ([[regla-del-perceptron|perceptron rule]]).

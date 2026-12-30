@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funcion-nucleo
+enunciado:
+  es: ¿Cuánto vale el núcleo **lineal** de $(2, 5)$ y $(3, 1)$?
+  en: What is the **linear** kernel of $(2, 5)$ and $(3, 1)$?
+casillas:
+- respuesta: 11
+explicacion:
+  es: $2 · 3 + 5 · 1 = 11$ ([[funcion-nucleo|función núcleo]]).
+  en: $2 · 3 + 5 · 1 = 11$ ([[funcion-nucleo|kernel function]]).

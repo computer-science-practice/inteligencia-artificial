@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-del-perceptron
+enunciado:
+  es: En un ejemplo que el perceptrón falla, la segunda entrada vale $0$. ¿Qué le pasa a su peso?
+  en: In an example the perceptron gets wrong, the second input is $0$. What happens to its weight?
+opciones:
+- texto:
+    es: No cambia
+    en: It does not change
+  correcta: true
+  porque:
+    es: Se multiplica por la entrada.
+    en: It is multiplied by the input.
+- texto:
+    es: Cambia de signo
+    en: It changes sign
+  porque:
+    es: No hay motivo.
+    en: There is no reason for that.
+- texto:
+    es: Sube en $η$
+    en: It goes up by $η$
+  porque:
+    es: Eso le pasa al sesgo.
+    en: That can happen to the bias.
+- texto:
+    es: Pasa a valer $0$
+    en: It becomes $0$
+  porque:
+    es: Es la entrada la que vale $0$.
+    en: It is the input that is $0$.
+explicacion:
+  es: Esa entrada no influyó en el fallo ([[regla-del-perceptron|regla del perceptrón]]).
+  en: That input had no influence on the mistake ([[regla-del-perceptron|perceptron rule]]).

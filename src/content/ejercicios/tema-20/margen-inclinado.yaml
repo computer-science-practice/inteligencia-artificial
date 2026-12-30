@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- margen
+- maquina-de-vectores-de-soporte
+enunciado:
+  es: Los vectores de soporte son $(1, 5)$, de una clase, y $(5, 2)$, de la otra, y no hay más ejemplos.
+    ¿Cuánto mide la franja?
+  en: The support vectors are $(1, 5)$, of one class, and $(5, 2)$, of the other, and there are no more
+    examples. How wide is the strip?
+casillas:
+- respuesta: 5
+pistas:
+- es: Con solo dos puntos, la mejor frontera es perpendicular al segmento que los une y pasa por su centro.
+  en: With only two points, the best boundary is perpendicular to the segment joining them and goes through
+    its centre.
+explicacion:
+  es: 'La franja ocupa todo el segmento: $\sqrt{4^2 + 3^2} = 5$ ([[margen|margen]]).'
+  en: 'The strip takes up the whole segment: $\sqrt{4^2 + 3^2} = 5$ ([[margen|margin]]).'

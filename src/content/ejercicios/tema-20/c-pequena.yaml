@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- margen-blando
+enunciado:
+  es: En una SVM con margen blando se baja mucho $C$. ¿Qué se consigue?
+  en: In a soft-margin SVM, $C$ is lowered a lot. What is achieved?
+opciones:
+- texto:
+    es: Una frontera que pasa por todos los ejemplos
+    en: A boundary that goes through all the examples
+  porque:
+    es: No es lo que se busca.
+    en: That is not the aim.
+- texto:
+    es: Una franja ancha, con más ejemplos dentro o en el lado malo
+    en: A wide strip, with more examples inside or on the wrong side
+  correcta: true
+  porque:
+    es: Cada fallo cuesta poco.
+    en: Each mistake costs little.
+- texto:
+    es: Un entrenamiento sin etiquetas
+    en: Training without labels
+  porque:
+    es: Las etiquetas hacen falta.
+    en: The labels are needed.
+- texto:
+    es: Una franja muy estrecha y sin ningún fallo
+    en: A very narrow strip without any mistakes
+  porque:
+    es: Eso es con $C$ grande.
+    en: That is with a large $C$.
+explicacion:
+  es: Si se exagera, subajusta ([[margen-blando|margen blando]]).
+  en: If it is overdone, it underfits ([[margen-blando|soft margin]]).

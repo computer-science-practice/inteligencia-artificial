@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-nucleo
+- frontera-lineal
+enunciado:
+  es: Con las columnas $x^2$ e $y^2$, una frontera es $x^2 + y^2 - 25 = 0$. ¿Qué forma tiene en el dibujo
+    original, y a qué lado queda $(3, 3)$?
+  en: With the columns $x^2$ and $y^2$, a boundary is $x^2 + y^2 - 25 = 0$. What shape is it in the original
+    drawing, and on which side is $(3, 3)$?
+opciones:
+- texto:
+    es: Un círculo de radio $5$, con el punto fuera
+    en: A circle of radius $5$, with the point outside
+  porque:
+    es: Está a $\sqrt{18} ≈ 4{,}24$ del centro.
+    en: It is $\sqrt{18} ≈ 4{,}24$ from the centre.
+- texto:
+    es: Un círculo de radio $5$, con el punto dentro
+    en: A circle of radius $5$, with the point inside
+  correcta: true
+  porque:
+    es: $9 + 9 - 25 = -7 < 0$.
+    en: $9 + 9 - 25 = -7 < 0$.
+- texto:
+    es: Una recta, con el punto por debajo
+    en: A line, with the point below
+  porque:
+    es: Es una recta en las columnas nuevas.
+    en: It is a line in the new columns.
+- texto:
+    es: Un círculo de radio $25$, con el punto dentro
+    en: A circle of radius $25$, with the point inside
+  porque:
+    es: El radio es $\sqrt{25}$.
+    en: The radius is $\sqrt{25}$.
+pistas:
+- es: ¿Qué puntos están a distancia $5$ del origen?
+  en: Which points are at distance $5$ from the origin?
+explicacion:
+  es: Recta en un espacio, curva en el otro ([[funcion-nucleo|función núcleo]]).
+  en: A line in one space, a curve in the other ([[funcion-nucleo|kernel function]]).

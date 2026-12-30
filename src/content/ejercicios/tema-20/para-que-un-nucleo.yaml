@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-nucleo
+enunciado:
+  es: ¿Para qué sirve una función núcleo en una SVM?
+  en: What is a kernel function for in an SVM?
+opciones:
+- texto:
+    es: Para tener fronteras curvas
+    en: To have curved boundaries
+  correcta: true
+  porque:
+    es: Una recta en un espacio con más columnas.
+    en: A line in a space with more columns.
+- texto:
+    es: Para clasificar sin etiquetas
+    en: To classify without labels
+  porque:
+    es: Es aprendizaje supervisado.
+    en: It is supervised learning.
+- texto:
+    es: Para no tener que normalizar
+    en: To avoid having to normalise
+  porque:
+    es: Sigue haciendo falta.
+    en: It is still needed.
+- texto:
+    es: Para usar menos ejemplos
+    en: To use fewer examples
+  porque:
+    es: Los usa igual.
+    en: It uses them just the same.
+explicacion:
+  es: Se usa cuando ninguna recta separa bien ([[funcion-nucleo|función núcleo]]).
+  en: It is used when no line separates well ([[funcion-nucleo|kernel function]]).

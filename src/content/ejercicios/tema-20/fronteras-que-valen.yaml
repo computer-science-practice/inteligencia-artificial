@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- linealmente-separable
+- frontera-lineal
+enunciado:
+  es: Los `A` son $(1, 1)$ y $(2, 0)$; los `B`, $(4, 4)$ y $(3, 5)$. ¿Cuáles de estas rectas los separan?
+  en: The `A` are $(1, 1)$ and $(2, 0)$; the `B`, $(4, 4)$ and $(3, 5)$. Which of these lines separate
+    them?
+opciones:
+- texto:
+    es: V $y - 2 = 0$
+    en: $y - 2 = 0$
+  correcta: true
+  porque:
+    es: Los `A` están debajo y los `B`, encima.
+    en: The `A` are below and the `B`, above.
+- texto:
+    es: V $x + y - 5 = 0$
+    en: $x + y - 5 = 0$
+  correcta: true
+  porque:
+    es: '$z$: $-3$, $-3$, $3$ y $3$.'
+    en: '$z$: $-3$, $-3$, $3$ and $3$.'
+- texto:
+    es: F $x - 3{,}5 = 0$
+    en: $x - 3{,}5 = 0$
+  correcta: true
+  porque:
+    es: $(3, 5)$ queda con los `A`.
+    en: $(3, 5)$ is left with the `A`.
+- texto:
+    es: F $x - y = 0$
+    en: $x - y = 0$
+  correcta: true
+  porque:
+    es: $(1, 1)$ y $(4, 4)$ están los dos en la recta.
+    en: $(1, 1)$ and $(4, 4)$ are both on the line.
+pistas:
+- es: Prueba los cuatro puntos en cada ecuación y mira los signos.
+  en: Try the four points in each equation and look at the signs.
+explicacion:
+  es: Hay muchas rectas buenas; la SVM se quedaría con la primera ([[linealmente-separable|linealmente
+    separable]]).
+  en: There are many good lines; the SVM would keep the first ([[linealmente-separable|linearly separable]]).

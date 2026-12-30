@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- regla-del-perceptron
+- perceptron
+enunciado:
+  es: Un perceptrón con pesos $(1; 1)$ y sesgo $0$ se prueba con las cuatro entradas de $0$ o $1$ de la
+    función "o". ¿Cuántas acierta?
+  en: A perceptron with weights $(1; 1)$ and bias $0$ is tried with the four inputs of $0$ or $1$ of the
+    function "or". How many does it get right?
+casillas:
+- respuesta: 4
+pistas:
+- es: 'Con $(0, 0)$ sale $z = 0$: ¿qué se dice entonces?'
+  en: 'With $(0, 0)$ the result is $z = 0$: what is said then?'
+explicacion:
+  es: Los $z$ son $0$, $1$, $1$ y $2$. Con $0$ dice $0$, y con los demás, $1$ ([[perceptron|perceptrón]]).
+  en: The $z$ are $0$, $1$, $1$ and $2$. With $0$ it says $0$, and with the others, $1$ ([[perceptron|perceptron]]).

@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- margen
+enunciado:
+  es: ¿A qué distancia está el punto $(6; 0)$ de la recta $3x - 4y + 2 = 0$?
+  en: How far is the point $(6; 0)$ from the line $3x - 4y + 2 = 0$?
+casillas:
+- respuesta: 4
+explicacion:
+  es: $\frac{|3 · 6 + (-4) · 0 + 2|}{\sqrt{3^2 + (-4)^2}} = \frac{20}{5} = 4$ ([[margen|margen]]).
+  en: $\frac{|3 · 6 + (-4) · 0 + 2|}{\sqrt{3^2 + (-4)^2}} = \frac{20}{5} = 4$ ([[margen|margin]]).

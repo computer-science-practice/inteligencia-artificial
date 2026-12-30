@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- margen
+- frontera-lineal
+enunciado:
+  es: La frontera es $3x + 4y + b = 0$, y $(2, 1)$ está a distancia $3$ de ella, en el lado de $z > 0$.
+    ¿Cuánto vale $b$?
+  en: The boundary is $3x + 4y + b = 0$, and $(2, 1)$ is at distance $3$ from it, on the side of $z >
+    0$. What is $b$?
+casillas:
+- respuesta: 5
+pistas:
+- es: $z = 10 + b$, y la distancia es $\frac{z}{5}$.
+  en: $z = 10 + b$, and the distance is $\frac{z}{5}$.
+explicacion:
+  es: $\frac{10 + b}{5} = 3$, y $b = 5$. Con $z < 0$ habría salido $-25$ ([[margen|margen]]).
+  en: $\frac{10 + b}{5} = 3$, and $b = 5$. With $z < 0$ it would have been $-25$ ([[margen|margin]]).

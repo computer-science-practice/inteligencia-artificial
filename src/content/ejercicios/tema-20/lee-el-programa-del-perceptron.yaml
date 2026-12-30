@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- regla-del-perceptron
+enunciado:
+  es: Este perceptrón no aprende ni siquiera datos muy fáciles. ¿Qué está mal?
+  en: This perceptron does not learn even very easy data. What is wrong?
+figura:
+  codigo:
+    es: "for x, quiero in datos:\n    z = sum(w * e for w, e in zip(pesos, x)) + sesgo\n    dice = 1 if\
+      \ z > 0 else 0\n    error = dice - quiero\n    pesos = [w + error * e for w, e in zip(pesos, x)]\n\
+      \    sesgo += error"
+    en: "for x, target in data:\n    z = sum(w * e for w, e in zip(weights, x)) + bias\n    says = 1 if\
+      \ z > 0 else 0\n    error = says - target\n    weights = [w + error * e for w, e in zip(weights,\
+      \ x)]\n    bias += error"
+opciones:
+- texto:
+    es: El sesgo no se tiene que cambiar nunca, solo los pesos
+    en: The bias should never be changed, only the weights
+  porque:
+    es: También se aprende.
+    en: It is learnt too.
+- texto:
+    es: Falta multiplicar por la tasa de aprendizaje en cada paso
+    en: The multiplication by the learning rate is missing in each step
+  porque:
+    es: Es como usar $η = 1$.
+    en: It is like using $η = 1$.
+- texto:
+    es: Corrige también cuando acierta, y así olvida lo aprendido
+    en: It also corrects when it is right, and so forgets what it learnt
+  porque:
+    es: Entonces el error es $0$.
+    en: Then the error is $0$.
+- texto:
+    es: 'El error está al revés: corrige alejándose de la respuesta'
+    en: 'The error is the wrong way round: it corrects away from the answer'
+  correcta: true
+  porque:
+    es: Tiene que ser lo que se quiere menos lo que dice.
+    en: It has to be what is wanted minus what it says.
+pistas:
+- es: Sigue un ejemplo en el que tenía que decir $1$ y dice $0$.
+  en: Follow an example where it should have said $1$ and says $0$.
+explicacion:
+  es: Si dice $0$ y tenía que decir $1$, los pesos bajan cuando tendrían que subir ([[regla-del-perceptron|regla
+    del perceptrón]]).
+  en: If it says $0$ and should have said $1$, the weights go down when they should go up ([[regla-del-perceptron|perceptron
+    rule]]).

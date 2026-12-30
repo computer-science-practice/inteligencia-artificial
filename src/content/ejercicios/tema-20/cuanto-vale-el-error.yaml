@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- regla-del-perceptron
+enunciado:
+  es: Un ejemplo era $0$ y el perceptrón ha dicho $1$. ¿Cuánto vale $y - \hat{y}$?
+  en: An example was $0$ and the perceptron said $1$. What is $y - \hat{y}$?
+casillas:
+- respuesta: -1
+explicacion:
+  es: Los pesos de las entradas activas bajan ([[regla-del-perceptron|regla del perceptrón]]).
+  en: The weights of the active inputs go down ([[regla-del-perceptron|perceptron rule]]).

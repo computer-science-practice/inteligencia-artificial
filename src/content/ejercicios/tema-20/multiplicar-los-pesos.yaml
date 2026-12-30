@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- frontera-lineal
+- perceptron
+enunciado:
+  es: Se multiplican por $5$ los dos pesos y el sesgo de un perceptrón. ¿Qué cambia?
+  en: A perceptron's two weights and bias are multiplied by $5$. What changes?
+opciones:
+- texto:
+    es: Dice $1$ más veces que antes
+    en: It says $1$ more often than before
+  porque:
+    es: El signo no cambia.
+    en: The sign does not change.
+- texto:
+    es: $z$, pero ninguna respuesta
+    en: $z$, but no answer
+  correcta: true
+  porque:
+    es: El signo es el mismo.
+    en: The sign is the same.
+- texto:
+    es: Nada, ni siquiera $z$
+    en: Nothing, not even $z$
+  porque:
+    es: $z$ se multiplica por $5$.
+    en: $z$ is multiplied by $5$.
+- texto:
+    es: La frontera se aleja del origen
+    en: The boundary moves away from the origin
+  porque:
+    es: Es la misma recta.
+    en: It is the same line.
+pistas:
+- es: Mira qué puntos cumplen $5w_1 x + 5w_2 y + 5b = 0$.
+  en: Look at which points satisfy $5w_1 x + 5w_2 y + 5b = 0$.
+explicacion:
+  es: Una misma frontera tiene infinitos pesos posibles ([[frontera-lineal|frontera lineal]]).
+  en: The same boundary has infinitely many possible weights ([[frontera-lineal|linear boundary]]).

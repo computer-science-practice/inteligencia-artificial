@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funcion-nucleo
+enunciado:
+  es: ¿Cuánto vale el núcleo $K(x, y) = (x · y + 1)^{2}$ para $x = (1; 2)$ e $y = (2; 1)$?
+  en: What is the kernel $K(x, y) = (x · y + 1)^{2}$ for $x = (1; 2)$ and $y = (2; 1)$?
+casillas:
+- respuesta: 25
+pistas:
+- es: Primero, el producto escalar.
+  en: First, the dot product.
+explicacion:
+  es: $x · y = 4$, y $(4 + 1)^{2} = 25$ ([[funcion-nucleo|función núcleo]]).
+  en: $x · y = 4$, and $(4 + 1)^{2} = 25$ ([[funcion-nucleo|kernel function]]).

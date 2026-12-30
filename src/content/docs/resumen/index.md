@@ -41,7 +41,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 18. [Tipos de aprendizaje y cómo se evalúan](tema-18/)
 19. [Vecinos más cercanos y árboles de decisión](tema-19/)
-20. Perceptrón y máquinas de vectores de soporte
+20. [Perceptrón y máquinas de vectores de soporte](tema-20/)
 21. Redes neuronales y aprendizaje profundo
 22. Agrupamiento
 23. Aprendizaje por refuerzo

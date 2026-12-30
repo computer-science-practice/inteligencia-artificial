@@ -1,0 +1,66 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-nucleo
+- margen-blando
+enunciado:
+  es: 'Con núcleo gaussiano se prueban cuatro parejas, y se mide la validación:
+
+
+    |  | $γ = 0{,}1$ | $γ = 50$ |
+
+    |---|---|---|
+
+    | $C = 1$ | $88 \%$ | $65 \%$ |
+
+    | $C = 1000$ | $85 \%$ | $61 \%$ |
+
+
+    En entrenamiento, con $γ = 50$ acierta el $100 \%$. ¿Qué pasa con $γ = 50$?'
+  en: 'With a Gaussian kernel, four pairs are tried, and validation is measured:
+
+
+    |  | $γ = 0{,}1$ | $γ = 50$ |
+
+    |---|---|---|
+
+    | $C = 1$ | $88 \%$ | $65 \%$ |
+
+    | $C = 1000$ | $85 \%$ | $61 \%$ |
+
+
+    In training, with $γ = 50$ it gets $100 \%$ right. What is going on with $γ = 50$?'
+opciones:
+- texto:
+    es: 'Cada ejemplo influye solo a su alrededor: aprende de memoria'
+    en: 'Each example only has an influence around it: it learns by heart'
+  correcta: true
+  porque:
+    es: Es sobreajuste.
+    en: It is overfitting.
+- texto:
+    es: La frontera es casi una recta, y no se adapta a los datos
+    en: The boundary is almost a line, and does not adapt to the data
+  porque:
+    es: Entonces fallaría en entrenamiento.
+    en: Then it would fail in training.
+- texto:
+    es: 'Faltan vueltas: con más, subiría del $65 \%$'
+    en: 'More passes are needed: with more, it would go above $65 \%$'
+  porque:
+    es: Ya acierta todo el entrenamiento.
+    en: It already gets all the training right.
+- texto:
+    es: '$C$ es demasiado pequeña: con $C = 1000$ se arreglaría'
+    en: '$C$ is too small: with $C = 1000$ it would be fixed'
+  porque:
+    es: Con $1000$ va peor.
+    en: With $1000$ it does worse.
+pistas:
+- es: Compara entrenamiento y validación.
+  en: Compare training and validation.
+explicacion:
+  es: 'Se prueban las dos opciones a la vez y se elige la mejor pareja: $C = 1$ y $γ = 0{,}1$ ([[funcion-nucleo|función
+    núcleo]]).'
+  en: 'Both options are tried at once and the best pair is chosen: $C = 1$ and $γ = 0{,}1$ ([[funcion-nucleo|kernel
+    function]]).'

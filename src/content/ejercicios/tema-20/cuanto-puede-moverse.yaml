@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- margen
+enunciado:
+  es: Un ejemplo está en $(7, 1)$ y la frontera es $x = 4$. Sus medidas pueden tener un error de hasta
+    $2$ en cualquier dirección. ¿Puede acabar en el otro lado?
+  en: An example is at $(7, 1)$ and the boundary is $x = 4$. Its measurements may have an error of up
+    to $2$ in any direction. Can it end up on the other side?
+opciones:
+- texto:
+    es: 'No: está a $3$ de la frontera, más que el error'
+    en: 'No: it is $3$ away from the boundary, more than the error'
+  correcta: true
+  porque:
+    es: El margen lo protege.
+    en: The margin protects it.
+- texto:
+    es: 'Sí: cualquier error puede cambiar el lado'
+    en: 'Yes: any error can change the side'
+  porque:
+    es: Tiene que ser mayor que la distancia.
+    en: It has to be greater than the distance.
+- texto:
+    es: 'Sí: su $y$ podría bajar hasta $-1$'
+    en: 'Yes: its $y$ could go down to $-1$'
+  porque:
+    es: La frontera no depende de $y$.
+    en: The boundary does not depend on $y$.
+- texto:
+    es: 'No: los errores no cambian los ejemplos'
+    en: 'No: errors do not change the examples'
+  porque:
+    es: Los mueven.
+    en: They move them.
+pistas:
+- es: Calcula la distancia del punto a la frontera.
+  en: Work out the distance from the point to the boundary.
+explicacion:
+  es: Un margen ancho aguanta errores mayores ([[margen|margen]]).
+  en: A wide margin withstands larger errors ([[margen|margin]]).
