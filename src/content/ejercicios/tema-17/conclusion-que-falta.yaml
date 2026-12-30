@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- sistema-de-sugeno
+enunciado:
+  es: En un sistema de Sugeno se activan tres reglas en grados $0{,}2$, $0{,}5$ y $0{,}3$. Las dos primeras
+    concluyen $50$ y $10$, y la salida es $30$. ¿Qué número concluye la tercera?
+  en: In a Sugeno system three rules fire to degrees $0{,}2$, $0{,}5$ and $0{,}3$. The first two conclude
+    $50$ and $10$, and the output is $30$. What number does the third conclude?
+casillas:
+- respuesta: 50
+pistas:
+- es: 'Los pesos suman $1$: $10 + 5 + 0{,}3z = 30$.'
+  en: 'The weights add up to $1$: $10 + 5 + 0{,}3z = 30$.'
+explicacion:
+  es: $0{,}3z = 15$, y $z = 50$ ([[sistema-de-sugeno|Sugeno]]).
+  en: $0{,}3z = 15$, and $z = 50$ ([[sistema-de-sugeno|Sugeno]]).

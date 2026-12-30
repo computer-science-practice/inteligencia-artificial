@@ -1,0 +1,35 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- desfuzzificar
+enunciado:
+  es: 'El conjunto final tiene estos grados:
+
+
+    | $x$ | $10$ | $20$ | $30$ | $40$ |
+
+    |---|---|---|---|---|
+
+    | $μ(x)$ | $0{,}2$ | $0{,}5$ | $0{,}5$ | $0$ |
+
+
+    ¿Cuál es su centro de gravedad? Usa dos decimales.'
+  en: 'The final set has these degrees:
+
+
+    | $x$ | $10$ | $20$ | $30$ | $40$ |
+
+    |---|---|---|---|---|
+
+    | $μ(x)$ | $0{,}2$ | $0{,}5$ | $0{,}5$ | $0$ |
+
+
+    What is its centre of gravity? Use two decimals.'
+casillas:
+- respuesta: 22.5
+pistas:
+- es: Multiplica cada valor por su grado, suma y divide entre la suma de los grados.
+  en: Multiply each value by its degree, add up and divide by the sum of the degrees.
+explicacion:
+  es: $\frac{27}{1{,}2} = 22{,}5$ ([[desfuzzificar|centro de gravedad]]).
+  en: $\frac{27}{1{,}2} = 22{,}5$ ([[desfuzzificar|centre of gravity]]).

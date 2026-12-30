@@ -35,7 +35,7 @@ Explicación completa de cada tema de la asignatura.
 
 15. [Probabilidad y redes bayesianas](tema-15/)
 16. [Conjuntos difusos](tema-16/)
-17. Sistemas difusos
+17. [Sistemas difusos](tema-17/)
 
 ## Aprender de los datos
 

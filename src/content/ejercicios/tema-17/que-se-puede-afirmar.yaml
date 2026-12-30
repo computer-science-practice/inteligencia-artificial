@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sistema-difuso
+- desfuzzificar
+enunciado:
+  es: Un sistema de Mamdani controla la intensidad de una lámpara, de $0$ a $100$, con el centro de gravedad.
+    Marca si cada frase es verdadera o falsa.
+  en: A Mamdani system controls the brightness of a lamp, from $0$ to $100$, with the centre of gravity.
+    Mark whether each sentence is true or false.
+opciones:
+- texto:
+    es: F Con las reglas bien puestas, la lámpara puede llegar justo a $100$
+    en: With well-chosen rules, the lamp can reach exactly $100$
+  correcta: true
+  porque:
+    es: El centro cae dentro, no en el borde.
+    en: The centre falls inside, not on the edge.
+- texto:
+    es: V Si dos reglas concluyen lo mismo, solo cuenta la más activada
+    en: If two rules conclude the same, only the one that fires most counts
+  correcta: true
+  porque:
+    es: Por el máximo.
+    en: Because of the maximum.
+- texto:
+    es: F Los grados del conjunto final tienen que sumar $1$
+    en: The degrees of the final set have to add up to $1$
+  correcta: true
+  porque:
+    es: Se divide entre su suma, sea la que sea.
+    en: You divide by their sum, whatever it is.
+- texto:
+    es: V La salida puede ser un valor con grado $0$ en el conjunto final
+    en: The output can be a value with degree $0$ in the final set
+  correcta: true
+  porque:
+    es: Si hay dos figuras separadas.
+    en: If there are two separate figures.
+pistas:
+- es: Piensa en el ejemplo de la columna y en qué se divide.
+  en: Think of the example of the column and what you divide by.
+explicacion:
+  es: Conocer estos límites ayuda a elegir las etiquetas de la salida ([[desfuzzificar|desfuzzificar]]).
+  en: Knowing these limits helps you choose the output labels ([[desfuzzificar|defuzzify]]).

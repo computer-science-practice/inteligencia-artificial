@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- reglas-conjuntivas-y-disyuntivas
+enunciado:
+  es: ¿Qué regla encaja mejor como **conjuntiva**?
+  en: Which rule fits best as **conjunctive**?
+opciones:
+- texto:
+    es: Si llueve, no pases de $90$ kilómetros por hora
+    en: If it rains, do not go above $90$ kilometres per hour
+  correcta: true
+  porque:
+    es: 'Es un límite: si no llueve, no dice nada.'
+    en: 'It is a limit: if it does not rain, it says nothing.'
+- texto:
+    es: Si hay prisa, se puede ir en metro
+    en: If there is a hurry, you can take the underground
+  porque:
+    es: Da una posibilidad.
+    en: It gives a possibility.
+- texto:
+    es: Si es verano, prueba la playa de al lado
+    en: If it is summer, try the beach nearby
+  porque:
+    es: Es una sugerencia.
+    en: It is a suggestion.
+- texto:
+    es: Si hace frío, una buena opción es la sopa
+    en: If it is cold, soup is a good option
+  porque:
+    es: Da un ejemplo.
+    en: It gives an example.
+pistas:
+- es: Busca la que pone una condición que hay que respetar.
+  en: Look for the one that sets a condition that must be respected.
+explicacion:
+  es: Las otras dan ejemplos que se pueden juntar con "o" ([[reglas-conjuntivas-y-disyuntivas|reglas conjuntivas]]).
+  en: The others give examples that can be joined with "or" ([[reglas-conjuntivas-y-disyuntivas|conjunctive
+    rules]]).

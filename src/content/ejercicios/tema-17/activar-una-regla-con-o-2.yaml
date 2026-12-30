@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grado-de-activacion
+enunciado:
+  es: 'Regla: "si $A$ **o** $B$, entonces $C$". $A$ se cumple en grado $0{,}25$ y $B$, en grado $0{,}75$.
+    ¿Cuál es su activación, con el máximo?'
+  en: 'Rule: "if $A$ **or** $B$, then $C$". $A$ holds to degree $0{,}25$ and $B$, to degree $0{,}75$.
+    What is its firing strength, with the maximum?'
+casillas:
+- respuesta: 0.75
+explicacion:
+  es: '$\max(0{,}25; 0{,}75) = 0{,}75$: con "o" basta que se cumpla una ([[grado-de-activacion|activación]]).'
+  en: '$\max(0{,}25; 0{,}75) = 0{,}75$: with "or" it is enough for one to hold ([[grado-de-activacion|firing
+    strength]]).'

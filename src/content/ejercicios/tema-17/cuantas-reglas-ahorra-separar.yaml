@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- tabla-de-reglas
+enunciado:
+  es: 'Un sistema con cuatro entradas de $3$ etiquetas tiene una tabla completa. Se parte en tres bloques
+    de dos entradas: el primero junta dos entradas en un resultado de $3$ etiquetas; el segundo, las otras
+    dos, igual; y el tercero junta los dos resultados. ¿Cuántas reglas se ahorran?'
+  en: 'A system with four inputs of $3$ labels has a complete table. It is split into three blocks of
+    two inputs: the first joins two inputs into a result with $3$ labels; the second, the other two, likewise;
+    and the third joins the two results. How many rules are saved?'
+casillas:
+- respuesta: 54
+pistas:
+- es: Una tabla de cuatro entradas frente a tres tablas de dos.
+  en: One table with four inputs against three tables with two.
+explicacion:
+  es: $3^4 - 3 · 3^2 = 81 - 27 = 54$. A cambio, hay que inventar resultados intermedios con sentido ([[tabla-de-reglas|tabla
+    de reglas]]).
+  en: $3^4 - 3 · 3^2 = 81 - 27 = 54$. In exchange, you have to invent intermediate results that make sense
+    ([[tabla-de-reglas|rule table]]).

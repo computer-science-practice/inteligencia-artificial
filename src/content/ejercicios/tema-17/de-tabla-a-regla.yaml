@@ -1,0 +1,63 @@
+tipo: test
+dificultad: media
+conceptos:
+- tabla-de-reglas
+enunciado:
+  es: 'Esta es la tabla de un sistema de riego:
+
+
+    |  | aire fresco | aire cálido |
+
+    |---|---|---|
+
+    | **tierra seca** | medio | mucho |
+
+    | **tierra húmeda** | poco | medio |
+
+
+    ¿Qué regla **sola** equivale a la casilla de "mucho"?'
+  en: 'This is the table of a watering system:
+
+
+    |  | cool air | warm air |
+
+    |---|---|---|
+
+    | **dry soil** | medium | a lot |
+
+    | **damp soil** | little | medium |
+
+
+    Which **single** rule is equivalent to the "a lot" cell?'
+opciones:
+- texto:
+    es: Si la tierra es seca y el aire, cálido, entonces mucho
+    en: If the soil is dry and the air, warm, then a lot
+  correcta: true
+  porque:
+    es: Fila y columna, con "y".
+    en: Row and column, with "and".
+- texto:
+    es: Si la tierra es seca o el aire, cálido, entonces mucho
+    en: If the soil is dry or the air, warm, then a lot
+  porque:
+    es: Valdría también en otras dos casillas.
+    en: It would also hold in two other cells.
+- texto:
+    es: Si se riega mucho, la tierra es seca y el aire, cálido
+    en: If you water a lot, the soil is dry and the air, warm
+  porque:
+    es: Está al revés.
+    en: It is the wrong way round.
+- texto:
+    es: Si la tierra es seca, entonces mucho
+    en: If the soil is dry, then a lot
+  porque:
+    es: Con aire fresco dice "medio".
+    en: With cool air it says "medium".
+pistas:
+- es: Mira en qué fila y en qué columna está.
+  en: Look at which row and which column it is in.
+explicacion:
+  es: Una casilla es una regla con "y" ([[tabla-de-reglas|tabla de reglas]]).
+  en: A cell is a rule with "and" ([[tabla-de-reglas|rule table]]).

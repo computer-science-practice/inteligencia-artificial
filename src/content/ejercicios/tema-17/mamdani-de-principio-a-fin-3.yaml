@@ -1,0 +1,63 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- sistema-difuso
+- desfuzzificar
+enunciado:
+  es: 'Un sistema decide los minutos de riego. Tierra seca: bajada $(20, 60)$; húmeda: subida $(20, 60)$.
+    Aire fresco: bajada $(15, 35)$; cálido: subida $(15, 35)$.
+
+
+    |  | aire fresco | aire cálido |
+
+    |---|---|---|
+
+    | **tierra seca** | medio | mucho |
+
+    | **tierra húmeda** | poco | medio |
+
+
+    Minutos: poco, bajada $(0, 10)$; medio, triángulo $(0, 10, 20)$; mucho, subida $(10, 20)$. La humedad
+    es 40 y la temperatura, 25. Es de Mamdani, con recortes. ¿Qué grado tienen los puntos $0$, $5$, $10$,
+    $15$ y $20$ en el conjunto final, y cuál es el centro de gravedad con esos cinco puntos?'
+  en: 'A system decides the minutes of watering. Dry soil: fall $(20, 60)$; damp: rise $(20, 60)$. Cool
+    air: fall $(15, 35)$; warm: rise $(15, 35)$.
+
+
+    |  | cool air | warm air |
+
+    |---|---|---|
+
+    | **dry soil** | medium | a lot |
+
+    | **damp soil** | little | medium |
+
+
+    Minutes: little, fall $(0, 10)$; medium, triangle $(0, 10, 20)$; a lot, rise $(10, 20)$. The dampness
+    is 40 and the temperature, 25. It is a Mamdani system, with clipping. What degree do the points $0$,
+    $5$, $10$, $15$ and $20$ have in the final set, and what is the centre of gravity with those five
+    points?'
+columnas:
+- '0'
+- '5'
+- '10'
+- '15'
+- '20'
+- es: centro
+  en: centre
+filas:
+- - ?0,5
+  - ?0,5
+  - ?0,5
+  - ?0,5
+  - ?0,5
+  - ?10
+casillas: num
+pistas:
+- es: Mira primero a qué altura queda cada una de las tres conclusiones; "medio" sale de dos reglas.
+  en: First see at what height each of the three conclusions ends up; "medium" comes from two rules.
+explicacion:
+  es: 'Alturas: poco, $0{,}5$; medio, $0{,}5$; mucho, $0{,}5$. Centro: $\frac{25}{2{,}5} = 10$ ([[desfuzzificar|centro
+    de gravedad]]).'
+  en: 'Heights: little, $0{,}5$; medium, $0{,}5$; a lot, $0{,}5$. Centre: $\frac{25}{2{,}5} = 10$ ([[desfuzzificar|centre
+    of gravity]]).'

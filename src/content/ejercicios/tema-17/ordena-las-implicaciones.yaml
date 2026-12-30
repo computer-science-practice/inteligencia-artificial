@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- reglas-conjuntivas-y-disyuntivas
+enunciado:
+  es: Una regla conjuntiva, $\max(1 - α, μ)$, tiene activación $0{,}75$. ¿Cuál es el grado **más bajo**
+    que puede dar a una salida?
+  en: A conjunctive rule, $\max(1 - α, μ)$, has firing strength $0{,}75$. What is the **lowest** degree
+    it can give to an output?
+casillas:
+- respuesta: 0.25
+pistas:
+- es: Prueba con $μ = 0$.
+  en: Try $μ = 0$.
+explicacion:
+  es: '$\max(0{,}25; 0) = 0{,}25$: como la condición no se cumple del todo, no prohíbe del todo ([[reglas-conjuntivas-y-disyuntivas|reglas
+    conjuntivas]]).'
+  en: '$\max(0{,}25; 0) = 0{,}25$: since the condition does not hold completely, it does not forbid completely
+    ([[reglas-conjuntivas-y-disyuntivas|conjunctive rules]]).'

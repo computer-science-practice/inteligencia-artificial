@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- grado-de-activacion
+enunciado:
+  es: Una regla junta tres condiciones con "y". Se cumplen en grados $0{,}8$, $0{,}5$ y $0{,}9$. ¿Cuál
+    es la activación con la t-norma del **producto**?
+  en: A rule joins three conditions with "and". They hold to degrees $0{,}8$, $0{,}5$ and $0{,}9$. What
+    is the firing strength with the **product** t-norm?
+casillas:
+- respuesta: 0.36
+pistas:
+- es: 'No es el mínimo: hay que multiplicar los tres.'
+  en: 'It is not the minimum: all three must be multiplied.'
+explicacion:
+  es: $0{,}8 · 0{,}5 · 0{,}9 = 0{,}36$; con el mínimo sería $0{,}5$ ([[grado-de-activacion|activación]]).
+  en: $0{,}8 · 0{,}5 · 0{,}9 = 0{,}36$; with the minimum it would be $0{,}5$ ([[grado-de-activacion|firing
+    strength]]).

@@ -1,0 +1,58 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tabla-de-reglas
+enunciado:
+  es: 'Un ventilador tiene esta tabla de reglas. ¿Qué hace si la sala está **templada** y **húmeda**?
+
+
+    |  | seca | húmeda |
+
+    |---|---|---|
+
+    | **fría** | parado | parado |
+
+    | **templada** | despacio | medio |
+
+    | **calurosa** | medio | deprisa |'
+  en: 'A fan has this rule table. What does it do if the room is **mild** and **damp**?
+
+
+    |  | dry | damp |
+
+    |---|---|---|
+
+    | **cold** | stopped | stopped |
+
+    | **mild** | slow | medium |
+
+    | **hot** | medium | fast |'
+opciones:
+- texto:
+    es: Gira despacio
+    en: It turns slowly
+  porque:
+    es: Eso es templada y seca.
+    en: That is when mild and dry.
+- texto:
+    es: Gira a velocidad media
+    en: It turns at medium speed
+  correcta: true
+  porque:
+    es: Fila templada, columna húmeda.
+    en: Mild row, damp column.
+- texto:
+    es: Está parado
+    en: It is stopped
+  porque:
+    es: Eso es con frío.
+    en: That is when cold.
+- texto:
+    es: Gira deprisa
+    en: It turns fast
+  porque:
+    es: Eso es con calor y humedad.
+    en: That is when hot and damp.
+explicacion:
+  es: Cada casilla es una regla con "y" ([[tabla-de-reglas|tabla de reglas]]).
+  en: Each cell is a rule with "and" ([[tabla-de-reglas|rule table]]).

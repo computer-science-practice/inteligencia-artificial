@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- implicacion-y-agregacion
+enunciado:
+  es: Dos reglas de un sistema de Mamdani concluyen "abrir mucho", con activaciones $0{,}4$ y $0{,}6$.
+    ¿A qué altura queda "abrir mucho"?
+  en: Two rules of a Mamdani system conclude "open wide", with firing strengths $0{,}4$ and $0{,}6$. At
+    what height does "open wide" end up?
+casillas:
+- respuesta: 0.6
+explicacion:
+  es: Se juntan con el máximo; no se suman ([[implicacion-y-agregacion|juntar]]).
+  en: They are joined with the maximum; they are not added ([[implicacion-y-agregacion|joining]]).

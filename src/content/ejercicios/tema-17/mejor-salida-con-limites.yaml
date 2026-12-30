@@ -1,0 +1,50 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- reglas-conjuntivas-y-disyuntivas
+enunciado:
+  es: 'Dos límites **conjuntivos**, $\max(1 - α, μ)$, juntados con el mínimo: "ve despacio", con activación
+    $1$, y "ve deprisa", con activación $0{,}7$.
+
+
+    | $x$ | $10$ | $30$ | $50$ |
+
+    |---|---|---|---|
+
+    | despacio | $1$ | $0{,}5$ | $0$ |
+
+    | deprisa | $0$ | $0{,}5$ | $1$ |
+
+
+    ¿Qué grado final tiene cada velocidad?'
+  en: 'Two **conjunctive** limits, $\max(1 - α, μ)$, joined with the minimum: "go slowly", with firing
+    strength $1$, and "go fast", with firing strength $0{,}7$.
+
+
+    | $x$ | $10$ | $30$ | $50$ |
+
+    |---|---|---|---|
+
+    | slowly | $1$ | $0{,}5$ | $0$ |
+
+    | fast | $0$ | $0{,}5$ | $1$ |
+
+
+    What final degree does each speed have?'
+columnas:
+- '10'
+- '30'
+- '50'
+filas:
+- - ?0,3
+  - ?0,5
+  - ?0
+casillas: num
+pistas:
+- es: La primera regla deja su conclusión tal cual. La segunda no baja de $0{,}3$.
+  en: The first rule leaves its conclusion as it is. The second does not go below $0{,}3$.
+explicacion:
+  es: '$\min(1; 0{,}3)$, $\min(0{,}5; 0{,}5)$ y $\min(0; 1)$. Gana la velocidad intermedia, y ninguna
+    llega a $1$: los límites chocan ([[reglas-conjuntivas-y-disyuntivas|reglas conjuntivas]]).'
+  en: '$\min(1; 0{,}3)$, $\min(0{,}5; 0{,}5)$ and $\min(0; 1)$. The intermediate speed wins, and none
+    reaches $1$: the limits clash ([[reglas-conjuntivas-y-disyuntivas|conjunctive rules]]).'

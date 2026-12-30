@@ -1,0 +1,46 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- sistema-de-sugeno
+- fuzzificar
+enunciado:
+  es: 'Un sistema decide los minutos de riego. Tierra seca: bajada $(20, 60)$; húmeda: subida $(20, 60)$.
+    Aire fresco: bajada $(15, 35)$; cálido: subida $(15, 35)$.
+
+
+    |  | aire fresco | aire cálido |
+
+    |---|---|---|
+
+    | **tierra seca** | medio | mucho |
+
+    | **tierra húmeda** | poco | medio |
+
+
+    Es un sistema de Sugeno, con el **mínimo** para "y": poco es $2$; medio, $10$, y mucho, $20$ minutos.
+    La humedad es 40 y la temperatura, 30. ¿Cuántos minutos riega?'
+  en: 'A system decides the minutes of watering. Dry soil: fall $(20, 60)$; damp: rise $(20, 60)$. Cool
+    air: fall $(15, 35)$; warm: rise $(15, 35)$.
+
+
+    |  | cool air | warm air |
+
+    |---|---|---|
+
+    | **dry soil** | medium | a lot |
+
+    | **damp soil** | little | medium |
+
+
+    It is a Sugeno system, with the **minimum** for "and": little is $2$; medium, $10$, and a lot, $20$
+    minutes. The dampness is 40 and the temperature, 30. How many minutes does it water?'
+casillas:
+- respuesta: 12
+pistas:
+- es: Cuatro grados, cuatro activaciones y una media con pesos. No olvides dividir entre la suma.
+  en: Four degrees, four firing strengths and a weighted average. Do not forget to divide by the sum.
+explicacion:
+  es: 'Activaciones, por filas: $0{,}25$, $0{,}5$, $0{,}25$ y $0{,}5$. Salida: $\frac{18}{1{,}5} = 12$
+    ([[sistema-de-sugeno|Sugeno]]).'
+  en: 'Firing strengths, by rows: $0{,}25$, $0{,}5$, $0{,}25$ and $0{,}5$. Output: $\frac{18}{1{,}5} =
+    12$ ([[sistema-de-sugeno|Sugeno]]).'

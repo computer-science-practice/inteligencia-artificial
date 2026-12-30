@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- implicacion-y-agregacion
+enunciado:
+  es: En un sistema de Mamdani, una regla tiene activación $0$. ¿Qué aporta al resultado?
+  en: In a Mamdani system, a rule has firing strength $0$. What does it contribute to the result?
+opciones:
+- texto:
+    es: Su conclusión entera, porque una regla siempre vale
+    en: Its whole conclusion, because a rule always counts
+  porque:
+    es: Solo si la activación es $1$.
+    en: Only if the firing strength is $1$.
+- texto:
+    es: Un $0$ en la salida, que hace que la máquina se pare
+    en: A $0$ in the output, which makes the machine stop
+  porque:
+    es: La salida no es la activación.
+    en: The output is not the firing strength.
+- texto:
+    es: 'Nada: su conclusión recortada vale $0$ en todas partes'
+    en: 'Nothing: its clipped conclusion is $0$ everywhere'
+  correcta: true
+  porque:
+    es: $\min(0, μ) = 0$.
+    en: $\min(0, μ) = 0$.
+- texto:
+    es: La conclusión contraria, porque su condición es falsa
+    en: The opposite conclusion, because its condition is false
+  porque:
+    es: Una regla no dice eso.
+    en: A rule does not say that.
+explicacion:
+  es: Se recorta a altura $0$ ([[implicacion-y-agregacion|recortar]]).
+  en: It is clipped at height $0$ ([[implicacion-y-agregacion|clipping]]).

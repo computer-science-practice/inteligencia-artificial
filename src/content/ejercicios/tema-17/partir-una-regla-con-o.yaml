@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- grado-de-activacion
+- implicacion-y-agregacion
+enunciado:
+  es: 'Una regla "si $A$ **o** $B$, entonces $C$" se cambia por dos: "si $A$, entonces $C$" y "si $B$,
+    entonces $C$". Con mínimo, máximo y recortes, ¿cambia el resultado de un sistema de Mamdani?'
+  en: 'A rule "if $A$ **or** $B$, then $C$" is replaced by two: "if $A$, then $C$" and "if $B$, then $C$".
+    With minimum, maximum and clipping, does the result of a Mamdani system change?'
+opciones:
+- texto:
+    es: 'Sí: con dos reglas, $C$ queda más alta que con una sola'
+    en: 'Yes: with two rules, $C$ ends up higher than with just one'
+  porque:
+    es: No se suman.
+    en: They are not added.
+- texto:
+    es: 'No: el máximo se hace antes o después, y sale lo mismo'
+    en: 'No: the maximum is taken before or after, and it comes out the same'
+  correcta: true
+  porque:
+    es: $\max(\min(a, μ), \min(b, μ)) = \min(\max(a, b), μ)$.
+    en: $\max(\min(a, μ), \min(b, μ)) = \min(\max(a, b), μ)$.
+- texto:
+    es: No, pero solo si $A$ y $B$ se cumplen en el mismo grado
+    en: No, but only if $A$ and $B$ hold to the same degree
+  porque:
+    es: Vale para cualquier grado.
+    en: It holds for any degree.
+- texto:
+    es: 'Sí: con dos reglas, $C$ queda más baja que con una sola'
+    en: 'Yes: with two rules, $C$ ends up lower than with just one'
+  porque:
+    es: El máximo no baja.
+    en: The maximum does not go down.
+pistas:
+- es: Compara, en un punto, $\min(\max(a, b), μ)$ con juntar los dos recortes.
+  en: Compare, at one point, $\min(\max(a, b), μ)$ with joining the two clipped sets.
+explicacion:
+  es: Con Sugeno sí podría cambiar, porque allí se suma ([[grado-de-activacion|activación]]).
+  en: With Sugeno it could change, because there they are added ([[grado-de-activacion|firing strength]]).

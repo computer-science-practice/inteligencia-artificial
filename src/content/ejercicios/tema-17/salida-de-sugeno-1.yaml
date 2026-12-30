@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- sistema-de-sugeno
+enunciado:
+  es: 'En un sistema de Sugeno se activan tres reglas: con $0{,}5$, $0{,}25$ y $0{,}25$. Sus conclusiones
+    son $10$, $20$ y $40$. ¿Cuál es la salida?'
+  en: 'In a Sugeno system three rules fire: with $0{,}5$, $0{,}25$ and $0{,}25$. Their conclusions are
+    $10$, $20$ and $40$. What is the output?'
+casillas:
+- respuesta: 20
+pistas:
+- es: Cada conclusión pesa lo que su activación.
+  en: Each conclusion weighs as much as its firing strength.
+explicacion:
+  es: $\frac{20}{1} = 20$ ([[sistema-de-sugeno|Sugeno]]).
+  en: $\frac{20}{1} = 20$ ([[sistema-de-sugeno|Sugeno]]).

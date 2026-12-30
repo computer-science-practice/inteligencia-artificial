@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desfuzzificar
+- implicacion-y-agregacion
+enunciado:
+  es: Solo se activa una regla, y su conclusión es un triángulo **sin simetría**, $(0, 10, 50)$. ¿En qué
+    caso da el centro de gravedad **siempre lo mismo**, sea cual sea la activación (mayor que $0$)?
+  en: Only one rule fires, and its conclusion is a triangle **without symmetry**, $(0, 10, 50)$. In which
+    case does the centre of gravity give **always the same**, whatever the firing strength (greater than
+    $0$)?
+opciones:
+- texto:
+    es: Al recortar
+    en: When clipping
+  porque:
+    es: 'La forma cambia: el centro se mueve hacia el lado largo.'
+    en: 'The shape changes: the centre moves towards the long side.'
+- texto:
+    es: En ninguno
+    en: In neither
+  porque:
+    es: Mira la fórmula al escalar.
+    en: Look at the formula when scaling.
+- texto:
+    es: En los dos
+    en: In both
+  porque:
+    es: Recortando, no.
+    en: Not when clipping.
+- texto:
+    es: Al escalar
+    en: When scaling
+  correcta: true
+  porque:
+    es: Todos los grados se multiplican por lo mismo, y se simplifica.
+    en: All the degrees are multiplied by the same thing, and it cancels out.
+pistas:
+- es: Escribe $\frac{\sum x · α μ(x)}{\sum α μ(x)}$.
+  en: Write $\frac{\sum x · α μ(x)}{\sum α μ(x)}$.
+explicacion:
+  es: Al escalar, $α$ sale de las dos sumas y se va ([[implicacion-y-agregacion|escalar]]).
+  en: When scaling, $α$ comes out of both sums and disappears ([[implicacion-y-agregacion|scaling]]).

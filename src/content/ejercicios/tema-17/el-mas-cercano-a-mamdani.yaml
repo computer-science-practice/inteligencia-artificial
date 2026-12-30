@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistema-difuso
+- sistema-de-sugeno
+enunciado:
+  es: Un equipo tiene miles de datos de un motor y un procesador muy lento. ¿Qué le conviene?
+  en: A team has thousands of readings from an engine and a very slow processor. What suits it?
+opciones:
+- texto:
+    es: 'Mamdani: no necesita que nadie escriba las reglas'
+    en: 'Mamdani: it needs nobody to write the rules'
+  porque:
+    es: Sí lo necesita.
+    en: It does.
+- texto:
+    es: 'Mamdani: su centro de gravedad se calcula sin sumar'
+    en: 'Mamdani: its centre of gravity is worked out without adding'
+  porque:
+    es: Es la parte más lenta.
+    en: It is the slowest part.
+- texto:
+    es: 'Sugeno: sus conclusiones se leen como palabras'
+    en: 'Sugeno: its conclusions read like words'
+  porque:
+    es: Son números.
+    en: They are numbers.
+- texto:
+    es: 'Sugeno: pocas cuentas y números fáciles de ajustar'
+    en: 'Sugeno: few calculations and numbers that are easy to adjust'
+  correcta: true
+  porque:
+    es: No hay que recortar ni integrar.
+    en: No clipping or summing along the axis.
+pistas:
+- es: Compara qué hay que hacer después de activar las reglas.
+  en: Compare what has to be done after firing the rules.
+explicacion:
+  es: Mamdani es más fácil de leer; Sugeno, más rápido ([[sistema-de-sugeno|Sugeno]]).
+  en: Mamdani is easier to read; Sugeno, faster ([[sistema-de-sugeno|Sugeno]]).

@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- grado-de-activacion
+- sistema-de-sugeno
+enunciado:
+  es: 'Un sistema de Sugeno tiene dos reglas: "si $A$ y $B$, entonces $0$" y "si $C$, entonces $100$".
+    Los grados son $A$, $0{,}5$; $B$, $0{,}5$; $C$, $0{,}5$. ¿Qué salida da con el **mínimo** para "y"?
+    ¿Y con el **producto**? Usa un decimal.'
+  en: 'A Sugeno system has two rules: "if $A$ and $B$, then $0$" and "if $C$, then $100$". The degrees
+    are $A$, $0{,}5$; $B$, $0{,}5$; $C$, $0{,}5$. What output does it give with the **minimum** for "and"?
+    And with the **product**? Use one decimal.'
+casillas:
+- nombre:
+    es: mínimo
+    en: minimum
+  respuesta: 50
+- nombre:
+    es: producto
+    en: product
+  respuesta: 66.66666667
+pistas:
+- es: Con el producto, la primera regla baja a $0{,}25$.
+  en: With the product, the first rule drops to $0{,}25$.
+explicacion:
+  es: '$\frac{50}{1} = 50$ y $\frac{50}{0{,}75} ≈ 66{,}7$: el producto castiga las reglas con más condiciones
+    ([[grado-de-activacion|activación]]).'
+  en: '$\frac{50}{1} = 50$ and $\frac{50}{0{,}75} ≈ 66{,}7$: the product penalises rules with more conditions
+    ([[grado-de-activacion|firing strength]]).'

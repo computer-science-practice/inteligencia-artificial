@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tabla-de-reglas
+- grado-de-activacion
+enunciado:
+  es: 'Una tabla dice "parar" en las cuatro casillas de la fila "humo: mucho". ¿Qué regla las sustituye
+    **siempre con el mismo resultado**, con mínimo y máximo, si las etiquetas de la otra entrada **no**
+    forman una partición difusa?'
+  en: 'A table says "stop" in the four cells of the row "smoke: a lot". Which rule replaces them **always
+    with the same result**, with minimum and maximum, if the labels of the other input do **not** form
+    a fuzzy partition?'
+opciones:
+- texto:
+    es: '"Si hay mucho humo, para", con la activación del humo'
+    en: '"If there is a lot of smoke, stop", with the strength of the smoke'
+  porque:
+    es: Vale $h$, que puede ser mayor.
+    en: It gives $h$, which can be larger.
+- texto:
+    es: 'Ninguna: "si hay mucho humo, para" puede activarse más'
+    en: 'None: "if there is a lot of smoke, stop" may fire more'
+  correcta: true
+  porque:
+    es: Las cuatro valen $\min(h, \max)$, y ese máximo puede ser menor que $1$.
+    en: The four give $\min(h, \max)$, and that maximum can be less than $1$.
+- texto:
+    es: '"Si hay mucho humo o la otra entrada es alta, para"'
+    en: '"If there is a lot of smoke or the other input is high, stop"'
+  porque:
+    es: Se activaría sin humo.
+    en: It would fire without smoke.
+- texto:
+    es: '"Si no hay mucho humo, no pares", que dice lo mismo'
+    en: '"If there is not a lot of smoke, do not stop", which says the same'
+  porque:
+    es: No es lo mismo ni con lógica nítida.
+    en: It is not the same even in crisp logic.
+pistas:
+- es: Prueba con humo $0{,}8$ y la otra entrada con grados $0{,}5$, $0{,}5$, $0$ y $0$.
+  en: Try smoke $0{,}8$ and the other input with degrees $0{,}5$, $0{,}5$, $0$ and $0$.
+explicacion:
+  es: 'Sale $0{,}5$ con cuatro reglas y $0{,}8$ con una. Aun así, la regla corta suele ser mejor: dice
+    lo que se quería decir ([[tabla-de-reglas|tabla de reglas]]).'
+  en: 'It gives $0{,}5$ with four rules and $0{,}8$ with one. Even so, the short rule is usually better:
+    it says what was meant ([[tabla-de-reglas|rule table]]).'

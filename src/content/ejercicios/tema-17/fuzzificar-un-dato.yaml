@@ -1,0 +1,21 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- fuzzificar
+enunciado:
+  es: 'Luz de una sala: poca, una bajada $(100, 300)$; mucha, una subida $(100, 300)$. Hoy es $250$. ¿Qué
+    grado tiene cada etiqueta?'
+  en: 'Light in a room: little, a fall $(100, 300)$; a lot, a rise $(100, 300)$. Today it is $250$. What
+    degree does each label have?'
+columnas:
+- es: poca
+  en: little
+- es: mucha
+  en: a lot
+filas:
+- - ?0,25
+  - ?0,75
+casillas: num
+explicacion:
+  es: $\frac{300 - 250}{200} = 0{,}25$ y $\frac{250 - 100}{200} = 0{,}75$ ([[fuzzificar|fuzzificar]]).
+  en: $\frac{300 - 250}{200} = 0{,}25$ and $\frac{250 - 100}{200} = 0{,}75$ ([[fuzzificar|fuzzify]]).

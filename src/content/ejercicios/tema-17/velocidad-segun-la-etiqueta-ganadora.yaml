@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- implicacion-y-agregacion
+enunciado:
+  es: Tras juntar las reglas quedan "frío" a $0{,}2$, "templado" a $0{,}7$ y "caliente" a $0{,}1$. ¿Qué
+    dice el resultado?
+  en: After joining the rules you have "cold" at $0{,}2$, "warm" at $0{,}7$ and "hot" at $0{,}1$. What
+    does the result say?
+opciones:
+- texto:
+    es: Sobre todo templado, con algo de los otros
+    en: Mostly warm, with a bit of the others
+  correcta: true
+  porque:
+    es: El número final tendrá en cuenta los tres.
+    en: The final number will take all three into account.
+- texto:
+    es: Hay un $70 \%$ de probabilidad de templado
+    en: There is a $70 \%$ probability of warm
+  porque:
+    es: Son grados.
+    en: They are degrees.
+- texto:
+    es: Que falta una regla, porque no suman $1$
+    en: That a rule is missing, because they do not add up to $1$
+  porque:
+    es: Suman $1$, y tampoco haría falta.
+    en: They do, and it would not be needed anyway.
+- texto:
+    es: Exactamente templado, y se olvidan los otros
+    en: Exactly warm, and the others are forgotten
+  porque:
+    es: Siguen en la figura.
+    en: They are still in the figure.
+explicacion:
+  es: El conjunto final guarda las tres conclusiones ([[implicacion-y-agregacion|juntar]]).
+  en: The final set keeps all three conclusions ([[implicacion-y-agregacion|joining]]).

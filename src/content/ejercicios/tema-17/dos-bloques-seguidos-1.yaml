@@ -1,0 +1,51 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- grado-de-activacion
+- implicacion-y-agregacion
+enunciado:
+  es: 'Un sistema tiene dos bloques: los grados que salen del primero entran directamente en el segundo.
+
+
+    Bloque 1: "si $A$ y $B$, riesgo alto"; "si no $A$ o no $B$, riesgo bajo".
+
+
+    Bloque 2: "si riesgo alto y $C$, para"; "si riesgo bajo, sigue"; "si no $C$, sigue".
+
+
+    Los grados son $A$, $0{,}7$; $B$, $0{,}4$; $C$, $0{,}6$. Usa mínimo, máximo y $1 - a$. ¿Qué grados
+    salen?'
+  en: 'A system has two blocks: the degrees that come out of the first go directly into the second.
+
+
+    Block 1: "if $A$ and $B$, high risk"; "if not $A$ or not $B$, low risk".
+
+
+    Block 2: "if high risk and $C$, stop"; "if low risk, go on"; "if not $C$, go on".
+
+
+    The degrees are $A$, $0{,}7$; $B$, $0{,}4$; $C$, $0{,}6$. Use minimum, maximum and $1 - a$. What degrees
+    come out?'
+columnas:
+- es: riesgo alto
+  en: high risk
+- es: riesgo bajo
+  en: low risk
+- es: para
+  en: stop
+- es: sigue
+  en: go on
+filas:
+- - ?0,4
+  - ?0,6
+  - ?0,4
+  - ?0,6
+casillas: num
+pistas:
+- es: Resuelve entero el bloque 1. En el 2, dos reglas concluyen "sigue".
+  en: Solve block 1 completely. In block 2, two rules conclude "go on".
+explicacion:
+  es: 'Alto: $\min$; bajo: $\max(0{,}3; 0{,}6)$. Para: $\min(0{,}4; 0{,}6)$. Sigue: $\max(0{,}6; 0{,}4)$
+    ([[grado-de-activacion|activación]]).'
+  en: 'High: $\min$; low: $\max(0{,}3; 0{,}6)$. Stop: $\min(0{,}4; 0{,}6)$. Go on: $\max(0{,}6; 0{,}4)$
+    ([[grado-de-activacion|firing strength]]).'

@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- sistema-de-sugeno
+enunciado:
+  es: En un sistema de Sugeno solo se activa una regla, en grado $0{,}4$, y su conclusión es $70$. ¿Cuál
+    es la salida?
+  en: In a Sugeno system only one rule fires, to degree $0{,}4$, and its conclusion is $70$. What is the
+    output?
+casillas:
+- respuesta: 70
+explicacion:
+  es: '$\frac{0{,}4 · 70}{0{,}4} = 70$: si está sola, el peso no importa ([[sistema-de-sugeno|Sugeno]]).'
+  en: '$\frac{0{,}4 · 70}{0{,}4} = 70$: if it is alone, the weight does not matter ([[sistema-de-sugeno|Sugeno]]).'

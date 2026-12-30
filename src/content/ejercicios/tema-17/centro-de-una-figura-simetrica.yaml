@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- desfuzzificar
+- implicacion-y-agregacion
+enunciado:
+  es: Solo se activa una regla, con $0{,}3$, y su conclusión es el trapecio $(20, 30, 50, 60)$. ¿Cuál
+    es el centro de gravedad del recorte?
+  en: Only one rule fires, with $0{,}3$, and its conclusion is the trapezium $(20, 30, 50, 60)$. What
+    is the centre of gravity of the clipped set?
+casillas:
+- respuesta: 40
+pistas:
+- es: ¿Es simétrica la figura?
+  en: Is the figure symmetrical?
+explicacion:
+  es: 'Es simétrica alrededor de $40$: no hace falta calcular nada, y con cualquier otra activación saldría
+    lo mismo ([[desfuzzificar|centro de gravedad]]).'
+  en: 'It is symmetrical around $40$: there is nothing to calculate, and any other firing strength would
+    give the same ([[desfuzzificar|centre of gravity]]).'

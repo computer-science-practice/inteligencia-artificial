@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grado-de-activacion
+enunciado:
+  es: 'Regla: "si $A$ **o** $B$, entonces $C$". $A$ se cumple en grado $0{,}4$ y $B$, en grado $0{,}1$.
+    ¿Cuál es su activación, con el máximo?'
+  en: 'Rule: "if $A$ **or** $B$, then $C$". $A$ holds to degree $0{,}4$ and $B$, to degree $0{,}1$. What
+    is its firing strength, with the maximum?'
+casillas:
+- respuesta: 0.4
+explicacion:
+  es: '$\max(0{,}4; 0{,}1) = 0{,}4$: con "o" basta que se cumpla una ([[grado-de-activacion|activación]]).'
+  en: '$\max(0{,}4; 0{,}1) = 0{,}4$: with "or" it is enough for one to hold ([[grado-de-activacion|firing
+    strength]]).'

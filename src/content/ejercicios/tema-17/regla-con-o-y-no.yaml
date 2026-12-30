@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- grado-de-activacion
+enunciado:
+  es: 'Regla: "si la leche está caliente **o** **no** queda tiempo, apaga el fuego". La leche está caliente
+    en grado $0{,}3$ y queda tiempo en grado $0{,}45$. ¿Cuál es la activación, con máximo y $1 - a$?'
+  en: 'Rule: "if the milk is hot **or** there is **no** time left, turn off the heat". The milk is hot
+    to degree $0{,}3$ and there is time left to degree $0{,}45$. What is the firing strength, with maximum
+    and $1 - a$?'
+casillas:
+- respuesta: 0.55
+pistas:
+- es: Primero, el grado de "no queda tiempo".
+  en: First, the degree of "there is no time left".
+explicacion:
+  es: $\max(0{,}3; 1 - 0{,}45) = 0{,}55$ ([[grado-de-activacion|activación]]).
+  en: $\max(0{,}3; 1 - 0{,}45) = 0{,}55$ ([[grado-de-activacion|firing strength]]).

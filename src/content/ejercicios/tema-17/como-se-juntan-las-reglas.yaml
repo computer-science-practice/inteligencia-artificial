@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reglas-conjuntivas-y-disyuntivas
+enunciado:
+  es: En un sistema de reglas **conjuntivas**, ¿cómo se juntan sus resultados?
+  en: In a system of **conjunctive** rules, how are their results joined?
+opciones:
+- texto:
+    es: Con la media
+    en: With the average
+  porque:
+    es: No es ni "y" ni "o".
+    en: It is neither "and" nor "or".
+- texto:
+    es: Con el máximo
+    en: With the maximum
+  porque:
+    es: Es para las disyuntivas.
+    en: That is for disjunctive ones.
+- texto:
+    es: Con la suma
+    en: With the sum
+  porque:
+    es: Podría pasar de $1$.
+    en: It could go over $1$.
+- texto:
+    es: Con el mínimo
+    en: With the minimum
+  correcta: true
+  porque:
+    es: Hay que respetarlas todas.
+    en: All of them must be respected.
+explicacion:
+  es: Se juntan con "y" ([[reglas-conjuntivas-y-disyuntivas|reglas conjuntivas]]).
+  en: They are joined with "and" ([[reglas-conjuntivas-y-disyuntivas|conjunctive rules]]).

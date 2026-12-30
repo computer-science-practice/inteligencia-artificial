@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-difuso
+enunciado:
+  es: En un sistema de Mamdani, ¿qué se hace justo **después** de activar las reglas?
+  en: In a Mamdani system, what is done right **after** firing the rules?
+opciones:
+- texto:
+    es: Elegir el número de salida
+    en: Choosing the output number
+  porque:
+    es: Es lo último.
+    en: That comes last.
+- texto:
+    es: Escribir la tabla de reglas
+    en: Writing the rule table
+  porque:
+    es: Eso ya está hecho.
+    en: That is already done.
+- texto:
+    es: Medir los grados de entrada
+    en: Measuring the input degrees
+  porque:
+    es: Es lo primero.
+    en: That comes first.
+- texto:
+    es: Recortar cada conclusión
+    en: Clipping each conclusion
+  correcta: true
+  porque:
+    es: A la altura de la activación.
+    en: At the height of the firing strength.
+explicacion:
+  es: Medir, activar, aplicar, juntar y elegir un número ([[sistema-difuso|sistema difuso]]).
+  en: Measure, fire, apply, join and choose a number ([[sistema-difuso|fuzzy system]]).

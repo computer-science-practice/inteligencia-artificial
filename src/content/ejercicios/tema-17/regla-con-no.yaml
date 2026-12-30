@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grado-de-activacion
+enunciado:
+  es: 'Regla: "si **no** hay prisa, camina". Hay prisa en grado $0{,}35$. ¿Cuál es la activación?'
+  en: 'Rule: "if there is **no** hurry, walk". There is a hurry to degree $0{,}35$. What is the firing
+    strength?'
+casillas:
+- respuesta: 0.65
+explicacion:
+  es: $1 - 0{,}35 = 0{,}65$ ([[grado-de-activacion|activación]]).
+  en: $1 - 0{,}35 = 0{,}65$ ([[grado-de-activacion|firing strength]]).

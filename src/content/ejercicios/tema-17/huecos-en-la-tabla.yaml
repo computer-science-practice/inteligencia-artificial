@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- tabla-de-reglas
+enunciado:
+  es: Un sistema tiene tres entradas, con $3$, $3$ y $4$ etiquetas, y todas las reglas llevan las tres
+    unidas con "y". Hay $30$ reglas distintas escritas. ¿Cuántos casos quedan sin regla?
+  en: A system has three inputs, with $3$, $3$ and $4$ labels, and every rule has all three joined with
+    "and". There are $30$ different rules written. How many cases are left without a rule?
+casillas:
+- respuesta: 6
+pistas:
+- es: Calcula cuántas harían falta.
+  en: Work out how many would be needed.
+explicacion:
+  es: $3 · 3 · 4 - 30 = 6$ ([[tabla-de-reglas|tabla de reglas]]).
+  en: $3 · 3 · 4 - 30 = 6$ ([[tabla-de-reglas|rule table]]).

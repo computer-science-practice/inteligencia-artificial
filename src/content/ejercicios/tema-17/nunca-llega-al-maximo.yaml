@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- desfuzzificar
+enunciado:
+  es: La potencia de un horno va de $0$ a $100$. "Máxima" es una subida $(60, 100)$. Aunque la regla se
+    active del todo, el horno no llega a $100$. ¿Por qué?
+  en: The power of an oven goes from $0$ to $100$. "Maximum" is a rise $(60, 100)$. Even if the rule fires
+    fully, the oven does not reach $100$. Why?
+opciones:
+- texto:
+    es: El recorte a altura $1$ quita la punta de la figura
+    en: Clipping at height $1$ removes the tip of the figure
+  porque:
+    es: A altura $1$ no quita nada.
+    en: At height $1$ it removes nothing.
+- texto:
+    es: El mínimo baja siempre un poco la activación
+    en: The minimum always lowers the firing strength a little
+  porque:
+    es: Aquí es $1$.
+    en: Here it is $1$.
+- texto:
+    es: Una partición difusa no puede valer $1$ en un extremo
+    en: A fuzzy partition cannot be $1$ at an end
+  porque:
+    es: Sí puede.
+    en: It can.
+- texto:
+    es: El centro de gravedad cae dentro de la figura, no en su borde
+    en: The centre of gravity falls inside the figure, not on its edge
+  correcta: true
+  porque:
+    es: Hay figura a la izquierda de $100$, pero no a la derecha.
+    en: There is figure to the left of $100$, but not to the right.
+pistas:
+- es: Dibuja la figura y busca dónde se mantendría en equilibrio.
+  en: Draw the figure and find where it would balance.
+explicacion:
+  es: Sería unos $87$. Con la media de los máximos sí llegaría ([[desfuzzificar|desfuzzificar]]).
+  en: It would be about $87$. With the mean of the maxima it would reach it ([[desfuzzificar|defuzzify]]).

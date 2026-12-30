@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- sistema-de-sugeno
+enunciado:
+  es: Un sistema de Sugeno tiene dos reglas, con conclusiones $20$ y $80$. La primera se activa en grado
+    $0{,}6$ y la salida es $40$. ¿En qué grado se activa la segunda?
+  en: A Sugeno system has two rules, with conclusions $20$ and $80$. The first fires to degree $0{,}6$
+    and the output is $40$. To what degree does the second fire?
+casillas:
+- respuesta: 0.3
+pistas:
+- es: Llama $α$ al grado que falta y despeja en $\frac{0{,}6 · 20 + 80α}{0{,}6 + α} = 40$.
+  en: Call the missing degree $α$ and solve $\frac{0{,}6 · 20 + 80α}{0{,}6 + α} = 40$.
+explicacion:
+  es: $12 + 80α = 24 + 40α$, así que $α = 0{,}3$ ([[sistema-de-sugeno|Sugeno]]).
+  en: $12 + 80α = 24 + 40α$, so $α = 0{,}3$ ([[sistema-de-sugeno|Sugeno]]).

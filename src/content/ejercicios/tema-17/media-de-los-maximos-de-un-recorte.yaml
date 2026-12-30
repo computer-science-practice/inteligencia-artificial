@@ -1,0 +1,67 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- desfuzzificar
+- implicacion-y-agregacion
+enunciado:
+  es: Solo se activa una regla, en grado $0{,}5$. Su conclusión es el triángulo $(10, 30, 70)$. ¿Entre
+    qué valores está la zona más alta del recorte y cuál es la media de los máximos?
+  en: Only one rule fires, to degree $0{,}5$. Its conclusion is the triangle $(10, 30, 70)$. Between which
+    values is the highest zone of the clipped set and what is the mean of the maxima?
+figura:
+  grafica:
+    descripcion:
+      es: El triángulo de 10 a 70 con punta en 30 y su recorte a altura 0,5.
+      en: The triangle from 10 to 70 with its tip at 30 and its clipped version at height 0.5.
+    x:
+    - 0
+    - 80
+    y:
+    - 0
+    - 1.15
+    curvas:
+    - f: 0.5 * (abs((x - 10) / 20) - abs((x - 10) / 20 - 1) + 1) - 0.5 * (abs((x - 30) / 40) - abs((x
+        - 30) / 40 - 1) + 1)
+      color: 0
+      etiqueta:
+        es: conclusión
+        en: conclusion
+      discontinua: true
+    - f: 0.25 * (abs((x - 10) / 10) - abs((x - 10) / 10 - 1) + 1) - 0.25 * (abs((x - 50) / 20) - abs((x
+        - 50) / 20 - 1) + 1)
+      color: 1
+      etiqueta:
+        es: recortada
+        en: clipped
+    paso:
+    - 10
+    - 0.25
+    marcas:
+    - 1
+    - 2
+    alto: 150
+    ejes:
+    - x
+    - es: grado
+      en: degree
+casillas:
+- nombre:
+    es: desde
+    en: from
+  respuesta: 20
+- nombre:
+    es: hasta
+    en: to
+  respuesta: 50
+- nombre:
+    es: media
+    en: mean
+  respuesta: 35
+pistas:
+- es: Busca dónde vale $0{,}5$ el triángulo en cada lado.
+  en: Find where the triangle is $0{,}5$ on each side.
+explicacion:
+  es: 'Es el corte de nivel $0{,}5$: de $20$ a $50$, con centro en $35$. No coincide con la punta, $30$
+    ([[desfuzzificar|desfuzzificar]]).'
+  en: 'It is the cut at level $0{,}5$: from $20$ to $50$, with centre at $35$. It is not the same as the
+    tip, $30$ ([[desfuzzificar|defuzzify]]).'

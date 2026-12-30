@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- implicacion-y-agregacion
+enunciado:
+  es: Una regla tiene activación $0{,}5$. En el punto $x = 7$, su conclusión tiene grado $0{,}8$. ¿Qué
+    grado queda ahí al **recortarla**?
+  en: A rule has firing strength $0{,}5$. At the point $x = 7$, its conclusion has degree $0{,}8$. What
+    degree is left there after **clipping** it?
+casillas:
+- respuesta: 0.5
+explicacion:
+  es: $\min(0{,}5; 0{,}8) = 0{,}5$ ([[implicacion-y-agregacion|recortar]]).
+  en: $\min(0{,}5; 0{,}8) = 0{,}5$ ([[implicacion-y-agregacion|clipping]]).

@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- grado-de-activacion
+- fuzzificar
+enunciado:
+  es: Dos entradas con particiones difusas y tabla completa, con "y" de **producto**. En la primera, los
+    grados son $0{,}3$ y $0{,}7$; en la segunda, $0{,}4$ y $0{,}6$. ¿Cuánto suman las cuatro activaciones?
+  en: Two inputs with fuzzy partitions and a complete table, with **product** "and". In the first, the
+    degrees are $0{,}3$ and $0{,}7$; in the second, $0{,}4$ and $0{,}6$. What do the four firing strengths
+    add up to?
+casillas:
+- respuesta: 1
+pistas:
+- es: Calcula las cuatro, o saca factor común.
+  en: Work out all four, or take out a common factor.
+explicacion:
+  es: $0{,}12 + 0{,}18 + 0{,}28 + 0{,}42 = 1$. En Sugeno, así no hace falta dividir ([[grado-de-activacion|activación]]).
+  en: $0{,}12 + 0{,}18 + 0{,}28 + 0{,}42 = 1$. In Sugeno, that way there is no need to divide ([[grado-de-activacion|firing
+    strength]]).

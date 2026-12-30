@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grado-de-activacion
+enunciado:
+  es: 'Regla: "si $A$ **y** $B$, entonces $C$". $A$ se cumple en grado $0{,}6$ y $B$, en grado $0{,}8$.
+    ¿Cuál es su activación, con el mínimo?'
+  en: 'Rule: "if $A$ **and** $B$, then $C$". $A$ holds to degree $0{,}6$ and $B$, to degree $0{,}8$. What
+    is its firing strength, with the minimum?'
+casillas:
+- respuesta: 0.6
+explicacion:
+  es: $\min(0{,}6; 0{,}8) = 0{,}6$ ([[grado-de-activacion|activación]]).
+  en: $\min(0{,}6; 0{,}8) = 0{,}6$ ([[grado-de-activacion|firing strength]]).

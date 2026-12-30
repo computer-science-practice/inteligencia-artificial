@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fuzzificar
+enunciado:
+  es: El termómetro marca $24$ grados. ¿Qué es **fuzzificar** ese dato?
+  en: The thermometer reads $24$ degrees. What does **fuzzifying** that value mean?
+opciones:
+- texto:
+    es: Calcular la probabilidad de que siga en $24$
+    en: Working out the probability that it stays at $24$
+  porque:
+    es: Un grado no es una probabilidad.
+    en: A degree is not a probability.
+- texto:
+    es: Ver en qué grado es templado y en cuál es caluroso
+    en: Seeing to what degree it is mild and to what degree it is hot
+  correcta: true
+  porque:
+    es: Un grado por etiqueta.
+    en: One degree per label.
+- texto:
+    es: Redondearlo a la decena más cercana, que son $20$
+    en: Rounding it to the nearest ten, which is $20$
+  porque:
+    es: No quita precisión.
+    en: It does not remove precision.
+- texto:
+    es: Dividirlo entre el valor máximo del termómetro
+    en: Dividing it by the maximum value of the thermometer
+  porque:
+    es: Eso solo cambia la escala.
+    en: That only changes the scale.
+explicacion:
+  es: Se pasa de un número a los grados de las etiquetas ([[fuzzificar|fuzzificar]]).
+  en: You go from a number to the degrees of the labels ([[fuzzificar|fuzzify]]).

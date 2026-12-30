@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistema-de-sugeno
+- tabla-de-reglas
+enunciado:
+  es: Con unas entradas concretas, ninguna regla de un sistema de Sugeno se activa. ¿Qué pasa al calcular
+    la salida?
+  en: With certain inputs, no rule of a Sugeno system fires. What happens when working out the output?
+opciones:
+- texto:
+    es: Sale la media de todas las conclusiones, sin pesos
+    en: It gives the average of all the conclusions, without weights
+  porque:
+    es: La fórmula no hace eso.
+    en: The formula does not do that.
+- texto:
+    es: Sale la conclusión de la regla que esté más cerca
+    en: It gives the conclusion of the closest rule
+  porque:
+    es: La fórmula no sabe cuál es.
+    en: The formula does not know which one it is.
+- texto:
+    es: 'Hay que dividir entre $0$: falta una regla para ese caso'
+    en: 'You have to divide by $0$: a rule is missing for that case'
+  correcta: true
+  porque:
+    es: La suma de activaciones es $0$.
+    en: The sum of firing strengths is $0$.
+- texto:
+    es: Sale $0$, que quiere decir que el aparato se para
+    en: It gives $0$, which means that the device stops
+  porque:
+    es: $\frac{0}{0}$ no es $0$.
+    en: $\frac{0}{0}$ is not $0$.
+pistas:
+- es: Escribe la fórmula con todas las activaciones a $0$.
+  en: Write the formula with all firing strengths at $0$.
+explicacion:
+  es: Por eso se cubren todos los casos con reglas ([[tabla-de-reglas|tabla de reglas]]).
+  en: That is why all cases are covered with rules ([[tabla-de-reglas|rule table]]).

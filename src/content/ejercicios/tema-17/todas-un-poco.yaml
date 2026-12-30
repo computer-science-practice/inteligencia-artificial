@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-difuso
+enunciado:
+  es: ¿Qué cambia respecto a un sistema de reglas nítidas?
+  en: What changes compared with a system of crisp rules?
+opciones:
+- texto:
+    es: La salida es una probabilidad y no una orden
+    en: The output is a probability and not an order
+  porque:
+    es: Es un valor para el aparato.
+    en: It is a value for the device.
+- texto:
+    es: Ya no hacen falta números en ninguna parte del sistema
+    en: Numbers are no longer needed anywhere in the system
+  porque:
+    es: Las etiquetas los llevan.
+    en: The labels have them.
+- texto:
+    es: Las reglas se escriben solas a partir de los datos
+    en: The rules are written by themselves from the data
+  porque:
+    es: Las escribe una persona.
+    en: A person writes them.
+- texto:
+    es: Varias reglas se cumplen a la vez, cada una en su grado
+    en: Several rules hold at once, each to its degree
+  correcta: true
+  porque:
+    es: Y la salida cambia poco a poco.
+    en: And the output changes little by little.
+explicacion:
+  es: Pasar de una regla a otra no da saltos ([[sistema-difuso|sistema difuso]]).
+  en: Going from one rule to another makes no jumps ([[sistema-difuso|fuzzy system]]).

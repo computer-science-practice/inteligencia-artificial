@@ -35,7 +35,7 @@ A condensed version of each topic, for revision.
 
 15. [Probability and Bayesian networks](tema-15/)
 16. [Fuzzy sets](tema-16/)
-17. Fuzzy systems
+17. [Fuzzy systems](tema-17/)
 
 ## Learning from data
 

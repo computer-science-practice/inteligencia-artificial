@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- desfuzzificar
+enunciado:
+  es: El conjunto final tiene su zona más alta entre $30$ y $50$. ¿Qué da la **media de los máximos**?
+  en: The final set has its highest zone between $30$ and $50$. What does the **mean of the maxima** give?
+casillas:
+- respuesta: 40
+explicacion:
+  es: El centro de esa zona ([[desfuzzificar|desfuzzificar]]).
+  en: The centre of that zone ([[desfuzzificar|defuzzify]]).

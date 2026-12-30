@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- tabla-de-reglas
+enunciado:
+  es: Una tabla completa tiene dos entradas de $4$ etiquetas. Se añade **una** etiqueta a cada entrada.
+    ¿Cuántas reglas **nuevas** hay que escribir?
+  en: A complete table has two inputs with $4$ labels. **One** label is added to each input. How many
+    **new** rules have to be written?
+casillas:
+- respuesta: 9
+pistas:
+- es: Compara el tamaño de las dos tablas.
+  en: Compare the size of the two tables.
+explicacion:
+  es: '$25 - 16 = 9$: una fila, una columna y la esquina ([[tabla-de-reglas|tabla de reglas]]).'
+  en: '$25 - 16 = 9$: a row, a column and the corner ([[tabla-de-reglas|rule table]]).'

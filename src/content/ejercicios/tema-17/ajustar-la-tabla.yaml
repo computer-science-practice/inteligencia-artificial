@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tabla-de-reglas
+- sistema-difuso
+enunciado:
+  es: 'Una persiana automática baja demasiado cuando hay **mucho sol y hace frío**: la gente quiere que
+    entre el calor. Con calor va bien. ¿Qué cambias?'
+  en: 'An automatic blind goes down too much when there is **a lot of sun and it is cold**: people want
+    the warmth to come in. When it is hot it works well. What do you change?'
+opciones:
+- texto:
+    es: La etiqueta "bajada" de la salida, para que sea menor
+    en: The output label "down", so that it is smaller
+  porque:
+    es: Cambiaría en todos los casos.
+    en: It would change in every case.
+- texto:
+    es: La etiqueta "mucho sol", para que se cumpla menos
+    en: The label "a lot of sun", so that it holds less
+  porque:
+    es: También cambiaría cuando hace calor.
+    en: It would also change when it is hot.
+- texto:
+    es: El "y" de la tabla, para usar el producto y no el mínimo
+    en: The "and" of the table, to use the product and not the minimum
+  porque:
+    es: Afecta a todas las reglas.
+    en: It affects every rule.
+- texto:
+    es: La conclusión de la casilla "mucho sol y frío"
+    en: The conclusion of the cell "a lot of sun and cold"
+  correcta: true
+  porque:
+    es: Solo toca el caso que va mal.
+    en: It only touches the case that goes wrong.
+pistas:
+- es: Busca el cambio que no afecta a lo que ya funciona.
+  en: Look for the change that does not affect what already works.
+explicacion:
+  es: 'Una casilla es un caso: es lo bueno de tener las reglas a la vista ([[tabla-de-reglas|tabla de
+    reglas]]).'
+  en: 'A cell is a case: that is the good thing about having the rules in sight ([[tabla-de-reglas|rule
+    table]]).'

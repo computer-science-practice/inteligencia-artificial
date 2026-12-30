@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- implicacion-y-agregacion
+- sistema-de-sugeno
+enunciado:
+  es: Por error, una regla está escrita **dos veces**. ¿En qué sistema cambia la salida?
+  en: By mistake, a rule is written **twice**. In which system does the output change?
+opciones:
+- texto:
+    es: En ninguno, porque una copia no aporta información
+    en: In neither, because a copy gives no information
+  porque:
+    es: La fórmula de Sugeno no lo sabe.
+    en: Sugeno's formula does not know that.
+- texto:
+    es: En el de Mamdani puede cambiar; en el de Sugeno, no
+    en: In Mamdani's it can change; in Sugeno's, it does not
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+- texto:
+    es: En el de Sugeno puede cambiar; en el de Mamdani, no
+    en: In Sugeno's it can change; in Mamdani's, it does not
+  correcta: true
+  porque:
+    es: El máximo de dos iguales es el mismo; en la suma cuenta doble.
+    en: The maximum of two equal ones is the same; in the sum it counts double.
+- texto:
+    es: En los dos, porque la conclusión pesa el doble
+    en: In both, because the conclusion weighs twice as much
+  porque:
+    es: Con el máximo no se suma nada.
+    en: With the maximum nothing is added.
+pistas:
+- es: Mira con qué operación se juntan las reglas en cada uno.
+  en: Look at which operation joins the rules in each one.
+explicacion:
+  es: Juntar con el máximo aguanta copias; juntar sumando, no ([[implicacion-y-agregacion|juntar]]).
+  en: Joining with the maximum puts up with copies; joining by adding does not ([[implicacion-y-agregacion|joining]]).

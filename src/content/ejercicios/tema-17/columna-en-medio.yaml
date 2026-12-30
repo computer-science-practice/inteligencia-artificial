@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- desfuzzificar
+enunciado:
+  es: Un dron tiene un árbol delante. Una regla dice "gira a la izquierda" y otra, "gira a la derecha",
+    las dos con activación $1$. Con el centro de gravedad, va recto y se la pega. ¿Qué arreglo es mejor?
+  en: A drone has a tree in front. One rule says "turn left" and another, "turn right", both with firing
+    strength $1$. With the centre of gravity, it goes straight on and crashes. Which fix is better?
+opciones:
+- texto:
+    es: Escalar las dos conclusiones en lugar de recortarlas las dos
+    en: Scaling both conclusions instead of clipping both
+  porque:
+    es: Siguen siendo iguales a los dos lados.
+    en: They are still equal on both sides.
+- texto:
+    es: Usar más puntos al calcular el centro de gravedad de la figura
+    en: Using more points when working out the centre of gravity of the figure
+  porque:
+    es: El centro seguiría en medio.
+    en: The centre would still be in the middle.
+- texto:
+    es: Bajar a $0{,}5$ la activación de las dos reglas a la vez
+    en: Lowering the firing strength of both rules to $0{,}5$ at once
+  porque:
+    es: El centro no cambia.
+    en: The centre does not change.
+- texto:
+    es: Cambiar las reglas para que de frente elijan siempre un lado
+    en: Changing the rules so that they always choose one side when it is ahead
+  correcta: true
+  porque:
+    es: El problema es que se contradicen.
+    en: The problem is that they contradict each other.
+pistas:
+- es: ¿Dónde está el centro de dos figuras iguales, una a cada lado?
+  en: Where is the centre of two equal figures, one on each side?
+explicacion:
+  es: El centro de dos conclusiones opuestas es justo lo que nadie quería ([[desfuzzificar|centro de gravedad]]).
+  en: The centre of two opposite conclusions is exactly what nobody wanted ([[desfuzzificar|centre of
+    gravity]]).

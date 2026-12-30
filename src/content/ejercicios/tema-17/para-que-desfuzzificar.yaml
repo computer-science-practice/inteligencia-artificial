@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desfuzzificar
+enunciado:
+  es: ¿Por qué hay que **desfuzzificar**?
+  en: Why do you have to **defuzzify**?
+opciones:
+- texto:
+    es: Porque el aparato necesita un solo número
+    en: Because the device needs a single number
+  correcta: true
+  porque:
+    es: No un conjunto difuso.
+    en: Not a fuzzy set.
+- texto:
+    es: Porque las entradas no son exactas
+    en: Because the inputs are not exact
+  porque:
+    es: Trabaja con la salida.
+    en: It works on the output.
+- texto:
+    es: Porque los grados tienen que sumar $1$
+    en: Because the degrees have to add up to $1$
+  porque:
+    es: No hace falta.
+    en: There is no need.
+- texto:
+    es: Porque las reglas podrían ser falsas
+    en: Because the rules could be false
+  porque:
+    es: No las comprueba.
+    en: It does not check them.
+explicacion:
+  es: Resume el conjunto final en un valor ([[desfuzzificar|desfuzzificar]]).
+  en: It sums up the final set in one value ([[desfuzzificar|defuzzify]]).

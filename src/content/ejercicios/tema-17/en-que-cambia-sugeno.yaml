@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-de-sugeno
+enunciado:
+  es: ¿Qué distingue a un sistema de Sugeno de uno de Mamdani?
+  en: What distinguishes a Sugeno system from a Mamdani one?
+opciones:
+- texto:
+    es: Solo se activa la regla más cumplida
+    en: Only the rule that holds most fires
+  porque:
+    es: Se activan todas.
+    en: All of them fire.
+- texto:
+    es: Las entradas no tienen etiquetas difusas
+    en: The inputs have no fuzzy labels
+  porque:
+    es: También las tienen.
+    en: They have them too.
+- texto:
+    es: La salida es siempre un $0$ o un $1$
+    en: The output is always $0$ or $1$
+  porque:
+    es: Es un número cualquiera.
+    en: It is any number.
+- texto:
+    es: La conclusión de cada regla es un número
+    en: The conclusion of each rule is a number
+  correcta: true
+  porque:
+    es: O una cuenta con las entradas.
+    en: Or a calculation with the inputs.
+explicacion:
+  es: Por eso no hace falta recortar ni buscar centros ([[sistema-de-sugeno|Sugeno]]).
+  en: That is why there is no need for clipping or looking for centres ([[sistema-de-sugeno|Sugeno]]).

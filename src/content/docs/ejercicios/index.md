@@ -37,3 +37,4 @@ tabla, escribes un número o completas un árbol de juego. En los números se ad
 
 15. [Probabilidad y redes bayesianas](tema-15/) · [examen](tema-15/examen/)
 16. [Conjuntos difusos](tema-16/) · [examen](tema-16/examen/)
+17. [Sistemas difusos](tema-17/) · [examen](tema-17/examen/)

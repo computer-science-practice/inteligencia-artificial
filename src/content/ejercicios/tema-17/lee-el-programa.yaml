@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- implicacion-y-agregacion
+- desfuzzificar
+enunciado:
+  es: Este programa calcula la salida de un sistema. `activas` es una lista de parejas (activación, conclusión).
+    ¿Qué hace **distinto** de Mamdani con recortes?
+  en: This program works out the output of a system. `fired` is a list of pairs (firing strength, conclusion).
+    What does it do **differently** from Mamdani with clipping?
+figura:
+  codigo:
+    es: "suma = peso = 0\nfor x in range(101):\n    g = max(h * f(x) for h, f in activas)\n    suma +=\
+      \ x * g\n    peso += g\nprint(suma / peso)"
+    en: "total = weight = 0\nfor x in range(101):\n    g = max(h * f(x) for h, f in fired)\n    total\
+      \ += x * g\n    weight += g\nprint(total / weight)"
+opciones:
+- texto:
+    es: Escala las conclusiones en lugar de recortarlas
+    en: It scales the conclusions instead of clipping them
+  correcta: true
+  porque:
+    es: '`h * f(x)` y no `min(h, f(x))`.'
+    en: '`h * f(x)` and not `min(h, f(x))`.'
+- texto:
+    es: Suma las conclusiones en lugar de quedarse con la mayor
+    en: It adds the conclusions instead of keeping the largest
+  porque:
+    es: Usa `max`.
+    en: It uses `max`.
+- texto:
+    es: Divide entre los puntos en lugar de entre los grados
+    en: It divides by the points instead of by the degrees
+  porque:
+    es: Divide entre `peso`, la suma de los grados.
+    en: It divides by the sum of the degrees.
+- texto:
+    es: Calcula la media de los máximos en lugar del centro
+    en: It works out the mean of the maxima instead of the centre
+  porque:
+    es: Es un centro de gravedad.
+    en: It is a centre of gravity.
+pistas:
+- es: 'Compara cada línea con los pasos: aplicar, juntar y elegir un número.'
+  en: 'Compare each line with the steps: apply, join and choose a number.'
+explicacion:
+  es: 'Lo demás es igual: máximo y centro de gravedad ([[implicacion-y-agregacion|aplicar una regla]]).'
+  en: 'The rest is the same: maximum and centre of gravity ([[implicacion-y-agregacion|applying a rule]]).'

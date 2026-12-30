@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- reglas-conjuntivas-y-disyuntivas
+enunciado:
+  es: Una regla **disyuntiva** no se cumple nada. ¿Qué grado da a una salida cualquiera?
+  en: A **disjunctive** rule does not hold at all. What degree does it give to any output?
+casillas:
+- respuesta: 0
+explicacion:
+  es: '$\min(0, μ) = 0$: no aporta nada ([[reglas-conjuntivas-y-disyuntivas|reglas disyuntivas]]).'
+  en: '$\min(0, μ) = 0$: it contributes nothing ([[reglas-conjuntivas-y-disyuntivas|disjunctive rules]]).'

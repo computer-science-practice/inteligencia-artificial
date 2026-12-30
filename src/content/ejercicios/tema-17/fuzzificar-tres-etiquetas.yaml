@@ -1,0 +1,27 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- fuzzificar
+enunciado:
+  es: 'Presión: baja, una bajada $(2, 4)$; normal, un trapecio $(2, 4, 6, 9)$; alta, una subida $(6, 9)$.
+    El aparato marca $7{,}5$. ¿Qué grado tiene cada etiqueta?'
+  en: 'Pressure: low, a fall $(2, 4)$; normal, a trapezium $(2, 4, 6, 9)$; high, a rise $(6, 9)$. The
+    device reads $7{,}5$. What degree does each label have?'
+columnas:
+- es: baja
+  en: low
+- es: normal
+  en: normal
+- es: alta
+  en: high
+filas:
+- - ?0
+  - ?0,5
+  - ?0,5
+casillas: num
+pistas:
+- es: '$7{,}5$ está entre $6$ y $9$: una baja y otra sube.'
+  en: '$7{,}5$ is between $6$ and $9$: one goes down and another goes up.'
+explicacion:
+  es: $\frac{9 - 7{,}5}{9 - 6} = 0{,}5$ y $\frac{7{,}5 - 6}{9 - 6} = 0{,}5$ ([[fuzzificar|fuzzificar]]).
+  en: $\frac{9 - 7{,}5}{9 - 6} = 0{,}5$ and $\frac{7{,}5 - 6}{9 - 6} = 0{,}5$ ([[fuzzificar|fuzzify]]).

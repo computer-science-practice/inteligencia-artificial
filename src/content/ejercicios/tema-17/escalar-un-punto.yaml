@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- implicacion-y-agregacion
+enunciado:
+  es: Una regla con activación $0{,}5$ **escala** su conclusión en lugar de recortarla. Donde valía $0{,}8$,
+    ¿cuánto vale ahora?
+  en: A rule with firing strength $0{,}5$ **scales** its conclusion instead of clipping it. Where it was
+    $0{,}8$, what is it now?
+casillas:
+- respuesta: 0.4
+explicacion:
+  es: $0{,}5 · 0{,}8 = 0{,}4$. Recortando seguiría en $0{,}5$ ([[implicacion-y-agregacion|escalar]]).
+  en: $0{,}5 · 0{,}8 = 0{,}4$. Clipping would leave $0{,}5$ ([[implicacion-y-agregacion|scaling]]).

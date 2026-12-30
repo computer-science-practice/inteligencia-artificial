@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- reglas-conjuntivas-y-disyuntivas
+enunciado:
+  es: Dos reglas con activación $1$ concluyen "poco" y "mucho". En $x = 5$, "poco" vale $1$ y "mucho",
+    $0$. ¿Qué grado tiene $5$ si las reglas son disyuntivas? ¿Y si son conjuntivas?
+  en: Two rules with firing strength $1$ conclude "little" and "a lot". At $x = 5$, "little" is $1$ and
+    "a lot", $0$. What degree does $5$ have if the rules are disjunctive? And if they are conjunctive?
+casillas:
+- nombre:
+    es: disyuntivas
+    en: disjunctive
+  respuesta: 1
+- nombre:
+    es: conjuntivas
+    en: conjunctive
+  respuesta: 0
+pistas:
+- es: Las disyuntivas se juntan con el máximo; las conjuntivas, con el mínimo.
+  en: Disjunctive ones are joined with the maximum; conjunctive ones, with the minimum.
+explicacion:
+  es: Las disyuntivas aceptan las dos respuestas. Con las conjuntivas, incumple la de "mucho", y no vale
+    ([[reglas-conjuntivas-y-disyuntivas|reglas]]).
+  en: Disjunctive ones accept both answers. With conjunctive ones, it breaks the "a lot" one, and is no
+    good ([[reglas-conjuntivas-y-disyuntivas|rules]]).

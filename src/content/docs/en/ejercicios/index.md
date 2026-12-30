@@ -37,3 +37,4 @@ accepted. When there is a tie, the question says what to choose.
 
 15. [Probability and Bayesian networks](tema-15/) · [exam](tema-15/examen/)
 16. [Fuzzy sets](tema-16/) · [exam](tema-16/examen/)
+17. [Fuzzy systems](tema-17/) · [exam](tema-17/examen/)

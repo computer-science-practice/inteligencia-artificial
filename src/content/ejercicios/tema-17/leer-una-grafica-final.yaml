@@ -1,0 +1,45 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- desfuzzificar
+enunciado:
+  es: Esta es la figura final de un sistema. ¿Cuál es la **media de los máximos**?
+  en: This is the final figure of a system. What is the **mean of the maxima**?
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos montes: uno de 0 a 40, plano a 0,4; otro de 40 a 80, plano a 0,8 entre 56 y 64.'
+      en: 'Two hills: one from 0 to 40, flat at 0.4; another from 40 to 80, flat at 0.8 between 56 and
+        64.'
+    x:
+    - 0
+    - 80
+    y:
+    - 0
+    - 1.15
+    curvas:
+    - f: 0.2 * (abs((x - 0) / 8) - abs((x - 0) / 8 - 1) + 1) - 0.2 * (abs((x - 32) / 8) - abs((x - 32)
+        / 8 - 1) + 1) + 0.4 * (abs((x - 40) / 16) - abs((x - 40) / 16 - 1) + 1) - 0.4 * (abs((x - 64)
+        / 16) - abs((x - 64) / 16 - 1) + 1)
+      color: 1
+    paso:
+    - 10
+    - 0.25
+    marcas:
+    - 1
+    - 2
+    alto: 150
+    ejes:
+    - x
+    - es: grado
+      en: degree
+casillas:
+- respuesta: 60
+pistas:
+- es: Fíjate solo en la zona más alta.
+  en: Look only at the highest zone.
+explicacion:
+  es: 'La zona más alta va de $56$ a $64$. El monte de la izquierda no cuenta: con el centro de gravedad,
+    sí ([[desfuzzificar|desfuzzificar]]).'
+  en: 'The highest zone goes from $56$ to $64$. The hill on the left does not count: with the centre of
+    gravity, it would ([[desfuzzificar|defuzzify]]).'

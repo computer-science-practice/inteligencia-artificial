@@ -1,0 +1,53 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- implicacion-y-agregacion
+enunciado:
+  es: 'Un sistema tiene dos conclusiones: baja, el triángulo $(0, 20, 40)$, y alta, el triángulo $(30,
+    50, 70)$. Este es el conjunto final, con recortes. ¿Qué activación tenía cada regla?'
+  en: 'A system has two conclusions: low, the triangle $(0, 20, 40)$, and high, the triangle $(30, 50,
+    70)$. This is the final set, with clipping. What firing strength did each rule have?'
+figura:
+  grafica:
+    descripcion:
+      es: La figura sube desde 0 hasta 0,75 en 15, sigue plana hasta 25, baja, sube a 0,5 en 40, sigue
+        plana hasta 60 y baja a 0 en 70.
+      en: The figure goes up from 0 to 0.75 at 15, stays flat until 25, goes down, goes up to 0.5 at 40,
+        stays flat until 60 and goes down to 0 at 70.
+    x:
+    - 0
+    - 80
+    y:
+    - 0
+    - 1.15
+    curvas:
+    - f: 0.375 * (abs((x - 0) / 15) - abs((x - 0) / 15 - 1) + 1) - 0.25 * (abs((x - 25) / 10) - abs((x
+        - 25) / 10 - 1) + 1) + 0.125 * (abs((x - 35) / 5) - abs((x - 35) / 5 - 1) + 1) - 0.25 * (abs((x
+        - 60) / 10) - abs((x - 60) / 10 - 1) + 1)
+      color: 1
+    paso:
+    - 10
+    - 0.25
+    marcas:
+    - 1
+    - 2
+    alto: 150
+    ejes:
+    - x
+    - es: grado
+      en: degree
+casillas:
+- nombre:
+    es: baja
+    en: low
+  respuesta: 0.75
+- nombre:
+    es: alta
+    en: high
+  respuesta: 0.5
+pistas:
+- es: Un recorte deja una zona plana a la altura de la activación.
+  en: Clipping leaves a flat zone at the height of the firing strength.
+explicacion:
+  es: La altura de la meseta en $20$ y en $50$ ([[implicacion-y-agregacion|recortar]]).
+  en: The height of the plateau at $20$ and at $50$ ([[implicacion-y-agregacion|clipping]]).

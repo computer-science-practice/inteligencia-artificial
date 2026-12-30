@@ -1,0 +1,40 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- fuzzificar
+- grado-de-activacion
+enunciado:
+  es: 'Un sistema decide los minutos de riego. Tierra seca: bajada $(20, 60)$; húmeda: subida $(20, 60)$.
+    Aire fresco: bajada $(15, 35)$; cálido: subida $(15, 35)$.
+
+
+    La humedad es 40 y la temperatura, 33. ¿Con qué grado se activa cada regla (con el mínimo)?'
+  en: 'A system decides the minutes of watering. Dry soil: fall $(20, 60)$; damp: rise $(20, 60)$. Cool
+    air: fall $(15, 35)$; warm: rise $(15, 35)$.
+
+
+    The dampness is 40 and the temperature, 33. To what degree does each rule fire (with the minimum)?'
+columnas:
+- ''
+- es: fresco
+  en: cool
+- es: cálido
+  en: warm
+filas:
+- - es: seca
+    en: dry
+  - ?0,1
+  - ?0,5
+- - es: húmeda
+    en: damp
+  - ?0,1
+  - ?0,5
+casillas: num
+titulos: true
+pistas:
+- es: 'Calcula primero los cuatro grados: seca, húmeda, fresco y cálido.'
+  en: 'First work out the four degrees: dry, damp, cool and warm.'
+explicacion:
+  es: Seca $0{,}5$, húmeda $0{,}5$, fresco $0{,}1$, cálido $0{,}9$; en cada casilla, el menor ([[grado-de-activacion|activación]]).
+  en: Dry $0{,}5$, damp $0{,}5$, cool $0{,}1$, warm $0{,}9$; in each cell, the smaller one ([[grado-de-activacion|firing
+    strength]]).

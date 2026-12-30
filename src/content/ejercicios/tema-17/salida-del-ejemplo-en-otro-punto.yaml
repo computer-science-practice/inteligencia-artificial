@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- sistema-de-sugeno
+- grado-de-activacion
+enunciado:
+  es: 'Dos reglas de Sugeno: "si $x$ es baja **o** $y$ es baja, entonces $10$" y "si $x$ **no** es baja
+    **y** $y$ **no** es baja, entonces $60$". Los grados son: $x$ baja, $0{,}2$; $y$ baja, $0{,}4$. Con
+    mínimo, máximo y $1 - a$, ¿cuál es la salida?'
+  en: 'Two Sugeno rules: "if $x$ is low **or** $y$ is low, then $10$" and "if $x$ is **not** low **and**
+    $y$ is **not** low, then $60$". The degrees are: $x$ low, $0{,}2$; $y$ low, $0{,}4$. With minimum,
+    maximum and $1 - a$, what is the output?'
+casillas:
+- respuesta: 40
+pistas:
+- es: 'Una condición es la contraria de la otra: comprueba que las activaciones suman $1$.'
+  en: 'One condition is the opposite of the other: check that the firing strengths add up to $1$.'
+explicacion:
+  es: 'Activaciones: $\max(0{,}2; 0{,}4) = 0{,}4$ y $\min(0{,}8; 0{,}6) = 0{,}6$. Salida: $0{,}4 · 10
+    + 0{,}6 · 60 = 40$ ([[sistema-de-sugeno|Sugeno]]).'
+  en: 'Firing strengths: $\max(0{,}2; 0{,}4) = 0{,}4$ and $\min(0{,}8; 0{,}6) = 0{,}6$. Output: $0{,}4
+    · 10 + 0{,}6 · 60 = 40$ ([[sistema-de-sugeno|Sugeno]]).'

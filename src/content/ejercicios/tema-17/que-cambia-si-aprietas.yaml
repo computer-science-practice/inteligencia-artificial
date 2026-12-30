@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistema-difuso
+enunciado:
+  es: Una sala de cine se queda fría porque el sistema tarda en encender la calefacción. ¿Qué cambio es
+    el más directo?
+  en: A cinema gets cold because the system is slow to turn on the heating. Which change is the most direct?
+opciones:
+- texto:
+    es: Quitar las etiquetas y dejar solo un número por regla
+    en: Removing the labels and leaving only one number per rule
+  porque:
+    es: Sin etiquetas no hay grados.
+    en: Without labels there are no degrees.
+- texto:
+    es: Mover "fría" para que empiece a cumplirse a más temperatura
+    en: Moving "cold" so that it starts to hold at a higher temperature
+  correcta: true
+  porque:
+    es: La regla de encender se activa antes.
+    en: The turn-on rule fires earlier.
+- texto:
+    es: Añadir una regla que no se active nunca en ese cine
+    en: Adding a rule that never fires in that cinema
+  porque:
+    es: No cambia nada.
+    en: It changes nothing.
+- texto:
+    es: Cambiar el centro de gravedad por la media de los máximos
+    en: Changing the centre of gravity for the mean of the maxima
+  porque:
+    es: La salida puede dar saltos y no arregla eso.
+    en: The output may jump and it does not fix that.
+pistas:
+- es: ¿Qué paso decide cuándo se activa la regla?
+  en: Which step decides when the rule fires?
+explicacion:
+  es: 'Se ajusta con palabras: mover una etiqueta o cambiar una casilla ([[sistema-difuso|sistema difuso]]).'
+  en: 'It is adjusted with words: moving a label or changing a cell ([[sistema-difuso|fuzzy system]]).'

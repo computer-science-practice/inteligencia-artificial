@@ -1,0 +1,46 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- desfuzzificar
+- implicacion-y-agregacion
+enunciado:
+  es: 'Dos conclusiones recortadas: el triángulo $(0, 20, 40)$, a altura $0{,}5$, y el triángulo $(20,
+    40, 60)$, a altura $1$. Con los puntos $0$, $10$, $20$, $30$, $40$, $50$ y $60$, ¿cuál es el centro
+    de gravedad de la unión? Usa un decimal.'
+  en: 'Two clipped conclusions: the triangle $(0, 20, 40)$, at height $0{,}5$, and the triangle $(20,
+    40, 60)$, at height $1$. With the points $0$, $10$, $20$, $30$, $40$, $50$ and $60$, what is the centre
+    of gravity of the union? Use one decimal.'
+figura:
+  grafica:
+    descripcion:
+      es: 'La unión: sube a 0,5 en 10, sigue plana hasta 30, sube a 1 en 40 y baja a 0 en 60.'
+      en: 'The union: goes up to 0.5 at 10, stays flat until 30, goes up to 1 at 40 and down to 0 at 60.'
+    x:
+    - 0
+    - 60
+    y:
+    - 0
+    - 1.15
+    curvas:
+    - f: 0.25 * (abs((x - 0) / 10) - abs((x - 0) / 10 - 1) + 1) + 0.25 * (abs((x - 30) / 10) - abs((x
+        - 30) / 10 - 1) + 1) - 0.5 * (abs((x - 40) / 20) - abs((x - 40) / 20 - 1) + 1)
+      color: 1
+    paso:
+    - 10
+    - 0.25
+    marcas:
+    - 1
+    - 2
+    alto: 150
+    ejes:
+    - x
+    - es: grado
+      en: degree
+casillas:
+- respuesta: 31.66666667
+pistas:
+- es: Los grados son $0$; $0{,}5$; $0{,}5$; $0{,}5$; $1$; $0{,}5$ y $0$.
+  en: The degrees are $0$; $0{,}5$; $0{,}5$; $0{,}5$; $1$; $0{,}5$ and $0$.
+explicacion:
+  es: $\frac{5 + 10 + 15 + 40 + 25}{3} = \frac{95}{3} ≈ 31{,}7$ ([[desfuzzificar|centro de gravedad]]).
+  en: $\frac{5 + 10 + 15 + 40 + 25}{3} = \frac{95}{3} ≈ 31{,}7$ ([[desfuzzificar|centre of gravity]]).

@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- tabla-de-reglas
+enunciado:
+  es: Un sistema tiene dos entradas, con $3$ y $5$ etiquetas. ¿Cuántas casillas tiene su tabla de reglas?
+  en: A system has two inputs, with $3$ and $5$ labels. How many cells does its rule table have?
+casillas:
+- respuesta: 15
+explicacion:
+  es: $3 · 5 = 15$ ([[tabla-de-reglas|tabla de reglas]]).
+  en: $3 · 5 = 15$ ([[tabla-de-reglas|rule table]]).

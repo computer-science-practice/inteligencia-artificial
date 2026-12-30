@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- fuzzificar
+- grado-de-activacion
+enunciado:
+  es: 'Regla: "si la carga es **alta** y la batería, **baja**, avisa". Alta es una subida $(40, 90)$ y
+    baja, una bajada $(10, 30)$. La batería está a $18$ y la regla se activa en grado $0{,}4$, con el
+    mínimo. ¿Cuál es la carga?'
+  en: 'Rule: "if the load is **high** and the battery, **low**, warn". High is a rise $(40, 90)$ and low,
+    a fall $(10, 30)$. The battery is at $18$ and the rule fires to degree $0{,}4$, with the minimum.
+    What is the load?'
+casillas:
+- respuesta: 60
+pistas:
+- es: 'Calcula el grado de la batería: ¿es ella quien pone el $0{,}4$?'
+  en: 'Work out the degree of the battery: is it the one that gives the $0{,}4$?'
+explicacion:
+  es: 'La batería es baja en grado $0{,}6$, así que manda la carga: $\frac{x - 40}{50} = 0{,}4$, y $x
+    = 60$ ([[fuzzificar|fuzzificar]]).'
+  en: 'The battery is low to degree $0{,}6$, so the load is what counts: $\frac{x - 40}{50} = 0{,}4$,
+    and $x = 60$ ([[fuzzificar|fuzzify]]).'

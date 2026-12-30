@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- implicacion-y-agregacion
+enunciado:
+  es: En un sistema de Mamdani, sube la activación de **una** regla y las demás se quedan igual. ¿Puede
+    el conjunto final tener algún punto con **menos** grado que antes?
+  en: In a Mamdani system, the firing strength of **one** rule goes up and the others stay the same. Can
+    the final set have a point with a **lower** degree than before?
+opciones:
+- texto:
+    es: Sí, si ya había otra regla con más activación
+    en: Yes, if there was already another rule with a higher strength
+  porque:
+    es: Entonces no cambia nada.
+    en: Then nothing changes.
+- texto:
+    es: Sí, porque los grados tienen que sumar $1$
+    en: Yes, because the degrees have to add up to $1$
+  porque:
+    es: En el resultado no hace falta.
+    en: That is not needed in the result.
+- texto:
+    es: Sí, en los puntos de las otras conclusiones
+    en: Yes, at the points of the other conclusions
+  porque:
+    es: 'Se junta con el máximo: no se quitan.'
+    en: 'They are joined with the maximum: nothing is taken away.'
+- texto:
+    es: 'No: ni el recorte ni el máximo pueden bajar'
+    en: 'No: neither the clipping nor the maximum can go down'
+  correcta: true
+  porque:
+    es: Los dos crecen o se quedan igual.
+    en: Both go up or stay the same.
+pistas:
+- es: Piensa qué hace $\min(α, μ)$ cuando $α$ crece.
+  en: Think about what $\min(α, μ)$ does when $α$ grows.
+explicacion:
+  es: 'El número final sí puede bajar: el centro se mueve hacia esa conclusión ([[implicacion-y-agregacion|juntar]]).'
+  en: 'The final number can go down: the centre moves towards that conclusion ([[implicacion-y-agregacion|joining]]).'

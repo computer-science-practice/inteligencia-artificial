@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- sistema-difuso
+enunciado:
+  es: Un aparato mide la suciedad del aire y el número de personas, y con eso decide la fuerza del extractor.
+    ¿Cuántas variables de **entrada** tiene?
+  en: A device measures how dirty the air is and the number of people, and with that decides the power
+    of the extractor fan. How many **input** variables does it have?
+casillas:
+- respuesta: 2
+explicacion:
+  es: La fuerza del extractor es la salida ([[sistema-difuso|sistema difuso]]).
+  en: The power of the extractor fan is the output ([[sistema-difuso|fuzzy system]]).

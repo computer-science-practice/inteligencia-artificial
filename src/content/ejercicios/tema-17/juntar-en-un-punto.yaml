@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- implicacion-y-agregacion
+enunciado:
+  es: En $x = 12$, las tres conclusiones ya recortadas valen $0{,}1$, $0{,}55$ y $0{,}3$. ¿Cuánto vale
+    ahí el conjunto final?
+  en: At $x = 12$, the three conclusions, already clipped, are worth $0{,}1$, $0{,}55$ and $0{,}3$. What
+    is the final set worth there?
+casillas:
+- respuesta: 0.55
+explicacion:
+  es: En cada punto manda la más alta ([[implicacion-y-agregacion|juntar]]).
+  en: At each point the highest one counts ([[implicacion-y-agregacion|joining]]).

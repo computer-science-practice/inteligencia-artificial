@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tabla-de-reglas
+enunciado:
+  es: En la tabla de una calefacción, la fila es la temperatura (fría, templada) y la columna, si hay
+    gente (vacía, llena). Se quiere calor solo si hace frío, y algo menos si la sala está llena, porque
+    la gente ya calienta. ¿Qué va en "fría y llena"?
+  en: In the table of a heating system, the row is the temperature (cold, mild) and the column, whether
+    there are people (empty, full). Heat is wanted only if it is cold, and a bit less if the room is full,
+    because people already warm it. What goes in "cold and full"?
+opciones:
+- texto:
+    es: 'Nada: esa casilla no hace falta'
+    en: 'Nothing: that cell is not needed'
+  porque:
+    es: Quedaría un caso sin respuesta.
+    en: A case would be left without an answer.
+- texto:
+    es: Apagada
+    en: 'Off'
+  porque:
+    es: Es para templada.
+    en: That is for mild.
+- texto:
+    es: Calor medio
+    en: Medium heat
+  correcta: true
+  porque:
+    es: Hace falta, pero menos que vacía.
+    en: It is needed, but less than when empty.
+- texto:
+    es: Calor alto
+    en: High heat
+  porque:
+    es: Es para fría y vacía.
+    en: That is for cold and empty.
+pistas:
+- es: Compara con lo que se quiere en "fría y vacía".
+  en: Compare with what is wanted in "cold and empty".
+explicacion:
+  es: Cada casilla se rellena con sentido común ([[tabla-de-reglas|tabla de reglas]]).
+  en: Each cell is filled in with common sense ([[tabla-de-reglas|rule table]]).

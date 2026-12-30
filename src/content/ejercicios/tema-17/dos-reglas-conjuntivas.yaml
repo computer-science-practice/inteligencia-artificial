@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- reglas-conjuntivas-y-disyuntivas
+enunciado:
+  es: Dos reglas **conjuntivas**, $\max(1 - α, μ)$, tienen activaciones $0{,}9$ y $0{,}4$. En el punto
+    $x = 3$, sus conclusiones valen $0{,}6$ y $0{,}2$. ¿Qué grado final tiene $3$? ¿Y si las mismas reglas
+    fueran disyuntivas?
+  en: Two **conjunctive** rules, $\max(1 - α, μ)$, have firing strengths $0{,}9$ and $0{,}4$. At the point
+    $x = 3$, their conclusions are $0{,}6$ and $0{,}2$. What final degree does $3$ have? And if the same
+    rules were disjunctive?
+casillas:
+- nombre:
+    es: conjuntivas
+    en: conjunctive
+  respuesta: 0.6
+- nombre:
+    es: disyuntivas
+    en: disjunctive
+  respuesta: 0.6
+pistas:
+- es: 'Calcula cada regla y después junta: mínimo en un caso, máximo en el otro.'
+  en: 'Work out each rule and then join: minimum in one case, maximum in the other.'
+explicacion:
+  es: 'Conjuntivas: $\min(0{,}6; 0{,}6)$. Disyuntivas: $\max(0{,}6; 0{,}2)$. Aquí coinciden por casualidad
+    ([[reglas-conjuntivas-y-disyuntivas|reglas]]).'
+  en: 'Conjunctive: $\min(0{,}6; 0{,}6)$. Disjunctive: $\max(0{,}6; 0{,}2)$. Here they match by chance
+    ([[reglas-conjuntivas-y-disyuntivas|rules]]).'

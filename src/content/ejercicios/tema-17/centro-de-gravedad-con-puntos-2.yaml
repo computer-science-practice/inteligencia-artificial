@@ -1,0 +1,35 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- desfuzzificar
+enunciado:
+  es: 'El conjunto final tiene estos grados:
+
+
+    | $x$ | $0$ | $5$ | $10$ | $15$ |
+
+    |---|---|---|---|---|
+
+    | $μ(x)$ | $0{,}4$ | $0{,}4$ | $0{,}8$ | $0{,}4$ |
+
+
+    ¿Cuál es su centro de gravedad? Usa dos decimales.'
+  en: 'The final set has these degrees:
+
+
+    | $x$ | $0$ | $5$ | $10$ | $15$ |
+
+    |---|---|---|---|---|
+
+    | $μ(x)$ | $0{,}4$ | $0{,}4$ | $0{,}8$ | $0{,}4$ |
+
+
+    What is its centre of gravity? Use two decimals.'
+casillas:
+- respuesta: 8
+pistas:
+- es: Multiplica cada valor por su grado, suma y divide entre la suma de los grados.
+  en: Multiply each value by its degree, add up and divide by the sum of the degrees.
+explicacion:
+  es: $\frac{16}{2} = 8$ ([[desfuzzificar|centro de gravedad]]).
+  en: $\frac{16}{2} = 8$ ([[desfuzzificar|centre of gravity]]).

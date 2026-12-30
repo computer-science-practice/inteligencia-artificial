@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- implicacion-y-agregacion
+enunciado:
+  es: En un punto $x$, tres conclusiones **sin recortar** valen $0{,}9$, $0{,}4$ y $0{,}7$. Sus activaciones
+    son $0{,}3$, $0{,}8$ y $0{,}6$. ¿Qué grado final tiene $x$ al recortar? ¿Y al escalar?
+  en: At a point $x$, three conclusions **before clipping** are worth $0{,}9$, $0{,}4$ and $0{,}7$. Their
+    firing strengths are $0{,}3$, $0{,}8$ and $0{,}6$. What final degree does $x$ have with clipping?
+    And with scaling?
+casillas:
+- nombre:
+    es: recortar
+    en: clipping
+  respuesta: 0.6
+- nombre:
+    es: escalar
+    en: scaling
+  respuesta: 0.42
+pistas:
+- es: Haz las tres cuentas y quédate con la mayor.
+  en: Do the three calculations and keep the largest.
+explicacion:
+  es: 'Recortadas: $0{,}3$, $0{,}4$ y $0{,}6$. Escaladas: $0{,}27$, $0{,}32$ y $0{,}42$ ([[implicacion-y-agregacion|juntar]]).'
+  en: 'Clipped: $0{,}3$, $0{,}4$ and $0{,}6$. Scaled: $0{,}27$, $0{,}32$ and $0{,}42$ ([[implicacion-y-agregacion|joining]]).'

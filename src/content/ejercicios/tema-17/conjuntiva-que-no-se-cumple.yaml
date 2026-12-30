@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- reglas-conjuntivas-y-disyuntivas
+enunciado:
+  es: Una regla **conjuntiva** no se cumple nada. ¿Qué grado da a una salida cualquiera?
+  en: A **conjunctive** rule does not hold at all. What degree does it give to any output?
+casillas:
+- respuesta: 1
+explicacion:
+  es: '$\max(1 - 0, μ) = 1$: no prohíbe nada ([[reglas-conjuntivas-y-disyuntivas|reglas conjuntivas]]).'
+  en: '$\max(1 - 0, μ) = 1$: it forbids nothing ([[reglas-conjuntivas-y-disyuntivas|conjunctive rules]]).'

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- sistema-de-sugeno
+enunciado:
+  es: En un sistema de Sugeno, la regla 1 concluye $2x$ y la regla 2, $x + 9$, donde $x$ es la entrada.
+    Con $x = 5$, se activan en grados $0{,}25$ y $0{,}75$. ¿Cuál es la salida?
+  en: In a Sugeno system, rule 1 concludes $2x$ and rule 2, $x + 9$, where $x$ is the input. With $x =
+    5$, they fire to degrees $0{,}25$ and $0{,}75$. What is the output?
+casillas:
+- respuesta: 13
+pistas:
+- es: Calcula primero el número que concluye cada regla.
+  en: First work out the number each rule concludes.
+explicacion:
+  es: 'Concluyen $10$ y $14$: $0{,}25 · 10 + 0{,}75 · 14 = 13$, y los pesos suman $1$ ([[sistema-de-sugeno|Sugeno]]).'
+  en: 'They conclude $10$ and $14$: $0{,}25 · 10 + 0{,}75 · 14 = 13$, and the weights add up to $1$ ([[sistema-de-sugeno|Sugeno]]).'

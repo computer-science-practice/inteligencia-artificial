@@ -1,0 +1,24 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- reglas-conjuntivas-y-disyuntivas
+enunciado:
+  es: Una regla tiene activación $0{,}8$. En un punto, su conclusión vale $0{,}3$. ¿Qué grado le da a
+    ese punto si es disyuntiva, $\min(α, μ)$? ¿Y si es conjuntiva, $\max(1 - α, μ)$?
+  en: A rule has firing strength $0{,}8$. At one point, its conclusion is $0{,}3$. What degree does it
+    give to that point if it is disjunctive, $\min(α, μ)$? And if it is conjunctive, $\max(1 - α, μ)$?
+columnas:
+- es: Disyuntiva
+  en: Disjunctive
+- es: Conjuntiva
+  en: Conjunctive
+filas:
+- - ?0,3
+  - ?0,3
+casillas: num
+pistas:
+- es: Para la segunda, calcula primero $1 - 0{,}8$.
+  en: For the second, first work out $1 - 0{,}8$.
+explicacion:
+  es: $\min(0{,}8; 0{,}3) = 0{,}3$ y $\max(0{,}2; 0{,}3) = 0{,}3$ ([[reglas-conjuntivas-y-disyuntivas|reglas]]).
+  en: $\min(0{,}8; 0{,}3) = 0{,}3$ and $\max(0{,}2; 0{,}3) = 0{,}3$ ([[reglas-conjuntivas-y-disyuntivas|rules]]).

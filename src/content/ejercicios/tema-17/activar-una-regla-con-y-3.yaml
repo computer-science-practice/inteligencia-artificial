@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grado-de-activacion
+enunciado:
+  es: 'Regla: "si $A$ **y** $B$, entonces $C$". $A$ se cumple en grado $0{,}5$ y $B$, en grado $0{,}2$.
+    ¿Cuál es su activación, con el mínimo?'
+  en: 'Rule: "if $A$ **and** $B$, then $C$". $A$ holds to degree $0{,}5$ and $B$, to degree $0{,}2$. What
+    is its firing strength, with the minimum?'
+casillas:
+- respuesta: 0.2
+explicacion:
+  es: $\min(0{,}5; 0{,}2) = 0{,}2$ ([[grado-de-activacion|activación]]).
+  en: $\min(0{,}5; 0{,}2) = 0{,}2$ ([[grado-de-activacion|firing strength]]).

@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- fuzzificar
+- tabla-de-reglas
+enunciado:
+  es: 'Dos entradas tienen, cada una, etiquetas que forman una partición difusa de triángulos: en un punto
+    cualquiera, como mucho **dos** se cumplen algo. La tabla tiene $5 × 5$ reglas, unidas con "y". ¿Cuántas
+    se activan, como mucho, a la vez?'
+  en: 'Two inputs each have labels that form a fuzzy partition of triangles: at any point, at most **two**
+    hold to some degree. The table has $5 × 5$ rules, joined with "and". How many fire, at most, at once?'
+casillas:
+- respuesta: 4
+pistas:
+- es: Una regla se activa solo si se cumplen algo sus dos etiquetas.
+  en: A rule only fires if both of its labels hold to some degree.
+explicacion:
+  es: '$2 · 2 = 4$ de las $25$: el resto vale $0$ y no hay que calcularlas ([[tabla-de-reglas|tabla de
+    reglas]]).'
+  en: '$2 · 2 = 4$ of the $25$: the rest are $0$ and need no calculation ([[tabla-de-reglas|rule table]]).'

@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- implicacion-y-agregacion
+enunciado:
+  es: Una conclusión es el triángulo $(0, 10, 20)$ y la activación, $0{,}6$. ¿Qué grado queda en $x =
+    8$ al recortar? ¿Y al escalar?
+  en: A conclusion is the triangle $(0, 10, 20)$ and the firing strength, $0{,}6$. What degree is left
+    at $x = 8$ after clipping? And after scaling?
+casillas:
+- nombre:
+    es: recortar
+    en: clipping
+  respuesta: 0.6
+- nombre:
+    es: escalar
+    en: scaling
+  respuesta: 0.48
+pistas:
+- es: En $8$, el triángulo vale $0{,}8$.
+  en: At $8$, the triangle is $0{,}8$.
+explicacion:
+  es: $\min(0{,}6; 0{,}8) = 0{,}6$ y $0{,}6 · 0{,}8 = 0{,}48$ ([[implicacion-y-agregacion|aplicar una
+    regla]]).
+  en: $\min(0{,}6; 0{,}8) = 0{,}6$ and $0{,}6 · 0{,}8 = 0{,}48$ ([[implicacion-y-agregacion|applying a
+    rule]]).

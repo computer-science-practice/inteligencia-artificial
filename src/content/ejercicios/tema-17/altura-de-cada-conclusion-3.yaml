@@ -1,0 +1,54 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- implicacion-y-agregacion
+enunciado:
+  es: 'Un sistema de Mamdani tiene cuatro reglas, con estas activaciones y conclusiones:
+
+
+    | regla | activación | conclusión |
+
+    |---|---|---|
+
+    | 1 | 0,35 | bajo |
+
+    | 2 | 0,15 | alto |
+
+    | 3 | 0,8 | bajo |
+
+    | 4 | 0,65 | alto |
+
+
+    ¿A qué altura queda cada conclusión?'
+  en: 'A Mamdani system has four rules, with these firing strengths and conclusions:
+
+
+    | rule | firing | conclusion |
+
+    |---|---|---|
+
+    | 1 | 0,35 | low |
+
+    | 2 | 0,15 | high |
+
+    | 3 | 0,8 | low |
+
+    | 4 | 0,65 | high |
+
+
+    At what height does each conclusion end up?'
+columnas:
+- es: bajo
+  en: low
+- es: alto
+  en: high
+filas:
+- - ?0,8
+  - ?0,65
+casillas: num
+pistas:
+- es: Junta las reglas que concluyen lo mismo.
+  en: Join the rules that conclude the same.
+explicacion:
+  es: 'Bajo: $\max(0{,}35; 0{,}8)$. Alto: $\max(0{,}15; 0{,}65)$ ([[implicacion-y-agregacion|juntar]]).'
+  en: 'Low: $\max(0{,}35; 0{,}8)$. High: $\max(0{,}15; 0{,}65)$ ([[implicacion-y-agregacion|joining]]).'

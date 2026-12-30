@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- desfuzzificar
+enunciado:
+  es: Alguien calcula el centro de gravedad de los puntos $10$, $20$ y $30$, con grados $0{,}2$, $0{,}4$
+    y $0{,}4$, y le sale $7{,}33$. ¿Qué ha hecho mal?
+  en: Someone works out the centre of gravity of the points $10$, $20$ and $30$, with degrees $0{,}2$,
+    $0{,}4$ and $0{,}4$, and gets $7{,}33$. What did they do wrong?
+opciones:
+- texto:
+    es: Dividir entre $3$ y no entre la suma de los grados
+    en: Dividing by $3$ and not by the sum of the degrees
+  correcta: true
+  porque:
+    es: $\frac{22}{3} ≈ 7{,}33$; la suma es $1$.
+    en: $\frac{22}{3} ≈ 7{,}33$; the sum is $1$.
+- texto:
+    es: Sumar los grados y no multiplicarlos por los puntos
+    en: Adding the degrees and not multiplying them by the points
+  porque:
+    es: Entonces saldría $1$.
+    en: Then it would give $1$.
+- texto:
+    es: Quedarse solo con los puntos de mayor grado
+    en: Keeping only the points with the highest degree
+  porque:
+    es: Saldría $25$.
+    en: It would give $25$.
+- texto:
+    es: Olvidarse del primer punto, que pesa la mitad
+    en: Forgetting the first point, which weighs half as much
+  porque:
+    es: Saldría más de $20$.
+    en: It would give more than $20$.
+pistas:
+- es: 'Un centro tiene que estar entre los puntos: $7{,}33$ no lo está.'
+  en: 'A centre has to be between the points: $7{,}33$ is not.'
+explicacion:
+  es: Lo correcto es $\frac{2 + 8 + 12}{1} = 22$ ([[desfuzzificar|centro de gravedad]]).
+  en: The right answer is $\frac{2 + 8 + 12}{1} = 22$ ([[desfuzzificar|centre of gravity]]).

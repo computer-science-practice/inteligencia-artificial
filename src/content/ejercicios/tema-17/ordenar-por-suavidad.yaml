@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sistema-de-sugeno
+- fuzzificar
+enunciado:
+  es: 'Un sistema de Sugeno con una entrada tiene dos etiquetas que forman una partición: baja, una bajada
+    $(0, 10)$, con conclusión $5$, y alta, una subida $(0, 10)$, con conclusión $45$. ¿Qué salida da en
+    $x$ (entre $0$ y $10$)?'
+  en: 'A Sugeno system with one input has two labels that form a partition: low, a fall $(0, 10)$, with
+    conclusion $5$, and high, a rise $(0, 10)$, with conclusion $45$. What output does it give at $x$
+    (between $0$ and $10$)?'
+opciones:
+- texto:
+    es: 'Siempre lo mismo: $25$, la media de las dos'
+    en: 'Always the same: $25$, the average of the two'
+  porque:
+    es: Los pesos cambian con $x$.
+    en: The weights change with $x$.
+- texto:
+    es: 'Una recta: $5 + 4x$'
+    en: 'A straight line: $5 + 4x$'
+  correcta: true
+  porque:
+    es: $5 · \frac{10 - x}{10} + 45 · \frac{x}{10}$.
+    en: $5 · \frac{10 - x}{10} + 45 · \frac{x}{10}$.
+- texto:
+    es: 'Una curva: $5 + 0{,}4x^2$, que sube cada vez más'
+    en: 'A curve: $5 + 0{,}4x^2$, which rises faster and faster'
+  porque:
+    es: Los pesos cambian en línea recta.
+    en: The weights change in a straight line.
+- texto:
+    es: 'Un escalón: $5$ hasta la mitad y $45$ después'
+    en: 'A step: $5$ up to the middle and $45$ afterwards'
+  porque:
+    es: Eso sería sin grados.
+    en: That would be without degrees.
+pistas:
+- es: Escribe los dos grados con $x$; suman $1$.
+  en: Write both degrees with $x$; they add up to $1$.
+explicacion:
+  es: Entre dos etiquetas seguidas, pasa de una conclusión a la otra poco a poco ([[sistema-de-sugeno|Sugeno]]).
+  en: Between two neighbouring labels, it goes from one conclusion to the other little by little ([[sistema-de-sugeno|Sugeno]]).

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- sistema-de-sugeno
+enunciado:
+  es: 'En un sistema de Sugeno se activan tres reglas: con $0{,}8$, $0{,}4$ y $0{,}4$. Sus conclusiones
+    son $100$, $50$ y $0$. ¿Cuál es la salida?'
+  en: 'In a Sugeno system three rules fire: with $0{,}8$, $0{,}4$ and $0{,}4$. Their conclusions are $100$,
+    $50$ and $0$. What is the output?'
+casillas:
+- respuesta: 62.5
+pistas:
+- es: Cada conclusión pesa lo que su activación.
+  en: Each conclusion weighs as much as its firing strength.
+explicacion:
+  es: $\frac{100}{1{,}6} = 62{,}5$ ([[sistema-de-sugeno|Sugeno]]).
+  en: $\frac{100}{1{,}6} = 62{,}5$ ([[sistema-de-sugeno|Sugeno]]).

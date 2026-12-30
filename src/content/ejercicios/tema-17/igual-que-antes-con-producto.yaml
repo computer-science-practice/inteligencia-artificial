@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- sistema-de-sugeno
+- grado-de-activacion
+enunciado:
+  es: 'Un sistema de Sugeno usa el **producto** para "y". Regla 1: "si $A$ y $B$, entonces $10$". Regla
+    2: "si $A$ y no $B$, entonces $30$". $A$ se cumple en grado $0{,}5$ y $B$, en $0{,}6$. ¿Cuál es la
+    salida?'
+  en: 'A Sugeno system uses the **product** for "and". Rule 1: "if $A$ and $B$, then $10$". Rule 2: "if
+    $A$ and not $B$, then $30$". $A$ holds to degree $0{,}5$ and $B$, to $0{,}6$. What is the output?'
+casillas:
+- respuesta: 18
+pistas:
+- es: Las activaciones son $0{,}5 · 0{,}6$ y $0{,}5 · 0{,}4$.
+  en: The firing strengths are $0{,}5 · 0{,}6$ and $0{,}5 · 0{,}4$.
+explicacion:
+  es: $\frac{0{,}3 · 10 + 0{,}2 · 30}{0{,}3 + 0{,}2} = \frac{9}{0{,}5} = 18$ ([[sistema-de-sugeno|Sugeno]]).
+  en: $\frac{0{,}3 · 10 + 0{,}2 · 30}{0{,}3 + 0{,}2} = \frac{9}{0{,}5} = 18$ ([[sistema-de-sugeno|Sugeno]]).

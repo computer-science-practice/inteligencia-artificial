@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- desfuzzificar
+enunciado:
+  es: Dos conclusiones recortadas **no se tocan**. La primera tiene área $6$ y centro en $10$; la segunda,
+    área $2$ y centro en $50$. ¿Dónde está el centro de gravedad de las dos juntas?
+  en: Two clipped conclusions **do not touch**. The first has area $6$ and its centre at $10$; the second,
+    area $2$ and its centre at $50$. Where is the centre of gravity of the two together?
+casillas:
+- respuesta: 20
+pistas:
+- es: Cada figura pesa como su área, igual que en una media con pesos.
+  en: Each figure weighs as much as its area, just like in a weighted average.
+explicacion:
+  es: $\frac{6 · 10 + 2 · 50}{6 + 2} = \frac{160}{8} = 20$, donde no hay ninguna de las dos figuras ([[desfuzzificar|centro
+    de gravedad]]).
+  en: $\frac{6 · 10 + 2 · 50}{6 + 2} = \frac{160}{8} = 20$, where neither of the two figures is ([[desfuzzificar|centre
+    of gravity]]).

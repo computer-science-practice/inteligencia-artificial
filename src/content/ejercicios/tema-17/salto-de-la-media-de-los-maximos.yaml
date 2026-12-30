@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- desfuzzificar
+enunciado:
+  es: 'Dos conclusiones: el triángulo $(0, 10, 20)$, recortado a $α$, y el triángulo $(60, 70, 80)$, recortado
+    a $0{,}5$. $α$ pasa de $0{,}49$ a $0{,}51$. ¿Qué da la media de los máximos antes y después?'
+  en: 'Two conclusions: the triangle $(0, 10, 20)$, clipped at $α$, and the triangle $(60, 70, 80)$, clipped
+    at $0{,}5$. $α$ goes from $0{,}49$ to $0{,}51$. What does the mean of the maxima give before and after?'
+casillas:
+- nombre:
+    es: antes
+    en: before
+  respuesta: 70
+- nombre:
+    es: después
+    en: after
+  respuesta: 10
+pistas:
+- es: Solo cuenta la zona más alta en cada caso.
+  en: Only the highest zone counts in each case.
+explicacion:
+  es: Un cambio de $0{,}02$ mueve la salida $60$. El centro de gravedad se movería muy poco ([[desfuzzificar|desfuzzificar]]).
+  en: A change of $0{,}02$ moves the output by $60$. The centre of gravity would move very little ([[desfuzzificar|defuzzify]]).

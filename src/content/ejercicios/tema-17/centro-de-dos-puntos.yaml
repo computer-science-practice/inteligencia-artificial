@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- desfuzzificar
+enunciado:
+  es: 'Un conjunto final solo tiene dos puntos: $10$, con grado $0{,}5$, y $20$, con grado $0{,}5$. ¿Cuál
+    es su centro de gravedad?'
+  en: 'A final set has only two points: $10$, with degree $0{,}5$, and $20$, with degree $0{,}5$. What
+    is its centre of gravity?'
+casillas:
+- respuesta: 15
+explicacion:
+  es: 'Pesan lo mismo, así que está en medio: $\frac{5 + 10}{1} = 15$ ([[desfuzzificar|centro de gravedad]]).'
+  en: 'They weigh the same, so it is in the middle: $\frac{5 + 10}{1} = 15$ ([[desfuzzificar|centre of
+    gravity]]).'
