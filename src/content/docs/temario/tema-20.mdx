@@ -1,0 +1,244 @@
+---
+title: 'Tema 20. Perceptrón y máquinas de vectores de soporte'
+description: 'Separar dos clases con una recta: el perceptrón, que la encuentra corrigiendo sus fallos, y las máquinas de vectores de soporte, que buscan la que deja más sitio.'
+sidebar:
+  label: '20. Perceptrón y máquinas de vectores de soporte'
+  order: 20
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+De noche, la sala grande tiene dos sensores: uno de **movimiento** y otro de **ruido**. La alarma tiene que avisar si salta cualquiera de los dos. Sería fácil escribir la regla, pero en el museo quieren sensores nuevos cada año, cada uno con sus manías, y no quieren reescribirla cada vez. Que la aprenda.
+
+Los vecinos y los árboles del tema anterior no buscaban una fórmula. Ahora sí: vamos a **sumar** señales y ver si pasan de un límite.
+
+## Una neurona muy simple
+
+<Explica concepto="perceptron">
+
+Un **perceptrón** recibe números $x_1, x_2, …$ y tiene un **peso** $w_i$ para cada uno y un **sesgo** $b$. Calcula
+
+$$
+z = w_1 x_1 + w_2 x_2 + … + b
+$$
+
+y dice $1$ si $z > 0$, y $0$ si no.
+
+</Explica>
+
+Está inspirado en una neurona, que recibe señales y se activa si suman lo bastante. Lo propuso Frank Rosenblatt en 1958. Un peso grande y positivo empuja hacia el $1$; uno negativo, hacia el $0$; uno cercano a $0$ quiere decir que esa entrada importa poco.
+
+<Diagrama nombre="tema-20/neurona" />
+
+Con pesos $1$ y $1$ y sesgo $0$: si no salta nada, $z = 0$ y dice $0$; si salta el ruido, $z = 1$ y dice $1$; si saltan los dos, $z = 2$ y dice $1$. Es justo lo que se quería.
+
+
+## Una frontera recta
+
+<Explica concepto="frontera-lineal">
+
+Los puntos en los que $z = 0$ forman la **frontera** entre las dos respuestas. Con dos entradas, es una **recta**: $w_1 x_1 + w_2 x_2 + b = 0$. Con tres, un plano, y con más, un **hiperplano**.
+
+</Explica>
+
+Los pesos deciden hacia dónde mira la recta, y el sesgo la desplaza. Sin sesgo, tendría que pasar siempre por el origen.
+
+Volvamos a las pinturas del almacén. Esta es una frontera entre óleos (llenos) y acrílicos (vacíos):
+
+<Grafica
+  descripcion={"Las ocho pinturas y la recta y = x + 0,5, que deja los cuatro óleos por encima y los cuatro acrílicos por debajo. La pintura nueva, en (5, 5), queda por debajo, muy cerca de la recta."}
+  x={[0, 10]}
+  y={[0, 10]}
+  puntos={[{"x": 2, "y": 7, "color": 0}, {"x": 3, "y": 8, "color": 0}, {"x": 4, "y": 6, "color": 0}, {"x": 5, "y": 7, "color": 0}, {"x": 6, "y": 3, "color": 3, "abierto": true}, {"x": 7, "y": 4, "color": 3, "abierto": true}, {"x": 8, "y": 2, "color": 3, "abierto": true}, {"x": 6, "y": 5, "color": 3, "abierto": true}, {"x": 5, "y": 5, "color": 1, "etiqueta": "?"}]}
+  paso={[1, 1]}
+  ejes={["brillo", "relieve"]}
+  curvas={[{"f": "(1) * x + (0.5)", "color": 2}]}
+/>
+
+La recta es $x - y + 0{,}5 = 0$. Para la pintura nueva, $z = 5 - 5 + 0{,}5 = 0{,}5 > 0$: del lado de los acrílicos, aunque por poco.
+
+
+<Explica concepto="linealmente-separable">
+
+Unos datos son **linealmente separables** si hay alguna recta (o plano, o hiperplano) que deja todos los ejemplos de una clase a un lado y todos los de la otra al otro.
+
+</Explica>
+
+## Aprender de los fallos
+
+<Explica concepto="regla-del-perceptron">
+
+Para aprender, el perceptrón pasa por los ejemplos **uno a uno**. Si acierta, no cambia nada. Si falla:
+
+$$
+w_i \leftarrow w_i + η (y - \hat{y}) x_i \qquad b \leftarrow b + η (y - \hat{y})
+$$
+
+donde $y$ es la respuesta buena, $\hat{y}$ lo que ha dicho y $η$ (**eta**) la **tasa de aprendizaje**, un número positivo que dice cuánto se corrige cada vez. Se repite hasta dar una vuelta entera sin fallos.
+
+</Explica>
+
+La idea es sencilla. Si tenía que decir $1$ y ha dicho $0$, los pesos de las entradas activas **suben**. Si ha dicho $1$ de más, **bajan**. Una entrada que valía $0$ no tiene la culpa de nada, y su peso no se toca.
+
+Con los sensores, $η = 1$ y empezando con todo a $0$:
+
+<Recorrido nombre="tema-20/perceptron" />
+
+En la cuarta vuelta ya no falla: pesos $1$ y $1$, sesgo $0$.
+
+
+Si los datos son linealmente separables, está demostrado que el perceptrón **acaba** encontrando una frontera. Si no lo son, no para nunca: hay que ponerle un límite de vueltas.
+
+```python
+sensores = [((0, 0), 0), ((0, 1), 1), ((1, 0), 1), ((1, 1), 1)]
+
+def aprende(datos, vueltas=20):
+    pesos, sesgo = [0, 0], 0
+    for n in range(1, vueltas + 1):
+        fallos = 0
+        for x, quiero in datos:
+            z = sum(w * e for w, e in zip(pesos, x)) + sesgo
+            error = quiero - (1 if z > 0 else 0)
+            pesos = [w + error * e for w, e in zip(pesos, x)]
+            sesgo += error
+            fallos += abs(error)
+        if fallos == 0:
+            return n, pesos, sesgo
+    return "no", pesos, sesgo
+
+print(aprende(sensores))
+```
+
+```text
+(4, [1, 1], 0)
+```
+
+## Lo que una recta no puede
+
+A medianoche pasa la **ronda**: quien vigila anda y hace ruido, y saltan los dos sensores. Eso es normal. Lo raro es que salte **uno solo**. La alarma nueva tiene que avisar en ese caso y callar en los demás.
+
+| movimiento | ruido | ¿avisar? |
+|---|---|---|
+| $0$ | $0$ | no |
+| $0$ | $1$ | sí |
+| $1$ | $0$ | sí |
+| $1$ | $1$ | no |
+
+<Grafica
+  descripcion={"Las cuatro situaciones. Avisar, con punto lleno, en (0, 1) y (1, 0). Callar, con círculo vacío, en (0, 0) y (1, 1). Las dos clases están en esquinas opuestas."}
+  x={[-0.5, 2]}
+  y={[-0.5, 1.5]}
+  puntos={[{"x": 0, "y": 1, "color": 0}, {"x": 1, "y": 0, "color": 0}, {"x": 0, "y": 0, "color": 3, "abierto": true}, {"x": 1, "y": 1, "color": 3, "abierto": true}]}
+  paso={[1, 1]}
+  ejes={["mov.", "ruido"]}
+  alto={200}
+/>
+
+Es el **o exclusivo** (XOR) de la lógica. Las dos clases ocupan esquinas opuestas y **ninguna recta** las separa. Se puede demostrar con las desigualdades: harían falta $b ≤ 0$, $w_2 + b > 0$, $w_1 + b > 0$ y $w_1 + w_2 + b ≤ 0$. Sumando las dos del medio, $w_1 + w_2 + 2b > 0$; como $b ≤ 0$, también $w_1 + w_2 + b > 0$, y eso contradice la última.
+
+Marvin Minsky y Seymour Papert explicaron este límite en 1969, y enfrió el interés por las redes durante años. Hay dos salidas: **cambiar los datos**, como veremos enseguida, o **poner más neuronas**, en el tema siguiente.
+
+## La recta que deja más sitio
+
+Entre los óleos y los acrílicos caben infinitas rectas. El perceptrón se queda con la **primera** que no falla, que puede pasar rozando un ejemplo. Una pintura nueva muy parecida caería al otro lado.
+
+<Explica concepto="margen">
+
+El **margen** de una frontera es el ancho de la franja vacía que tiene alrededor, hasta tocar los ejemplos más cercanos de cada clase. La distancia de un punto a la recta $w_1 x_1 + w_2 x_2 + b = 0$ es
+
+$$
+d = \dfrac{|w_1 x_1 + w_2 x_2 + b|}{\sqrt{w_1^2 + w_2^2}}
+$$
+
+</Explica>
+
+<Explica concepto="maquina-de-vectores-de-soporte">
+
+Una **máquina de vectores de soporte** (SVM) elige, entre todas las fronteras que separan las clases, la de **mayor margen**. Los ejemplos que tocan el borde de la franja son los **vectores de soporte**: si se quitara cualquiera de los demás, la frontera sería la misma.
+
+</Explica>
+
+<Grafica
+  descripcion={"La frontera y = x + 0,5 y, a cada lado, los bordes discontinuos de la franja: y = x + 2, que toca los óleos (4, 6) y (5, 7), e y = x - 1, que toca el acrílico (6, 5)."}
+  x={[0, 10]}
+  y={[0, 10]}
+  puntos={[{"x": 2, "y": 7, "color": 0}, {"x": 3, "y": 8, "color": 0}, {"x": 4, "y": 6, "color": 0}, {"x": 5, "y": 7, "color": 0}, {"x": 6, "y": 3, "color": 3, "abierto": true}, {"x": 7, "y": 4, "color": 3, "abierto": true}, {"x": 8, "y": 2, "color": 3, "abierto": true}, {"x": 6, "y": 5, "color": 3, "abierto": true}]}
+  paso={[1, 1]}
+  ejes={["brillo", "relieve"]}
+  curvas={[{"f": "(1) * x + (0.5)", "color": 2}, {"f": "x + 2", "color": 2, "discontinua": true}, {"f": "x - 1", "color": 2, "discontinua": true}]}
+/>
+
+La recta que habíamos dibujado es justo la de mayor margen. Los vectores de soporte son $(4, 6)$ y $(5, 7)$, por un lado, y $(6, 5)$, por el otro. La distancia de $(6, 5)$ a la frontera es
+
+$$
+\dfrac{|6 - 5 + 0{,}5|}{\sqrt{1^2 + (-1)^2}} = \dfrac{1{,}5}{\sqrt{2}} ≈ 1{,}06
+$$
+
+y la franja mide el doble: unos $2{,}12$.
+
+
+Un margen grande suele fallar menos con datos nuevos: hay sitio para que se muevan un poco.
+
+## Si los datos están mezclados
+
+En la realidad casi siempre hay un óleo entre los acrílicos. Exigir que no haya ni un fallo daría una franja finísima, o no habría solución.
+
+<Explica concepto="margen-blando">
+
+Con **margen blando** se permite que algunos ejemplos entren en la franja o queden en el lado malo, a cambio de un **castigo**. El parámetro $C$ dice cuánto pesa ese castigo:
+
+- $C$ **grande**: casi no se permiten fallos, el margen es estrecho y se puede sobreajustar;
+- $C$ **pequeño**: se permiten más, el margen es ancho y se puede subajustar.
+
+</Explica>
+
+$C$ se elige con validación, como la $k$ de los vecinos.
+
+## Cambiar los datos para que quepa una recta
+
+Volvamos a la ronda. Añadimos una tercera columna, el **producto** de los dos sensores:
+
+| movimiento | ruido | producto | ¿avisar? |
+|---|---|---|---|
+| $0$ | $0$ | $0$ | no |
+| $0$ | $1$ | $0$ | sí |
+| $1$ | $0$ | $0$ | sí |
+| $1$ | $1$ | $1$ | no |
+
+Ahora sí: con pesos $1$, $1$ y $-2$ y sesgo $0$, sale $0$, $1$, $1$ y $0$. En tres dimensiones, un plano las separa.
+
+
+<Explica concepto="funcion-nucleo">
+
+Una **función núcleo** (*kernel*) permite hacer esto sin escribir las columnas nuevas. Da directamente lo parecidos que son dos ejemplos **después** de añadirlas. Las más usadas:
+
+- **lineal**: $K(x, y) = x · y$, sin añadir nada;
+- **polinómica**: $K(x, y) = (x · y + 1)^d$;
+- **gaussiana**: $K(x, y) = e^{-γ \, d(x, y)^2}$, que vale $1$ si son iguales y baja a $0$ al alejarse.
+
+</Explica>
+
+La SVM solo necesita esos parecidos, y por eso puede usar espacios con muchísimas columnas, incluso infinitas, sin calcularlas. En el espacio original, la frontera sale **curva**. Por ejemplo, para $x = (1, 2)$ e $y = (3, 1)$, el producto escalar es $1 · 3 + 2 · 1 = 5$, y el núcleo polinómico con $d = 2$, $(5 + 1)^2 = 36$.
+
+
+Con el núcleo gaussiano, una $γ$ grande hace que cada ejemplo influya solo muy cerca, y se puede sobreajustar.
+
+## Más de dos clases
+
+Una recta separa **dos** clases. Para óleo, acrílico y acuarela se entrenan tres fronteras, cada una de **una clase contra las demás**, y gana la que da el $z$ más alto. También hay que **normalizar** antes, como con los vecinos: aquí también se miden distancias.
+
+## La alarma del museo
+
+La primera alarma, la de "cualquiera de los dos", la aprendió el perceptrón en cuatro vueltas. La de la ronda no la podía aprender con dos entradas, por muchas vueltas que diera. Con una columna más, sí.
+
+Alguien ha tenido que inventar esa columna. ¿Y si la inventara la propia máquina? Eso es lo que hacen las redes neuronales.
+
+## Para practicar
+
+- Busca pesos y un sesgo para que el perceptrón avise solo si saltan **los dos** sensores.
+- Sigue a mano una vuelta del perceptrón con $η = 0{,}5$. ¿Cambian las respuestas o solo los números?
+- Mueve la pintura $(2, 7)$ a $(1, 9)$ en el dibujo. ¿Cambia la frontera de mayor margen? ¿Y si mueves la $(6, 5)$?
+- Quita el límite de vueltas en el programa y dale los datos de la ronda. ¿Qué pasa?

@@ -1,0 +1,11 @@
+nombre: { es: "Regla del perceptrón", en: "Perceptron rule" }
+tipo: metodo
+definicion:
+  es: "Con cada fallo se corrigen los pesos hacia la respuesta buena, según la tasa de aprendizaje."
+  en: "With each mistake the weights are corrected towards the right answer, according to the learning rate."
+formula: "w_i \\leftarrow w_i + η (y - \\hat{y}) x_i"
+alias: { es: ["Tasa de aprendizaje"], en: ["Learning rate"] }
+relacionados: [perceptron, linealmente-separable]
+errores:
+  - es: "Cambiar los pesos cuando ha acertado."
+    en: "Changing the weights when it was right."

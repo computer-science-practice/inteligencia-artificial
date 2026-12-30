@@ -1,0 +1,9 @@
+nombre: { es: "Linealmente separable", en: "Linearly separable" }
+tipo: definicion
+definicion:
+  es: "Datos con alguna recta o hiperplano que deja cada clase a un lado."
+  en: "Data with some line or hyperplane that leaves each class on one side."
+relacionados: [frontera-lineal, regla-del-perceptron, funcion-nucleo]
+errores:
+  - es: "Creer que el o exclusivo lo es."
+    en: "Believing that exclusive or is."

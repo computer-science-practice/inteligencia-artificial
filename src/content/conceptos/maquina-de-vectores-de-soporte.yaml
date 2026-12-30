@@ -1,0 +1,7 @@
+nombre: { es: "Máquina de vectores de soporte", en: "Support vector machine" }
+tipo: metodo
+definicion:
+  es: "Elige la frontera de mayor margen, que solo depende de los ejemplos que tocan la franja."
+  en: "It chooses the boundary with the largest margin, which depends only on the examples that touch the strip."
+alias: { es: ["SVM", "vectores de soporte"], en: ["SVM", "support vectors"] }
+relacionados: [margen, margen-blando, funcion-nucleo]

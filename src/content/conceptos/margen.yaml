@@ -1,0 +1,7 @@
+nombre: { es: "Margen", en: "Margin" }
+tipo: definicion
+definicion:
+  es: "El ancho de la franja vacía alrededor de la frontera."
+  en: "The width of the empty strip around the boundary."
+formula: "d = \\dfrac{|w · x + b|}{\\sqrt{\\sum w_i^2}}"
+relacionados: [maquina-de-vectores-de-soporte, margen-blando, frontera-lineal]

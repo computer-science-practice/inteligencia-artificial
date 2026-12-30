@@ -1,0 +1,8 @@
+nombre: { es: "Función núcleo", en: "Kernel function" }
+tipo: definicion
+definicion:
+  es: "Da lo parecidos que son dos ejemplos en un espacio con más columnas, sin calcularlas."
+  en: "It gives how similar two examples are in a space with more columns, without working them out."
+formula: "(x · y + 1)^d \\qquad e^{-γ d(x, y)^2}"
+alias: { es: ["Kernel"], en: ["Kernel"] }
+relacionados: [maquina-de-vectores-de-soporte, linealmente-separable]

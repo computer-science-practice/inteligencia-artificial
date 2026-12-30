@@ -1,0 +1,8 @@
+nombre: { es: "Frontera lineal", en: "Linear boundary" }
+tipo: definicion
+definicion:
+  es: "Los puntos en los que z vale 0: una recta con dos entradas y un hiperplano en general."
+  en: "The points where z is 0: a line with two inputs and a hyperplane in general."
+formula: "w_1 x_1 + w_2 x_2 + b = 0"
+alias: { es: ["Hiperplano"], en: ["Hyperplane"] }
+relacionados: [perceptron, linealmente-separable, margen]

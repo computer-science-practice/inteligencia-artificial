@@ -1,0 +1,10 @@
+nombre: { es: "Margen blando", en: "Soft margin" }
+tipo: definicion
+definicion:
+  es: "Permite algunos fallos a cambio de un castigo, que mide C."
+  en: "It allows some mistakes in exchange for a penalty, measured by C."
+alias: { es: ["Parámetro C"], en: ["Parameter C"] }
+relacionados: [maquina-de-vectores-de-soporte, sobreajuste]
+errores:
+  - es: "Pensar que una C grande deja un margen más ancho."
+    en: "Thinking that a large C leaves a wider margin."

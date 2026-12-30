@@ -1,0 +1,16 @@
+tipo: neuronal
+descripcion: Un perceptrón con dos entradas, movimiento y ruido, con pesos 1 y 1, y una salida con sesgo
+  0.|A perceptron with two inputs, movement and noise, with weights 1 and 1, and one output with bias
+  0.
+capas:
+- - x₁
+  - x₂
+- - aviso|alarm
+notas:
+- movimiento y ruido|movement and noise
+- salida|output
+pesos:
+  0.0-0: 1
+  0.1-0: 1
+sesgos:
+  '1.0': 0

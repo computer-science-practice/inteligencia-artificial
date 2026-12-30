@@ -1,0 +1,11 @@
+nombre: { es: "Perceptrón", en: "Perceptron" }
+tipo: definicion
+definicion:
+  es: "Una neurona que suma sus entradas con pesos y un sesgo y dice 1 si pasa de 0."
+  en: "A neuron that adds up its inputs with weights and a bias and says 1 if it goes over 0."
+formula: "z = \\sum w_i x_i + b"
+alias: { es: ["Peso", "sesgo"], en: ["Weight", "bias"] }
+relacionados: [frontera-lineal, regla-del-perceptron]
+errores:
+  - es: "Olvidarse de sumar el sesgo."
+    en: "Forgetting to add the bias."

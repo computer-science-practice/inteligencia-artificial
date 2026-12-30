@@ -1,0 +1,238 @@
+---
+title: 'Topic 20. The perceptron and support vector machines'
+description: 'Separating two classes with a line: the perceptron, which finds it by correcting its mistakes, and support vector machines, which look for the one that leaves the most room.'
+sidebar:
+  label: '20. The perceptron and support vector machines'
+  order: 20
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+At night, the large room has two sensors: one for **movement** and another for **noise**. The alarm has to warn if either of them goes off. It would be easy to write the rule, but the museum wants new sensors every year, each with its quirks, and does not want to rewrite it every time. Let it learn.
+
+The neighbours and the trees of the previous topic did not look for a formula. Now we do: we are going to **add up** signals and see whether they go over a limit.
+
+## A very simple neuron
+
+<Explica concepto="perceptron">
+
+A **perceptron** receives numbers $x_1, x_2, …$ and has a **weight** $w_i$ for each one and a **bias** $b$. It works out
+
+$$
+z = w_1 x_1 + w_2 x_2 + … + b
+$$
+
+and says $1$ if $z > 0$, and $0$ otherwise.
+
+</Explica>
+
+It is inspired by a neuron, which receives signals and fires if they add up to enough. It was proposed by Frank Rosenblatt in 1958. A large positive weight pushes towards $1$; a negative one, towards $0$; one close to $0$ means that that input matters little.
+
+<Diagrama nombre="tema-20/neurona" />
+
+With weights $1$ and $1$ and bias $0$: if nothing goes off, $z = 0$ and it says $0$; if the noise one goes off, $z = 1$ and it says $1$; if both go off, $z = 2$ and it says $1$. It is exactly what was wanted.
+
+## A straight boundary
+
+<Explica concepto="frontera-lineal">
+
+The points where $z = 0$ form the **boundary** between the two answers. With two inputs, it is a **line**: $w_1 x_1 + w_2 x_2 + b = 0$. With three, a plane, and with more, a **hyperplane**.
+
+</Explica>
+
+The weights decide which way the line faces, and the bias shifts it. Without a bias, it would always have to go through the origin.
+
+Let us go back to the paintings in the storeroom. This is a boundary between oils (filled) and acrylics (empty):
+
+<Grafica
+  descripcion={"The eight paintings and the line y = x + 0.5, which leaves the four oils above and the four acrylics below. The new painting, at (5, 5), is below it, very close to the line."}
+  x={[0, 10]}
+  y={[0, 10]}
+  puntos={[{"x": 2, "y": 7, "color": 0}, {"x": 3, "y": 8, "color": 0}, {"x": 4, "y": 6, "color": 0}, {"x": 5, "y": 7, "color": 0}, {"x": 6, "y": 3, "color": 3, "abierto": true}, {"x": 7, "y": 4, "color": 3, "abierto": true}, {"x": 8, "y": 2, "color": 3, "abierto": true}, {"x": 6, "y": 5, "color": 3, "abierto": true}, {"x": 5, "y": 5, "color": 1, "etiqueta": "?"}]}
+  paso={[1, 1]}
+  ejes={["shine", "texture"]}
+  curvas={[{"f": "(1) * x + (0.5)", "color": 2}]}
+/>
+
+The line is $x - y + 0{,}5 = 0$. For the new painting, $z = 5 - 5 + 0{,}5 = 0{,}5 > 0$: on the side of the acrylics, though only just.
+
+<Explica concepto="linealmente-separable">
+
+Some data is **linearly separable** if there is a line (or plane, or hyperplane) that leaves all the examples of one class on one side and all those of the other on the other side.
+
+</Explica>
+
+## Learning from mistakes
+
+<Explica concepto="regla-del-perceptron">
+
+To learn, the perceptron goes through the examples **one by one**. If it is right, nothing changes. If it is wrong:
+
+$$
+w_i \leftarrow w_i + η (y - \hat{y}) x_i \qquad b \leftarrow b + η (y - \hat{y})
+$$
+
+where $y$ is the right answer, $\hat{y}$ what it said and $η$ (**eta**) the **learning rate**, a positive number that says how much is corrected each time. It is repeated until a whole pass is made without mistakes.
+
+</Explica>
+
+The idea is simple. If it should have said $1$ and said $0$, the weights of the active inputs **go up**. If it wrongly said $1$, they **go down**. An input that was $0$ is not to blame for anything, and its weight is not touched.
+
+With the sensors, $η = 1$ and starting with everything at $0$:
+
+<Recorrido nombre="tema-20/perceptron" />
+
+In the fourth pass it no longer makes mistakes: weights $1$ and $1$, bias $0$.
+
+If the data is linearly separable, it has been proved that the perceptron **ends up** finding a boundary. If it is not, it never stops: you have to set a limit on the passes.
+
+```python
+sensors = [((0, 0), 0), ((0, 1), 1), ((1, 0), 1), ((1, 1), 1)]
+
+def aprende(data, passes=20):
+    weights, bias = [0, 0], 0
+    for n in range(1, passes + 1):
+        mistakes = 0
+        for x, target in data:
+            z = sum(w * e for w, e in zip(weights, x)) + bias
+            error = target - (1 if z > 0 else 0)
+            weights = [w + error * e for w, e in zip(weights, x)]
+            bias += error
+            mistakes += abs(error)
+        if mistakes == 0:
+            return n, weights, bias
+    return "no", weights, bias
+
+print(aprende(sensors))
+```
+
+```text
+(4, [1, 1], 0)
+```
+
+## What a line cannot do
+
+At midnight the **round** goes by: whoever is on guard walks and makes noise, and both sensors go off. That is normal. The odd thing is for **only one** to go off. The new alarm has to warn in that case and stay quiet in the others.
+
+| movement | noise | warn? |
+|---|---|---|
+| $0$ | $0$ | no |
+| $0$ | $1$ | yes |
+| $1$ | $0$ | yes |
+| $1$ | $1$ | no |
+
+<Grafica
+  descripcion={"The four situations. Warn, with a filled dot, at (0, 1) and (1, 0). Stay quiet, with an empty circle, at (0, 0) and (1, 1). The two classes are in opposite corners."}
+  x={[-0.5, 2]}
+  y={[-0.5, 1.5]}
+  puntos={[{"x": 0, "y": 1, "color": 0}, {"x": 1, "y": 0, "color": 0}, {"x": 0, "y": 0, "color": 3, "abierto": true}, {"x": 1, "y": 1, "color": 3, "abierto": true}]}
+  paso={[1, 1]}
+  ejes={["mov.", "noise"]}
+  alto={200}
+/>
+
+It is the **exclusive or** (XOR) of logic. The two classes take up opposite corners and **no line** separates them. It can be proved with the inequalities: we would need $b ≤ 0$, $w_2 + b > 0$, $w_1 + b > 0$ and $w_1 + w_2 + b ≤ 0$. Adding the two in the middle, $w_1 + w_2 + 2b > 0$; since $b ≤ 0$, also $w_1 + w_2 + b > 0$, and that contradicts the last one.
+
+Marvin Minsky and Seymour Papert explained this limit in 1969, and it cooled interest in networks for years. There are two ways out: **changing the data**, as we will see in a moment, or **using more neurons**, in the next topic.
+
+## The line that leaves the most room
+
+Infinitely many lines fit between the oils and the acrylics. The perceptron keeps the **first** one that makes no mistakes, which may just graze an example. A new painting that is very similar would fall on the other side.
+
+<Explica concepto="margen">
+
+The **margin** of a boundary is the width of the empty strip around it, until it touches the nearest examples of each class. The distance from a point to the line $w_1 x_1 + w_2 x_2 + b = 0$ is
+
+$$
+d = \dfrac{|w_1 x_1 + w_2 x_2 + b|}{\sqrt{w_1^2 + w_2^2}}
+$$
+
+</Explica>
+
+<Explica concepto="maquina-de-vectores-de-soporte">
+
+A **support vector machine** (SVM) chooses, among all the boundaries that separate the classes, the one with the **largest margin**. The examples that touch the edge of the strip are the **support vectors**: if any of the others were removed, the boundary would be the same.
+
+</Explica>
+
+<Grafica
+  descripcion={"The boundary y = x + 0.5 and, on each side, the dashed edges of the strip: y = x + 2, which touches the oils (4, 6) and (5, 7), and y = x - 1, which touches the acrylic (6, 5)."}
+  x={[0, 10]}
+  y={[0, 10]}
+  puntos={[{"x": 2, "y": 7, "color": 0}, {"x": 3, "y": 8, "color": 0}, {"x": 4, "y": 6, "color": 0}, {"x": 5, "y": 7, "color": 0}, {"x": 6, "y": 3, "color": 3, "abierto": true}, {"x": 7, "y": 4, "color": 3, "abierto": true}, {"x": 8, "y": 2, "color": 3, "abierto": true}, {"x": 6, "y": 5, "color": 3, "abierto": true}]}
+  paso={[1, 1]}
+  ejes={["shine", "texture"]}
+  curvas={[{"f": "(1) * x + (0.5)", "color": 2}, {"f": "x + 2", "color": 2, "discontinua": true}, {"f": "x - 1", "color": 2, "discontinua": true}]}
+/>
+
+The line we had drawn is precisely the one with the largest margin. The support vectors are $(4, 6)$ and $(5, 7)$, on one side, and $(6, 5)$, on the other. The distance from $(6, 5)$ to the boundary is
+
+$$
+\dfrac{|6 - 5 + 0{,}5|}{\sqrt{1^2 + (-1)^2}} = \dfrac{1{,}5}{\sqrt{2}} ≈ 1{,}06
+$$
+
+and the strip measures twice that: about $2{,}12$.
+
+A large margin usually makes fewer mistakes with new data: there is room for it to move a little.
+
+## If the data is mixed
+
+In reality there is almost always an oil among the acrylics. Demanding not a single mistake would give a very thin strip, or there would be no solution.
+
+<Explica concepto="margen-blando">
+
+With a **soft margin**, some examples are allowed to enter the strip or be on the wrong side, in exchange for a **penalty**. The parameter $C$ says how much that penalty weighs:
+
+- **large** $C$: hardly any mistakes are allowed, the margin is narrow and it can overfit;
+- **small** $C$: more are allowed, the margin is wide and it can underfit.
+
+</Explica>
+
+$C$ is chosen with validation, like the $k$ of the neighbours.
+
+## Changing the data so that a line fits
+
+Let us go back to the round. We add a third column, the **product** of the two sensors:
+
+| movement | noise | product | warn? |
+|---|---|---|---|
+| $0$ | $0$ | $0$ | no |
+| $0$ | $1$ | $0$ | yes |
+| $1$ | $0$ | $0$ | yes |
+| $1$ | $1$ | $1$ | no |
+
+Now it works: with weights $1$, $1$ and $-2$ and bias $0$, we get $0$, $1$, $1$ and $0$. In three dimensions, a plane separates them.
+
+<Explica concepto="funcion-nucleo">
+
+A **kernel function** makes it possible to do this without writing the new columns. It directly gives how similar two examples are **after** adding them. The most used:
+
+- **linear**: $K(x, y) = x · y$, without adding anything;
+- **polynomial**: $K(x, y) = (x · y + 1)^d$;
+- **Gaussian**: $K(x, y) = e^{-γ \, d(x, y)^2}$, which is $1$ if they are equal and drops to $0$ as they move apart.
+
+</Explica>
+
+The SVM only needs those similarities, and that is why it can use spaces with a huge number of columns, even infinitely many, without working them out. In the original space, the boundary comes out **curved**. For example, for $x = (1, 2)$ and $y = (3, 1)$, the dot product is $1 · 3 + 2 · 1 = 5$, and the polynomial kernel with $d = 2$, $(5 + 1)^2 = 36$.
+
+With the Gaussian kernel, a large $γ$ makes each example have an influence only very close by, and it can overfit.
+
+## More than two classes
+
+A line separates **two** classes. For oil, acrylic and watercolour, three boundaries are trained, each of **one class against the rest**, and the one that gives the highest $z$ wins. You also have to **normalise** first, as with the neighbours: here too distances are measured.
+
+## The museum's alarm
+
+The first alarm, the "either of the two" one, was learnt by the perceptron in four passes. The one for the round it could not learn with two inputs, however many passes it made. With one more column, it could.
+
+Someone had to invent that column. What if the machine itself invented it? That is what neural networks do.
+
+## To practise
+
+- Find weights and a bias so that the perceptron warns only if **both** sensors go off.
+- Follow one pass of the perceptron by hand with $η = 0{,}5$. Do the answers change or only the numbers?
+- Move the painting $(2, 7)$ to $(1, 9)$ in the drawing. Does the boundary with the largest margin change? And if you move $(6, 5)$?
+- Remove the limit on the passes in the program and give it the data of the round. What happens?
