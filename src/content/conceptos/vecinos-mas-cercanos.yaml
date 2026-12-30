@@ -1,0 +1,10 @@
+nombre: { es: "k vecinos más cercanos", en: "k nearest neighbours" }
+tipo: metodo
+definicion:
+  es: "Clasifica un caso con la clase más repetida entre los k ejemplos más parecidos."
+  en: "Classifies a case with the most repeated class among the k most similar examples."
+alias: { es: ["k-NN"], en: ["k-NN"] }
+relacionados: [distancias, elegir-k, normalizar]
+errores:
+  - es: "Olvidarse de normalizar los atributos."
+    en: "Forgetting to normalise the attributes."

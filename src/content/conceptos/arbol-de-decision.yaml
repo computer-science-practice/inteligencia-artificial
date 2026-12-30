@@ -1,0 +1,9 @@
+nombre: { es: "Árbol de decisión", en: "Decision tree" }
+tipo: definicion
+definicion:
+  es: "Nodos que preguntan por un atributo, ramas con las respuestas y hojas con la clase."
+  en: "Nodes that ask about an attribute, branches with the answers and leaves with the class."
+relacionados: [construir-el-arbol, podar-un-arbol]
+errores:
+  - es: "Leer dos caminos distintos como una sola regla: cada camino es una regla."
+    en: "Reading two different paths as a single rule: each path is a rule."

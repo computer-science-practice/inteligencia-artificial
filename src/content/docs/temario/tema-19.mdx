@@ -1,0 +1,277 @@
+---
+title: 'Tema 19. Vecinos más cercanos y árboles de decisión'
+description: 'Dos formas sencillas de clasificar: preguntar a los ejemplos más parecidos, o hacer las preguntas que mejor separan las clases.'
+sidebar:
+  label: '19. Vecinos más cercanos y árboles de decisión'
+  order: 19
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Han aparecido unas pinturas sin ficha en el almacén. ¿Son óleos o acrílicos? El taller mide dos cosas con un aparato, el **brillo** y el **relieve** de la pincelada, y las compara con pinturas de las que sí se sabe.
+
+Y queda el encargo del tema anterior: qué obras hay que restaurar. Para eso el equipo quiere algo más que una respuesta. Quiere saber **por qué**.
+
+Son dos problemas de clasificación, y se resuelven con dos ideas muy distintas.
+
+## Parecerse a los vecinos
+
+<Grafica
+  descripcion={"Ocho pinturas según su brillo y su relieve. Los cuatro óleos, con punto lleno, están arriba a la izquierda. Los cuatro acrílicos, con círculo vacío, abajo a la derecha. La nueva está en medio, en brillo 5 y relieve 5."}
+  x={[0, 10]}
+  y={[0, 10]}
+  puntos={[{"x": 2, "y": 7, "color": 0}, {"x": 3, "y": 8, "color": 0}, {"x": 4, "y": 6, "color": 0}, {"x": 5, "y": 7, "color": 0}, {"x": 6, "y": 3, "color": 3, "abierto": true}, {"x": 7, "y": 4, "color": 3, "abierto": true}, {"x": 8, "y": 2, "color": 3, "abierto": true}, {"x": 6, "y": 5, "color": 3, "abierto": true}, {"x": 5, "y": 5, "color": 1, "etiqueta": "?"}]}
+  paso={[1, 1]}
+  ejes={["brillo", "relieve"]}
+/>
+
+Los puntos llenos son óleos; los círculos vacíos, acrílicos; "?" es la pintura nueva.
+
+<Explica concepto="vecinos-mas-cercanos">
+
+Para clasificar un caso nuevo con los **$k$ vecinos más cercanos** ($k$-NN):
+
+1. se mide su distancia a **todos** los ejemplos;
+2. se eligen los $k$ más cercanos;
+3. gana la clase más repetida entre ellos.
+
+No hay nada que entrenar: basta con guardar los datos. Todo el trabajo se hace al preguntar.
+
+</Explica>
+
+<Explica concepto="distancias">
+
+Tres maneras de medir la distancia entre dos ejemplos:
+
+- **euclídea**, en línea recta: $\sqrt{(x_1 - y_1)^2 + (x_2 - y_2)^2 + …}$;
+- **de Manhattan**, sumando lo que cambia cada atributo: $|x_1 - y_1| + |x_2 - y_2| + …$;
+- **de Hamming**, para atributos que son palabras: en cuántos son **distintos**.
+
+</Explica>
+
+La pintura nueva tiene brillo $5$ y relieve $5$. Los vecinos, de cerca a lejos:
+
+| pintura | clase | distancia |
+|---|---|---|
+| $(6, 5)$ | acrílico | $1$ |
+| $(4, 6)$ | óleo | $\sqrt{2} ≈ 1{,}41$ |
+| $(5, 7)$ | óleo | $2$ |
+| $(6, 3)$ y $(7, 4)$ | acrílico | $\sqrt{5} ≈ 2{,}24$ |
+
+Con $k = 1$, gana el más cercano: **acrílico**. Con $k = 3$, hay dos óleos y un acrílico: **óleo**.
+
+
+## Cuántos vecinos
+
+<Explica concepto="elegir-k">
+
+- Con $k$ **pequeño**, un solo dato raro o mal apuntado cambia la respuesta: sobreajuste.
+- Con $k$ **grande**, opinan ejemplos que ya no se parecen; si $k$ son todos, gana siempre la clase más frecuente: subajuste.
+
+Se prueban varios valores con **validación** y se elige el mejor. Con dos clases, conviene un $k$ **impar**, para que no haya empates.
+
+</Explica>
+
+En nuestro caso, la pintura está justo en la frontera, y por eso cambia. Es una buena señal para mirarla a mano.
+
+## Que todos los atributos pesen parecido
+
+Se añade otro atributo, el ancho en centímetros, que va de $20$ a $300$. El brillo va de $0$ a $10$. Dos pinturas que se llevan $80$ centímetros quedan lejísimos, y el brillo ya no cuenta nada.
+
+<Explica concepto="normalizar">
+
+**Normalizar** es poner todos los atributos en la misma escala. Lo más sencillo es llevar cada uno a $[0, 1]$:
+
+$$
+x' = \dfrac{x - \text{mínimo}}{\text{máximo} - \text{mínimo}}
+$$
+
+El mínimo y el máximo salen de los datos de **entrenamiento**.
+
+</Explica>
+
+Un ancho de $90$ centímetros pasa a $\frac{90 - 20}{300 - 20} = 0{,}25$, y un brillo de $5$, a $0{,}5$. Ahora se pueden sumar.
+
+
+Los vecinos más cercanos no saben qué atributos importan. Con muchos que no tienen que ver, las distancias pierden el sentido. Y cada respuesta tiene que mirar todos los datos: con millones, es lento.
+
+```python
+from collections import Counter
+from math import dist
+
+pinturas = [((2, 7), "óleo"), ((3, 8), "óleo"),
+            ((4, 6), "óleo"), ((5, 7), "óleo"),
+            ((6, 3), "acrílico"), ((7, 4), "acrílico"),
+            ((8, 2), "acrílico"), ((6, 5), "acrílico")]
+
+def clasifica(x, k):
+    cerca = sorted(pinturas, key=lambda p: dist(p[0], x))[:k]
+    votos = Counter(clase for _, clase in cerca)
+    return votos.most_common(1)[0][0]
+
+print(clasifica((5, 5), 1), clasifica((5, 5), 3))
+```
+
+```text
+acrílico óleo
+```
+
+## Hacer buenas preguntas
+
+Los vecinos dan una respuesta, pero no un motivo. Una persona explicaría lo de las obras con preguntas: "¿De qué está hecha? Si es de papel, a restaurar. Si es un óleo, ¿le da mucha luz?".
+
+<Explica concepto="arbol-de-decision">
+
+En un **árbol de decisión**, cada nodo pregunta por un **atributo**, cada rama es una **respuesta** y cada **hoja** dice una clase. Para clasificar, se baja desde la raíz siguiendo las respuestas.
+
+Cada camino de la raíz a una hoja se lee como una **regla**.
+
+</Explica>
+
+<Diagrama nombre="tema-19/taller" />
+
+Se puede dibujar a mano, pero lo bueno es que **sale de los datos**. Estas son ocho obras de otros años:
+
+| obra | material | luz | aire | ¿restaurar? |
+|---|---|---|---|---|
+| 1 | papel | mucha | seco | sí |
+| 2 | papel | poca | húmedo | sí |
+| 3 | bronce | mucha | seco | no |
+| 4 | bronce | poca | húmedo | no |
+| 5 | óleo | mucha | seco | sí |
+| 6 | óleo | mucha | húmedo | sí |
+| 7 | óleo | poca | seco | no |
+| 8 | óleo | poca | húmedo | no |
+
+## Qué preguntar primero
+
+La mejor pregunta es la que deja los grupos **más claros**. Una medida sencilla son los **aciertos**: si en cada grupo se dice la clase más frecuente, cuántos ejemplos se aciertan.
+
+- **Material**: papel, $2$ de $2$; bronce, $2$ de $2$; óleo, $2$ de $4$. Total, $6$ de $8$.
+- **Luz**: mucha, $3$ de $4$; poca, $3$ de $4$. Total, $6$ de $8$.
+- **Aire**: seco, $2$ de $4$; húmedo, $2$ de $4$. Total, $4$ de $8$: no dice nada.
+
+
+Hay un empate, y sin embargo no son iguales: el material ya **resuelve del todo** cuatro obras. Hace falta una medida que lo note.
+
+<Explica concepto="entropia">
+
+La **entropía** mide lo mezclado que está un grupo. Si cada clase aparece en una proporción $p_i$:
+
+$$
+H = -\sum p_i \log_2 p_i
+$$
+
+Un grupo de una sola clase tiene entropía $0$. Con dos clases a partes iguales, $1$, la más alta.
+
+</Explica>
+
+| grupo | entropía |
+|---|---|
+| $4$ y $0$ | $0$ |
+| $3$ y $1$ | $0{,}811$ |
+| $2$ y $2$ | $1$ |
+
+<Explica concepto="ganancia-de-informacion">
+
+La **ganancia de información** de un atributo es lo que baja la entropía al preguntar por él: la del grupo menos la **media** de las partes, cada una con el peso de su tamaño.
+
+$$
+G = H(\text{grupo}) - \sum \dfrac{\text{ejemplos de la parte}}{\text{ejemplos del grupo}} · H(\text{parte})
+$$
+
+</Explica>
+
+En las ocho obras hay cuatro "sí" y cuatro "no": $H = 1$.
+
+- **Material**: $1 - \left( \frac{2}{8} · 0 + \frac{2}{8} · 0 + \frac{4}{8} · 1 \right) = 0{,}5$.
+- **Luz**: $1 - \left( \frac{4}{8} · 0{,}811 + \frac{4}{8} · 0{,}811 \right) ≈ 0{,}189$.
+- **Aire**: $1 - \left( \frac{4}{8} · 1 + \frac{4}{8} · 1 \right) = 0$.
+
+
+Gana el material. Ahora se desempata solo.
+
+## Construir el árbol
+
+<Explica concepto="construir-el-arbol">
+
+1. Si todos los ejemplos del grupo son de la **misma clase**, es una hoja.
+2. Si no quedan atributos, es una hoja con la clase **más frecuente**.
+3. Si no, se pregunta por el atributo con **más ganancia**, se reparten los ejemplos según su valor y se repite con cada parte, sin ese atributo.
+
+El método se llama **ID3**.
+
+</Explica>
+
+Papel y bronce ya están claros: son hojas. Queda el grupo de los óleos, con dos "sí" y dos "no". Dentro de él, la luz los separa del todo (ganancia $1$) y el aire, nada ($0$). Se pregunta por la luz, y el árbol está terminado. Es el del dibujo.
+
+
+El método elige lo mejor **en cada paso** y no vuelve atrás. Suele dar árboles buenos y pequeños, pero no siempre el más pequeño.
+
+## Números y ramas que sobran
+
+Si el atributo es un número, como la edad de la obra, no se hace una rama por valor: se busca un **corte**, "¿más de $75$ años?". Se ordenan los ejemplos y se prueban los puntos medios entre dos vecinos de distinta clase.
+
+Hay que tener cuidado con los atributos de **muchos valores**. El número de inventario tiene la ganancia máxima, porque deja cada obra sola en su grupo. Y no sirve para ninguna obra nueva.
+
+<Explica concepto="podar-un-arbol">
+
+Un árbol que crece hasta acertar todos los ejemplos suele **sobreajustar**: sus últimas ramas explican casualidades. Para evitarlo:
+
+- se **para antes**: con una altura máxima o con un mínimo de ejemplos por hoja;
+- o se **poda**: se deja crecer y después se quitan las ramas que no mejoran la validación.
+
+La hoja que queda dice la clase más frecuente de su grupo.
+
+</Explica>
+
+Una alternativa muy usada es entrenar **muchos** árboles, cada uno con una parte al azar de los datos y de los atributos, y que voten. Es un **bosque aleatorio**: acierta más que uno solo, pero ya no se lee tan bien.
+
+## En Python
+
+```python
+from math import log2
+
+obras = [("papel", "mucha", "sí"), ("papel", "poca", "sí"),
+         ("bronce", "mucha", "no"), ("bronce", "poca", "no"),
+         ("óleo", "mucha", "sí"), ("óleo", "mucha", "sí"),
+         ("óleo", "poca", "no"), ("óleo", "poca", "no")]
+
+def entropia(obras):
+    clases = [o[-1] for o in obras]
+    veces = [clases.count(c) / len(clases) for c in set(clases)]
+    return -sum(p * log2(p) for p in veces)
+
+def ganancia(obras, atributo):
+    partes = {}
+    for o in obras:
+        partes.setdefault(o[atributo], []).append(o)
+    resto = sum(len(p) / len(obras) * entropia(p)
+                for p in partes.values())
+    return entropia(obras) - resto
+
+for i, nombre in enumerate(["material", "luz"]):
+    print(nombre, round(ganancia(obras, i), 3))
+```
+
+```text
+material 0.5
+luz 0.189
+```
+
+## Las dos respuestas del taller
+
+La pintura dudosa sale óleo con tres vecinos y acrílico con uno: el taller la aparta para verla de cerca. Las demás, lejos de la frontera, se clasifican solas.
+
+Para las obras que hay que restaurar, el equipo se queda con el árbol. Puede que otro método acierte un poco más, pero este se puede colgar en la pared: "papel, siempre; bronce, no; óleo, si le da mucha luz". Y de paso les ha dicho qué hacer: bajar la luz.
+
+En el tema siguiente buscaremos una frontera entre las clases en lugar de preguntar.
+
+## Para practicar
+
+- Clasifica una pintura con brillo $4$ y relieve $4$ con $k = 3$.
+- Convierte el árbol de las obras en reglas "si… entonces…" como las del tema 12.
+- Calcula la entropía de un grupo con $9$ "sí" y $1$ "no". ¿Está muy mezclado?
+- Añade al programa el atributo "aire" y comprueba que su ganancia es $0$.

@@ -1,0 +1,7 @@
+nombre: { es: "Podar un árbol", en: "Pruning a tree" }
+tipo: metodo
+definicion:
+  es: "Quitar las ramas que solo explican casualidades, o parar antes de que salgan."
+  en: "Removing the branches that only explain coincidences, or stopping before they appear."
+alias: { es: ["Bosque aleatorio"], en: ["Random forest"] }
+relacionados: [arbol-de-decision, sobreajuste]

@@ -1,0 +1,8 @@
+nombre: { es: "Distancias entre ejemplos", en: "Distances between examples" }
+tipo: regla
+definicion:
+  es: "Euclídea, en línea recta; de Manhattan, sumando diferencias, y de Hamming, contando atributos distintos."
+  en: "Euclidean, in a straight line; Manhattan, adding differences, and Hamming, counting different attributes."
+formula: "\\sqrt{\\sum (x_i - y_i)^2} \\qquad \\sum |x_i - y_i|"
+alias: { es: ["Euclídea", "Manhattan", "Hamming"], en: ["Euclidean", "Manhattan", "Hamming"] }
+relacionados: [vecinos-mas-cercanos, normalizar]

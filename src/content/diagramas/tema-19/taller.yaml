@@ -1,0 +1,23 @@
+tipo: arbol
+forma: caja
+raiz:
+  n: material|material
+  h:
+  - n: sí|yes
+    e: papel|paper
+    marca: true
+  - n: no|no
+    e: bronce|bronze
+    marca: true
+  - n: luz|light
+    e: óleo|oil
+    h:
+    - n: sí|yes
+      e: mucha|a lot
+      marca: true
+    - n: no|no
+      e: poca|little
+      marca: true
+descripcion: 'Un árbol de decisión. La raíz pregunta por el material: papel, sí; bronce, no; óleo pregunta
+  por la luz: mucha, sí; poca, no.|A decision tree. The root asks about the material: paper, yes; bronze,
+  no; oil asks about the light: a lot, yes; little, no.'

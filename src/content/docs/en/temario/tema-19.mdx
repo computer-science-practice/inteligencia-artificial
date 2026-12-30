@@ -1,0 +1,272 @@
+---
+title: 'Topic 19. Nearest neighbours and decision trees'
+description: 'Two simple ways of classifying: asking the most similar examples, or asking the questions that best separate the classes.'
+sidebar:
+  label: '19. Nearest neighbours and decision trees'
+  order: 19
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Some paintings without a record have turned up in the storeroom. Are they oils or acrylics? The workshop measures two things with a device, the **shine** and the **texture** of the brushstroke, and compares them with paintings that are known.
+
+And there is still the task from the previous topic: which works need restoring. For that the team wants more than an answer. It wants to know **why**.
+
+They are two classification problems, and they are solved with two very different ideas.
+
+## Being like your neighbours
+
+<Grafica
+  descripcion={"Eight paintings by their shine and texture. The four oils, with a filled dot, are at the top left. The four acrylics, with an empty circle, at the bottom right. The new one is in the middle, at shine 5 and texture 5."}
+  x={[0, 10]}
+  y={[0, 10]}
+  puntos={[{"x": 2, "y": 7, "color": 0}, {"x": 3, "y": 8, "color": 0}, {"x": 4, "y": 6, "color": 0}, {"x": 5, "y": 7, "color": 0}, {"x": 6, "y": 3, "color": 3, "abierto": true}, {"x": 7, "y": 4, "color": 3, "abierto": true}, {"x": 8, "y": 2, "color": 3, "abierto": true}, {"x": 6, "y": 5, "color": 3, "abierto": true}, {"x": 5, "y": 5, "color": 1, "etiqueta": "?"}]}
+  paso={[1, 1]}
+  ejes={["shine", "texture"]}
+/>
+
+The filled dots are oils; the empty circles, acrylics; "?" is the new painting.
+
+<Explica concepto="vecinos-mas-cercanos">
+
+To classify a new case with the **$k$ nearest neighbours** ($k$-NN):
+
+1. measure its distance to **all** the examples;
+2. choose the $k$ nearest ones;
+3. the most repeated class among them wins.
+
+There is nothing to train: it is enough to keep the data. All the work is done when asking.
+
+</Explica>
+
+<Explica concepto="distancias">
+
+Three ways of measuring the distance between two examples:
+
+- **Euclidean**, in a straight line: $\sqrt{(x_1 - y_1)^2 + (x_2 - y_2)^2 + …}$;
+- **Manhattan**, adding up how much each attribute changes: $|x_1 - y_1| + |x_2 - y_2| + …$;
+- **Hamming**, for attributes that are words: in how many of them they are **different**.
+
+</Explica>
+
+The new painting has shine $5$ and texture $5$. The neighbours, from near to far:
+
+| painting | class | distance |
+|---|---|---|
+| $(6, 5)$ | acrylic | $1$ |
+| $(4, 6)$ | oil | $\sqrt{2} ≈ 1{,}41$ |
+| $(5, 7)$ | oil | $2$ |
+| $(6, 3)$ and $(7, 4)$ | acrylic | $\sqrt{5} ≈ 2{,}24$ |
+
+With $k = 1$, the nearest one wins: **acrylic**. With $k = 3$, there are two oils and one acrylic: **oil**.
+
+## How many neighbours
+
+<Explica concepto="elegir-k">
+
+- With a **small** $k$, a single odd or wrongly recorded piece of data changes the answer: overfitting.
+- With a **large** $k$, examples that are no longer alike have a say; if $k$ is all of them, the most frequent class always wins: underfitting.
+
+You try several values with **validation** and choose the best. With two classes, an **odd** $k$ is best, so that there are no ties.
+
+</Explica>
+
+In our case, the painting is right on the border, and that is why it changes. It is a good sign that it should be looked at by hand.
+
+## Making all attributes weigh about the same
+
+Another attribute is added, the width in centimetres, which goes from $20$ to $300$. The shine goes from $0$ to $10$. Two paintings that differ by $80$ centimetres end up very far apart, and the shine no longer counts at all.
+
+<Explica concepto="normalizar">
+
+**Normalising** means putting all the attributes on the same scale. The simplest way is to take each one to $[0, 1]$:
+
+$$
+x' = \dfrac{x - \text{minimum}}{\text{maximum} - \text{minimum}}
+$$
+
+The minimum and the maximum come from the **training** data.
+
+</Explica>
+
+A width of $90$ centimetres becomes $\frac{90 - 20}{300 - 20} = 0{,}25$, and a shine of $5$, $0{,}5$. Now they can be added.
+
+The nearest neighbours do not know which attributes matter. With many unrelated ones, distances lose their meaning. And each answer has to look at all the data: with millions, it is slow.
+
+```python
+from collections import Counter
+from math import dist
+
+paintings = [((2, 7), "oil"), ((3, 8), "oil"),
+            ((4, 6), "oil"), ((5, 7), "oil"),
+            ((6, 3), "acrylic"), ((7, 4), "acrylic"),
+            ((8, 2), "acrylic"), ((6, 5), "acrylic")]
+
+def clasifica(x, k):
+    near = sorted(paintings, key=lambda p: dist(p[0], x))[:k]
+    votes = Counter(clase for _, clase in near)
+    return votes.most_common(1)[0][0]
+
+print(clasifica((5, 5), 1), clasifica((5, 5), 3))
+```
+
+```text
+acrylic oil
+```
+
+## Asking good questions
+
+The neighbours give an answer, but not a reason. A person would explain the matter of the works with questions: "What is it made of? If it is paper, restore it. If it is an oil, does it get a lot of light?".
+
+<Explica concepto="arbol-de-decision">
+
+In a **decision tree**, each node asks about an **attribute**, each branch is an **answer** and each **leaf** says a class. To classify, you go down from the root following the answers.
+
+Each path from the root to a leaf reads as a **rule**.
+
+</Explica>
+
+<Diagrama nombre="tema-19/taller" />
+
+It can be drawn by hand, but the good thing is that it **comes from the data**. These are eight works from other years:
+
+| work | material | light | air | restore? |
+|---|---|---|---|---|
+| 1 | paper | a lot | dry | yes |
+| 2 | paper | little | damp | yes |
+| 3 | bronze | a lot | dry | no |
+| 4 | bronze | little | damp | no |
+| 5 | oil | a lot | dry | yes |
+| 6 | oil | a lot | damp | yes |
+| 7 | oil | little | dry | no |
+| 8 | oil | little | damp | no |
+
+## What to ask first
+
+The best question is the one that leaves the **clearest** groups. A simple measure is the **hits**: if in each group you say the most frequent class, how many examples you get right.
+
+- **Material**: paper, $2$ out of $2$; bronze, $2$ out of $2$; oil, $2$ out of $4$. Total, $6$ out of $8$.
+- **Light**: a lot, $3$ out of $4$; little, $3$ out of $4$. Total, $6$ out of $8$.
+- **Air**: dry, $2$ out of $4$; damp, $2$ out of $4$. Total, $4$ out of $8$: it says nothing.
+
+There is a tie, and yet they are not the same: the material already **settles completely** four works. We need a measure that notices it.
+
+<Explica concepto="entropia">
+
+**Entropy** measures how mixed a group is. If each class appears in a proportion $p_i$:
+
+$$
+H = -\sum p_i \log_2 p_i
+$$
+
+A group with a single class has entropy $0$. With two classes in equal parts, $1$, the highest.
+
+</Explica>
+
+| group | entropy |
+|---|---|
+| $4$ and $0$ | $0$ |
+| $3$ and $1$ | $0{,}811$ |
+| $2$ and $2$ | $1$ |
+
+<Explica concepto="ganancia-de-informacion">
+
+The **information gain** of an attribute is how much the entropy drops when you ask about it: that of the group minus the **average** of the parts, each weighted by its size.
+
+$$
+G = H(\text{group}) - \sum \dfrac{\text{examples in the part}}{\text{examples in the group}} · H(\text{part})
+$$
+
+</Explica>
+
+Among the eight works there are four "yes" and four "no": $H = 1$.
+
+- **Material**: $1 - \left( \frac{2}{8} · 0 + \frac{2}{8} · 0 + \frac{4}{8} · 1 \right) = 0{,}5$.
+- **Light**: $1 - \left( \frac{4}{8} · 0{,}811 + \frac{4}{8} · 0{,}811 \right) ≈ 0{,}189$.
+- **Air**: $1 - \left( \frac{4}{8} · 1 + \frac{4}{8} · 1 \right) = 0$.
+
+The material wins. Now the tie is broken by itself.
+
+## Building the tree
+
+<Explica concepto="construir-el-arbol">
+
+1. If all the examples in the group are of the **same class**, it is a leaf.
+2. If there are no attributes left, it is a leaf with the **most frequent** class.
+3. Otherwise, ask about the attribute with the **highest gain**, split the examples by its value and repeat with each part, without that attribute.
+
+The method is called **ID3**.
+
+</Explica>
+
+Paper and bronze are already clear: they are leaves. What remains is the group of oils, with two "yes" and two "no". Within it, light separates them completely (gain $1$) and air, not at all ($0$). You ask about light, and the tree is finished. It is the one in the drawing.
+
+The method chooses the best **at each step** and does not go back. It usually gives good, small trees, but not always the smallest.
+
+## Numbers and branches that are not needed
+
+If the attribute is a number, such as the age of the work, you do not make one branch per value: you look for a **cut**, "more than $75$ years?". The examples are sorted and the midpoints between two neighbours of different classes are tried.
+
+You have to be careful with attributes with **many values**. The inventory number has the maximum gain, because it leaves each work alone in its group. And it is no use for any new work.
+
+<Explica concepto="podar-un-arbol">
+
+A tree that grows until it gets every example right usually **overfits**: its last branches explain coincidences. To avoid it:
+
+- **stop earlier**: with a maximum height or a minimum number of examples per leaf;
+- or **prune** it: let it grow and then remove the branches that do not improve validation.
+
+The leaf that is left says the most frequent class in its group.
+
+</Explica>
+
+A widely used alternative is to train **many** trees, each with a random part of the data and of the attributes, and let them vote. It is a **random forest**: it is right more often than a single one, but it no longer reads so well.
+
+## In Python
+
+```python
+from math import log2
+
+works = [("paper", "lots", "yes"), ("paper", "little", "yes"),
+         ("bronze", "lots", "no"), ("bronze", "little", "no"),
+         ("oil", "lots", "yes"), ("oil", "lots", "yes"),
+         ("oil", "little", "no"), ("oil", "little", "no")]
+
+def entropy(works):
+    kinds = [o[-1] for o in works]
+    times = [kinds.count(c) / len(kinds) for c in set(kinds)]
+    return -sum(p * log2(p) for p in times)
+
+def gain(works, attribute):
+    parts = {}
+    for o in works:
+        parts.setdefault(o[attribute], []).append(o)
+    rest = sum(len(p) / len(works) * entropy(p)
+                for p in parts.values())
+    return entropy(works) - rest
+
+for i, name in enumerate(["material", "light"]):
+    print(name, round(gain(works, i), 3))
+```
+
+```text
+material 0.5
+light 0.189
+```
+
+## The workshop's two answers
+
+The doubtful painting comes out as oil with three neighbours and acrylic with one: the workshop puts it aside to look at it closely. The rest, far from the border, are classified without help.
+
+For the works to be restored, the team keeps the tree. Another method may be right a little more often, but this one can be hung on the wall: "paper, always; bronze, no; oil, if it gets a lot of light". And it has also told them what to do: turn the light down.
+
+In the next topic we will look for a border between the classes instead of asking.
+
+## To practise
+
+- Classify a painting with shine $4$ and texture $4$ with $k = 3$.
+- Turn the tree of the works into "if… then…" rules like those in topic 12.
+- Work out the entropy of a group with $9$ "yes" and $1$ "no". Is it very mixed?
+- Add the attribute "air" to the program and check that its gain is $0$.

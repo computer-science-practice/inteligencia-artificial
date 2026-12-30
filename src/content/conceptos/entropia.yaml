@@ -1,0 +1,7 @@
+nombre: { es: "Entropía", en: "Entropy" }
+tipo: regla
+definicion:
+  es: "Mide lo mezclado que está un grupo: 0 si es de una sola clase y 1 si hay dos a partes iguales."
+  en: "Measures how mixed a group is: 0 if it has a single class and 1 if there are two in equal parts."
+formula: "H = -\\sum p_i \\log_2 p_i"
+relacionados: [ganancia-de-informacion]

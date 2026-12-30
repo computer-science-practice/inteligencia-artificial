@@ -1,0 +1,7 @@
+nombre: { es: "Construir el árbol (ID3)", en: "Building the tree (ID3)" }
+tipo: metodo
+definicion:
+  es: "Se pregunta por el atributo con más ganancia y se repite en cada parte, hasta que cada una sea de una clase."
+  en: "You ask about the attribute with the highest gain and repeat in each part, until each one has a single class."
+alias: { es: ["ID3"], en: ["ID3"] }
+relacionados: [ganancia-de-informacion, arbol-de-decision, podar-un-arbol]

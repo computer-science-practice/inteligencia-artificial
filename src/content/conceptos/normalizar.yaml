@@ -1,0 +1,7 @@
+nombre: { es: "Normalizar", en: "Normalise" }
+tipo: metodo
+definicion:
+  es: "Poner los atributos en la misma escala para que ninguno mande en la distancia."
+  en: "Putting the attributes on the same scale so that none dominates the distance."
+formula: "x' = \\dfrac{x - \\text{mínimo}}{\\text{máximo} - \\text{mínimo}} || x' = \\dfrac{x - \\text{minimum}}{\\text{maximum} - \\text{minimum}}"
+relacionados: [vecinos-mas-cercanos, distancias]

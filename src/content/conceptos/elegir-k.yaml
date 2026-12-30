@@ -1,0 +1,6 @@
+nombre: { es: "Elegir k", en: "Choosing k" }
+tipo: metodo
+definicion:
+  es: "Un k pequeño sobreajusta y uno grande subajusta; se elige con validación."
+  en: "A small k overfits and a large one underfits; it is chosen with validation."
+relacionados: [vecinos-mas-cercanos, sobreajuste, validacion-cruzada]

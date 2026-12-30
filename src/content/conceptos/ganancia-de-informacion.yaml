@@ -1,0 +1,10 @@
+nombre: { es: "Ganancia de información", en: "Information gain" }
+tipo: regla
+definicion:
+  es: "Lo que baja la entropía al repartir un grupo según un atributo."
+  en: "How much the entropy drops on splitting a group by an attribute."
+formula: "G = H - \\sum \\dfrac{n_i}{n} · H_i"
+relacionados: [entropia, construir-el-arbol]
+errores:
+  - es: "Hacer la media de las partes sin contar su tamaño."
+    en: "Averaging the parts without taking their size into account."
