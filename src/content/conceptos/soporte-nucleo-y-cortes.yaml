@@ -1,0 +1,7 @@
+nombre: { es: "Soporte, núcleo y cortes", en: "Support, core and cuts" }
+tipo: definicion
+definicion:
+  es: "Soporte: grado mayor que 0. Núcleo: grado 1. Corte de nivel α: grado de al menos α."
+  en: "Support: degree greater than 0. Core: degree 1. Cut at level α: degree of at least α."
+alias: { es: ["Alfa-corte"], en: ["Alpha-cut"] }
+relacionados: [conjunto-difuso, funciones-de-pertenencia]

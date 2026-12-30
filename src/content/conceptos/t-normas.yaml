@@ -1,0 +1,10 @@
+nombre: { es: "T-normas y t-conormas", en: "T-norms and t-conorms" }
+tipo: definicion
+definicion:
+  es: "Otras maneras de hacer \"y\" (t-norma) y \"o\" (t-conorma): mínimo y máximo, producto, Łukasiewicz."
+  en: "Other ways of doing \"and\" (t-norm) and \"or\" (t-conorm): minimum and maximum, product, Łukasiewicz."
+alias: { es: ["Conjunción", "disyunción"], en: ["Conjunction", "disjunction"] }
+relacionados: [operaciones-difusas]
+errores:
+  - es: "Usar la media: juntar con 1 tendría que dejar el grado igual."
+    en: "Using the average: combining with 1 should leave the degree the same."

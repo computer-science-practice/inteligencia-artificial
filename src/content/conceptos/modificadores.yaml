@@ -1,0 +1,8 @@
+nombre: { es: "Modificadores: muy, más o menos", en: "Modifiers: very, more or less" }
+tipo: definicion
+definicion:
+  es: "\"Muy\" eleva el grado al cuadrado y \"más o menos\" hace la raíz cuadrada. El 0 y el 1 no cambian."
+  en: "\"Very\" squares the degree and \"more or less\" takes the square root. 0 and 1 do not change."
+formula: "\\text{muy: } μ^2 \\qquad \\text{más o menos: } \\sqrt{μ} || \\text{very: } μ^2 \\qquad \\text{more or less: } \\sqrt{μ}"
+alias: { es: ["Hedge"], en: ["Hedge"] }
+relacionados: [operaciones-difusas, variable-linguistica]

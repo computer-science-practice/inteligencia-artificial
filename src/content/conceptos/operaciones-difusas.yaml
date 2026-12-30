@@ -1,0 +1,11 @@
+nombre: { es: "No, y, o difusos", en: "Fuzzy not, and, or" }
+tipo: regla
+definicion:
+  es: "El complementario es 1 menos el grado; la intersección, el menor; la unión, el mayor."
+  en: "The complement is 1 minus the degree; the intersection, the smaller; the union, the larger."
+formula: "1 - a \\qquad \\min(a, b) \\qquad \\max(a, b)"
+alias: { es: ["Complementario", "intersección", "unión"], en: ["Complement", "intersection", "union"] }
+relacionados: [t-normas, conjunto-difuso]
+errores:
+  - es: "Esperar que \"A y no A\" valga siempre 0."
+    en: "Expecting \"A and not A\" to be always 0."

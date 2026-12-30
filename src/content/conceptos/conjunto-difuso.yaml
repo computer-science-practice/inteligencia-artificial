@@ -1,0 +1,10 @@
+nombre: { es: "Conjunto difuso", en: "Fuzzy set" }
+tipo: definicion
+definicion:
+  es: "Un conjunto en el que cada elemento pertenece en un grado entre 0 y 1, que da la función de pertenencia."
+  en: "A set in which each element belongs to a degree between 0 and 1, given by the membership function."
+alias: { es: ["Función de pertenencia", "conjunto nítido"], en: ["Membership function", "crisp set"] }
+relacionados: [funciones-de-pertenencia, operaciones-difusas]
+errores:
+  - es: "Leer el grado como una probabilidad."
+    en: "Reading the degree as a probability."

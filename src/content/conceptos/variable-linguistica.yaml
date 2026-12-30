@@ -1,0 +1,7 @@
+nombre: { es: "Variable lingüística", en: "Linguistic variable" }
+tipo: definicion
+definicion:
+  es: "Una variable cuyos valores son palabras (etiquetas), y cada palabra es un conjunto difuso."
+  en: "A variable whose values are words (labels), and each word is a fuzzy set."
+alias: { es: ["Etiqueta", "término"], en: ["Label", "term"] }
+relacionados: [particion-difusa, conjunto-difuso]

@@ -1,0 +1,212 @@
+---
+title: 'Topic 16. Fuzzy sets'
+description: '"Near", "tall" or "a lot of people" have no exact edge. Fuzzy sets say to what degree each thing holds, between 0 and 1.'
+sidebar:
+  label: '16. Fuzzy sets'
+  order: 16
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Vera asks Tilo: "Come closer, but not too close". A person understands without thinking. Tilo needs a number. If we say that near is "less than $1{,}5$ metres", at $1{,}49$ it behaves one way and at $1{,}51$, another, as if two centimetres changed anything. And it starts to jerk about.
+
+The problem is not Tilo. It is that "near" **has no edge**.
+
+## To what degree
+
+<Explica concepto="conjunto-difuso">
+
+In a **fuzzy set**, each element belongs to a **degree** between $0$ (not at all) and $1$ (completely). It is given by its **membership function**, written $μ$: $μ_{\text{near}}(1{,}3) = 0{,}7$ means that $1{,}3$ metres is near to degree $0{,}7$.
+
+</Explica>
+
+In an ordinary set, here called **crisp**, the degree can only be $0$ or $1$. Fuzzy ones include these and add what lies in between.
+
+<Grafica
+  descripcion={"Two ways of saying near depending on the distance: one drops suddenly from 1 to 0 at 1.5 metres; the other goes down gradually between 1 and 2 metres."}
+  x={[0, 4]}
+  y={[0, 1.15]}
+  curvas={[{"f": "1 - 0.5 * (abs((x - 1.499) / 0.002) - abs((x - 1.499) / 0.002 - 1) + 1)", "color": 1, "etiqueta": "crisp", "discontinua": true}, {"f": "1 - 0.5 * (abs((x - 1) / 1) - abs((x - 1) / 1 - 1) + 1)", "color": 0, "etiqueta": "fuzzy"}]}
+  paso={[1, 0.25]}
+  marcas={[1, 2]}
+  alto={150}
+  ejes={["m", "degree"]}
+/>
+
+A degree **is not a probability**. If there is a probability of $0{,}7$ that the door is closed, on looking it will be closed or open. If someone is at $1{,}3$ metres, we have already measured it, no doubt remains, and they are still near to degree $0{,}7$. Probability talks about what is **not known**; the degree, about words **without an edge**.
+
+## Simple shapes
+
+<Explica concepto="funciones-de-pertenencia">
+
+Four shapes, made with straight lines, are almost always enough:
+
+- **triangle** $(a, b, c)$: goes up from $a$ to $b$, where it is $1$, and down to $c$;
+- **trapezium** $(a, b, c, d)$: goes up from $a$ to $b$, is $1$ up to $c$ and goes down to $d$;
+- **fall** $(a, b)$: is $1$ up to $a$ and goes down to $b$;
+- **rise** $(a, b)$: is $0$ up to $a$ and goes up to $b$.
+
+In a stretch that **goes up** from $a$ to $b$ the degree is $\dfrac{x - a}{b - a}$; in one that **goes down**, $\dfrac{b - x}{b - a}$.
+
+</Explica>
+
+"Near" is a fall $(1, 2)$: at $1{,}3$ metres, $\frac{2 - 1{,}3}{2 - 1} = 0{,}7$. "Medium" will be the triangle $(1, 2, 4)$: at $3$ metres, it is on the way down, and is worth $\frac{4 - 3}{4 - 2} = 0{,}5$.
+
+Who sets the numbers? Whoever uses the word. You can ask a lot of people "is this near?" and count. There is no single right answer, and luckily the result does not change much if they are shifted a little.
+
+<Explica concepto="soporte-nucleo-y-cortes">
+
+Of a fuzzy set you look at:
+
+- the **support**: the elements with a degree greater than $0$;
+- the **core**: those with degree $1$;
+- the **cut** at level $α$: those with a degree of **at least** $α$. It is a crisp set.
+
+</Explica>
+
+In "medium", the support goes from $1$ to $4$ metres (not including them), the core is just $2$ and the cut at level $0{,}5$ goes from $1{,}5$ to $3$.
+
+## Words instead of numbers
+
+<Explica concepto="variable-linguistica">
+
+A **linguistic variable** has **words** as its values, and each word is a fuzzy set over the same numbers. The words are called **labels** or terms.
+
+</Explica>
+
+Tilo uses the variable "distance", with three labels:
+
+<Grafica
+  descripcion={"Three labels for distance. Near is 1 up to 1 metre and goes down to 0 at 2. Medium goes up from 1 to 2 and down to 4. Far goes up from 2 to 4 and is 1 afterwards."}
+  x={[0, 6]}
+  y={[0, 1.15]}
+  curvas={[{"f": "1 - 0.5 * (abs((x - 1) / 1) - abs((x - 1) / 1 - 1) + 1)", "color": 0, "etiqueta": "near"}, {"f": "0.5 * (abs((x - 1) / 1) - abs((x - 1) / 1 - 1) + 1) - 0.5 * (abs((x - 2) / 2) - abs((x - 2) / 2 - 1) + 1)", "color": 1, "etiqueta": "medium"}, {"f": "0.5 * (abs((x - 2) / 2) - abs((x - 2) / 2 - 1) + 1)", "color": 2, "etiqueta": "far"}]}
+  paso={[1, 0.25]}
+  marcas={[1, 2]}
+  alto={150}
+  ejes={["m", "degree"]}
+/>
+
+At $1{,}3$ metres, the distance is near to degree $0{,}7$ and medium to degree $0{,}3$. There is no need to choose: it is **both things** at once.
+
+<Explica concepto="particion-difusa">
+
+Some labels form a **fuzzy partition** if, for **any** value, their degrees add up to $1$. That way no value is left without a label, and on going from one to the next, what one loses the other gains.
+
+</Explica>
+
+Tilo's three are one: with straight lines, it is enough for each label to start going up where the previous one starts going down, and to finish where the other finishes.
+
+## Not, and, or
+
+With crisp sets there are complement, intersection and union. Here too, element by element:
+
+<Explica concepto="operaciones-difusas">
+
+If $a$ and $b$ are the degrees in $A$ and in $B$:
+
+- **not** $A$ (complement): $1 - a$;
+- $A$ **and** $B$ (intersection): the **smaller**, $\min(a, b)$;
+- $A$ **or** $B$ (union): the **larger**, $\max(a, b)$.
+
+</Explica>
+
+A visitor is at $1{,}3$ metres (near: $0{,}7$) and is in a hurry to degree $0{,}4$. That is "near and in a hurry" to degree $0{,}4$; "near or in a hurry", to $0{,}7$; "not near", to $0{,}3$.
+
+With degrees $0$ and $1$ you get ordinary logic. But something is lost:
+
+- "near **and** not near" is worth $\min(0{,}7; 0{,}3) = 0{,}3$, and not $0$;
+- "near **or** not near" is worth $0{,}7$, and not $1$.
+
+It is not a flaw. Right at the edge, both things are a little true.
+
+## Other ways of saying "and"
+
+The minimum is not the only option. With $0{,}4$ and $0{,}4$, and with $0{,}4$ and $0{,}9$, it gives the same: $0{,}4$. Sometimes you want both to count.
+
+<Explica concepto="t-normas">
+
+A **t-norm** (or conjunction) is a way of doing "and" that satisfies four things: the order does not matter, how they are grouped does not matter, if a degree goes up the result does not go down, and combining with $1$ changes nothing. A **t-conorm** (or disjunction) does "or", with the same rules, but what changes nothing is $0$.
+
+| | "and" | "or" |
+|---|---|---|
+| **minimum and maximum** | $\min(a, b)$ | $\max(a, b)$ |
+| **product** | $a · b$ | $a + b - a · b$ |
+| **Łukasiewicz** | $\max(0; a + b - 1)$ | $\min(1; a + b)$ |
+
+</Explica>
+
+With $0{,}7$ and $0{,}4$:
+
+| | "and" | "or" |
+|---|---|---|
+| minimum and maximum | $0{,}4$ | $0{,}7$ |
+| product | $0{,}28$ | $0{,}82$ |
+| Łukasiewicz | $0{,}1$ | $1$ |
+
+The minimum is the "and" that gives the **most**: no t-norm exceeds it. The maximum is the "or" that gives the **least**. Each "and" has its "or", and with the two the usual rule holds: "not ($A$ and $B$)" is "not $A$ or not $B$" (De Morgan's laws).
+
+The average is not a t-norm: combining $0{,}4$ with $1$ would give $0{,}7$, and the $1$ should not change anything.
+
+## Very, more or less
+
+<Explica concepto="modificadores">
+
+A **modifier** (or hedge) changes a label with a calculation on its degree:
+
+- **very**: $μ^2$, which lowers intermediate degrees;
+- **more or less**: $\sqrt{μ}$, which raises them.
+
+$0$ and $1$ stay the same.
+
+</Explica>
+
+At $1{,}3$ metres: near, $0{,}7$; very near, $0{,}7^2 = 0{,}49$; more or less near, $\sqrt{0{,}7} ≈ 0{,}837$.
+
+"Not very near" is first "very" and then "not": $1 - 0{,}49 = 0{,}51$. It is not the same as "very not near", which would be $(1 - 0{,}7)^2 = 0{,}09$.
+
+In Python, a fuzzy set is a function:
+
+```python
+def left(a, b):               # 1 hasta a, 0 desde b
+    return lambda x: min(1, max(0, (b - x) / (b - a)))
+
+def right(a, b):                 # 0 hasta a, 1 desde b
+    return lambda x: min(1, max(0, (x - a) / (b - a)))
+
+def triangle(a, b, c):
+    return lambda x: min(right(a, b)(x), left(b, c)(x))
+
+near = left(1, 2)
+medium = triangle(1, 2, 4)
+far = right(2, 4)
+
+for x in [0.5, 1.3, 3]:
+    print(x, [round(f(x), 2) for f in (near, medium, far)])
+
+degree = near(1.3)
+print(round(degree ** 2, 2), round(1 - degree ** 2, 2))
+```
+
+```text
+0.5 [1, 0, 0]
+1.3 [0.7, 0.3, 0]
+3 [0, 0.5, 0.5]
+0.49 0.51
+```
+
+## Come closer, but not too close
+
+Tilo translates it like this: let the distance be near **and not** very near. At $1$ metre, near is $1$ and not very near, $0$: the result is $0$, right on top of Vera. At $2$, near is $0$: too far. The good part is in between. The best point is where $μ$ and $1 - μ^2$ are equal, with $μ ≈ 0{,}618$, at about $1{,}38$ metres.
+
+Tilo stops there. Vera nods and goes on looking at the picture. Nobody has said a number.
+
+Now we can measure words. In the next topic we put them inside rules.
+
+## To practise
+
+- Define "tall" for adults with a rise. What is your degree? And for playing basketball?
+- Invent four labels for the temperature of the room that form a fuzzy partition.
+- Work out "near and in a hurry" from the example with the three t-norms. Which seems most natural to you?
+- Find three words you use daily with no clear edge and one that does have one.

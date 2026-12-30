@@ -1,0 +1,10 @@
+nombre: { es: "Formas de pertenencia", en: "Membership shapes" }
+tipo: regla
+definicion:
+  es: "Triángulo, trapecio, bajada y subida: rectas entre 0 y 1."
+  en: "Triangle, trapezium, fall and rise: straight lines between 0 and 1."
+formula: "\\text{sube: } \\dfrac{x - a}{b - a} \\qquad \\text{baja: } \\dfrac{b - x}{b - a} || \\text{up: } \\dfrac{x - a}{b - a} \\qquad \\text{down: } \\dfrac{b - x}{b - a}"
+relacionados: [conjunto-difuso, soporte-nucleo-y-cortes]
+errores:
+  - es: "Usar la fórmula de subida en el tramo de bajada."
+    en: "Using the going-up formula on the way down."

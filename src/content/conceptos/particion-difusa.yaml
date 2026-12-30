@@ -1,0 +1,7 @@
+nombre: { es: "Partición difusa", en: "Fuzzy partition" }
+tipo: definicion
+definicion:
+  es: "Etiquetas cuyos grados suman 1 en cualquier valor."
+  en: "Labels whose degrees add up to 1 at any value."
+formula: "\\sum μ_i(x) = 1"
+relacionados: [variable-linguistica]
