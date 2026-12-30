@@ -1,0 +1,7 @@
+nombre: { es: "Abandono y parada temprana", en: "Dropout and early stopping" }
+tipo: metodo
+definicion:
+  es: "Dos maneras de evitar el sobreajuste: apagar neuronas al azar al entrenar y quedarse con los pesos de la mejor época en validación."
+  en: "Two ways of avoiding overfitting: switching off neurons at random while training and keeping the weights of the best epoch in validation."
+alias: { es: ["Dropout"], en: ["Dropout"] }
+relacionados: [sobreajuste, epoca-y-lote]

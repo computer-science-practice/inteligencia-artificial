@@ -1,0 +1,8 @@
+nombre: { es: "Red convolucional", en: "Convolutional network" }
+tipo: definicion
+definicion:
+  es: "Recorre la imagen con filtros pequeños, los mismos en todas las posiciones."
+  en: "It goes over the image with small filters, the same at all positions."
+formula: "\\left\\lfloor \\dfrac{n - k}{s} \\right\\rfloor + 1"
+alias: { es: ["Filtro", "agrupar"], en: ["Filter", "pooling"] }
+relacionados: [aprendizaje-profundo, parametros-de-una-red]

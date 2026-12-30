@@ -1,0 +1,6 @@
+nombre: { es: "Gradiente que se desvanece", en: "Vanishing gradient" }
+tipo: definicion
+definicion:
+  es: "En redes profundas la culpa se hace casi nula al ir hacia atrás, y las primeras capas no aprenden."
+  en: "In deep networks the blame becomes almost zero going backwards, and the first layers do not learn."
+relacionados: [retropropagacion, funcion-de-activacion, aprendizaje-profundo]

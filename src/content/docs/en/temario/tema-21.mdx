@@ -1,0 +1,269 @@
+---
+title: 'Topic 21. Neural networks and deep learning'
+description: 'Several neurons in layers: what they can compute, how they learn by sharing the blame for each mistake backwards, and what changes when the network is deep.'
+sidebar:
+  label: '21. Neural networks and deep learning'
+  order: 21
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The alarm for the round is still unsolved. It has to warn if **only one** of the two sensors goes off, and a perceptron cannot do it: no line separates the cases. In the previous topic we fixed it by inventing a column. Now we want the machine to invent the column.
+
+## Adding more neurons
+
+The idea can be built by hand. "Only one goes off" is the same as "**either** goes off, but **not both**". One perceptron can compute "either", and another, "both". A third one looks at what those two say:
+
+<Diagrama nombre="tema-21/ronda" />
+
+The numbers in red are the biases. Each neuron says $1$ if its $z$ goes over $0$:
+
+| $x_1$ | $x_2$ | either | both | $z$ of the output | alarm |
+|---|---|---|---|---|---|
+| $0$ | $0$ | $0$ | $0$ | $-0{,}5$ | $0$ |
+| $0$ | $1$ | $1$ | $0$ | $0{,}5$ | $1$ |
+| $1$ | $0$ | $1$ | $0$ | $0{,}5$ | $1$ |
+| $1$ | $1$ | $1$ | $1$ | $-0{,}5$ | $0$ |
+
+<Explica concepto="red-neuronal">
+
+A **neural network** is a set of neurons arranged in **layers**: the **input** one, one or more **hidden** ones and the **output** one. In the most common network, each neuron receives the output of **all** those in the previous layer, and the signals always go forward. Working out the output from the input is called **forward propagation**.
+
+</Explica>
+
+<Explica concepto="parametros-de-una-red">
+
+The **parameters** are the numbers that are learnt: the weights and the biases. Between a layer of $n$ neurons and another of $m$ there are $n · m$ weights and $m$ biases: $(n + 1) · m$.
+
+</Explica>
+
+Our network has $(2 + 1) · 2 + (2 + 1) · 1 = 9$ parameters. One that receives an image of $28 × 28$ dots, with $100$ hidden neurons and $10$ outputs, already has $79 \, 510$.
+
+## The activation function
+
+<Explica concepto="funcion-de-activacion">
+
+The **activation function** turns a neuron's $z$ into its output:
+
+- **step**: $1$ if $z > 0$ and $0$ otherwise, like the perceptron;
+- **sigmoid**: $σ(z) = \dfrac{1}{1 + e^{-z}}$, always between $0$ and $1$;
+- **hyperbolic tangent**: similar, but between $-1$ and $1$;
+- **ReLU**: $\max(0, z)$, which lets positives through and turns negatives into $0$.
+
+</Explica>
+
+<Grafica
+  descripcion={"The sigmoid, a solid line, rises smoothly from 0 to 1 and is 0.5 at z = 0. The ReLU, dashed, is 0 up to z = 0 and then is the line y = z."}
+  x={[-5, 5]}
+  y={[-0.5, 2.5]}
+  ejes={["z", ""]}
+  curvas={[{"f": "1/(1+e^(-x))", "color": 0}, {"f": "(x + abs(x)) / 2", "color": 2, "discontinua": true}]}
+  alto={220}
+/>
+
+Why is it needed? Because without it (or with the **linear** one, which leaves $z$ as it is) a network with many layers would do sums of sums, which are another sum: it would be worth the same as **a single** layer and its boundary would be straight. The curve or the bend in the activation is what gives the network its power. With one hidden layer with enough neurons, any continuous function can already be imitated in a limited region. That says that the network **exists**, not that it is easy to find.
+
+At the output it is chosen according to what is wanted: linear for a number, sigmoid for a "yes or no", and for several classes:
+
+<Explica concepto="softmax">
+
+The **softmax** function turns the $z$ of the output layer into probabilities: all positive and adding up to $1$.
+
+$$
+p_i = \dfrac{e^{z_i}}{\sum_j e^{z_j}}
+$$
+
+</Explica>
+
+With $z = 2$ (oil), $1$ (acrylic) and $0$ (watercolour) the results are, more or less, $0{,}665$, $0{,}245$ and $0{,}090$. The one with the highest $z$ still wins.
+
+## Measuring how badly it is doing
+
+The perceptron rule corrected according to the mistake of **its own** output. In a network, if the output is wrong, which hidden neuron is to blame? With the step there is no way of knowing: moving a weight a little almost never changes anything, and suddenly it changes everything. With a smooth activation, a small change in a weight produces a small change in the output, and that **can be measured**.
+
+<Explica concepto="funcion-de-perdida">
+
+The **loss function** gives a number that says how badly the network answers: $0$ if it is completely right, and more the worse it does. For one example we will use
+
+$$
+E = \tfrac{1}{2} (\hat{y} - y)^2
+$$
+
+where $\hat{y}$ is what the network says and $y$ what it should have said. For classifying, **cross-entropy** is widely used, $-\ln p$, where $p$ is the probability that the network gave to the right class.
+
+</Explica>
+
+Cross-entropy heavily punishes being sure and wrong: if the network gave the right class $0{,}9$, the loss is $0{,}105$; if it gave it $0{,}1$, it is $2{,}303$.
+
+## Going downhill
+
+Learning is looking for the weights with the lowest loss. With thousands of weights you cannot try everything, but you can look at **which way it goes down** and take a step. It is the local search of topic 6, with the help of the [derivative](https://computer-science-practice.github.io/calculo/en/temario/tema-6/).
+
+<Explica concepto="descenso-de-gradiente">
+
+The **gradient** is the list of the derivatives of the loss with respect to each weight (you differentiate with respect to one and leave the others still). **Gradient descent** moves each weight against its derivative:
+
+$$
+w \leftarrow w - η \, \dfrac{∂E}{∂w}
+$$
+
+$η$ is the **learning rate**. It is repeated until the loss stops going down.
+
+</Explica>
+
+Let us see it with a single weight and a made-up loss, $E(w) = (w - 3)^2$, whose derivative is $2(w - 3)$. From $w = 0$ and with $η = 0{,}1$: the derivative is $-6$, so $w$ becomes $0 - 0{,}1 · (-6) = 0{,}6$. Then, $1{,}08$, $1{,}464$, $1{,}771$…
+
+<Grafica
+  descripcion={"The parabola E = (w − 3)², with its minimum at w = 3, and the points of the first four steps from w = 0, closer and closer together: 0; 0.6; 1.08; 1.464 and 1.771."}
+  x={[-1, 7]}
+  y={[-1, 10]}
+  ejes={["w", "E"]}
+  curvas={[{"f": "(x - 3)^2", "color": 0}]}
+  puntos={[{"x": 0.0, "y": 9.0, "color": 2}, {"x": 0.6, "y": 5.76, "color": 2}, {"x": 1.08, "y": 3.686, "color": 2}, {"x": 1.464, "y": 2.359, "color": 2}, {"x": 1.771, "y": 1.51, "color": 2}]}
+  alto={260}
+/>
+
+The size of the step matters a lot:
+
+- with a **very small** $η$ progress is so slow that it never finishes;
+- with an $η$ that is **too large** it overshoots, and may move farther and farther away. Here, with $η = 1{,}1$: $0$, $6{,}6$, $-1{,}32$, $8{,}184$…
+
+Like any local search, it can end up in a **local minimum** or get stuck in a flat area.
+
+## Sharing the blame
+
+<Explica concepto="retropropagacion">
+
+**Backpropagation** works out all the derivatives at once, from the output **backwards**. It gives each neuron a share of the blame, $δ$ (**delta**):
+
+- at the output, $δ = (\hat{y} - y) · f'(z)$;
+- in a hidden one, $δ_j = \left( \sum_k δ_k w_{jk} \right) · f'(z_j)$: the blame of the next ones, shared according to the weight that joins them.
+
+Each weight changes by $-η · δ · (\text{input of that weight})$, and each bias, by $-η · δ$. With the sigmoid, $f'(z) = s(1 - s)$, where $s$ is the output of the neuron.
+
+</Explica>
+
+It is nothing more than the [chain rule](https://computer-science-practice.github.io/calculo/en/temario/tema-6/), arranged so as not to repeat calculations. It had been known since the 1970s, and became famous in 1986 with a paper by David Rumelhart, Geoffrey Hinton and Ronald Williams.
+
+Follow a complete step in a network of sigmoids. Only the first sensor has gone off, $(1, 0)$, and it should have said $1$. $η$ is $2$, so that it shows:
+
+<Recorrido nombre="tema-21/retro" />
+
+$h_2$ has a positive $δ$ because it is joined to the output with a negative weight: for the output to go up, $h_2$ has to go **down**.
+
+## The whole training
+
+<Explica concepto="epoca-y-lote">
+
+An **epoch** is one pass over all the training examples. The usual thing is neither to correct with each example nor to wait until the end: it is done in **batches** of, for example, $32$, with the average of their gradients. With $N$ examples and batches of $B$, there are $\lceil N / B \rceil$ corrections in an epoch.
+
+</Explica>
+
+Weights are started **at random**. If they all started equal, the neurons of a layer would always compute the same and receive the same blame: they would be copies, and all but one would be superfluous.
+
+This program trains a network with two hidden neurons on the data of the round:
+
+```python
+from math import exp
+
+data = [((0, 0), 0), ((0, 1), 1), ((1, 0), 1), ((1, 1), 0)]
+hidden = [[1, 2, 0], [2, 1, -1]]  # w1, w2, b
+output = [1, -1, 0]
+
+def sigmoid(z):
+    return 1 / (1 + exp(-z))
+
+def forward(x):
+    h = [sigmoid(a * x[0] + b * x[1] + c) for a, b, c in hidden]
+    z = output[0] * h[0] + output[1] * h[1] + output[2]
+    return h, sigmoid(z)
+
+for epoca in range(2000):
+    for x, target in data:
+        h, says = forward(x)
+        error = (says - target) * says * (1 - says)
+        for j in range(2):
+            share = error * output[j] * h[j] * (1 - h[j])
+            output[j] -= error * h[j]
+            for i, v in enumerate((x[0], x[1], 1)):
+                hidden[j][i] -= share * v
+        output[2] -= error
+
+for x, target in data:
+    print(x, target, round(forward(x)[1], 2))
+print([[round(v, 1) for v in w] for w in hidden])
+```
+
+```text
+(0, 0) 0 0.03
+(0, 1) 1 0.97
+(1, 0) 1 0.97
+(1, 1) 0 0.03
+[[6.0, 6.0, -2.6], [4.5, 4.5, -6.9]]
+```
+
+It has learnt it. Look at the weights of the hidden neurons: the first fires if **either** goes off, and the second, if **both** do. They are the two columns we had put in by hand, and this time the network has found them. With other starting weights it can get stuck: that is why several are tried.
+
+## Stopping it from learning the data by heart
+
+A network with many parameters overfits easily. Besides having more data:
+
+<Explica concepto="abandono-y-parada-temprana">
+
+**Early stopping** looks at the validation loss after each epoch and keeps the weights from the moment when it was **lowest**, even if the training loss goes on falling. **Dropout** switches off some neurons at random in each training step, so that none depends too much on another; when the network is used, they all work.
+
+</Explica>
+
+## Deep networks
+
+<Explica concepto="aprendizaje-profundo">
+
+**Deep learning** uses networks with **many** hidden layers. Each layer builds on the previous one: in an image, the first ones find edges; the next ones, shapes; the last ones, objects. Nobody needs to choose the attributes.
+
+</Explica>
+
+In exchange, it needs a lot of data and a lot of computing, and it is hard to explain why it answers what it answers. With little data in a table, a tree or an SVM usually does as well or better.
+
+<Explica concepto="gradiente-que-se-desvanece">
+
+Going backwards, the blame is multiplied in each layer by the derivative of the activation. That of the sigmoid is at most $0{,}25$: after $10$ layers, $0{,}25^{10} ≈ 0{,}000 \, 001$. It is the **vanishing gradient**: the first layers hardly learn. The **ReLU**, with derivative $1$ in the positive part, largely avoids it.
+
+</Explica>
+
+And not all networks connect everything to everything:
+
+<Explica concepto="red-convolucional">
+
+A **convolutional network** passes some small **filters** over the image. At each position it multiplies the filter, square by square, by the piece underneath it and adds everything up. The same filter is used for the whole image, so there are **very few** weights, and it finds the shape wherever it is. With an image of side $n$, a filter of side $k$ and a step of $s$ squares, the output has side $\left\lfloor \dfrac{n - k}{s} \right\rfloor + 1$. Then it is usually **pooled**: from each square block of the output only the maximum is kept.
+
+</Explica>
+
+For example, this filter finds vertical edges, where dark ($0$) turns to light ($1$):
+
+$$
+\begin{pmatrix} 0 & 0 & 1 & 1 \\ 0 & 0 & 1 & 1 \\ 0 & 0 & 1 & 1 \end{pmatrix}
+\quad \text{with the filter} \quad
+\begin{pmatrix} -1 & 1 \\ -1 & 1 \end{pmatrix}
+\quad \text{gives} \quad
+\begin{pmatrix} 0 & 2 & 0 \\ 0 & 2 & 0 \end{pmatrix}
+$$
+
+The $2$ is exactly where it changes. And nobody sets the numbers of the filter either: they are learnt too.
+
+For text and sound, where order matters, **recurrent** networks were widely used; they keep a memory of what came before. Today they have almost always been replaced by **transformers**, which we will see in topic 24.
+
+## The alarm for the round
+
+The small network of the program, with nine parameters, answers $0{,}03$, $0{,}97$, $0{,}97$ and $0{,}03$: with the cut at $0{,}5$, it warns only when one sensor goes off. Nobody has told it what "either" or "both" means. If there are seven sensors next year, the size of the input is changed and it is trained again.
+
+What if nobody gives us the right answer for each example? Then there is no mistake to share out. That is the next topic.
+
+## To practise
+
+- Change the hand-made network so that it warns only if the two sensors say **the same**.
+- Give all the hidden neurons of the program the same weights, $[1, 1, 0]$, and the output $[1, 1, 0]$. Does it learn? What weights are left?
+- Try $E(w) = (w - 3)^2$ with $η = 0{,}5$ and with $η = 1$. What happens in each case?
+- Write a $2 × 2$ filter that finds **horizontal** edges.

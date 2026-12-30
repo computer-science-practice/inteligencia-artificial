@@ -1,0 +1,7 @@
+nombre: { es: "Softmax", en: "Softmax" }
+tipo: definicion
+definicion:
+  es: "Convierte los z de la salida en probabilidades que suman 1."
+  en: "It turns the z of the output into probabilities that add up to 1."
+formula: "p_i = \\dfrac{e^{z_i}}{\\sum_j e^{z_j}}"
+relacionados: [funcion-de-activacion, funcion-de-perdida]

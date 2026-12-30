@@ -1,0 +1,8 @@
+nombre: { es: "Época y lote", en: "Epoch and batch" }
+tipo: definicion
+definicion:
+  es: "Una época es una vuelta a todos los ejemplos; un lote, los que se usan en cada corrección."
+  en: "An epoch is one pass over all the examples; a batch, those used in each correction."
+formula: "\\lceil N / B \\rceil"
+alias: { es: ["Batch"], en: ["Batch"] }
+relacionados: [descenso-de-gradiente, abandono-y-parada-temprana]

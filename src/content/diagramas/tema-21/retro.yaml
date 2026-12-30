@@ -1,0 +1,250 @@
+tipo: recorrido
+descripcion: Un paso de retropropagación en una red con dos entradas, dos ocultas y una salida|One step
+  of backpropagation in a network with two inputs, two hidden neurons and one output
+columnas:
+- Paso|Step
+- Qué|What
+- Valor|Value
+pasos:
+- figura:
+    tipo: neuronal
+    descripcion: Un paso de retropropagación en una red con dos entradas, dos ocultas y una salida|One
+      step of backpropagation in a network with two inputs, two hidden neurons and one output
+    capas:
+    - - x₁
+      - x₂
+    - - h₁
+      - h₂
+    - - ŷ
+    pesos:
+      0.0-0: 0,5
+      0.1-0: 0,3
+      0.0-1: −0,4
+      0.1-1: 0,6
+      1.0-0: 0,8
+      1.1-0: −0,5
+    sesgos:
+      '1.0': '0'
+      '1.1': '0'
+      '2.0': 0,1
+    fila: 90
+  fila:
+  - '1'
+  - h₁
+  - 0,622
+  texto: Hacia delante. La entrada es (1; 0). En h₁, z = 0,5 y la sigmoide da 0,622.|Forward. The input
+    is (1; 0). In h₁, z = 0,5 and the sigmoid gives 0,622.
+- figura:
+    tipo: neuronal
+    descripcion: Un paso de retropropagación en una red con dos entradas, dos ocultas y una salida|One
+      step of backpropagation in a network with two inputs, two hidden neurons and one output
+    capas:
+    - - x₁
+      - x₂
+    - - h₁
+      - h₂
+    - - ŷ
+    pesos:
+      0.0-0: 0,5
+      0.1-0: 0,3
+      0.0-1: −0,4
+      0.1-1: 0,6
+      1.0-0: 0,8
+      1.1-0: −0,5
+    sesgos:
+      '1.0': '0'
+      '1.1': '0'
+      '2.0': 0,1
+    fila: 90
+    resalta:
+    - '1.0'
+    - '1.1'
+  fila:
+  - '2'
+  - h₂
+  - 0,401
+  texto: En h₂, z = −0,4 y sale 0,401.|In h₂, z = −0,4 and the result is 0,401.
+- figura:
+    tipo: neuronal
+    descripcion: Un paso de retropropagación en una red con dos entradas, dos ocultas y una salida|One
+      step of backpropagation in a network with two inputs, two hidden neurons and one output
+    capas:
+    - - x₁
+      - x₂
+    - - h₁
+      - h₂
+    - - ŷ
+    pesos:
+      0.0-0: 0,5
+      0.1-0: 0,3
+      0.0-1: −0,4
+      0.1-1: 0,6
+      1.0-0: 0,8
+      1.1-0: −0,5
+    sesgos:
+      '1.0': '0'
+      '1.1': '0'
+      '2.0': 0,1
+    valores:
+      '0.0': '1'
+      '0.1': '0'
+      '1.0': 0,622
+      '1.1': 0,401
+      '2.0': 0,598
+    fila: 90
+    resalta:
+    - '2.0'
+  fila:
+  - '3'
+  - ŷ
+  - 0,598
+  texto: 'En la salida, z ≈ 0,397 y sale 0,598. Tenía que ser 1: la pérdida es 0,081.|At the output, z
+    ≈ 0,397 and the result is 0,598. It should have been 1: the loss is 0,081.'
+- figura:
+    tipo: neuronal
+    descripcion: Un paso de retropropagación en una red con dos entradas, dos ocultas y una salida|One
+      step of backpropagation in a network with two inputs, two hidden neurons and one output
+    capas:
+    - - x₁
+      - x₂
+    - - h₁
+      - h₂
+    - - ŷ
+    pesos:
+      0.0-0: 0,5
+      0.1-0: 0,3
+      0.0-1: −0,4
+      0.1-1: 0,6
+      1.0-0: 0,8
+      1.1-0: −0,5
+    sesgos:
+      '1.0': '0'
+      '1.1': '0'
+      '2.0': 0,1
+    valores:
+      '0.0': '1'
+      '0.1': '0'
+      '1.0': 0,622
+      '1.1': 0,401
+      '2.0': 0,598
+    fila: 90
+    resalta:
+    - '2.0'
+  fila:
+  - '4'
+  - δ ŷ
+  - −0,097
+  texto: Hacia atrás. La culpa de la salida es (0,598 − 1) · 0,598 · (1 − 0,598) ≈ −0,097.|Backward. The
+    blame of the output is (0,598 − 1) · 0,598 · (1 − 0,598) ≈ −0,097.
+- figura:
+    tipo: neuronal
+    descripcion: Un paso de retropropagación en una red con dos entradas, dos ocultas y una salida|One
+      step of backpropagation in a network with two inputs, two hidden neurons and one output
+    capas:
+    - - x₁
+      - x₂
+    - - h₁
+      - h₂
+    - - ŷ
+    pesos:
+      0.0-0: 0,5
+      0.1-0: 0,3
+      0.0-1: −0,4
+      0.1-1: 0,6
+      1.0-0: 0,8
+      1.1-0: −0,5
+    sesgos:
+      '1.0': '0'
+      '1.1': '0'
+      '2.0': 0,1
+    valores:
+      '0.0': '1'
+      '0.1': '0'
+      '1.0': 0,622
+      '1.1': 0,401
+      '2.0': 0,598
+    fila: 90
+    resalta:
+    - '1.0'
+    - 1.0-0
+  fila:
+  - '5'
+  - δ h₁
+  - −0,018
+  texto: 'A h₁ le toca su parte, según el peso que la une a la salida: −0,097 · 0,8 · 0,622 · (1 − 0,622)
+    ≈ −0,018.|h₁ gets its share, according to the weight that joins it to the output: −0,097 · 0,8 · 0,622
+    · (1 − 0,622) ≈ −0,018.'
+- figura:
+    tipo: neuronal
+    descripcion: Un paso de retropropagación en una red con dos entradas, dos ocultas y una salida|One
+      step of backpropagation in a network with two inputs, two hidden neurons and one output
+    capas:
+    - - x₁
+      - x₂
+    - - h₁
+      - h₂
+    - - ŷ
+    pesos:
+      0.0-0: 0,5
+      0.1-0: 0,3
+      0.0-1: −0,4
+      0.1-1: 0,6
+      1.0-0: 0,8
+      1.1-0: −0,5
+    sesgos:
+      '1.0': '0'
+      '1.1': '0'
+      '2.0': 0,1
+    valores:
+      '0.0': '1'
+      '0.1': '0'
+      '1.0': 0,622
+      '1.1': 0,401
+      '2.0': 0,598
+    fila: 90
+    resalta:
+    - '1.1'
+    - 1.1-0
+  fila:
+  - '6'
+  - δ h₂
+  - 0,012
+  texto: 'A h₂ le toca su parte, según el peso que la une a la salida: −0,097 · (−0,5) · 0,401 · (1 −
+    0,401) ≈ 0,012.|h₂ gets its share, according to the weight that joins it to the output: −0,097 · (−0,5)
+    · 0,401 · (1 − 0,401) ≈ 0,012.'
+- figura:
+    tipo: neuronal
+    descripcion: Un paso de retropropagación en una red con dos entradas, dos ocultas y una salida|One
+      step of backpropagation in a network with two inputs, two hidden neurons and one output
+    capas:
+    - - x₁
+      - x₂
+    - - h₁
+      - h₂
+    - - ŷ
+    pesos:
+      0.0-0: 0,536
+      0.1-0: 0,3
+      0.0-1: −0,423
+      0.1-1: 0,6
+      1.0-0: 0,92
+      1.1-0: −0,422
+    sesgos:
+      '1.0': 0,036
+      '1.1': −0,023
+      '2.0': 0,293
+    valores:
+      '0.0': '1'
+      '0.1': '0'
+      '1.0': 0,639
+      '1.1': 0,39
+      '2.0': 0,672
+    fila: 90
+  fila:
+  - '7'
+  - ŷ
+  - 0,672
+  texto: 'Se corrigen todos los pesos y sesgos a la vez, con η = 2. Con la misma entrada sale ahora 0,672:
+    más cerca de 1. Los pesos de x₂ no cambian, porque valía 0.|All the weights and biases are corrected
+    at once, with η = 2. With the same input the result is now 0,672: closer to 1. The weights of x₂ do
+    not change, because it was 0.'

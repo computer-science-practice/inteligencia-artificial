@@ -1,0 +1,10 @@
+nombre: { es: "Parámetros de una red", en: "Parameters of a network" }
+tipo: definicion
+definicion:
+  es: "Los pesos y los sesgos, que son los números que se aprenden."
+  en: "The weights and the biases, which are the numbers that are learnt."
+formula: "(n + 1) · m"
+relacionados: [red-neuronal, red-convolucional]
+errores:
+  - es: "Olvidarse de los sesgos al contar."
+    en: "Forgetting the biases when counting."

@@ -1,0 +1,278 @@
+---
+title: 'Tema 21. Redes neuronales y aprendizaje profundo'
+description: 'Varias neuronas en capas: qué pueden calcular, cómo aprenden repartiendo la culpa de cada fallo hacia atrás y qué cambia cuando la red es profunda.'
+sidebar:
+  label: '21. Redes neuronales y aprendizaje profundo'
+  order: 21
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+La alarma de la ronda sigue sin resolverse. Tiene que avisar si salta **uno solo** de los dos sensores, y un perceptrón no puede: ninguna recta separa los casos. En el tema anterior lo arreglamos inventando una columna. Ahora queremos que la columna la invente la máquina.
+
+## Poner más neuronas
+
+La idea se puede montar a mano. "Salta uno solo" es lo mismo que "salta **alguno**, pero **no los dos**". Un perceptrón sabe calcular "alguno", y otro, "los dos". Un tercero mira lo que dicen esos dos:
+
+<Diagrama nombre="tema-21/ronda" />
+
+Los números en rojo son los sesgos. Cada neurona dice $1$ si su $z$ pasa de $0$:
+
+| $x_1$ | $x_2$ | alguno | los dos | $z$ de la salida | aviso |
+|---|---|---|---|---|---|
+| $0$ | $0$ | $0$ | $0$ | $-0{,}5$ | $0$ |
+| $0$ | $1$ | $1$ | $0$ | $0{,}5$ | $1$ |
+| $1$ | $0$ | $1$ | $0$ | $0{,}5$ | $1$ |
+| $1$ | $1$ | $1$ | $1$ | $-0{,}5$ | $0$ |
+
+
+<Explica concepto="red-neuronal">
+
+Una **red neuronal** es un conjunto de neuronas repartidas en **capas**: la de **entrada**, una o más **ocultas** y la de **salida**. En la red más común, cada neurona recibe la salida de **todas** las de la capa anterior, y las señales van siempre hacia delante. Calcular la salida a partir de la entrada se llama **propagación hacia delante**.
+
+</Explica>
+
+<Explica concepto="parametros-de-una-red">
+
+Los **parámetros** son los números que se aprenden: los pesos y los sesgos. Entre una capa de $n$ neuronas y otra de $m$ hay $n · m$ pesos y $m$ sesgos: $(n + 1) · m$.
+
+</Explica>
+
+Nuestra red tiene $(2 + 1) · 2 + (2 + 1) · 1 = 9$ parámetros. Una que recibe una imagen de $28 × 28$ puntos, con $100$ neuronas ocultas y $10$ salidas, ya tiene $79 \, 510$.
+
+
+## La función de activación
+
+<Explica concepto="funcion-de-activacion">
+
+La **función de activación** convierte el $z$ de una neurona en su salida:
+
+- **escalón**: $1$ si $z > 0$ y $0$ si no, como el perceptrón;
+- **sigmoide**: $σ(z) = \dfrac{1}{1 + e^{-z}}$, siempre entre $0$ y $1$;
+- **tangente hiperbólica**: parecida, pero entre $-1$ y $1$;
+- **ReLU**: $\max(0, z)$, que deja pasar lo positivo y convierte en $0$ lo negativo.
+
+</Explica>
+
+<Grafica
+  descripcion={"La sigmoide, en línea continua, sube suavemente de 0 a 1 y vale 0,5 en z = 0. La ReLU, discontinua, vale 0 hasta z = 0 y después es la recta y = z."}
+  x={[-5, 5]}
+  y={[-0.5, 2.5]}
+  ejes={["z", ""]}
+  curvas={[{"f": "1/(1+e^(-x))", "color": 0}, {"f": "(x + abs(x)) / 2", "color": 2, "discontinua": true}]}
+  alto={220}
+/>
+
+¿Por qué hace falta? Porque sin ella (o con la **lineal**, que deja $z$ como está) una red de muchas capas haría sumas de sumas, que son otra suma: valdría lo mismo que **una sola** capa y su frontera sería recta. La curva o el quiebro de la activación es lo que da la fuerza a la red. Con una capa oculta con bastantes neuronas ya se puede imitar cualquier función continua en una zona limitada. Eso dice que **existe** la red, no que sea fácil encontrarla.
+
+En la salida se elige según lo que se quiere: lineal para un número, sigmoide para un "sí o no", y para varias clases:
+
+<Explica concepto="softmax">
+
+La función **softmax** convierte los $z$ de la capa de salida en probabilidades: todas positivas y que suman $1$.
+
+$$
+p_i = \dfrac{e^{z_i}}{\sum_j e^{z_j}}
+$$
+
+</Explica>
+
+Con $z = 2$ (óleo), $1$ (acrílico) y $0$ (acuarela) salen, más o menos, $0{,}665$, $0{,}245$ y $0{,}090$. Gana la misma que tenía el $z$ más alto.
+
+
+## Medir lo mal que va
+
+La regla del perceptrón corregía según el fallo de **su** salida. En una red, si falla la salida, ¿qué neurona oculta tiene la culpa? Con el escalón no hay manera de saberlo: mover un poco un peso casi nunca cambia nada, y de pronto lo cambia todo. Con una activación suave, un cambio pequeño en un peso produce un cambio pequeño en la salida, y eso **se puede medir**.
+
+<Explica concepto="funcion-de-perdida">
+
+La **función de pérdida** da un número que dice lo mal que contesta la red: $0$ si acierta del todo y más cuanto peor. Para un ejemplo usaremos
+
+$$
+E = \tfrac{1}{2} (\hat{y} - y)^2
+$$
+
+donde $\hat{y}$ es lo que dice la red e $y$ lo que tenía que decir. Para clasificar se usa mucho la **entropía cruzada**, $-\ln p$, donde $p$ es la probabilidad que la red dio a la clase buena.
+
+</Explica>
+
+La entropía cruzada castiga mucho estar seguro y equivocarse: si la red dio un $0{,}9$ a la clase buena, la pérdida es $0{,}105$; si le dio un $0{,}1$, es $2{,}303$.
+
+
+## Bajar la cuesta
+
+Aprender es buscar los pesos con la pérdida más baja. Con miles de pesos no se puede probar todo, pero sí mirar **hacia dónde baja** la cuesta y dar un paso. Es la búsqueda local del tema 6, con la ayuda de la [derivada](https://computer-science-practice.github.io/calculo/temario/tema-6/).
+
+<Explica concepto="descenso-de-gradiente">
+
+El **gradiente** es la lista de las derivadas de la pérdida respecto a cada peso (se deriva respecto a uno y los demás se dejan quietos). El **descenso de gradiente** mueve cada peso en contra de su derivada:
+
+$$
+w \leftarrow w - η \, \dfrac{∂E}{∂w}
+$$
+
+$η$ es la **tasa de aprendizaje**. Se repite hasta que la pérdida deja de bajar.
+
+</Explica>
+
+Veámoslo con un solo peso y una pérdida inventada, $E(w) = (w - 3)^2$, cuya derivada es $2(w - 3)$. Desde $w = 0$ y con $η = 0{,}1$: la derivada es $-6$, así que $w$ pasa a $0 - 0{,}1 · (-6) = 0{,}6$. Después, a $1{,}08$, $1{,}464$, $1{,}771$…
+
+
+<Grafica
+  descripcion={"La parábola E = (w − 3)², con el mínimo en w = 3, y los puntos de los cuatro primeros pasos desde w = 0, cada vez más juntos: 0; 0,6; 1,08; 1,464 y 1,771."}
+  x={[-1, 7]}
+  y={[-1, 10]}
+  ejes={["w", "E"]}
+  curvas={[{"f": "(x - 3)^2", "color": 0}]}
+  puntos={[{"x": 0.0, "y": 9.0, "color": 2}, {"x": 0.6, "y": 5.76, "color": 2}, {"x": 1.08, "y": 3.686, "color": 2}, {"x": 1.464, "y": 2.359, "color": 2}, {"x": 1.771, "y": 1.51, "color": 2}]}
+  alto={260}
+/>
+
+El tamaño del paso importa mucho:
+
+- con una $η$ **muy pequeña** se avanza tan poco que no acaba nunca;
+- con una $η$ **demasiado grande** se pasa de largo, y puede alejarse cada vez más. Aquí, con $η = 1{,}1$: $0$, $6{,}6$, $-1{,}32$, $8{,}184$…
+
+
+Como toda búsqueda local, puede acabar en un **mínimo local** o atascarse en una zona llana.
+
+## Repartir la culpa
+
+<Explica concepto="retropropagacion">
+
+La **retropropagación** calcula todas las derivadas de una vez, desde la salida **hacia atrás**. A cada neurona le pone una parte de culpa, $δ$ (**delta**):
+
+- en la salida, $δ = (\hat{y} - y) · f'(z)$;
+- en una oculta, $δ_j = \left( \sum_k δ_k w_{jk} \right) · f'(z_j)$: la culpa de las siguientes, repartida según el peso que las une.
+
+Cada peso cambia en $-η · δ · (\text{entrada de ese peso})$, y cada sesgo, en $-η · δ$. Con la sigmoide, $f'(z) = s(1 - s)$, donde $s$ es la salida de la neurona.
+
+</Explica>
+
+No es más que la [regla de la cadena](https://computer-science-practice.github.io/calculo/temario/tema-6/), ordenada para no repetir cuentas. Se conocía desde los años 70, y se hizo famosa en 1986 con un artículo de David Rumelhart, Geoffrey Hinton y Ronald Williams.
+
+Sigue un paso completo en una red de sigmoides. Ha saltado solo el primer sensor, $(1, 0)$, y tenía que decir $1$. La $η$ es $2$, para que se note:
+
+<Recorrido nombre="tema-21/retro" />
+
+
+$h_2$ tiene una $δ$ positiva porque está unida a la salida con un peso negativo: para que la salida suba, $h_2$ tiene que **bajar**.
+
+## El entrenamiento entero
+
+<Explica concepto="epoca-y-lote">
+
+Una **época** es una vuelta a todos los ejemplos de entrenamiento. Lo normal es no corregir con cada ejemplo ni esperar al final: se hace por **lotes** (*batch*) de, por ejemplo, $32$, con la media de sus gradientes. Con $N$ ejemplos y lotes de $B$, en una época hay $\lceil N / B \rceil$ correcciones.
+
+</Explica>
+
+Los pesos se empiezan **al azar**. Si empezaran todos iguales, las neuronas de una capa calcularían siempre lo mismo y recibirían la misma culpa: serían copias, y sobrarían todas menos una.
+
+Este programa entrena una red de dos ocultas con los datos de la ronda:
+
+```python
+from math import exp
+
+datos = [((0, 0), 0), ((0, 1), 1), ((1, 0), 1), ((1, 1), 0)]
+ocultas = [[1, 2, 0], [2, 1, -1]]  # w1, w2, b
+salida = [1, -1, 0]
+
+def sigmoide(z):
+    return 1 / (1 + exp(-z))
+
+def delante(x):
+    h = [sigmoide(a * x[0] + b * x[1] + c) for a, b, c in ocultas]
+    z = salida[0] * h[0] + salida[1] * h[1] + salida[2]
+    return h, sigmoide(z)
+
+for epoca in range(2000):
+    for x, quiero in datos:
+        h, dice = delante(x)
+        error = (dice - quiero) * dice * (1 - dice)
+        for j in range(2):
+            parte = error * salida[j] * h[j] * (1 - h[j])
+            salida[j] -= error * h[j]
+            for i, v in enumerate((x[0], x[1], 1)):
+                ocultas[j][i] -= parte * v
+        salida[2] -= error
+
+for x, quiero in datos:
+    print(x, quiero, round(delante(x)[1], 2))
+print([[round(v, 1) for v in w] for w in ocultas])
+```
+
+```text
+(0, 0) 0 0.03
+(0, 1) 1 0.97
+(1, 0) 1 0.97
+(1, 1) 0 0.03
+[[6.0, 6.0, -2.6], [4.5, 4.5, -6.9]]
+```
+
+Lo ha aprendido. Mira los pesos de las ocultas: la primera se activa si salta **alguno**, y la segunda, si saltan **los dos**. Son las dos columnas que habíamos puesto a mano, y esta vez las ha encontrado la red. Con otros pesos de partida se puede atascar: por eso se prueba con varios.
+
+## Que no se aprenda los datos de memoria
+
+Una red con muchos parámetros se sobreajusta con facilidad. Además de tener más datos:
+
+<Explica concepto="abandono-y-parada-temprana">
+
+La **parada temprana** mira la pérdida en validación después de cada época y se queda con los pesos del momento en que era **más baja**, aunque la de entrenamiento siga bajando. El **abandono** (*dropout*) apaga al azar algunas neuronas en cada paso del entrenamiento, para que ninguna dependa demasiado de otra; al usar la red, trabajan todas.
+
+</Explica>
+
+## Redes profundas
+
+<Explica concepto="aprendizaje-profundo">
+
+El **aprendizaje profundo** (*deep learning*) usa redes con **muchas** capas ocultas. Cada capa construye sobre la anterior: en una imagen, las primeras encuentran bordes; las siguientes, formas; las últimas, objetos. No hace falta que nadie elija los atributos.
+
+</Explica>
+
+A cambio, necesita muchos datos y mucho cálculo, y cuesta explicar por qué contesta lo que contesta. Con pocos datos en una tabla, un árbol o una SVM suelen ir igual o mejor.
+
+<Explica concepto="gradiente-que-se-desvanece">
+
+Al ir hacia atrás, la culpa se multiplica en cada capa por la derivada de la activación. La de la sigmoide vale como mucho $0{,}25$: tras $10$ capas, $0{,}25^{10} ≈ 0{,}000 \, 001$. Es el **gradiente que se desvanece**: las primeras capas casi no aprenden. La **ReLU**, con derivada $1$ en la parte positiva, lo evita en buena parte.
+
+</Explica>
+
+
+Y no todas las redes conectan todo con todo:
+
+<Explica concepto="red-convolucional">
+
+Una **red convolucional** pasa por la imagen unos **filtros** pequeños. En cada posición multiplica el filtro, casilla a casilla, por el trozo que tiene debajo y lo suma todo. El mismo filtro sirve para toda la imagen, así que hay **muy pocos** pesos, y encuentra la figura esté donde esté. Con una imagen de lado $n$, un filtro de lado $k$ y un avance de $s$ casillas, la salida tiene de lado $\left\lfloor \dfrac{n - k}{s} \right\rfloor + 1$. Después se suele **agrupar**: de cada cuadrado de la salida se guarda solo el máximo.
+
+</Explica>
+
+Por ejemplo, este filtro encuentra bordes verticales, donde lo oscuro ($0$) pasa a claro ($1$):
+
+$$
+\begin{pmatrix} 0 & 0 & 1 & 1 \\ 0 & 0 & 1 & 1 \\ 0 & 0 & 1 & 1 \end{pmatrix}
+\quad \text{con el filtro} \quad
+\begin{pmatrix} -1 & 1 \\ -1 & 1 \end{pmatrix}
+\quad \text{da} \quad
+\begin{pmatrix} 0 & 2 & 0 \\ 0 & 2 & 0 \end{pmatrix}
+$$
+
+
+El $2$ está justo donde cambia. Y los números del filtro tampoco los pone nadie: también se aprenden.
+
+Para textos y sonidos, donde importa el orden, se usaron mucho las redes **recurrentes**, que guardan una memoria de lo anterior. Hoy las han sustituido casi siempre los **transformadores**, que veremos en el tema 24.
+
+## La alarma de la ronda
+
+La red pequeña del programa, con nueve parámetros, contesta $0{,}03$, $0{,}97$, $0{,}97$ y $0{,}03$: con el corte en $0{,}5$, avisa solo cuando salta un sensor. Nadie le ha dicho qué quiere decir "alguno" ni "los dos". Si el año que viene hay siete sensores, se cambia el tamaño de la entrada y se vuelve a entrenar.
+
+¿Y si nadie nos da la respuesta buena de cada ejemplo? Entonces no hay fallo que repartir. Es el tema siguiente.
+
+## Para practicar
+
+- Cambia la red hecha a mano para que avise solo si los dos sensores dicen **lo mismo**.
+- Pon todas las ocultas del programa con los mismos pesos, $[1, 1, 0]$, y la salida con $[1, 1, 0]$. ¿Aprende? ¿Qué pesos quedan?
+- Prueba en $E(w) = (w - 3)^2$ con $η = 0{,}5$ y con $η = 1$. ¿Qué pasa en cada caso?
+- Escribe un filtro de $2 × 2$ que encuentre bordes **horizontales**.

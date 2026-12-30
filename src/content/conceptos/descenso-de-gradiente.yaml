@@ -1,0 +1,11 @@
+nombre: { es: "Descenso de gradiente", en: "Gradient descent" }
+tipo: metodo
+definicion:
+  es: "Mueve cada peso en contra de la derivada de la pérdida, según la tasa de aprendizaje."
+  en: "It moves each weight against the derivative of the loss, according to the learning rate."
+formula: "w \\leftarrow w - η \\, \\dfrac{∂E}{∂w}"
+alias: { es: ["Gradiente"], en: ["Gradient"] }
+relacionados: [funcion-de-perdida, retropropagacion, busqueda-local]
+errores:
+  - es: "Sumar la derivada en vez de restarla."
+    en: "Adding the derivative instead of subtracting it."

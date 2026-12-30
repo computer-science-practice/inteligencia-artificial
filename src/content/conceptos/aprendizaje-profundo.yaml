@@ -1,0 +1,7 @@
+nombre: { es: "Aprendizaje profundo", en: "Deep learning" }
+tipo: definicion
+definicion:
+  es: "Redes con muchas capas ocultas, que encuentran solas los atributos."
+  en: "Networks with many hidden layers, which find the attributes by themselves."
+alias: { es: ["Deep learning"], en: ["Deep learning"] }
+relacionados: [red-neuronal, gradiente-que-se-desvanece, red-convolucional]

@@ -1,0 +1,25 @@
+tipo: neuronal
+descripcion: Una red con dos entradas, dos neuronas ocultas, "alguno" y "dos", y una salida, "aviso"|A
+  network with two inputs, two hidden neurons, "either" and "both", and one output, "alarm"
+capas:
+- - x₁
+  - x₂
+- - alguno|either
+  - dos|both
+- - aviso|alarm
+pesos:
+  0.0-0: '1'
+  0.1-0: '1'
+  0.0-1: '1'
+  0.1-1: '1'
+  1.0-0: '1'
+  1.1-0: −1
+sesgos:
+  '1.0': −0,5
+  '1.1': −1,5
+  '2.0': −0,5
+notas:
+- sensores|sensors
+- oculta|hidden
+- salida|output
+fila: 100

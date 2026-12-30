@@ -1,0 +1,8 @@
+nombre: { es: "Función de pérdida", en: "Loss function" }
+tipo: definicion
+definicion:
+  es: "Un número que dice lo mal que contesta la red."
+  en: "A number that says how badly the network answers."
+formula: "\\tfrac{1}{2}(\\hat{y} - y)^2 \\qquad -\\ln p"
+alias: { es: ["Entropía cruzada"], en: ["Cross-entropy"] }
+relacionados: [descenso-de-gradiente, errores-de-regresion]

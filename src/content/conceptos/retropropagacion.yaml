@@ -1,0 +1,10 @@
+nombre: { es: "Retropropagación", en: "Backpropagation" }
+tipo: metodo
+definicion:
+  es: "Reparte la culpa del error desde la salida hacia atrás con la regla de la cadena."
+  en: "It shares the blame for the error from the output backwards with the chain rule."
+formula: "δ_j = \\left( \\sum_k δ_k w_{jk} \\right) f'(z_j)"
+relacionados: [descenso-de-gradiente, gradiente-que-se-desvanece]
+errores:
+  - es: "Usar los pesos ya corregidos para repartir la culpa."
+    en: "Using the already corrected weights to share the blame."

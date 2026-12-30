@@ -1,0 +1,11 @@
+nombre: { es: "Función de activación", en: "Activation function" }
+tipo: definicion
+definicion:
+  es: "Convierte el z de una neurona en su salida: escalón, sigmoide, tangente hiperbólica o ReLU."
+  en: "It turns a neuron's z into its output: step, sigmoid, hyperbolic tangent or ReLU."
+formula: "σ(z) = \\dfrac{1}{1 + e^{-z}} \\qquad \\max(0, z)"
+alias: { es: ["Sigmoide", "ReLU"], en: ["Sigmoid", "ReLU"] }
+relacionados: [red-neuronal, softmax, gradiente-que-se-desvanece]
+errores:
+  - es: "Creer que muchas capas lineales pueden más que una."
+    en: "Believing that many linear layers can do more than one."

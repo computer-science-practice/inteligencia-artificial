@@ -1,0 +1,7 @@
+nombre: { es: "Red neuronal", en: "Neural network" }
+tipo: definicion
+definicion:
+  es: "Neuronas en capas: entrada, ocultas y salida. Las señales van hacia delante."
+  en: "Neurons in layers: input, hidden and output. The signals go forward."
+alias: { es: ["Propagación hacia delante", "capa oculta"], en: ["Forward propagation", "hidden layer"] }
+relacionados: [perceptron, funcion-de-activacion, parametros-de-una-red]
