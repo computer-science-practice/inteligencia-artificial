@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- retropropagacion
+enunciado:
+  es: La salida, con sigmoide, da $\hat{y} = 0{,}6$ y tenía que ser $1$. ¿Cuánto vale su $δ = (\hat{y}
+    - y) · \hat{y} (1 - \hat{y})$?
+  en: The output, with a sigmoid, gives $\hat{y} = 0{,}6$ and should have been $1$. What is its $δ = (\hat{y}
+    - y) · \hat{y} (1 - \hat{y})$?
+casillas:
+- respuesta: -0.096
+pistas:
+- es: El primer paréntesis es negativo.
+  en: The first bracket is negative.
+explicacion:
+  es: '$-0{,}4 · 0{,}24 = -0{,}096$: al restarla, los pesos de las entradas activas subirán ([[retropropagacion|retropropagación]]).'
+  en: '$-0{,}4 · 0{,}24 = -0{,}096$: when it is subtracted, the weights of the active inputs will go up
+    ([[retropropagacion|backpropagation]]).'

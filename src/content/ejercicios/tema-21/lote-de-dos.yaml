@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- epoca-y-lote
+- descenso-de-gradiente
+enunciado:
+  es: Una neurona **lineal** sin sesgo tiene $w = 2$ y pérdida $\frac{1}{2}(\hat{y} - y)^2$. El lote tiene
+    $(x, y) = (1, 3)$ y $(3, 5)$. Con $η = 0{,}5$ y la **media** de los gradientes, ¿cuánto vale el peso
+    nuevo?
+  en: A **linear** neuron without bias has $w = 2$ and loss $\frac{1}{2}(\hat{y} - y)^2$. The batch has
+    $(x, y) = (1, 3)$ and $(3, 5)$. With $η = 0{,}5$ and the **average** of the gradients, what is the
+    new weight?
+casillas:
+- respuesta: 1.5
+pistas:
+- es: El gradiente de cada ejemplo es $(\hat{y} - y) · x$.
+  en: The gradient of each example is $(\hat{y} - y) · x$.
+explicacion:
+  es: '$-1 · 1 = -1$ y $1 · 3 = 3$: la media es $1$, y $w = 2 - 0{,}5 = 1{,}5$. Un ejemplo pedía subir
+    y el otro, bajar ([[epoca-y-lote|época y lote]]).'
+  en: '$-1 · 1 = -1$ and $1 · 3 = 3$: the average is $1$, and $w = 2 - 0{,}5 = 1{,}5$. One example asked
+    to go up and the other, down ([[epoca-y-lote|epoch and batch]]).'

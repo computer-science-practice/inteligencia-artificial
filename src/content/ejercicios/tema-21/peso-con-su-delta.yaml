@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- retropropagacion
+enunciado:
+  es: Un peso vale $0{,}7$. La neurona a la que llega tiene $δ = 0{,}2$, y la de la que sale da $0{,}5$.
+    Con $η = 1$, ¿cuánto vale el peso nuevo?
+  en: A weight is $0{,}7$. The neuron it arrives at has $δ = 0{,}2$, and the one it leaves from gives
+    $0{,}5$. With $η = 1$, what is the new weight?
+casillas:
+- respuesta: 0.6
+pistas:
+- es: Se resta $η · δ · \text{entrada}$.
+  en: $η · δ · \text{input}$ is subtracted.
+explicacion:
+  es: $0{,}7 - 0{,}2 · 0{,}5 = 0{,}6$ ([[retropropagacion|retropropagación]]).
+  en: $0{,}7 - 0{,}2 · 0{,}5 = 0{,}6$ ([[retropropagacion|backpropagation]]).

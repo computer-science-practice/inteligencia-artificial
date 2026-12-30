@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- epoca-y-lote
+enunciado:
+  es: Hay $1000$ ejemplos, lotes de $64$ y $20$ épocas. ¿Cuántas veces se corrigen los pesos?
+  en: There are $1000$ examples, batches of $64$ and $20$ epochs. How many times are the weights corrected?
+casillas:
+- respuesta: 320
+pistas:
+- es: El último lote de cada época puede quedar incompleto, y también cuenta.
+  en: The last batch of each epoch may be incomplete, and it counts too.
+explicacion:
+  es: $\lceil 1000 / 64 \rceil = 16$ por época, y $16 · 20 = 320$ ([[epoca-y-lote|época y lote]]).
+  en: $\lceil 1000 / 64 \rceil = 16$ per epoch, and $16 · 20 = 320$ ([[epoca-y-lote|epoch and batch]]).

@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- parametros-de-una-red
+enunciado:
+  es: Una capa de $25$ neuronas se conecta con otra de $8$, todas con todas, y las de la segunda llevan
+    sesgo. ¿Cuántos parámetros hay entre las dos?
+  en: A layer of $25$ neurons is connected to another of $8$, all to all, and those in the second have
+    a bias. How many parameters are there between the two?
+casillas:
+- respuesta: 208
+explicacion:
+  es: $25 · 8 = 200$ pesos y $8$ sesgos ([[parametros-de-una-red|parámetros]]).
+  en: $25 · 8 = 200$ weights and $8$ biases ([[parametros-de-una-red|parameters]]).

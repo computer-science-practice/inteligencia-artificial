@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- red-neuronal
+- softmax
+enunciado:
+  es: Una red tiene que decir cuál de $7$ tipos de billete es una foto. ¿Cuántas neuronas de salida se
+    ponen, con softmax?
+  en: A network has to say which of $7$ kinds of banknote a photo shows. How many output neurons are used,
+    with softmax?
+casillas:
+- respuesta: 7
+explicacion:
+  es: Una por clase, y cada una da su probabilidad ([[softmax|softmax]]).
+  en: One per class, and each gives its probability ([[softmax|softmax]]).

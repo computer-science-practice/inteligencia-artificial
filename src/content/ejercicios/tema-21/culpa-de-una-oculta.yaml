@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- retropropagacion
+enunciado:
+  es: Una oculta con sigmoide da $0{,}5$ y se une a **dos** salidas con pesos $2$ y $-1$. Las salidas
+    tienen $δ = 0{,}1$ y $δ = 0{,}4$. ¿Cuánto vale la $δ$ de la oculta?
+  en: A hidden neuron with a sigmoid gives $0{,}5$ and is joined to **two** outputs with weights $2$ and
+    $-1$. The outputs have $δ = 0{,}1$ and $δ = 0{,}4$. What is the hidden neuron's $δ$?
+casillas:
+- respuesta: -0.05
+pistas:
+- es: Suma cada $δ$ por su peso y multiplica por la derivada, $0{,}5 · 0{,}5$.
+  en: Add each $δ$ times its weight and multiply by the derivative, $0{,}5 · 0{,}5$.
+explicacion:
+  es: $(0{,}1 · 2 - 0{,}4 · 1) · 0{,}25 = -0{,}2 · 0{,}25 = -0{,}05$ ([[retropropagacion|retropropagación]]).
+  en: $(0{,}1 · 2 - 0{,}4 · 1) · 0{,}25 = -0{,}2 · 0{,}25 = -0{,}05$ ([[retropropagacion|backpropagation]]).

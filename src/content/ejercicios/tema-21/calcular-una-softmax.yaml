@@ -1,0 +1,23 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- softmax
+enunciado:
+  es: Los $z$ de la salida son $1$ y $0$. ¿Qué probabilidad da la softmax a cada clase? Usa tres decimales.
+  en: The $z$ of the output are $1$ and $0$. What probability does softmax give to each class? Use three
+    decimals.
+casillas:
+- nombre:
+    es: primera
+    en: first
+  respuesta: 0.73105858
+- nombre:
+    es: segunda
+    en: second
+  respuesta: 0.26894142
+pistas:
+- es: $e^1 ≈ 2{,}718$ y $e^0 = 1$.
+  en: $e^1 ≈ 2{,}718$ and $e^0 = 1$.
+explicacion:
+  es: $\frac{2{,}718}{3{,}718} ≈ 0{,}731$, y lo que falta hasta $1$ ([[softmax|softmax]]).
+  en: $\frac{2{,}718}{3{,}718} ≈ 0{,}731$, and what is left up to $1$ ([[softmax|softmax]]).

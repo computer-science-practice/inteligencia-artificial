@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- abandono-y-parada-temprana
+enunciado:
+  es: La pérdida en validación, época a época, es $0{,}9$; $0{,}6$; $0{,}4$; $0{,}5$ y $0{,}7$. ¿Los pesos
+    de qué época se guardan?
+  en: The validation loss, epoch by epoch, is $0{,}9$; $0{,}6$; $0{,}4$; $0{,}5$ and $0{,}7$. Which epoch's
+    weights are kept?
+casillas:
+- respuesta: 3
+explicacion:
+  es: La más baja es la tercera; después empieza el sobreajuste ([[abandono-y-parada-temprana|parada temprana]]).
+  en: The lowest is the third; after that overfitting begins ([[abandono-y-parada-temprana|early stopping]]).

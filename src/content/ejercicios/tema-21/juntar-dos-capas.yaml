@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funcion-de-activacion
+enunciado:
+  es: Con activaciones lineales, una neurona da $h = 2x + 3$, y la siguiente, $\hat{y} = 4h - 5$. ¿Qué
+    peso y qué sesgo tendría **una sola** neurona que haga lo mismo?
+  en: With linear activations, one neuron gives $h = 2x + 3$, and the next, $\hat{y} = 4h - 5$. What weight
+    and bias would **a single** neuron doing the same have?
+casillas:
+- nombre:
+    es: peso
+    en: weight
+  respuesta: 8
+- nombre:
+    es: sesgo
+    en: bias
+  respuesta: 7
+pistas:
+- es: Cambia $h$ por $2x + 3$ en la segunda.
+  en: Replace $h$ with $2x + 3$ in the second.
+explicacion:
+  es: '$4(2x + 3) - 5 = 8x + 7$: la segunda capa no aporta nada ([[funcion-de-activacion|función de activación]]).'
+  en: '$4(2x + 3) - 5 = 8x + 7$: the second layer adds nothing ([[funcion-de-activacion|activation function]]).'

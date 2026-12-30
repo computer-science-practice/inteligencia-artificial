@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- softmax
+enunciado:
+  es: Los $z$ de la salida eran $2$, $1$ y $0$. Ahora son $102$, $101$ y $100$. ¿Qué pasa con las probabilidades
+    de la softmax?
+  en: The $z$ of the output were $2$, $1$ and $0$. Now they are $102$, $101$ and $100$. What happens to
+    the softmax probabilities?
+opciones:
+- texto:
+    es: 'No cambian: cuentan las diferencias'
+    en: 'They do not change: the differences count'
+  correcta: true
+  porque:
+    es: $e^{100}$ sale en todas y se va.
+    en: $e^{100}$ appears in all of them and cancels out.
+- texto:
+    es: Todas suben, porque los números son mayores
+    en: They all go up, because the numbers are larger
+  porque:
+    es: Tienen que sumar $1$.
+    en: They have to add up to $1$.
+- texto:
+    es: Se igualan, porque la diferencia es pequeña
+    en: They even out, because the difference is small
+  porque:
+    es: No se divide, se resta.
+    en: It is not divided, it is subtracted.
+- texto:
+    es: La primera pasa a valer casi $1$
+    en: The first becomes almost $1$
+  porque:
+    es: La ventaja sigue siendo de $1$.
+    en: The lead is still $1$.
+pistas:
+- es: Saca factor común $e^{100}$.
+  en: Take out $e^{100}$ as a common factor.
+explicacion:
+  es: Multiplicar los $z$ sí cambiaría el reparto ([[softmax|softmax]]).
+  en: Multiplying the $z$ would change the split ([[softmax|softmax]]).

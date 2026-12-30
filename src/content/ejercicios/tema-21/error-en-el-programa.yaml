@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- retropropagacion
+enunciado:
+  es: Este trozo corrige una neurona de salida lineal, y la pérdida sube sin parar aunque $η$ es muy pequeña.
+    ¿Qué está mal?
+  en: This piece corrects a linear output neuron, and the loss goes up without stopping although $η$ is
+    very small. What is wrong?
+figura:
+  codigo:
+    es: "dice = sum(w * v for w, v in zip(pesos, x)) + sesgo\ndelta = dice - quiero\nfor i in range(len(pesos)):\n\
+      \    pesos[i] += eta * delta * x[i]\nsesgo += eta * delta"
+    en: "says = sum(w * v for w, v in zip(weights, x)) + bias\ndelta = says - target\nfor i in range(len(weights)):\n\
+      \    weights[i] += eta * delta * x[i]\nbias += eta * delta"
+opciones:
+- texto:
+    es: 'Suma la corrección en vez de restarla: sube la cuesta'
+    en: 'It adds the correction instead of subtracting it: it climbs the slope'
+  correcta: true
+  porque:
+    es: Tiene que ser `-=`.
+    en: It should be `-=`.
+- texto:
+    es: El sesgo tendría que multiplicarse por `x[0]`
+    en: The bias should be multiplied by `x[0]`
+  porque:
+    es: El sesgo no tiene entrada.
+    en: The bias has no input.
+- texto:
+    es: Los pesos se tienen que recorrer hacia atrás
+    en: The weights have to be gone through backwards
+  porque:
+    es: Dentro de una neurona, el orden no importa.
+    en: Within a neuron, the order does not matter.
+- texto:
+    es: Falta multiplicar `delta` por $s(1 - s)$
+    en: The multiplication of `delta` by $s(1 - s)$ is missing
+  porque:
+    es: Eso es con sigmoide.
+    en: That is with a sigmoid.
+pistas:
+- es: 'Si dice de más, `delta` es positivo: ¿hacia dónde tienen que ir los pesos?'
+  en: 'If it says too much, `delta` is positive: which way should the weights go?'
+explicacion:
+  es: También valdría dejar la suma y calcular `quiero - dice`, como en el perceptrón ([[retropropagacion|retropropagación]]).
+  en: It would also work to keep the addition and compute `target - says`, as in the perceptron ([[retropropagacion|backpropagation]]).

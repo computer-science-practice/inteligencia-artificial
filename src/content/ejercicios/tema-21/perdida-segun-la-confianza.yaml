@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- funcion-de-perdida
+- softmax
+enunciado:
+  es: Dos redes aciertan $9$ de $10$ ejemplos. En el que fallan, una da $0{,}4$ a la clase buena, y la
+    otra, $0{,}01$. ¿Cuántas veces mayor es la entropía cruzada de la segunda en ese ejemplo? Usa dos
+    decimales.
+  en: Two networks get $9$ out of $10$ examples right. In the one they get wrong, one gives $0{,}4$ to
+    the right class, and the other, $0{,}01$. How many times larger is the second one's cross-entropy
+    for that example? Use two decimals.
+casillas:
+- respuesta: 5.02588319
+pistas:
+- es: $-\ln 0{,}4 ≈ 0{,}916$ y $-\ln 0{,}01 ≈ 4{,}605$.
+  en: $-\ln 0{,}4 ≈ 0{,}916$ and $-\ln 0{,}01 ≈ 4{,}605$.
+explicacion:
+  es: '$\frac{4{,}605}{0{,}916} ≈ 5{,}03$: con la misma exactitud, la pérdida distingue a la que falla
+    muy segura ([[funcion-de-perdida|función de pérdida]]).'
+  en: '$\frac{4{,}605}{0{,}916} ≈ 5{,}03$: with the same accuracy, the loss singles out the one that is
+    wrong and very sure ([[funcion-de-perdida|loss function]]).'

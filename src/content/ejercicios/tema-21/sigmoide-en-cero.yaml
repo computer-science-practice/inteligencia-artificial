@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funcion-de-activacion
+enunciado:
+  es: ¿Cuánto vale la sigmoide cuando $z = 0$?
+  en: What is the sigmoid when $z = 0$?
+casillas:
+- respuesta: 0.5
+explicacion:
+  es: $\frac{1}{1 + e^0} = \frac{1}{2}$ ([[funcion-de-activacion|función de activación]]).
+  en: $\frac{1}{1 + e^0} = \frac{1}{2}$ ([[funcion-de-activacion|activation function]]).

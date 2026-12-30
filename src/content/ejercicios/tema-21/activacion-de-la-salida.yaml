@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-de-activacion
+- softmax
+enunciado:
+  es: ¿Qué activación conviene en la salida de una red que calcula el **precio** de una casa?
+  en: Which activation is best at the output of a network that works out the **price** of a house?
+opciones:
+- texto:
+    es: La lineal, que puede dar cualquier número
+    en: The linear one, which can give any number
+  correcta: true
+  porque:
+    es: Es una regresión.
+    en: It is a regression.
+- texto:
+    es: La sigmoide, que es la más usada en las salidas
+    en: The sigmoid, which is the most used in outputs
+  porque:
+    es: No pasaría de $1$.
+    en: It would not go over $1$.
+- texto:
+    es: La softmax, con una neurona por cada precio
+    en: Softmax, with one neuron for each price
+  porque:
+    es: Hay demasiados precios, y están ordenados.
+    en: There are too many prices, and they are ordered.
+- texto:
+    es: El escalón, que da un sí o un no
+    en: The step, which gives a yes or a no
+  porque:
+    es: El precio no es un sí o un no.
+    en: The price is not a yes or a no.
+pistas:
+- es: ¿Clasificación o regresión?
+  en: Classification or regression?
+explicacion:
+  es: La salida se elige según lo que se pregunta ([[funcion-de-activacion|función de activación]]).
+  en: The output is chosen according to what is asked ([[funcion-de-activacion|activation function]]).

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- aprendizaje-profundo
+- sobreajuste
+enunciado:
+  es: Una red profunda detecta una enfermedad en radiografías con el $97 \%$ de aciertos en prueba. En
+    otro hospital baja al $60 \%$. Todas las fotos de enfermos venían de una máquina que deja una marca
+    en la esquina. ¿Qué ha pasado?
+  en: A deep network detects a disease in X-rays with $97 \%$ right in the test. In another hospital it
+    drops to $60 \%$. All the photos of ill patients came from a machine that leaves a mark in the corner.
+    What has happened?
+opciones:
+- texto:
+    es: Las redes profundas solo sirven en el sitio en el que se entrenan
+    en: Deep networks only work in the place where they are trained
+  porque:
+    es: Sirven si los datos se parecen.
+    en: They work if the data is similar.
+- texto:
+    es: 'Le faltaron épocas: con más, habría llegado al mismo acierto'
+    en: 'It lacked epochs: with more, it would have reached the same result'
+  porque:
+    es: Se fijaría todavía más en la marca.
+    en: It would look at the mark even more.
+- texto:
+    es: El segundo hospital tiene menos enfermos, y por eso falla más
+    en: The second hospital has fewer ill patients, and so it fails more
+  porque:
+    es: El problema es en qué se fija.
+    en: The problem is what it looks at.
+- texto:
+    es: Aprendió la marca, que también estaba en los datos de prueba
+    en: It learnt the mark, which was also in the test data
+  correcta: true
+  porque:
+    es: La prueba no lo podía descubrir.
+    en: The test could not reveal it.
+pistas:
+- es: ¿Qué distinguía a las fotos de enfermos, además de la enfermedad?
+  en: What set the photos of ill patients apart, besides the disease?
+explicacion:
+  es: Como nadie elige los atributos, hay que comprobar cuáles usa, y probar con datos de otro origen
+    ([[aprendizaje-profundo|aprendizaje profundo]]).
+  en: As nobody chooses the attributes, you have to check which ones it uses, and test with data from
+    another source ([[aprendizaje-profundo|deep learning]]).

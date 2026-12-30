@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- descenso-de-gradiente
+enunciado:
+  es: La pérdida es $E(w) = (w - 2)^2$, con derivada $2(w - 2)$. Se empieza en $w = 10$ con $η = 0{,}2$.
+    ¿Cuánto vale $w$ tras el primer paso? ¿Y tras el segundo?
+  en: The loss is $E(w) = (w - 2)^2$, with derivative $2(w - 2)$. It starts at $w = 10$ with $η = 0{,}2$.
+    What is $w$ after the first step? And after the second?
+casillas:
+- nombre:
+    es: primero
+    en: first
+  respuesta: 6.8
+- nombre:
+    es: segundo
+    en: second
+  respuesta: 4.88
+pistas:
+- es: Calcula la derivada en cada punto y resta $η$ por ella.
+  en: Work out the derivative at each point and subtract $η$ times it.
+explicacion:
+  es: Las derivadas son $16$ y $9{,}6$. Los pasos se acortan al acercarse al mínimo ([[descenso-de-gradiente|descenso
+    de gradiente]]).
+  en: The derivatives are $16$ and $9{,}6$. The steps get shorter as it nears the minimum ([[descenso-de-gradiente|gradient
+    descent]]).

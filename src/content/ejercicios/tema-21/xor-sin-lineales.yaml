@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- red-neuronal
+- funcion-de-activacion
+enunciado:
+  es: Alguien entrena la ronda (XOR) con diez ocultas **lineales** y una sigmoide en la salida, durante
+    un millón de épocas. ¿Cuántos de los cuatro casos puede acertar como mucho, con el corte en $0{,}5$?
+  en: Somebody trains the round (XOR) with ten **linear** hidden neurons and a sigmoid at the output,
+    for a million epochs. How many of the four cases can it get right at most, with the cut at $0{,}5$?
+casillas:
+- respuesta: 3
+pistas:
+- es: Las capas lineales se juntan en una, y la frontera es una recta.
+  en: Linear layers merge into one, and the boundary is a line.
+explicacion:
+  es: Una recta puede dejar bien tres, por ejemplo con "alguno", pero nunca los cuatro ([[funcion-de-activacion|función
+    de activación]]).
+  en: A line can get three right, for example with "either", but never all four ([[funcion-de-activacion|activation
+    function]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- epoca-y-lote
+- red-neuronal
+enunciado:
+  es: Se empieza a entrenar una red con todos los pesos iguales. ¿Qué pasa con las neuronas de una misma
+    capa oculta?
+  en: Training of a network starts with all the weights equal. What happens to the neurons of the same
+    hidden layer?
+opciones:
+- texto:
+    es: Aprenden más despacio, pero bien
+    en: They learn more slowly, but well
+  porque:
+    es: Por mucho que esperes, serán copias.
+    en: However long you wait, they will be copies.
+- texto:
+    es: Se reparten el trabajo antes
+    en: They share the work out sooner
+  porque:
+    es: Nada las distingue.
+    en: Nothing tells them apart.
+- texto:
+    es: Se quedan iguales entre ellas
+    en: They stay equal to each other
+  correcta: true
+  porque:
+    es: Reciben las mismas entradas y la misma culpa.
+    en: They receive the same inputs and the same blame.
+- texto:
+    es: Dejan de recibir la entrada
+    en: They stop receiving the input
+  porque:
+    es: La reciben, y todas igual.
+    en: They receive it, all in the same way.
+pistas:
+- es: Dos neuronas con los mismos pesos, ¿qué $δ$ reciben?
+  en: 'Two neurons with the same weights: what $δ$ do they receive?'
+explicacion:
+  es: Por eso se empieza al azar ([[red-neuronal|red neuronal]]).
+  en: That is why they start at random ([[red-neuronal|neural network]]).

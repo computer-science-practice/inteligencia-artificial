@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- aprendizaje-profundo
+enunciado:
+  es: ¿Por qué se llama aprendizaje **profundo**?
+  en: Why is it called **deep** learning?
+opciones:
+- texto:
+    es: Porque usa muchos ejemplos
+    en: Because it uses many examples
+  porque:
+    es: Los suele necesitar, pero no es por eso.
+    en: It usually needs them, but that is not why.
+- texto:
+    es: Porque entiende lo que hace
+    en: Because it understands what it does
+  porque:
+    es: Solo ajusta números.
+    en: It only adjusts numbers.
+- texto:
+    es: Porque tarda mucho
+    en: Because it takes a long time
+  porque:
+    es: Tampoco es por eso.
+    en: That is not why either.
+- texto:
+    es: Porque la red tiene muchas capas
+    en: Because the network has many layers
+  correcta: true
+  porque:
+    es: La profundidad son las capas.
+    en: Depth is the layers.
+explicacion:
+  es: Cada capa construye sobre la anterior ([[aprendizaje-profundo|aprendizaje profundo]]).
+  en: Each layer builds on the previous one ([[aprendizaje-profundo|deep learning]]).

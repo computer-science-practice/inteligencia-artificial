@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- parametros-de-una-red
+enunciado:
+  es: Una red tiene capas de $3, 5, 5$ y $1$ neuronas, de la entrada a la salida, con todas las conexiones
+    y sesgos. ¿Cuántos parámetros tiene?
+  en: A network has layers of $3, 5, 5$ and $1$ neurons, from input to output, with all the connections
+    and biases. How many parameters does it have?
+casillas:
+- respuesta: 56
+pistas:
+- es: 'Cuenta cada pareja de capas seguidas por separado: $(n + 1) · m$.'
+  en: 'Count each pair of consecutive layers separately: $(n + 1) · m$.'
+explicacion:
+  es: $(3 + 1) · 5 + (5 + 1) · 5 + (5 + 1) · 1 = 56$. La entrada no lleva sesgos ([[parametros-de-una-red|parámetros]]).
+  en: $(3 + 1) · 5 + (5 + 1) · 5 + (5 + 1) · 1 = 56$. The input has no biases ([[parametros-de-una-red|parameters]]).

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funcion-de-perdida
+enunciado:
+  es: La red dice $1$, $0{,}5$ y $0$ en tres ejemplos que eran $1$, $1$ y $1$. ¿Cuánto vale la media de
+    $\frac{1}{2}(\hat{y} - y)^2$? Usa tres decimales.
+  en: The network says $1$, $0{,}5$ and $0$ in three examples that were $1$, $1$ and $1$. What is the
+    average of $\frac{1}{2}(\hat{y} - y)^2$? Use three decimals.
+casillas:
+- respuesta: 0.20833333
+pistas:
+- es: Calcula las tres pérdidas por separado.
+  en: Work out the three losses separately.
+explicacion:
+  es: '$\frac{0 + 0{,}125 + 0{,}5}{3} ≈ 0{,}208$: el doble de error cuesta cuatro veces más ([[funcion-de-perdida|función
+    de pérdida]]).'
+  en: '$\frac{0 + 0{,}125 + 0{,}5}{3} ≈ 0{,}208$: twice the error costs four times as much ([[funcion-de-perdida|loss
+    function]]).'

@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funcion-de-activacion
+enunciado:
+  es: ¿Cuánto vale la sigmoide en $z = 2$? ¿Y en $z = -2$? Usa tres decimales.
+  en: What is the sigmoid at $z = 2$? And at $z = -2$? Use three decimals.
+casillas:
+- nombre:
+    es: z = 2
+    en: z = 2
+  respuesta: 0.88079708
+- nombre:
+    es: z = −2
+    en: z = −2
+  respuesta: 0.11920292
+pistas:
+- es: $e^{-2} ≈ 0{,}135$ y $e^2 ≈ 7{,}389$.
+  en: $e^{-2} ≈ 0{,}135$ and $e^2 ≈ 7{,}389$.
+explicacion:
+  es: '$\frac{1}{1{,}135} ≈ 0{,}881$ y $\frac{1}{8{,}389} ≈ 0{,}119$. Suman $1$: $σ(-z) = 1 - σ(z)$ ([[funcion-de-activacion|función
+    de activación]]).'
+  en: '$\frac{1}{1{,}135} ≈ 0{,}881$ and $\frac{1}{8{,}389} ≈ 0{,}119$. They add up to $1$: $σ(-z) = 1
+    - σ(z)$ ([[funcion-de-activacion|activation function]]).'

@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- retropropagacion
+enunciado:
+  es: Una neurona tiene $δ = -0{,}3$ y sesgo $1$. Con $η = 0{,}5$, ¿cuánto vale el sesgo nuevo?
+  en: A neuron has $δ = -0{,}3$ and bias $1$. With $η = 0{,}5$, what is the new bias?
+casillas:
+- respuesta: 1.15
+explicacion:
+  es: $1 - 0{,}5 · (-0{,}3) = 1{,}15$ ([[retropropagacion|retropropagación]]).
+  en: $1 - 0{,}5 · (-0{,}3) = 1{,}15$ ([[retropropagacion|backpropagation]]).

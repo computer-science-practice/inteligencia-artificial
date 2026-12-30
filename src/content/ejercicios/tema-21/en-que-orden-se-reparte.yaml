@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- retropropagacion
+enunciado:
+  es: ¿Por dónde empieza la retropropagación a repartir la culpa?
+  en: Where does backpropagation start sharing the blame?
+opciones:
+- texto:
+    es: Por la entrada
+    en: At the input
+  porque:
+    es: Las entradas no tienen culpa.
+    en: Inputs are not to blame.
+- texto:
+    es: Por la salida
+    en: At the output
+  correcta: true
+  porque:
+    es: Es donde se ve el error.
+    en: That is where the error is seen.
+- texto:
+    es: Por una neurona al azar
+    en: At a random neuron
+  porque:
+    es: Cada capa necesita la siguiente.
+    en: Each layer needs the next one.
+- texto:
+    es: Por el peso más grande
+    en: At the largest weight
+  porque:
+    es: El orden es por capas.
+    en: The order is by layers.
+explicacion:
+  es: Y va capa a capa hacia atrás ([[retropropagacion|retropropagación]]).
+  en: And it goes backwards layer by layer ([[retropropagacion|backpropagation]]).

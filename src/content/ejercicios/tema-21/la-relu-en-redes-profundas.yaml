@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- gradiente-que-se-desvanece
+- funcion-de-activacion
+enunciado:
+  es: ¿Qué activación se suele poner en las capas ocultas de una red profunda?
+  en: Which activation is usually put in the hidden layers of a deep network?
+opciones:
+- texto:
+    es: El escalón
+    en: The step
+  porque:
+    es: 'Su derivada es $0$: no se aprende nada.'
+    en: 'Its derivative is $0$: nothing is learnt.'
+- texto:
+    es: La softmax
+    en: Softmax
+  porque:
+    es: Es para la salida.
+    en: It is for the output.
+- texto:
+    es: La ReLU
+    en: ReLU
+  correcta: true
+  porque:
+    es: Su derivada es $1$ en la parte positiva.
+    en: Its derivative is $1$ in the positive part.
+- texto:
+    es: La lineal
+    en: The linear one
+  porque:
+    es: Todas las capas valdrían por una.
+    en: All the layers would be worth one.
+explicacion:
+  es: Así la culpa llega mejor a las primeras capas ([[gradiente-que-se-desvanece|gradiente que se desvanece]]).
+  en: That way the blame reaches the first layers better ([[gradiente-que-se-desvanece|vanishing gradient]]).

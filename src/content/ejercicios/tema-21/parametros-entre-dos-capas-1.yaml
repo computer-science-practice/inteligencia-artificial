@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- parametros-de-una-red
+enunciado:
+  es: Una capa de $4$ neuronas se conecta con otra de $3$, todas con todas, y las de la segunda llevan
+    sesgo. ¿Cuántos parámetros hay entre las dos?
+  en: A layer of $4$ neurons is connected to another of $3$, all to all, and those in the second have
+    a bias. How many parameters are there between the two?
+casillas:
+- respuesta: 15
+explicacion:
+  es: $4 · 3 = 12$ pesos y $3$ sesgos ([[parametros-de-una-red|parámetros]]).
+  en: $4 · 3 = 12$ weights and $3$ biases ([[parametros-de-una-red|parameters]]).

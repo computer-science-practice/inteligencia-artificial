@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- aprendizaje-profundo
+enunciado:
+  es: Hay $500$ fotos de setas. Se toma una red ya entrenada con millones de fotos variadas, se cambia
+    la última capa y se entrena solo esa. ¿Por qué funciona?
+  en: There are $500$ photos of mushrooms. A network already trained with millions of varied photos is
+    taken, the last layer is changed and only that one is trained. Why does it work?
+opciones:
+- texto:
+    es: La red ya había visto esas mismas $500$ setas y solo tiene que recordarlas
+    en: The network had already seen those same $500$ mushrooms and only has to remember them
+  porque:
+    es: No las ha visto nunca.
+    en: It has never seen them.
+- texto:
+    es: Con pocas fotos, cualquier red grande acierta más que una pequeña
+    en: With few photos, any large network does better than a small one
+  porque:
+    es: Desde cero, se sobreajustaría.
+    en: From scratch, it would overfit.
+- texto:
+    es: Las primeras capas ya saben ver bordes y formas, que sirven para cualquier foto
+    en: The first layers can already see edges and shapes, which are useful for any photo
+  correcta: true
+  porque:
+    es: Quedan pocos pesos que aprender.
+    en: Few weights are left to learn.
+- texto:
+    es: 'La última capa es la única que tiene pesos: las demás solo pasan la imagen'
+    en: 'The last layer is the only one with weights: the others just pass the image on'
+  porque:
+    es: Todas los tienen.
+    en: They all have them.
+pistas:
+- es: ¿Qué aprende cada capa de una red profunda?
+  en: What does each layer of a deep network learn?
+explicacion:
+  es: Se llama **transferir** lo aprendido, y ahorra datos y cálculo ([[aprendizaje-profundo|aprendizaje
+    profundo]]).
+  en: It is called **transferring** what was learnt, and it saves data and computing ([[aprendizaje-profundo|deep
+    learning]]).

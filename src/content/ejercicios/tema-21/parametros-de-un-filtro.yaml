@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- red-convolucional
+- parametros-de-una-red
+enunciado:
+  es: Una capa convolucional tiene $16$ filtros de $3 × 3$ para una imagen en gris, cada uno con su sesgo.
+    ¿Cuántos parámetros tiene?
+  en: A convolutional layer has $16$ filters of $3 × 3$ for a grey image, each with its bias. How many
+    parameters does it have?
+casillas:
+- respuesta: 160
+pistas:
+- es: El tamaño de la imagen no importa.
+  en: The size of the image does not matter.
+explicacion:
+  es: '$(9 + 1) · 16 = 160$, sea cual sea la imagen: cada filtro se usa en todas las posiciones ([[red-convolucional|red
+    convolucional]]).'
+  en: '$(9 + 1) · 16 = 160$, whatever the image: each filter is used at all positions ([[red-convolucional|convolutional
+    network]]).'

@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- epoca-y-lote
+enunciado:
+  es: Hay $3200$ ejemplos y lotes de $32$. ¿Cuántas correcciones se hacen en una época?
+  en: There are $3200$ examples and batches of $32$. How many corrections are made in an epoch?
+casillas:
+- respuesta: 100
+explicacion:
+  es: $\frac{3200}{32} = 100$ ([[epoca-y-lote|época y lote]]).
+  en: $\frac{3200}{32} = 100$ ([[epoca-y-lote|epoch and batch]]).

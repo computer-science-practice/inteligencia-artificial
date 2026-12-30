@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- gradiente-que-se-desvanece
+enunciado:
+  es: En una red de $15$ capas con sigmoides, los pesos de la última cambian mucho, y los de la primera,
+    casi nada en $100$ épocas. ¿Qué cambio ataca la **causa**?
+  en: In a $15$-layer network with sigmoids, the weights of the last layer change a lot, and those of
+    the first hardly at all in $100$ epochs. Which change tackles the **cause**?
+opciones:
+- texto:
+    es: Poner ReLU en las capas ocultas
+    en: Using ReLU in the hidden layers
+  correcta: true
+  porque:
+    es: La culpa deja de encogerse en cada capa.
+    en: The blame stops shrinking in each layer.
+- texto:
+    es: Quitar los sesgos de la primera capa
+    en: Removing the biases of the first layer
+  porque:
+    es: No cambia la culpa que llega.
+    en: It does not change the blame that arrives.
+- texto:
+    es: Añadir otras $15$ capas al principio
+    en: Adding another $15$ layers at the start
+  porque:
+    es: Llegaría todavía menos.
+    en: Even less would arrive.
+- texto:
+    es: Multiplicar por $1000$ la tasa de toda la red
+    en: Multiplying the rate of the whole network by $1000$
+  porque:
+    es: Las últimas capas se descontrolarían.
+    en: The last layers would go out of control.
+pistas:
+- es: ¿Qué se multiplica en cada capa al ir hacia atrás?
+  en: What is multiplied in each layer when going backwards?
+explicacion:
+  es: Es el gradiente que se desvanece ([[gradiente-que-se-desvanece|gradiente que se desvanece]]).
+  en: It is the vanishing gradient ([[gradiente-que-se-desvanece|vanishing gradient]]).

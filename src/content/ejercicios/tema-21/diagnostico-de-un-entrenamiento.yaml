@@ -1,0 +1,68 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sobreajuste
+- abandono-y-parada-temprana
+enunciado:
+  es: 'Tres redes dan estas pérdidas:
+
+
+    |  | entrenamiento | validación |
+
+    |---|---|---|
+
+    | A | $0{,}02$ | $0{,}90$ |
+
+    | B | $0{,}85$ | $0{,}88$ |
+
+    | C | $0{,}15$ | $0{,}19$ |
+
+
+    ¿Qué se hace con cada una?'
+  en: 'Three networks give these losses:
+
+
+    |  | training | validation |
+
+    |---|---|---|
+
+    | A | $0{,}02$ | $0{,}90$ |
+
+    | B | $0{,}85$ | $0{,}88$ |
+
+    | C | $0{,}15$ | $0{,}19$ |
+
+
+    What should be done with each one?'
+opciones:
+- texto:
+    es: 'A: más neuronas o épocas. B: abandono o más datos. C: probarla ya'
+    en: 'A: more neurons or epochs. B: dropout or more data. C: test it now'
+  porque:
+    es: 'Al revés: A ya se sabe los ejemplos.'
+    en: 'The other way round: A already knows the examples.'
+- texto:
+    es: 'A: abandono o más datos. B: más neuronas o épocas. C: probarla ya'
+    en: 'A: dropout or more data. B: more neurons or epochs. C: test it now'
+  correcta: true
+  porque:
+    es: A se sobreajusta y B se subajusta.
+    en: A overfits and B underfits.
+- texto:
+    es: 'A: probarla ya. B: abandono o más datos. C: más neuronas o épocas'
+    en: 'A: test it now. B: dropout or more data. C: more neurons or epochs'
+  porque:
+    es: A falla mucho con datos nuevos.
+    en: A fails a lot with new data.
+- texto:
+    es: 'A, B y C: más capas, porque ninguna llega a una pérdida de $0$'
+    en: 'A, B and C: more layers, because none reaches a loss of $0$'
+  porque:
+    es: A empeoraría.
+    en: A would get worse.
+pistas:
+- es: Compara las dos columnas de cada fila.
+  en: Compare the two columns of each row.
+explicacion:
+  es: Mucha diferencia entre columnas es sobreajuste; las dos altas, subajuste ([[sobreajuste|sobreajuste]]).
+  en: A big difference between columns is overfitting; both high, underfitting ([[sobreajuste|overfitting]]).

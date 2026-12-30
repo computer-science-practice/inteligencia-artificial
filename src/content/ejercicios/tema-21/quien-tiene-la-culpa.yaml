@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- retropropagacion
+enunciado:
+  es: Dos ocultas dan $h_1 = 0{,}9$ y $h_2 = 0{,}5$, con sigmoide, y se unen a la salida con el mismo
+    peso, $1$. La salida tiene $δ = 0{,}2$. ¿Cuánto valen las $δ$ de las ocultas?
+  en: Two hidden neurons give $h_1 = 0{,}9$ and $h_2 = 0{,}5$, with a sigmoid, and are joined to the output
+    with the same weight, $1$. The output has $δ = 0{,}2$. What are the hidden neurons' $δ$?
+casillas:
+- nombre:
+    es: δ h₁
+    en: δ h₁
+  respuesta: 0.018
+- nombre:
+    es: δ h₂
+    en: δ h₂
+  respuesta: 0.05
+pistas:
+- es: La derivada es $h(1 - h)$.
+  en: The derivative is $h(1 - h)$.
+explicacion:
+  es: $0{,}2 · 0{,}9 · 0{,}1 = 0{,}018$ y $0{,}2 · 0{,}5 · 0{,}5 = 0{,}05$. La que estaba indecisa se
+    mueve más que la que estaba segura ([[retropropagacion|retropropagación]]).
+  en: $0{,}2 · 0{,}9 · 0{,}1 = 0{,}018$ and $0{,}2 · 0{,}5 · 0{,}5 = 0{,}05$. The undecided one moves
+    more than the one that was sure ([[retropropagacion|backpropagation]]).

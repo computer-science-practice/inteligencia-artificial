@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- parametros-de-una-red
+enunciado:
+  es: Una red tiene capas de $6, 4$ y $2$ neuronas, de la entrada a la salida, con todas las conexiones
+    y sesgos. ¿Cuántos parámetros tiene?
+  en: A network has layers of $6, 4$ and $2$ neurons, from input to output, with all the connections and
+    biases. How many parameters does it have?
+casillas:
+- respuesta: 38
+pistas:
+- es: 'Cuenta cada pareja de capas seguidas por separado: $(n + 1) · m$.'
+  en: 'Count each pair of consecutive layers separately: $(n + 1) · m$.'
+explicacion:
+  es: $(6 + 1) · 4 + (4 + 1) · 2 = 38$. La entrada no lleva sesgos ([[parametros-de-una-red|parámetros]]).
+  en: $(6 + 1) · 4 + (4 + 1) · 2 = 38$. The input has no biases ([[parametros-de-una-red|parameters]]).

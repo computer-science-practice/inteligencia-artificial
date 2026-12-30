@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- gradiente-que-se-desvanece
+enunciado:
+  es: La derivada de la sigmoide vale como mucho $0{,}25$. Con pesos de $1$, ¿por cuánto se multiplica
+    la culpa, como mucho, al atravesar $4$ capas? Usa cuatro decimales.
+  en: The derivative of the sigmoid is at most $0{,}25$. With weights of $1$, by how much is the blame
+    multiplied, at most, when going through $4$ layers? Use four decimals.
+casillas:
+- respuesta: 0.00390625
+pistas:
+- es: Se multiplica una vez por capa.
+  en: It is multiplied once per layer.
+explicacion:
+  es: '$0{,}25^4 ≈ 0{,}0039$: llega menos de la centésima parte ([[gradiente-que-se-desvanece|gradiente
+    que se desvanece]]).'
+  en: '$0{,}25^4 ≈ 0{,}0039$: less than a hundredth arrives ([[gradiente-que-se-desvanece|vanishing gradient]]).'

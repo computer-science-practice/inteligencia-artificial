@@ -42,7 +42,7 @@ A full explanation of each topic in the subject.
 18. [Types of learning and how to evaluate them](tema-18/)
 19. [Nearest neighbours and decision trees](tema-19/)
 20. [The perceptron and support vector machines](tema-20/)
-21. Neural networks and deep learning
+21. [Neural networks and deep learning](tema-21/)
 22. Clustering
 23. Reinforcement learning
 

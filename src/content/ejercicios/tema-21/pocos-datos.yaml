@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- aprendizaje-profundo
+- arbol-de-decision
+enunciado:
+  es: Hay $300$ filas con seis columnas sobre préstamos de una biblioteca, y hay que explicar cada decisión.
+    ¿Con qué se empieza?
+  en: There are $300$ rows with six columns about a library's loans, and every decision has to be explained.
+    What do you start with?
+opciones:
+- texto:
+    es: Con una red de veinte capas
+    en: With a network of twenty layers
+  porque:
+    es: Se los aprendería de memoria.
+    en: It would learn them by heart.
+- texto:
+    es: Con un árbol de decisión pequeño
+    en: With a small decision tree
+  correcta: true
+  porque:
+    es: Pocos datos y se puede leer.
+    en: Little data and it can be read.
+- texto:
+    es: Con una red convolucional
+    en: With a convolutional network
+  porque:
+    es: No son imágenes.
+    en: They are not images.
+- texto:
+    es: Con una red entrenada con textos
+    en: With a network trained on text
+  porque:
+    es: No son textos.
+    en: They are not texts.
+pistas:
+- es: El aprendizaje profundo pide muchos datos.
+  en: Deep learning needs a lot of data.
+explicacion:
+  es: Lo más sencillo que funcione ([[aprendizaje-profundo|aprendizaje profundo]]).
+  en: The simplest thing that works ([[aprendizaje-profundo|deep learning]]).

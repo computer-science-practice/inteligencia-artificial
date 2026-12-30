@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- retropropagacion
+- descenso-de-gradiente
+enunciado:
+  es: Una neurona **lineal** sin sesgo tiene $w = 1$. Para $x = 2$ tenía que decir $6$. Con pérdida $\frac{1}{2}(\hat{y}
+    - y)^2$ y $η = 0{,}1$, ¿cuánto vale la pérdida **después** de una corrección?
+  en: A **linear** neuron without bias has $w = 1$. For $x = 2$ it should have said $6$. With loss $\frac{1}{2}(\hat{y}
+    - y)^2$ and $η = 0{,}1$, what is the loss **after** one correction?
+casillas:
+- respuesta: 2.88
+pistas:
+- es: $δ = 2 - 6 = -4$, y el peso pasa a $1 + 0{,}1 · 4 · 2$.
+  en: $δ = 2 - 6 = -4$, and the weight becomes $1 + 0{,}1 · 4 · 2$.
+explicacion:
+  es: $w = 1{,}8$, dice $3{,}6$ y la pérdida baja de $8$ a $\frac{2{,}4^2}{2} = 2{,}88$ ([[retropropagacion|retropropagación]]).
+  en: $w = 1{,}8$, it says $3{,}6$ and the loss goes down from $8$ to $\frac{2{,}4^2}{2} = 2{,}88$ ([[retropropagacion|backpropagation]]).

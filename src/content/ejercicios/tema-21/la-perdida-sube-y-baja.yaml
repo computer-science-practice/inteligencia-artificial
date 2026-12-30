@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- descenso-de-gradiente
+enunciado:
+  es: Durante el entrenamiento, la pérdida va dando $0{,}8$; $2{,}1$; $5{,}6$; $14$… ¿Qué se prueba primero?
+  en: During training, the loss goes $0{,}8$; $2{,}1$; $5{,}6$; $14$… What is tried first?
+opciones:
+- texto:
+    es: Añadir más capas
+    en: Adding more layers
+  porque:
+    es: No arregla los pasos.
+    en: It does not fix the steps.
+- texto:
+    es: Subir la tasa de aprendizaje
+    en: Raising the learning rate
+  porque:
+    es: Iría todavía peor.
+    en: It would do even worse.
+- texto:
+    es: Bajar la tasa de aprendizaje
+    en: Lowering the learning rate
+  correcta: true
+  porque:
+    es: Los pasos se pasan de largo.
+    en: The steps overshoot.
+- texto:
+    es: Esperar más épocas
+    en: Waiting for more epochs
+  porque:
+    es: Cada vez se aleja más.
+    en: It gets farther away each time.
+pistas:
+- es: ¿Qué pasa si cada paso es más largo que la distancia al mínimo?
+  en: What happens if each step is longer than the distance to the minimum?
+explicacion:
+  es: Es la señal típica de una $η$ demasiado grande ([[descenso-de-gradiente|descenso de gradiente]]).
+  en: It is the typical sign of an $η$ that is too large ([[descenso-de-gradiente|gradient descent]]).

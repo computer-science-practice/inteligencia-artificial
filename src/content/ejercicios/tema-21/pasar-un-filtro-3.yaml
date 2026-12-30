@@ -1,0 +1,35 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- red-convolucional
+enunciado:
+  es: 'Se pasa el filtro $\begin{pmatrix} 1 & -1 \\ 0 & 0 \end{pmatrix}$ por esta imagen, de casilla en
+    casilla: $\begin{pmatrix} 3 & 1 & 1 & 0 \\ 2 & 2 & 0 & 1 \\ 1 & 0 & 1 & 1 \end{pmatrix}$ Escribe la
+    salida, sin sesgo ni activación.'
+  en: 'The filter $\begin{pmatrix} 1 & -1 \\ 0 & 0 \end{pmatrix}$ is passed over this image, square by
+    square: $\begin{pmatrix} 3 & 1 & 1 & 0 \\ 2 & 2 & 0 & 1 \\ 1 & 0 & 1 & 1 \end{pmatrix}$ Write the
+    output, without bias or activation.'
+columnas:
+- ''
+- '1'
+- '2'
+- '3'
+filas:
+- - '1'
+  - ?2
+  - ?0
+  - ?1
+- - '2'
+  - ?0
+  - ?2
+  - ?-1
+casillas: num
+titulos: true
+pistas:
+- es: Pon el filtro sobre las cuatro primeras casillas, multiplica cada una por la suya y suma.
+  en: Put the filter over the first four squares, multiply each by its own and add up.
+explicacion:
+  es: La primera casilla sale de $1 · 3 + (-1) · 1 + 0 · 2 + 0 · 2 = 2$, y se repite en las otras cinco
+    posiciones ([[red-convolucional|red convolucional]]).
+  en: The first square comes from $1 · 3 + (-1) · 1 + 0 · 2 + 0 · 2 = 2$, and it is repeated in the other
+    five positions ([[red-convolucional|convolutional network]]).

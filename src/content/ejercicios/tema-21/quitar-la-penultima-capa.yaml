@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- parametros-de-una-red
+enunciado:
+  es: 'Una red de capas $50$, $30$ y $10$ pasa a tener las ocultas partidas en dos capas de $15$: $50$,
+    $15$, $15$ y $10$. ¿Cuántos parámetros tenía? ¿Y ahora?'
+  en: 'A network with layers $50$, $30$ and $10$ has its hidden neurons split into two layers of $15$:
+    $50$, $15$, $15$ and $10$. How many parameters did it have? And now?'
+casillas:
+- nombre:
+    es: antes
+    en: before
+  respuesta: 1840
+- nombre:
+    es: ahora
+    en: now
+  respuesta: 1165
+pistas:
+- es: $(n + 1) · m$ para cada pareja de capas.
+  en: $(n + 1) · m$ for each pair of layers.
+explicacion:
+  es: '$51 · 30 + 31 · 10 = 1840$ y $51 · 15 + 16 · 15 + 16 · 10 = 1165$: con las mismas neuronas, menos
+    conexiones ([[parametros-de-una-red|parámetros]]).'
+  en: '$51 · 30 + 31 · 10 = 1840$ and $51 · 15 + 16 · 15 + 16 · 10 = 1165$: with the same neurons, fewer
+    connections ([[parametros-de-una-red|parameters]]).'

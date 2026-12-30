@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- red-convolucional
+enunciado:
+  es: En la imagen, lo claro es $1$ y lo oscuro, $0$. ¿Dónde da su valor **más alto** el filtro $\begin{pmatrix}
+    1 & 1 \\ -1 & -1 \end{pmatrix}$?
+  en: In the image, light is $1$ and dark, $0$. Where does the filter $\begin{pmatrix} 1 & 1 \\ -1 & -1
+    \end{pmatrix}$ give its **highest** value?
+opciones:
+- texto:
+    es: Donde arriba es claro y abajo, oscuro
+    en: Where it is light above and dark below
+  correcta: true
+  porque:
+    es: $1 + 1 - 0 - 0 = 2$.
+    en: $1 + 1 - 0 - 0 = 2$.
+- texto:
+    es: Donde arriba es oscuro y abajo, claro
+    en: Where it is dark above and light below
+  porque:
+    es: Sale $-2$, el más bajo.
+    en: It gives $-2$, the lowest.
+- texto:
+    es: Donde las cuatro casillas son claras
+    en: Where all four squares are light
+  porque:
+    es: Sale $0$.
+    en: It gives $0$.
+- texto:
+    es: Donde la izquierda es clara y la derecha, oscura
+    en: Where it is light on the left and dark on the right
+  porque:
+    es: Sale $1 - 1 = 0$.
+    en: It gives $1 - 1 = 0$.
+pistas:
+- es: Prueba los cuatro trozos de imagen posibles.
+  en: Try the four possible pieces of image.
+explicacion:
+  es: Es un detector de bordes horizontales ([[red-convolucional|red convolucional]]).
+  en: It is a detector of horizontal edges ([[red-convolucional|convolutional network]]).

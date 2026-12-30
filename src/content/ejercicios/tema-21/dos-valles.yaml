@@ -1,0 +1,65 @@
+tipo: test
+dificultad: alta
+conceptos:
+- descenso-de-gradiente
+- maximo-local
+enunciado:
+  es: La pérdida de esta red, según un peso, tiene dos valles. Se empieza en $w = 4$ con una $η$ pequeña.
+    ¿Dónde acaba?
+  en: This network's loss, according to one weight, has two valleys. It starts at $w = 4$ with a small
+    $η$. Where does it end up?
+figura:
+  grafica:
+    descripcion:
+      es: 'Una curva con dos valles: uno en w = 1, con pérdida casi 0, y otro menos hondo cerca de w =
+        3,5, con pérdida cercana a 1,5. Entre los dos hay una cima cerca de w = 2,5.'
+      en: 'A curve with two valleys: one at w = 1, with a loss of almost 0, and a shallower one near w
+        = 3.5, with a loss close to 1.5. Between them there is a peak near w = 2.5.'
+    x:
+    - 0
+    - 5
+    y:
+    - 0
+    - 5
+    curvas:
+    - f: 0.6 * (x - 1)^2 * (x - 3.6)^2 + 0.55 * (x - 1) + 0.1
+      color: 0
+    ejes:
+    - w
+    - E
+    puntos:
+    - x: 4
+      y: 2.614
+      color: 2
+opciones:
+- texto:
+    es: En el valle de la derecha, aunque no sea el más hondo
+    en: In the valley on the right, although it is not the deepest
+  correcta: true
+  porque:
+    es: Baja desde donde está.
+    en: It goes down from where it is.
+- texto:
+    es: En la cima de en medio, donde la derivada es $0$
+    en: At the peak in between, where the derivative is $0$
+  porque:
+    es: Va cuesta abajo, no hacia arriba.
+    en: It goes downhill, not up.
+- texto:
+    es: Se queda donde empezó, porque hay dos mínimos
+    en: It stays where it started, because there are two minima
+  porque:
+    es: Ahí la derivada no es $0$.
+    en: The derivative is not $0$ there.
+- texto:
+    es: En el de la izquierda, porque es el más hondo
+    en: In the one on the left, because it is the deepest
+  porque:
+    es: Tendría que subir la cima de en medio.
+    en: It would have to climb the peak in between.
+pistas:
+- es: El descenso solo ve la cuesta que tiene al lado.
+  en: Descent only sees the slope next to it.
+explicacion:
+  es: Es un mínimo local. Se prueba con varios pesos de partida ([[descenso-de-gradiente|descenso de gradiente]]).
+  en: It is a local minimum. Several starting weights are tried ([[descenso-de-gradiente|gradient descent]]).

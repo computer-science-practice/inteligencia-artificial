@@ -1,0 +1,65 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- red-neuronal
+- funcion-de-activacion
+enunciado:
+  es: Todas las neuronas dicen $1$ si $z > 0$ y $0$ si no. En rojo, los sesgos. Completa la tabla.
+  en: All the neurons say $1$ if $z > 0$ and $0$ otherwise. In red, the biases. Complete the table.
+figura:
+  diagrama:
+    tipo: neuronal
+    descripcion: Una red con dos entradas, dos ocultas y una salida|A network with two inputs, two hidden
+      neurons and one output
+    capas:
+    - - x₁
+      - x₂
+    - - h₁
+      - h₂
+    - - ŷ
+    pesos:
+      0.0-0: '1'
+      0.1-0: '1'
+      0.0-1: '1'
+      0.1-1: '1'
+      1.0-0: −1
+      1.1-0: '1'
+    sesgos:
+      '1.0': −0,5
+      '1.1': −1,5
+      '2.0': 0,5
+    fila: 90
+columnas:
+- $x_1$
+- $x_2$
+- $h_1$
+- $h_2$
+- $\hat{y}$
+filas:
+- - '0'
+  - '0'
+  - ?0
+  - ?0
+  - ?1
+- - '0'
+  - '1'
+  - ?1
+  - ?0
+  - ?0
+- - '1'
+  - '0'
+  - ?1
+  - ?0
+  - ?0
+- - '1'
+  - '1'
+  - ?1
+  - ?1
+  - ?1
+casillas: num
+pistas:
+- es: 'Fila a fila: primero las dos ocultas, y con ellas la salida.'
+  en: 'Row by row: first the two hidden ones, and with them the output.'
+explicacion:
+  es: Da $1$ en $(0, 0)$, $(1, 1)$ ([[red-neuronal|red neuronal]]).
+  en: It gives $1$ at $(0, 0)$, $(1, 1)$ ([[red-neuronal|neural network]]).

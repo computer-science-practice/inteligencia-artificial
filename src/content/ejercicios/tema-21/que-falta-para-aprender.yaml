@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-de-perdida
+- descenso-de-gradiente
+enunciado:
+  es: ¿Por qué no se entrena una red mirando directamente **cuántos ejemplos falla**, en vez de la pérdida?
+  en: Why is a network not trained by looking directly at **how many examples it gets wrong**, instead
+    of the loss?
+opciones:
+- texto:
+    es: Porque contar los fallos es mucho más lento que calcular la pérdida
+    en: Because counting mistakes is much slower than working out the loss
+  porque:
+    es: Es más rápido.
+    en: It is faster.
+- texto:
+    es: Porque una red bien entrenada no falla ningún ejemplo
+    en: Because a well-trained network gets no example wrong
+  porque:
+    es: Casi siempre falla alguno.
+    en: It almost always gets some wrong.
+- texto:
+    es: Porque un cambio pequeño en un peso casi nunca cambia ese número
+    en: Because a small change in a weight almost never changes that number
+  correcta: true
+  porque:
+    es: Su derivada es $0$ casi siempre.
+    en: Its derivative is almost always $0$.
+- texto:
+    es: Porque los fallos solo se pueden contar con los datos de prueba
+    en: Because mistakes can only be counted with the test data
+  porque:
+    es: Se pueden contar en todos.
+    en: They can be counted in all of them.
+pistas:
+- es: El descenso necesita una cuesta.
+  en: Descent needs a slope.
+explicacion:
+  es: La pérdida cambia poco a poco y dice hacia dónde ir ([[funcion-de-perdida|función de pérdida]]).
+  en: The loss changes little by little and says which way to go ([[funcion-de-perdida|loss function]]).

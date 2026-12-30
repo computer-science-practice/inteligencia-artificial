@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- descenso-de-gradiente
+enunciado:
+  es: La derivada de la pérdida respecto a un peso es **negativa**. ¿Qué hace el descenso de gradiente
+    con ese peso?
+  en: The derivative of the loss with respect to a weight is **negative**. What does gradient descent
+    do with that weight?
+opciones:
+- texto:
+    es: Lo deja igual
+    en: It leaves it as it is
+  porque:
+    es: Eso, si la derivada es $0$.
+    en: That is if the derivative is $0$.
+- texto:
+    es: Lo baja
+    en: It lowers it
+  porque:
+    es: Así subiría la pérdida.
+    en: That would raise the loss.
+- texto:
+    es: Lo cambia de signo
+    en: It changes its sign
+  porque:
+    es: Solo le suma un poco.
+    en: It only adds a little to it.
+- texto:
+    es: Lo sube
+    en: It raises it
+  correcta: true
+  porque:
+    es: Si el peso sube, la pérdida baja.
+    en: If the weight goes up, the loss goes down.
+explicacion:
+  es: Se mueve en contra de la derivada ([[descenso-de-gradiente|descenso de gradiente]]).
+  en: It moves against the derivative ([[descenso-de-gradiente|gradient descent]]).

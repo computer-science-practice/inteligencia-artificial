@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-de-activacion
+enunciado:
+  es: Una neurona da $-0{,}7$. ¿Qué activación **puede** tener?
+  en: A neuron gives $-0{,}7$. Which activation **can** it have?
+opciones:
+- texto:
+    es: El escalón
+    en: The step
+  porque:
+    es: Solo da $0$ o $1$.
+    en: It only gives $0$ or $1$.
+- texto:
+    es: La ReLU
+    en: ReLU
+  porque:
+    es: Lo negativo lo convierte en $0$.
+    en: It turns negatives into $0$.
+- texto:
+    es: La sigmoide
+    en: The sigmoid
+  porque:
+    es: Nunca es negativa.
+    en: It is never negative.
+- texto:
+    es: La tangente hiperbólica
+    en: The hyperbolic tangent
+  correcta: true
+  porque:
+    es: Va de $-1$ a $1$.
+    en: It goes from $-1$ to $1$.
+explicacion:
+  es: También podría ser una lineal ([[funcion-de-activacion|función de activación]]).
+  en: It could also be a linear one ([[funcion-de-activacion|activation function]]).

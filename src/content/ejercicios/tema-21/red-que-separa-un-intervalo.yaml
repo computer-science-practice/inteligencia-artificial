@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- red-neuronal
+- funcion-de-activacion
+enunciado:
+  es: Con una entrada $x$ y escalones, $h_1$ se activa si $x > 2$, y $h_2$, si $x > 5$. La salida tiene
+    pesos $1$ y $-1$ y sesgo $-0{,}5$. ¿Cuándo dice $1$?
+  en: With one input $x$ and steps, $h_1$ fires if $x > 2$, and $h_2$, if $x > 5$. The output has weights
+    $1$ and $-1$ and bias $-0{,}5$. When does it say $1$?
+opciones:
+- texto:
+    es: Con $x > 2$
+    en: With $x > 2$
+  porque:
+    es: Falla a partir de $5$.
+    en: It fails from $5$ on.
+- texto:
+    es: Con $x ≤ 2$
+    en: With $x ≤ 2$
+  porque:
+    es: 'Ninguna está activa: $z = -0{,}5$.'
+    en: 'Neither is active: $z = -0{,}5$.'
+- texto:
+    es: Con $2 < x ≤ 5$
+    en: With $2 < x ≤ 5$
+  correcta: true
+  porque:
+    es: Solo $h_1$ está activa.
+    en: Only $h_1$ is active.
+- texto:
+    es: Con $x > 5$
+    en: With $x > 5$
+  porque:
+    es: 'Las dos se anulan: $z = -0{,}5$.'
+    en: 'They cancel out: $z = -0{,}5$.'
+pistas:
+- es: Mira qué ocultas están activas en cada zona.
+  en: See which hidden neurons are active in each region.
+explicacion:
+  es: Con parejas así se puede hacer una función a escalones tan fina como se quiera ([[red-neuronal|red
+    neuronal]]).
+  en: With pairs like this, a step function as fine as you like can be built ([[red-neuronal|neural network]]).

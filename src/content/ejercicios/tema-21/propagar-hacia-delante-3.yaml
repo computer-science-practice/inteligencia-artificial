@@ -1,0 +1,54 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- red-neuronal
+- funcion-de-activacion
+enunciado:
+  es: Las ocultas usan **ReLU** y la salida es **lineal**. En rojo, los sesgos. ¿Qué valores salen con
+    la entrada $(1; 2)$?
+  en: The hidden neurons use **ReLU** and the output is **linear**. In red, the biases. What values come
+    out with the input $(1; 2)$?
+figura:
+  diagrama:
+    tipo: neuronal
+    descripcion: Una red con dos entradas, dos ocultas y una salida|A network with two inputs, two hidden
+      neurons and one output
+    capas:
+    - - x₁
+      - x₂
+    - - h₁
+      - h₂
+    - - ŷ
+    pesos:
+      0.0-0: −1
+      0.1-0: '2'
+      0.0-1: '1'
+      0.1-1: '1'
+      1.0-0: '2'
+      1.1-0: −1
+    sesgos:
+      '1.0': '0'
+      '1.1': −1
+      '2.0': '3'
+    fila: 90
+casillas:
+- nombre:
+    es: h₁
+    en: h₁
+  respuesta: 3
+- nombre:
+    es: h₂
+    en: h₂
+  respuesta: 2
+- nombre:
+    es: ŷ
+    en: ŷ
+  respuesta: 7
+pistas:
+- es: Primero las dos ocultas, sin olvidar la ReLU ni los sesgos.
+  en: First the two hidden ones, without forgetting the ReLU or the biases.
+explicacion:
+  es: 'Los $z$ de las ocultas son $3$ y $2$, y con la ReLU, $3$ y $2$. La salida: $2 · 3 + (-1) · 2 +
+    3 = 7$ ([[red-neuronal|red neuronal]]).'
+  en: 'The $z$ of the hidden ones are $3$ and $2$, and with the ReLU, $3$ and $2$. The output: $2 · 3
+    + (-1) · 2 + 3 = 7$ ([[red-neuronal|neural network]]).'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- descenso-de-gradiente
+enunciado:
+  es: Con $E(w) = (w - 3)^2$ y $η = 1$, se empieza en $w = 0$. ¿Qué pasa?
+  en: With $E(w) = (w - 3)^2$ and $η = 1$, it starts at $w = 0$. What happens?
+opciones:
+- texto:
+    es: Se acerca a $3$ poco a poco
+    en: It gets closer to $3$ little by little
+  porque:
+    es: Eso, con $η$ más pequeña.
+    en: That is with a smaller $η$.
+- texto:
+    es: Se aleja cada vez más
+    en: It moves farther and farther away
+  porque:
+    es: Eso, con $η > 1$.
+    en: That is with $η > 1$.
+- texto:
+    es: Llega a $3$ en un solo paso
+    en: It reaches $3$ in a single step
+  porque:
+    es: Eso, con $η = 0{,}5$.
+    en: That is with $η = 0{,}5$.
+- texto:
+    es: Salta entre $0$ y $6$ sin parar
+    en: It jumps between $0$ and $6$ without stopping
+  correcta: true
+  porque:
+    es: $0 + 6 = 6$ y $6 - 6 = 0$.
+    en: $0 + 6 = 6$ and $6 - 6 = 0$.
+pistas:
+- es: Calcula los dos primeros pasos.
+  en: Work out the first two steps.
+explicacion:
+  es: 'La pérdida vale siempre $9$: ni mejora ni empeora ([[descenso-de-gradiente|descenso de gradiente]]).'
+  en: 'The loss is always $9$: it neither improves nor worsens ([[descenso-de-gradiente|gradient descent]]).'

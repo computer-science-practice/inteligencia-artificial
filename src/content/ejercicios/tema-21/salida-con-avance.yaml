@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- red-convolucional
+enunciado:
+  es: Una imagen de lado $64$ se recorre con un filtro de lado $4$ que avanza de $4$ en $4$. ¿Cuánto mide
+    el lado de la salida?
+  en: An image of side $64$ is gone over with a filter of side $4$ that moves $4$ at a time. How long
+    is the side of the output?
+casillas:
+- respuesta: 16
+pistas:
+- es: Usa $\lfloor \frac{n - k}{s} \rfloor + 1$.
+  en: Use $\lfloor \frac{n - k}{s} \rfloor + 1$.
+explicacion:
+  es: $\frac{60}{4} + 1 = 16$ ([[red-convolucional|red convolucional]]).
+  en: $\frac{60}{4} + 1 = 16$ ([[red-convolucional|convolutional network]]).

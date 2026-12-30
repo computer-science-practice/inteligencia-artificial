@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-de-activacion
+enunciado:
+  es: Una red tiene cinco capas ocultas y todas las activaciones son **lineales**. ¿Qué puede separar?
+  en: A network has five hidden layers and all the activations are **linear**. What can it separate?
+opciones:
+- texto:
+    es: Cinco veces más zonas que un perceptrón
+    en: Five times as many regions as a perceptron
+  porque:
+    es: Las capas se juntan en una.
+    en: The layers merge into one.
+- texto:
+    es: Cualquier dibujo, si hay suficientes neuronas
+    en: Any drawing, if there are enough neurons
+  porque:
+    es: Hace falta una activación que no sea lineal.
+    en: A non-linear activation is needed.
+- texto:
+    es: Lo mismo que un solo perceptrón
+    en: The same as a single perceptron
+  correcta: true
+  porque:
+    es: Una suma de sumas es otra suma.
+    en: A sum of sums is another sum.
+- texto:
+    es: Nada, porque no da $0$ ni $1$
+    en: Nothing, because it does not give $0$ or $1$
+  porque:
+    es: Se puede mirar si pasa de un corte.
+    en: You can look at whether it is over a cut.
+pistas:
+- es: Sustituye una capa dentro de la siguiente.
+  en: Substitute one layer into the next.
+explicacion:
+  es: Por ejemplo, $3(2x + 1) - 4 = 6x - 1$ ([[funcion-de-activacion|función de activación]]).
+  en: For example, $3(2x + 1) - 4 = 6x - 1$ ([[funcion-de-activacion|activation function]]).

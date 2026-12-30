@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- retropropagacion
+- funcion-de-activacion
+enunciado:
+  es: Una oculta con ReLU tiene $z = -2$ para un ejemplo que la red falla. ¿Cuánto cambian sus pesos con
+    ese ejemplo?
+  en: A hidden neuron with ReLU has $z = -2$ for an example the network gets wrong. How much do its weights
+    change with that example?
+opciones:
+- texto:
+    es: La mitad que los de las demás
+    en: Half as much as those of the others
+  porque:
+    es: 'No es la mitad: es nada.'
+    en: 'It is not half: it is nothing.'
+- texto:
+    es: 'Se hacen negativos: siguen a $z$'
+    en: 'They become negative: they follow $z$'
+  porque:
+    es: No cambian.
+    en: They do not change.
+- texto:
+    es: 'Nada: su derivada es $0$'
+    en: 'Not at all: its derivative is $0$'
+  correcta: true
+  porque:
+    es: $δ = 0$.
+    en: $δ = 0$.
+- texto:
+    es: 'Mucho: es la que más se ha equivocado'
+    en: 'A lot: it is the most wrong'
+  porque:
+    es: Estaba apagada, y no influyó.
+    en: It was off, and had no influence.
+pistas:
+- es: ¿Cuánto vale la pendiente de la ReLU a la izquierda del $0$?
+  en: What is the slope of the ReLU to the left of $0$?
+explicacion:
+  es: Si le pasa con **todos** los ejemplos, no volverá a aprender ([[retropropagacion|retropropagación]]).
+  en: If this happens with **all** the examples, it will never learn again ([[retropropagacion|backpropagation]]).

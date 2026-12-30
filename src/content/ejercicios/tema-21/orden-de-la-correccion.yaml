@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- retropropagacion
+enunciado:
+  es: Un programa corrige primero los pesos de la **salida** y después calcula las $δ$ de las ocultas
+    con esos pesos. ¿Qué problema tiene?
+  en: A program first corrects the **output** weights and then works out the $δ$ of the hidden neurons
+    with those weights. What problem does it have?
+opciones:
+- texto:
+    es: Reparte la culpa con unos pesos que no son los que dieron el error
+    en: It shares the blame with weights that are not the ones that gave the error
+  correcta: true
+  porque:
+    es: Todas las $δ$ se calculan antes de corregir.
+    en: All the $δ$ are worked out before correcting.
+- texto:
+    es: Corrige la salida dos veces en cada ejemplo, y las ocultas, ninguna
+    en: It corrects the output twice in each example, and the hidden neurons never
+  porque:
+    es: Cada peso se corrige una vez.
+    en: Each weight is corrected once.
+- texto:
+    es: No puede calcular las $δ$, porque hacen falta los pesos de la entrada
+    en: It cannot work out the $δ$, because the input weights are needed
+  porque:
+    es: Usan los pesos de la capa siguiente.
+    en: They use the weights of the next layer.
+- texto:
+    es: 'Ninguno: así las ocultas aprovechan unos pesos mejores que los de antes'
+    en: 'None: this way the hidden neurons benefit from better weights than before'
+  porque:
+    es: Ya no son las derivadas de la pérdida que se midió.
+    en: They are no longer the derivatives of the loss that was measured.
+pistas:
+- es: ¿Con qué pesos se calculó la salida que ha fallado?
+  en: With which weights was the wrong output computed?
+explicacion:
+  es: Con una $η$ pequeña apenas se nota, y por eso es un error difícil de ver ([[retropropagacion|retropropagación]]).
+  en: With a small $η$ it hardly shows, and that is why it is a hard mistake to spot ([[retropropagacion|backpropagation]]).

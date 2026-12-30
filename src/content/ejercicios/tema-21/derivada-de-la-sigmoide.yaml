@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- retropropagacion
+enunciado:
+  es: La salida de una sigmoide es $s = 0{,}8$. ¿Cuánto vale su derivada, $s(1 - s)$?
+  en: The output of a sigmoid is $s = 0{,}8$. What is its derivative, $s(1 - s)$?
+casillas:
+- respuesta: 0.16
+explicacion:
+  es: $0{,}8 · 0{,}2 = 0{,}16$ ([[retropropagacion|retropropagación]]).
+  en: $0{,}8 · 0{,}2 = 0{,}16$ ([[retropropagacion|backpropagation]]).

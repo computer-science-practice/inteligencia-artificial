@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-de-activacion
+enunciado:
+  es: ¿Entre qué valores está siempre la salida de una **sigmoide**?
+  en: Between which values is the output of a **sigmoid** always?
+opciones:
+- texto:
+    es: No tiene límites
+    en: It has no limits
+  porque:
+    es: Esa es la lineal.
+    en: That is the linear one.
+- texto:
+    es: Entre $0$ y $1$
+    en: Between $0$ and $1$
+  correcta: true
+  porque:
+    es: Sin llegar a ninguno de los dos.
+    en: Without reaching either.
+- texto:
+    es: Entre $0$ y $z$
+    en: Between $0$ and $z$
+  porque:
+    es: Con $z = -3$ no tendría sentido.
+    en: With $z = -3$ it would make no sense.
+- texto:
+    es: Entre $-1$ y $1$
+    en: Between $-1$ and $1$
+  porque:
+    es: Esa es la tangente hiperbólica.
+    en: That is the hyperbolic tangent.
+explicacion:
+  es: Por eso sirve para dar una probabilidad ([[funcion-de-activacion|función de activación]]).
+  en: That is why it is good for giving a probability ([[funcion-de-activacion|activation function]]).

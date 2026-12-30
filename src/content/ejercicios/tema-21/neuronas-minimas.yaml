@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- red-neuronal
+- linealmente-separable
+enunciado:
+  es: Con dos entradas, la clase `A` es lo que está **dentro** de un triángulo, y la `B`, lo de fuera.
+    Con escalones, ¿cuántas ocultas bastan para calcularlo?
+  en: With two inputs, class `A` is what is **inside** a triangle, and `B`, what is outside. With steps,
+    how many hidden neurons are enough to compute it?
+casillas:
+- respuesta: 3
+pistas:
+- es: Cada oculta traza una recta.
+  en: Each hidden neuron draws a line.
+explicacion:
+  es: Una por lado, y la salida dice $1$ si las tres están activas ([[red-neuronal|red neuronal]]).
+  en: One per side, and the output says $1$ if all three are active ([[red-neuronal|neural network]]).

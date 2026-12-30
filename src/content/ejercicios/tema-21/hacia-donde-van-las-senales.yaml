@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- red-neuronal
+enunciado:
+  es: Para **contestar**, ¿en qué orden trabajan las capas de una red?
+  en: To **answer**, in what order do the layers of a network work?
+opciones:
+- texto:
+    es: Todas a la vez
+    en: All at once
+  porque:
+    es: Cada una necesita la anterior.
+    en: Each one needs the previous one.
+- texto:
+    es: En un orden al azar
+    en: In a random order
+  porque:
+    es: Las conexiones fijan el orden.
+    en: The connections set the order.
+- texto:
+    es: Salida, ocultas y entrada
+    en: Output, hidden and input
+  porque:
+    es: Eso es para aprender.
+    en: That is for learning.
+- texto:
+    es: Entrada, ocultas y salida
+    en: Input, hidden and output
+  correcta: true
+  porque:
+    es: Es la propagación hacia delante.
+    en: It is forward propagation.
+explicacion:
+  es: Cada capa espera los valores de la anterior ([[red-neuronal|red neuronal]]).
+  en: Each layer waits for the values of the previous one ([[red-neuronal|neural network]]).

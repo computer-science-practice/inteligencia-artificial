@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- red-convolucional
+- parametros-de-una-red
+enunciado:
+  es: Una imagen en gris de $100 × 100$ pasa a una capa de $20$ neuronas con todas las conexiones, o a
+    $20$ filtros de $5 × 5$. Todo lleva sesgo. ¿Cuántos parámetros tiene cada opción?
+  en: A grey $100 × 100$ image goes to a layer of $20$ neurons with all the connections, or to $20$ filters
+    of $5 × 5$. Everything has a bias. How many parameters does each option have?
+casillas:
+- nombre:
+    es: todas las conexiones
+    en: all connections
+  respuesta: 200020
+- nombre:
+    es: filtros
+    en: filters
+  respuesta: 520
+pistas:
+- es: En la primera, cada neurona tiene un peso por punto; en la segunda, cada filtro tiene $25$.
+  en: In the first, each neuron has one weight per dot; in the second, each filter has $25$.
+explicacion:
+  es: $(10 \, 000 + 1) · 20$ frente a $(25 + 1) · 20$ ([[red-convolucional|red convolucional]]).
+  en: $(10 \, 000 + 1) · 20$ against $(25 + 1) · 20$ ([[red-convolucional|convolutional network]]).

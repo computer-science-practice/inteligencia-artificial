@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- red-neuronal
+enunciado:
+  es: Una red recibe fotos en gris de $32 × 32$ puntos, uno por neurona. ¿Cuántas neuronas de entrada
+    tiene?
+  en: A network receives grey photos of $32 × 32$ dots, one per neuron. How many input neurons does it
+    have?
+casillas:
+- respuesta: 1024
+explicacion:
+  es: 'En color serían el triple: rojo, verde y azul ([[red-neuronal|red neuronal]]).'
+  en: 'In colour there would be three times as many: red, green and blue ([[red-neuronal|neural network]]).'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- epoca-y-lote
+enunciado:
+  es: Con $6400$ ejemplos se compara un lote de $6400$ con otro de $64$. En una época, ¿en qué se diferencian?
+  en: With $6400$ examples, a batch of $6400$ is compared with one of $64$. In one epoch, what is the
+    difference?
+opciones:
+- texto:
+    es: 'En nada: los dos ven los mismos ejemplos y dan los mismos pesos al acabar la época'
+    en: 'None: both see the same examples and give the same weights at the end of the epoch'
+  porque:
+    es: Los pesos cambian durante la época.
+    en: The weights change during the epoch.
+- texto:
+    es: El grande corrige $6400$ veces, una por ejemplo; el pequeño, solo $64$, una por cada ejemplo del
+      lote
+    en: The large one corrects $6400$ times, once per example; the small one only $64$, once per example
+      in the batch
+  porque:
+    es: Se corrige una vez por **lote**.
+    en: It corrects once per **batch**.
+- texto:
+    es: El grande corrige una vez, con un gradiente exacto; el pequeño, $100$, con gradientes aproximados
+    en: The large one corrects once, with an exact gradient; the small one, $100$ times, with approximate
+      gradients
+  correcta: true
+  porque:
+    es: Los pequeños suelen avanzar antes.
+    en: Small ones usually make progress sooner.
+- texto:
+    es: El pequeño solo ve $64$ ejemplos en toda la época, y por eso aprende menos que el grande
+    en: The small one only sees $64$ examples in the whole epoch, and so learns less than the large one
+  porque:
+    es: Los ve todos, en $100$ lotes.
+    en: It sees them all, in $100$ batches.
+pistas:
+- es: Cuenta los lotes de una época.
+  en: Count the batches in an epoch.
+explicacion:
+  es: El ruido de los pequeños ayuda a veces a salir de sitios malos ([[epoca-y-lote|época y lote]]).
+  en: The noise of small ones sometimes helps to get out of bad places ([[epoca-y-lote|epoch and batch]]).

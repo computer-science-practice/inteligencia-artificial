@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- red-convolucional
+- red-neuronal
+enunciado:
+  es: ¿Qué dato se presta más a una red **convolucional**?
+  en: Which data is best suited to a **convolutional** network?
+opciones:
+- texto:
+    es: Una lista de nombres para ordenar por apellido
+    en: A list of names to be sorted by surname
+  porque:
+    es: Para ordenar no hace falta aprender.
+    en: No learning is needed to sort.
+- texto:
+    es: Tres números de los que hay que sacar la media
+    en: Three numbers whose average is wanted
+  porque:
+    es: Basta una fórmula.
+    en: A formula is enough.
+- texto:
+    es: Radiografías en las que hay que buscar una mancha
+    en: X-rays in which a spot has to be found
+  correcta: true
+  porque:
+    es: La mancha puede estar en cualquier sitio.
+    en: The spot may be anywhere.
+- texto:
+    es: Una tabla con edad, sueldo y ciudad de cada persona
+    en: A table with each person's age, salary and city
+  porque:
+    es: 'Cambiar el orden de las columnas no importa: no hay vecinas.'
+    en: 'Changing the order of the columns does not matter: there are no neighbours.'
+pistas:
+- es: ¿Dónde importa qué puntos están al lado de cuáles?
+  en: Where does it matter which dots are next to which?
+explicacion:
+  es: El filtro mira casillas que están juntas ([[red-convolucional|red convolucional]]).
+  en: The filter looks at squares that are together ([[red-convolucional|convolutional network]]).

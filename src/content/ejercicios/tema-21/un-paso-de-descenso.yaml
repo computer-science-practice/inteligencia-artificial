@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- descenso-de-gradiente
+enunciado:
+  es: Un peso vale $2$, y la derivada de la pérdida respecto a él es $5$. Con $η = 0{,}1$, ¿cuánto vale
+    el peso nuevo?
+  en: A weight is $2$, and the derivative of the loss with respect to it is $5$. With $η = 0{,}1$, what
+    is the new weight?
+casillas:
+- respuesta: 1.5
+explicacion:
+  es: $2 - 0{,}1 · 5 = 1{,}5$ ([[descenso-de-gradiente|descenso de gradiente]]).
+  en: $2 - 0{,}1 · 5 = 1{,}5$ ([[descenso-de-gradiente|gradient descent]]).

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- red-convolucional
+enunciado:
+  es: Una imagen de $32 × 32$ pasa por un filtro de $5 × 5$, de uno en uno; se agrupa en cuadrados de
+    $2 × 2$; pasa por otro filtro de $3 × 3$, de uno en uno, y se vuelve a agrupar en $2 × 2$. ¿Cuánto
+    mide el lado al final?
+  en: A $32 × 32$ image goes through a $5 × 5$ filter, one at a time; it is pooled in $2 × 2$ squares;
+    it goes through another filter of $3 × 3$, one at a time, and is pooled in $2 × 2$ again. How long
+    is the side at the end?
+casillas:
+- respuesta: 6
+pistas:
+- es: El primer filtro deja $28$.
+  en: The first filter leaves $28$.
+explicacion:
+  es: $32 → 28 → 14 → 12 → 6$ ([[red-convolucional|red convolucional]]).
+  en: $32 → 28 → 14 → 12 → 6$ ([[red-convolucional|convolutional network]]).

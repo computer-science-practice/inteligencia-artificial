@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- softmax
+enunciado:
+  es: Los $z$ de una red son $-1$, $3$ y $0{,}5$ para `rojo`, `verde` y `azul`. ¿Qué clase contesta, sin
+    calcular la softmax?
+  en: A network's $z$ are $-1$, $3$ and $0{,}5$ for `red`, `green` and `blue`. Which class does it answer,
+    without working out softmax?
+opciones:
+- texto:
+    es: '`verde`, que tiene el $z$ más alto'
+    en: '`green`, which has the highest $z$'
+  correcta: true
+  porque:
+    es: La exponencial no cambia el orden.
+    en: The exponential does not change the order.
+- texto:
+    es: '`azul`, que está más cerca de $1$'
+    en: '`blue`, which is closest to $1$'
+  porque:
+    es: $z$ no es una probabilidad.
+    en: $z$ is not a probability.
+- texto:
+    es: '`rojo`, porque su $z$ es negativo'
+    en: '`red`, because its $z$ is negative'
+  porque:
+    es: Es la menos probable.
+    en: It is the least likely.
+- texto:
+    es: No se puede saber sin calcularla
+    en: It cannot be known without working it out
+  porque:
+    es: El orden ya se ve.
+    en: The order can already be seen.
+pistas:
+- es: $e^z$ crece siempre con $z$.
+  en: $e^z$ always grows with $z$.
+explicacion:
+  es: La softmax hace falta para saber **cuánta** confianza tiene ([[softmax|softmax]]).
+  en: Softmax is needed to know **how** confident it is ([[softmax|softmax]]).

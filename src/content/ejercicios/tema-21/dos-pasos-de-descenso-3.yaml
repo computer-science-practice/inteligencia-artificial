@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- descenso-de-gradiente
+enunciado:
+  es: La pérdida es $E(w) = (w - 4)^2$, con derivada $2(w - 4)$. Se empieza en $w = 1$ con $η = 0{,}5$.
+    ¿Cuánto vale $w$ tras el primer paso? ¿Y tras el segundo?
+  en: The loss is $E(w) = (w - 4)^2$, with derivative $2(w - 4)$. It starts at $w = 1$ with $η = 0{,}5$.
+    What is $w$ after the first step? And after the second?
+casillas:
+- nombre:
+    es: primero
+    en: first
+  respuesta: 4
+- nombre:
+    es: segundo
+    en: second
+  respuesta: 4
+pistas:
+- es: Calcula la derivada en cada punto y resta $η$ por ella.
+  en: Work out the derivative at each point and subtract $η$ times it.
+explicacion:
+  es: Las derivadas son $-6$ y $0$. Con esta tasa llega al mínimo de un salto y ya no se mueve ([[descenso-de-gradiente|descenso
+    de gradiente]]).
+  en: The derivatives are $-6$ and $0$. With this rate it reaches the minimum in one jump and no longer
+    moves ([[descenso-de-gradiente|gradient descent]]).

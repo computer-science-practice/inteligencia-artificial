@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- red-neuronal
+enunciado:
+  es: ¿Cuántas neuronas **ocultas** tiene esta red?
+  en: How many **hidden** neurons does this network have?
+figura:
+  diagrama:
+    tipo: neuronal
+    descripcion: Una red con cuatro capas de 2, 3, 3 y 1 neuronas|A network with four layers of 2, 3,
+      3 and 1 neurons
+    capas:
+    - - ''
+      - ''
+    - - ''
+      - ''
+      - ''
+    - - ''
+      - ''
+      - ''
+    - - ''
+casillas:
+- respuesta: 6
+explicacion:
+  es: Son las de las dos capas de en medio ([[red-neuronal|red neuronal]]).
+  en: They are those in the two middle layers ([[red-neuronal|neural network]]).

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- epoca-y-lote
+enunciado:
+  es: ¿Qué es una **época**?
+  en: What is an **epoch**?
+opciones:
+- texto:
+    es: Una corrección de los pesos
+    en: One correction of the weights
+  porque:
+    es: Eso se hace en cada lote.
+    en: That is done in each batch.
+- texto:
+    es: Una capa de la red
+    en: One layer of the network
+  porque:
+    es: No es una parte de la red.
+    en: It is not a part of the network.
+- texto:
+    es: Un año de trabajo con la red
+    en: One year of work with the network
+  porque:
+    es: No mide tiempo.
+    en: It does not measure time.
+- texto:
+    es: Una vuelta a todos los ejemplos
+    en: One pass over all the examples
+  correcta: true
+  porque:
+    es: Suelen hacer falta muchas.
+    en: Many are usually needed.
+explicacion:
+  es: Dentro de cada época hay tantas correcciones como lotes ([[epoca-y-lote|época y lote]]).
+  en: Within each epoch there are as many corrections as batches ([[epoca-y-lote|epoch and batch]]).

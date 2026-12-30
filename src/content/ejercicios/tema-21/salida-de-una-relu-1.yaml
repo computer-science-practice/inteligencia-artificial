@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funcion-de-activacion
+enunciado:
+  es: Una neurona con activación ReLU tiene pesos $(2; -1)$ y sesgo $1$. ¿Qué da con la entrada $(1; 5)$?
+  en: A neuron with ReLU activation has weights $(2; -1)$ and bias $1$. What does it give with the input
+    $(1; 5)$?
+casillas:
+- respuesta: 0
+explicacion:
+  es: $z = 2 · 1 + (-1) · 5 + 1 = -2$, y lo negativo se convierte en $0$ ([[funcion-de-activacion|función
+    de activación]]).
+  en: $z = 2 · 1 + (-1) · 5 + 1 = -2$, and negatives become $0$ ([[funcion-de-activacion|activation function]]).

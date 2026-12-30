@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- softmax
+enunciado:
+  es: Una red con softmax y tres clases da $0{,}55$ a la primera y $0{,}3$ a la segunda. ¿Cuánto da a
+    la tercera?
+  en: A network with softmax and three classes gives $0{,}55$ to the first and $0{,}3$ to the second.
+    How much does it give to the third?
+casillas:
+- respuesta: 0.15
+explicacion:
+  es: Suman $1$ ([[softmax|softmax]]).
+  en: They add up to $1$ ([[softmax|softmax]]).

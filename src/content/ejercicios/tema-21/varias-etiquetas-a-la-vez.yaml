@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- softmax
+- funcion-de-activacion
+enunciado:
+  es: 'Una red marca qué hay en una foto: perro, coche, árbol. Puede haber **varias cosas a la vez**.
+    ¿Qué salida conviene?'
+  en: 'A network marks what is in a photo: dog, car, tree. There may be **several things at once**. Which
+    output is best?'
+opciones:
+- texto:
+    es: Una sola sigmoide para todo
+    en: A single sigmoid for everything
+  porque:
+    es: Solo da un número.
+    en: It only gives one number.
+- texto:
+    es: Tres sigmoides, una por cosa
+    en: Three sigmoids, one per thing
+  correcta: true
+  porque:
+    es: Cada una contesta sí o no por su cuenta.
+    en: Each one answers yes or no on its own.
+- texto:
+    es: Una salida lineal, con la suma
+    en: One linear output, with the total
+  porque:
+    es: No diría qué hay.
+    en: It would not say what is there.
+- texto:
+    es: Una softmax de tres salidas
+    en: One softmax with three outputs
+  porque:
+    es: Obliga a que sumen $1$.
+    en: It forces them to add up to $1$.
+pistas:
+- es: ¿Pueden ser las tres probabilidades casi $1$?
+  en: Can all three probabilities be almost $1$?
+explicacion:
+  es: La softmax es para elegir **una** clase ([[softmax|softmax]]).
+  en: Softmax is for choosing **one** class ([[softmax|softmax]]).

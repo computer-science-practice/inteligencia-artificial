@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-de-perdida
+enunciado:
+  es: La pérdida de un ejemplo es $0$. ¿Qué quiere decir?
+  en: The loss for an example is $0$. What does it mean?
+opciones:
+- texto:
+    es: Que la red ha contestado $0$
+    en: That the network answered $0$
+  porque:
+    es: Depende de lo que tenía que decir.
+    en: It depends on what it should have said.
+- texto:
+    es: Que la red ha acertado del todo
+    en: That the network was exactly right
+  correcta: true
+  porque:
+    es: No hay nada que corregir.
+    en: There is nothing to correct.
+- texto:
+    es: Que todos los pesos valen $0$
+    en: That all the weights are $0$
+  porque:
+    es: No tiene nada que ver.
+    en: It has nothing to do with it.
+- texto:
+    es: Que ese ejemplo no se ha usado
+    en: That this example was not used
+  porque:
+    es: Se ha usado, y acierta.
+    en: It was used, and it is right.
+explicacion:
+  es: Cuanto más se aleja, más sube ([[funcion-de-perdida|función de pérdida]]).
+  en: The farther away, the higher it goes ([[funcion-de-perdida|loss function]]).

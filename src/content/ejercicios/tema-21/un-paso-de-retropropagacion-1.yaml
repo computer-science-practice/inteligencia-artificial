@@ -1,0 +1,59 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- retropropagacion
+enunciado:
+  es: Las ocultas usan **ReLU** y la salida es **lineal**, con pérdida $\frac{1}{2}(\hat{y} - y)^2$. La
+    entrada es $(2; 1)$, tenía que salir $7$ y $η = 0{,}1$. Calcula las tres $δ$ y el peso nuevo de $x_1$
+    a $h_1$.
+  en: The hidden neurons use **ReLU** and the output is **linear**, with loss $\frac{1}{2}(\hat{y} - y)^2$.
+    The input is $(2; 1)$, the result should have been $7$ and $η = 0{,}1$. Work out the three $δ$ and
+    the new weight from $x_1$ to $h_1$.
+figura:
+  diagrama:
+    tipo: neuronal
+    descripcion: Una red con dos entradas, dos ocultas y una salida|A network with two inputs, two hidden
+      neurons and one output
+    capas:
+    - - x₁
+      - x₂
+    - - h₁
+      - h₂
+    - - ŷ
+    pesos:
+      0.0-0: '1'
+      0.1-0: '2'
+      0.0-1: '1'
+      0.1-1: −1
+      1.0-0: '2'
+      1.1-0: '1'
+    sesgos:
+      '1.0': '0'
+      '1.1': '0'
+      '2.0': '0'
+    fila: 90
+casillas:
+- nombre:
+    es: δ ŷ
+    en: δ ŷ
+  respuesta: 2
+- nombre:
+    es: δ h₁
+    en: δ h₁
+  respuesta: 4
+- nombre:
+    es: δ h₂
+    en: δ h₂
+  respuesta: 2
+- nombre:
+    es: peso
+    en: weight
+  respuesta: 0.2
+pistas:
+- es: La derivada de la lineal es $1$, y la de la ReLU, $1$ si $z > 0$ y $0$ si no.
+  en: The derivative of the linear one is $1$, and that of the ReLU, $1$ if $z > 0$ and $0$ otherwise.
+explicacion:
+  es: 'Hacia delante: $h_1 = 4$, $h_2 = 1$ y $\hat{y} = 9$. El error es $9 - 7 = 2$; cada oculta recibe
+    esa cantidad por su peso. El peso nuevo: $1 - 0{,}1 · 4 · 2 = 0{,}2$ ([[retropropagacion|retropropagación]]).'
+  en: 'Forward: $h_1 = 4$, $h_2 = 1$ and $\hat{y} = 9$. The error is $9 - 7 = 2$; each hidden neuron receives
+    that amount times its weight. The new weight: $1 - 0{,}1 · 4 · 2 = 0{,}2$ ([[retropropagacion|backpropagation]]).'

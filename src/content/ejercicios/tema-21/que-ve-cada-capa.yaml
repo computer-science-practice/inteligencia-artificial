@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- aprendizaje-profundo
+- red-convolucional
+enunciado:
+  es: En una red profunda que reconoce caras, ¿qué suele detectar la **primera** capa?
+  en: In a deep network that recognises faces, what does the **first** layer usually detect?
+opciones:
+- texto:
+    es: Ojos y narices completos
+    en: Whole eyes and noses
+  porque:
+    es: Eso, las del medio.
+    en: That is the middle ones.
+- texto:
+    es: Bordes y cambios de color
+    en: Edges and changes of colour
+  correcta: true
+  porque:
+    es: Lo más sencillo.
+    en: The simplest things.
+- texto:
+    es: 'Nada: solo copia la imagen'
+    en: 'Nothing: it only copies the image'
+  porque:
+    es: Copiar es trabajo de la entrada.
+    en: Copying is the input's job.
+- texto:
+    es: El nombre de la persona
+    en: The person's name
+  porque:
+    es: Eso, la salida.
+    en: That is the output.
+pistas:
+- es: Las figuras complicadas se construyen con otras sencillas.
+  en: Complicated shapes are built from simple ones.
+explicacion:
+  es: Cada capa junta lo que encontró la anterior ([[aprendizaje-profundo|aprendizaje profundo]]).
+  en: Each layer puts together what the previous one found ([[aprendizaje-profundo|deep learning]]).

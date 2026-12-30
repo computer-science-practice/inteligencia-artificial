@@ -1,0 +1,65 @@
+tipo: test
+dificultad: media
+conceptos:
+- abandono-y-parada-temprana
+- sobreajuste
+enunciado:
+  es: La pérdida en entrenamiento es la línea continua, y en validación, la discontinua. ¿Qué pasa a partir
+    de la época $4$?
+  en: The training loss is the solid line, and the validation one, the dashed one. What happens from epoch
+    $4$ on?
+figura:
+  grafica:
+    descripcion:
+      es: La pérdida en entrenamiento baja siempre. La de validación baja hasta la época 4 y después sube.
+      en: The training loss always goes down. The validation loss goes down until epoch 4 and then goes
+        up.
+    x:
+    - 0
+    - 10
+    y:
+    - 0
+    - 5
+    curvas:
+    - f: 4 / (1 + x / 2)
+      color: 0
+    - f: 1.8 + (x - 4)^2 / 8
+      color: 2
+      discontinua: true
+    ejes:
+    - es: época
+      en: epoch
+    - es: pérdida
+      en: loss
+opciones:
+- texto:
+    es: Que la red se sobreajusta
+    en: The network overfits
+  correcta: true
+  porque:
+    es: Mejora solo en lo que ya ha visto.
+    en: It only improves on what it has already seen.
+- texto:
+    es: Que la tasa de aprendizaje es muy pequeña
+    en: The learning rate is very small
+  porque:
+    es: La de entrenamiento baja bien.
+    en: The training one goes down well.
+- texto:
+    es: Que ya no aprende nada de los ejemplos
+    en: It no longer learns anything from the examples
+  porque:
+    es: 'Sigue aprendiendo: se los sabe de memoria.'
+    en: 'It goes on learning: it knows them by heart.'
+- texto:
+    es: Que la red se subajusta
+    en: The network underfits
+  porque:
+    es: Entonces las dos serían altas.
+    en: Then both would be high.
+pistas:
+- es: Las dos líneas se separan.
+  en: The two lines move apart.
+explicacion:
+  es: La parada temprana se queda con los pesos de la época $4$ ([[abandono-y-parada-temprana|parada temprana]]).
+  en: Early stopping keeps the weights of epoch $4$ ([[abandono-y-parada-temprana|early stopping]]).

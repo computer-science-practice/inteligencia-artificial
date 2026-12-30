@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- gradiente-que-se-desvanece
+- retropropagacion
+enunciado:
+  es: Una salida con sigmoide da $0{,}999$ y tenía que ser $0$. Con $E = \frac{1}{2}(\hat{y} - y)^2$,
+    ¿cuánto vale su $δ$? Usa cuatro decimales.
+  en: An output with a sigmoid gives $0{,}999$ and should have been $0$. With $E = \frac{1}{2}(\hat{y}
+    - y)^2$, what is its $δ$? Use four decimals.
+casillas:
+- respuesta: 0.000998
+pistas:
+- es: $δ = (\hat{y} - y) · \hat{y} (1 - \hat{y})$.
+  en: $δ = (\hat{y} - y) · \hat{y} (1 - \hat{y})$.
+explicacion:
+  es: '$0{,}999 · 0{,}999 · 0{,}001 ≈ 0{,}001$: falla del todo y casi no aprende, porque la sigmoide está
+    en la parte llana. Con la entropía cruzada no pasa, y es una razón para usarla al clasificar ([[gradiente-que-se-desvanece|gradiente
+    que se desvanece]]).'
+  en: '$0{,}999 · 0{,}999 · 0{,}001 ≈ 0{,}001$: it is totally wrong and hardly learns, because the sigmoid
+    is in its flat part. This does not happen with cross-entropy, and it is one reason for using it when
+    classifying ([[gradiente-que-se-desvanece|vanishing gradient]]).'

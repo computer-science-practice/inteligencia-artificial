@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- red-convolucional
+enunciado:
+  es: Al agrupar, ¿con qué número se queda este cuadrado? $\begin{pmatrix} 3 & 7 \\ 1 & 5 \end{pmatrix}$
+  en: When pooling, which number is kept from this square? $\begin{pmatrix} 3 & 7 \\ 1 & 5 \end{pmatrix}$
+casillas:
+- respuesta: 7
+explicacion:
+  es: Con el máximo ([[red-convolucional|red convolucional]]).
+  en: The maximum ([[red-convolucional|convolutional network]]).

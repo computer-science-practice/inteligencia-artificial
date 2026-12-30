@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- red-convolucional
+enunciado:
+  es: Una red ha aprendido a ver un triángulo en la esquina de arriba. Llega otro en la de abajo. ¿Por
+    qué una convolucional lo encuentra y una con todas las conexiones quizá no?
+  en: A network has learnt to see a triangle in the top corner. Another arrives in the bottom one. Why
+    does a convolutional network find it and one with all the connections maybe not?
+opciones:
+- texto:
+    es: Porque usa el mismo filtro en toda la imagen
+    en: Because it uses the same filter over the whole image
+  correcta: true
+  porque:
+    es: Lo aprendido arriba vale abajo.
+    en: What is learnt at the top works at the bottom.
+- texto:
+    es: Porque tiene muchos más pesos que la otra
+    en: Because it has many more weights than the other
+  porque:
+    es: Tiene muchos menos.
+    en: It has far fewer.
+- texto:
+    es: Porque gira la imagen antes de mirarla
+    en: Because it turns the image before looking at it
+  porque:
+    es: No la gira.
+    en: It does not turn it.
+- texto:
+    es: Porque guarda todas las imágenes que ha visto
+    en: Because it stores all the images it has seen
+  porque:
+    es: No guarda ninguna.
+    en: It stores none.
+pistas:
+- es: ¿Qué pesos miran la esquina de abajo en cada red?
+  en: Which weights look at the bottom corner in each network?
+explicacion:
+  es: Con todas las conexiones, los pesos de cada esquina son otros y tendrían que aprenderlo aparte ([[red-convolucional|red
+    convolucional]]).
+  en: With all the connections, the weights of each corner are different and would have to learn it separately
+    ([[red-convolucional|convolutional network]]).

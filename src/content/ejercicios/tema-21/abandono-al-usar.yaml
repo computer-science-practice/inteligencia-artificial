@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- abandono-y-parada-temprana
+enunciado:
+  es: Una red se ha entrenado con abandono. Al usarla con clientes, ¿qué se hace con las neuronas que
+    se apagaban?
+  en: A network was trained with dropout. When it is used with customers, what is done with the neurons
+    that were switched off?
+opciones:
+- texto:
+    es: Se apagan las del último paso
+    en: Those from the last step are switched off
+  porque:
+    es: Era una elección al azar.
+    en: It was a random choice.
+- texto:
+    es: Se apagan al azar, igual que antes
+    en: They are switched off at random, as before
+  porque:
+    es: La misma foto daría respuestas distintas.
+    en: The same photo would give different answers.
+- texto:
+    es: Trabajan todas
+    en: They all work
+  correcta: true
+  porque:
+    es: Apagarlas era solo para entrenar.
+    en: Switching them off was only for training.
+- texto:
+    es: Se borran las que se apagaron más veces
+    en: Those switched off most often are deleted
+  porque:
+    es: Todas han aprendido.
+    en: They have all learnt.
+pistas:
+- es: ¿Te gustaría que la misma foto diera hoy una respuesta y mañana otra?
+  en: Would you like the same photo to give one answer today and another tomorrow?
+explicacion:
+  es: Es como un equipo que ha entrenado con bajas y juega completo ([[abandono-y-parada-temprana|abandono]]).
+  en: It is like a team that has trained with absences and plays at full strength ([[abandono-y-parada-temprana|dropout]]).

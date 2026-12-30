@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- abandono-y-parada-temprana
+enunciado:
+  es: ¿Qué hace el **abandono** (*dropout*)?
+  en: What does **dropout** do?
+opciones:
+- texto:
+    es: Quita para siempre las neuronas con peso bajo
+    en: It permanently removes neurons with low weights
+  porque:
+    es: Vuelven en el paso siguiente.
+    en: They come back in the next step.
+- texto:
+    es: Apaga al azar algunas neuronas mientras se entrena
+    en: It switches off some neurons at random during training
+  correcta: true
+  porque:
+    es: Así ninguna es imprescindible.
+    en: That way none is indispensable.
+- texto:
+    es: Borra los ejemplos que la red falla
+    en: It deletes the examples the network gets wrong
+  porque:
+    es: No quita ejemplos.
+    en: It does not remove examples.
+- texto:
+    es: Para el entrenamiento si la pérdida sube
+    en: It stops training if the loss goes up
+  porque:
+    es: Eso es la parada temprana.
+    en: That is early stopping.
+explicacion:
+  es: Es una manera de evitar el sobreajuste ([[abandono-y-parada-temprana|abandono]]).
+  en: It is a way of avoiding overfitting ([[abandono-y-parada-temprana|dropout]]).

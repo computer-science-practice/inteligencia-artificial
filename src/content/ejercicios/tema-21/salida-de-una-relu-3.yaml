@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funcion-de-activacion
+enunciado:
+  es: Una neurona con activación ReLU tiene pesos $(-2; 4)$ y sesgo $3$. ¿Qué da con la entrada $(3; 2)$?
+  en: A neuron with ReLU activation has weights $(-2; 4)$ and bias $3$. What does it give with the input
+    $(3; 2)$?
+casillas:
+- respuesta: 5
+explicacion:
+  es: $z = (-2) · 3 + 4 · 2 + 3 = 5$, y pasa tal cual ([[funcion-de-activacion|función de activación]]).
+  en: $z = (-2) · 3 + 4 · 2 + 3 = 5$, and it goes through as it is ([[funcion-de-activacion|activation
+    function]]).

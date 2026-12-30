@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- red-convolucional
+enunciado:
+  es: Una imagen de $28 × 28$ se recorre con un filtro de $5 × 5$, de casilla en casilla. ¿Cuánto mide
+    el lado de la salida?
+  en: An image of $28 × 28$ is gone over with a $5 × 5$ filter, square by square. How long is the side
+    of the output?
+casillas:
+- respuesta: 24
+explicacion:
+  es: $28 - 5 + 1 = 24$ ([[red-convolucional|red convolucional]]).
+  en: $28 - 5 + 1 = 24$ ([[red-convolucional|convolutional network]]).

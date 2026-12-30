@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- descenso-de-gradiente
+enunciado:
+  es: Con $E(w) = w^2$, cada paso hace $w \leftarrow (1 - 2η) w$. ¿Con qué $η$ se acerca al mínimo?
+  en: With $E(w) = w^2$, each step does $w \leftarrow (1 - 2η) w$. With which $η$ does it get closer to
+    the minimum?
+opciones:
+- texto:
+    es: F $η = 1$
+    en: F $η = 1$
+  correcta: true
+  porque:
+    es: 'Se multiplica por $-1$: se queda igual de lejos.'
+    en: 'It is multiplied by $-1$: it stays just as far.'
+- texto:
+    es: V $η = 0{,}9$
+    en: V $η = 0{,}9$
+  correcta: true
+  porque:
+    es: 'Se multiplica por $-0{,}8$: va de un lado a otro, pero se acerca.'
+    en: 'It is multiplied by $-0{,}8$: it goes from side to side, but gets closer.'
+- texto:
+    es: V $η = 0{,}1$
+    en: V $η = 0{,}1$
+  correcta: true
+  porque:
+    es: Se multiplica por $0{,}8$.
+    en: It is multiplied by $0{,}8$.
+- texto:
+    es: F $η = 1{,}5$
+    en: F $η = 1{,}5$
+  correcta: true
+  porque:
+    es: 'Se multiplica por $-2$: se aleja.'
+    en: 'It is multiplied by $-2$: it moves away.'
+pistas:
+- es: Mira si $|1 - 2η|$ es menor que $1$.
+  en: See whether $|1 - 2η|$ is less than $1$.
+explicacion:
+  es: Sirven las de $0 < η < 1$ ([[descenso-de-gradiente|descenso de gradiente]]).
+  en: Those with $0 < η < 1$ work ([[descenso-de-gradiente|gradient descent]]).

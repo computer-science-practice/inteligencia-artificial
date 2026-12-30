@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funcion-de-perdida
+enunciado:
+  es: La red dice $0{,}8$ y tenía que decir $0$. ¿Cuánto vale $E = \frac{1}{2}(\hat{y} - y)^2$?
+  en: The network says $0{,}8$ and should have said $0$. What is $E = \frac{1}{2}(\hat{y} - y)^2$?
+casillas:
+- respuesta: 0.32
+explicacion:
+  es: $\frac{0{,}64}{2} = 0{,}32$ ([[funcion-de-perdida|función de pérdida]]).
+  en: $\frac{0{,}64}{2} = 0{,}32$ ([[funcion-de-perdida|loss function]]).

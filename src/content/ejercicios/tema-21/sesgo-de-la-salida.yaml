@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- red-neuronal
+enunciado:
+  es: En la red de la ronda, con "alguno" y "los dos", la salida tiene pesos $1$ y $-1$. ¿Qué sesgos sirven?
+  en: In the network for the round, with "either" and "both", the output has weights $1$ and $-1$. Which
+    biases work?
+opciones:
+- texto:
+    es: Los que cumplen $0 < b ≤ 1$
+    en: Those with $0 < b ≤ 1$
+  porque:
+    es: Avisaría siempre.
+    en: It would always warn.
+- texto:
+    es: Los que cumplen $-1 < b ≤ 0$
+    en: Those with $-1 < b ≤ 0$
+  correcta: true
+  porque:
+    es: Con $z = 1 + b$ avisa, y con $z = b$ no.
+    en: With $z = 1 + b$ it warns, and with $z = b$ it does not.
+- texto:
+    es: Los que cumplen $b ≤ -1$
+    en: Those with $b ≤ -1$
+  porque:
+    es: No avisaría nunca.
+    en: It would never warn.
+- texto:
+    es: Solo $b = -0{,}5$, el que está en medio
+    en: Only $b = -0{,}5$, the one in the middle
+  porque:
+    es: Es uno de ellos.
+    en: It is one of them.
+pistas:
+- es: Con ninguno o con los dos, $z = b$; con uno, $z = 1 + b$.
+  en: With none or both, $z = b$; with one, $z = 1 + b$.
+explicacion:
+  es: Hay muchas redes que hacen lo mismo ([[red-neuronal|red neuronal]]).
+  en: There are many networks that do the same ([[red-neuronal|neural network]]).

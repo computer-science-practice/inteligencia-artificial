@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funcion-de-perdida
+- softmax
+enunciado:
+  es: Para un ejemplo de la clase `B`, la red da $0{,}2$ a `A`, $0{,}5$ a `B` y $0{,}3$ a `C`. ¿Cuánto
+    vale la entropía cruzada, $-\ln p$? Usa tres decimales.
+  en: For an example of class `B`, the network gives $0{,}2$ to `A`, $0{,}5$ to `B` and $0{,}3$ to `C`.
+    What is the cross-entropy, $-\ln p$? Use three decimals.
+casillas:
+- respuesta: 0.69314718
+pistas:
+- es: Solo cuenta la probabilidad de la clase buena.
+  en: Only the probability of the right class counts.
+explicacion:
+  es: $-\ln 0{,}5 ≈ 0{,}693$ ([[funcion-de-perdida|función de pérdida]]).
+  en: $-\ln 0{,}5 ≈ 0{,}693$ ([[funcion-de-perdida|loss function]]).
