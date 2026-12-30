@@ -1,0 +1,7 @@
+nombre: { es: "Agrupamiento por densidad", en: "Density-based clustering" }
+tipo: metodo
+definicion:
+  es: "Forma grupos de cualquier forma donde los ejemplos están apretados y deja fuera los aislados."
+  en: "It forms groups of any shape where the examples are packed together and leaves isolated ones out."
+alias: { es: ["DBSCAN"], en: ["DBSCAN"] }
+relacionados: [agrupamiento, k-medias]

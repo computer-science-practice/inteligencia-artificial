@@ -1,0 +1,222 @@
+---
+title: 'Topic 22. Clustering'
+description: 'Finding groups in data that nobody has labelled: k-means, how to choose the number of groups, fuzzy groups and groups within groups.'
+sidebar:
+  label: '22. Clustering'
+  order: 22
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The museum wants to offer different tours according to the type of visitor, but nobody knows **which types** there are. All they have is the data of nine visits: how many rooms each person saw and how many minutes, on average, they spent in each.
+
+<Grafica
+  descripcion={"Nine visits, from a to i. Three at the bottom right: a (8, 2), b (9, 1) and c (10, 3). Three at the top left: d (2, 8), e (1, 9) and f (3, 7). Three at the bottom left: g (2, 2), h (3, 1) and i (4, 3)."}
+  x={[0, 11]}
+  y={[0, 10]}
+  puntos={[{"x": 8.0, "y": 2.0, "color": 1, "etiqueta": "a"}, {"x": 9.0, "y": 1.0, "color": 1, "etiqueta": "b"}, {"x": 10.0, "y": 3.0, "color": 1, "etiqueta": "c"}, {"x": 2.0, "y": 8.0, "color": 1, "etiqueta": "d"}, {"x": 1.0, "y": 9.0, "color": 1, "etiqueta": "e"}, {"x": 3.0, "y": 7.0, "color": 1, "etiqueta": "f"}, {"x": 2.0, "y": 2.0, "color": 1, "etiqueta": "g"}, {"x": 3.0, "y": 1.0, "color": 1, "etiqueta": "h"}, {"x": 4.0, "y": 3.0, "color": 1, "etiqueta": "i"}]}
+  ejes={["rooms", "minutes per room"]}
+/>
+
+Until now, each example came with its answer: oil or acrylic, warn or not. Here there is no right answer to copy. It is **unsupervised** learning, which we talked about in topic 18.
+
+<Explica concepto="agrupamiento">
+
+**Clustering** shares the examples out into **groups**, so that those in the same group are similar to each other and different from the rest. There are no labels: the method proposes the groups, and people give them a name, if they have one.
+
+</Explica>
+
+Being similar means being close, with the distances of topic 19. That is why here too you have to **normalise** when the columns have different scales.
+
+## k-means
+
+<Explica concepto="centroide">
+
+The **centroid** of a group is its middle point: the mean of each column. It does not have to be one of the examples.
+
+</Explica>
+
+For example, that of $a$, $b$ and $c$ is $\left( \dfrac{8 + 9 + 10}{3}, \dfrac{2 + 1 + 3}{3} \right) = (9, 2)$.
+
+<Explica concepto="k-medias">
+
+**k-means** looks for $k$ groups. $k$ starting centres are chosen and these steps are repeated:
+
+1. **share out**: each example goes to the group of the nearest centre;
+2. **move**: each centre becomes the centroid of its group.
+
+It finishes when nobody changes group.
+
+</Explica>
+
+Let us look for $k = 3$ groups starting with the centres at $c$, $d$ and $e$, chosen at random. The empty circles are the centres:
+
+<Recorrido nombre="tema-22/kmedias" />
+
+It was a bad start, with two centres close together at the top, and even so it has found the three groups.
+
+```python
+from math import dist
+
+visits = {"a": (8, 2), "b": (9, 1), "c": (10, 3), "d": (2, 8),
+           "e": (1, 9), "f": (3, 7), "g": (2, 2), "h": (3, 1),
+           "i": (4, 3)}
+
+def near(p, centres):
+    ds = [dist(p, c) for c in centres]
+    return ds.index(min(ds))
+
+def mean(puntos):
+    n = len(puntos)
+    return (sum(p[0] for p in puntos) / n,
+            sum(p[1] for p in puntos) / n)
+
+centres = [visits[n] for n in "cde"]
+before = None
+while True:
+    share = [near(p, centres) for p in visits.values()]
+    if share == before:
+        break
+    before = share
+    groups = [[] for _ in centres]
+    for p, g in zip(visits.values(), share):
+        groups[g].append(p)
+    centres = [mean(g) for g in groups]
+
+print(share)
+print(centres)
+```
+
+```text
+[0, 0, 0, 2, 2, 2, 1, 1, 1]
+[(9.0, 2.0), (3.0, 2.0), (2.0, 8.0)]
+```
+
+(If a group were left **empty**, it would have no mean. The usual thing is to give it as a centre some example that is far from its own.)
+
+## Are they good groups?
+
+<Explica concepto="inercia">
+
+The **inertia** is the sum of the squares of the distances from each example to the centre of its group. The smaller it is, the tighter the groups.
+
+$$
+I = \sum_{\text{examples } x} d(x, \text{its centre})^2
+$$
+
+</Explica>
+
+The three groups above have inertia $12$. In each pass of k-means, the inertia goes down or stays the same, and that is why it always finishes. But it only reaches a **local minimum**: if we start at $d$, $e$ and $f$, the three at the top, it ends with $\lbrace d, f\rbrace $, $\lbrace e\rbrace $ and all the others together, with inertia $63$.
+
+There are two remedies: **repeating** with several starts and keeping the one with the lowest inertia, and **spreading** the starting centres, choosing with higher probability examples that are far from those already chosen (*k-means++*).
+
+## How many groups?
+
+We have to give $k$ ourselves. Choosing the lowest inertia is no good: with one group per example, it would be $0$.
+
+<Explica concepto="metodo-del-codo">
+
+The **elbow method** works out the inertia with $k = 1, 2, 3, …$ and chooses the point after which it **stops dropping much**.
+
+</Explica>
+
+<Grafica
+  descripcion={"The best inertia according to k: 170 with one group, 66 with two, 12 with three, 9 with four and 6 with five. It drops very fast up to k = 3 and hardly at all afterwards."}
+  x={[0, 6]}
+  y={[0, 180]}
+  paso={[1, 20]}
+  ejes={["k", "inertia"]}
+  puntos={[{"x": 1, "y": 170, "color": 0}, {"x": 2, "y": 66, "color": 0}, {"x": 3, "y": 12, "color": 0}, {"x": 4, "y": 9, "color": 0}, {"x": 5, "y": 6, "color": 0}]}
+  segmentos={[{"desde": [1, 170], "hasta": [2, 66]}, {"desde": [2, 66], "hasta": [3, 12]}, {"desde": [3, 12], "hasta": [4, 9]}, {"desde": [4, 9], "hasta": [5, 6]}]}
+  alto={260}
+/>
+
+The elbow is at $k = 3$. It is not always so clear, and then another measure helps:
+
+<Explica concepto="silueta">
+
+The **silhouette** of an example compares the average distance to those in **its** group, $a$, with the average distance to those in the nearest **other** group, $b$:
+
+$$
+s = \dfrac{b - a}{\max(a, b)}
+$$
+
+It goes from $-1$ to $1$. Close to $1$, it is very well placed; close to $0$, on the border; if it is negative, perhaps it should be in the other group.
+
+</Explica>
+
+Visit $i$ is $2{,}24$ away on average from $g$ and $h$, and $5{,}17$ from $a$, $b$ and $c$, which is the nearest group: $s = \dfrac{5{,}17 - 2{,}24}{5{,}17} ≈ 0{,}57$. The average of all the silhouettes is used to compare different values of $k$: this time, the **highest** wins.
+
+The figures help, but what decides is whether the groups are **useful**. With nine different tours the inertia would be perfect, and the museum could not offer them.
+
+## Groups without a clear border
+
+Another visit arrives: $7$ rooms at $2$ minutes. It is closer to $(9, 2)$ than to $(3, 2)$, but not by much. k-means puts it entirely in one group.
+
+<Explica concepto="c-medias-difuso">
+
+**Fuzzy c-means** gives each example a **degree of membership** in each group, between $0$ and $1$, and all those of an example **add up to $1$**. With the usual value of the fuzziness parameter, $m = 2$:
+
+$$
+u_i = \dfrac{1 / d_i^2}{\sum_j 1 / d_j^2}
+$$
+
+where $d_i$ is the distance to centre $i$. Each new centre is the mean of **all** the examples, with weight $u^2$. It is repeated until hardly anything changes.
+
+</Explica>
+
+The squares of the distances from the new visit to the three centres are $4$, $61$ and $16$:
+
+| centre | $d^2$ | $1 / d^2$ | membership |
+|---|---|---|---|
+| $(9, 2)$ | $4$ | $0{,}250$ | $0{,}76$ |
+| $(2, 8)$ | $61$ | $0{,}016$ | $0{,}05$ |
+| $(3, 2)$ | $16$ | $0{,}063$ | $0{,}19$ |
+
+They are degrees like those of topic 16, with one difference: there a temperature could be $0{,}8$ "warm" and $0{,}6$ "high" at once; here the sum has to be $1$. With $m$ close to $1$ it is like k-means; with a large $m$, everyone belongs a little to everything.
+
+## Groups within groups
+
+Another question: among those who arrive in the morning, who came together? The minutes of arrival after ten o'clock have been noted down: $1$, $2$, $5$, $9$ and $11$.
+
+<Explica concepto="agrupamiento-jerarquico">
+
+**Hierarchical clustering** starts with one group per example and goes on **merging the two nearest** until only one is left. The drawing of the merges is a **dendrogram**. The distance between two groups can be measured in several ways:
+
+- **single linkage**: that of their two **nearest** examples;
+- **complete linkage**: that of their two **farthest** examples;
+- **average linkage**: the average of them all.
+
+</Explica>
+
+With single linkage: first $1$ and $2$ merge (distance $1$); then, $9$ and $11$ (distance $2$); $5$ joins $\lbrace 1, 2\rbrace $ (distance $3$), and finally, everything (from $5$ to $9$, distance $4$).
+
+<Diagrama nombre="tema-22/dendrograma" />
+
+There is no need to decide $k$ beforehand. The dendrogram is **cut** at whatever height is of interest: if only merges of up to $2{,}5$ minutes are accepted, three groups are left, $\lbrace 1, 2\rbrace $, $\lbrace 5\rbrace $ and $\lbrace 9, 11\rbrace $. In exchange, all the pairs have to be compared, and with many examples it is slow.
+
+## When the groups are not round
+
+k-means assumes **roundish** groups of similar size. A ring around another group, or two half moons, are split badly. A very odd example also pulls the centre towards it.
+
+<Explica concepto="agrupamiento-por-densidad">
+
+**Density-based clustering** (the best known is DBSCAN) forms groups where the examples are **packed together**, and goes on as long as there are neighbours nearby. The groups can have any shape, $k$ is not given, and isolated examples are left out, as **noise**. On the other hand, you have to say how close "nearby" is and how many neighbours are needed.
+
+</Explica>
+
+## The museum's tours
+
+With the three groups in hand, Vera has given them names: **quick** visits (many rooms and little time), **calm** ones (few rooms and a lot of time) and **passing** ones (a little of everything). Now Tilo can suggest three tours. For a new visit it is enough to see which centre is nearest, and if the memberships are spread out, to ask.
+
+A person gave them their names. The program only said which points are together, and it would have given three groups even if there were none: with $k = 3$, k-means **always** finds three.
+
+## To practise
+
+- Follow k-means by hand with $k = 2$, starting at $a$ and $e$. Who do the passing visits go with?
+- Add the inertia of each pass to the program and check that it never goes up.
+- Draw the dendrogram of the arrivals with complete linkage. Does the order of the merges change?
+- Multiply the minutes per room by $60$, to have them in seconds. Do the same groups come out?

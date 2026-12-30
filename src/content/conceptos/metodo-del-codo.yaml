@@ -1,0 +1,6 @@
+nombre: { es: "Método del codo", en: "Elbow method" }
+tipo: metodo
+definicion:
+  es: "Elige el número de grupos a partir del cual la inercia deja de bajar mucho."
+  en: "It chooses the number of groups after which the inertia stops dropping much."
+relacionados: [inercia, silueta]

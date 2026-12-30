@@ -1,0 +1,546 @@
+tipo: recorrido
+descripcion: k-medias con tres grupos, empezando en c, d y e|k-means with three groups, starting at c,
+  d and e
+columnas:
+- Vuelta|Pass
+- Grupo 1|Group 1
+- Grupo 2|Group 2
+- Grupo 3|Group 3
+- Centros nuevos|New centres
+pasos:
+- figura:
+    grafica:
+      descripcion: 'Los ejemplos y los centros C1: (10; 3); C2: (2; 8); C3: (1; 9).|The examples and the
+        centres C1: (10; 3); C2: (2; 8); C3: (1; 9).'
+      x:
+      - 0
+      - 11
+      y:
+      - 0
+      - 10
+      puntos:
+      - x: 8.0
+        y: 2.0
+        color: 0
+        etiqueta: a
+      - x: 9.0
+        y: 1.0
+        color: 0
+        etiqueta: b
+      - x: 10.0
+        y: 3.0
+        color: 0
+        etiqueta: c
+      - x: 2.0
+        y: 8.0
+        color: 3
+        etiqueta: d
+      - x: 1.0
+        y: 9.0
+        color: 2
+        etiqueta: e
+      - x: 3.0
+        y: 7.0
+        color: 3
+        etiqueta: f
+      - x: 2.0
+        y: 2.0
+        color: 3
+        etiqueta: g
+      - x: 3.0
+        y: 1.0
+        color: 3
+        etiqueta: h
+      - x: 4.0
+        y: 3.0
+        color: 3
+        etiqueta: i
+      - x: 10.0
+        y: 3.0
+        color: 0
+        abierto: true
+        etiqueta: C1
+        lado: s
+      - x: 2.0
+        y: 8.0
+        color: 3
+        abierto: true
+        etiqueta: C2
+        lado: s
+      - x: 1.0
+        y: 9.0
+        color: 2
+        abierto: true
+        etiqueta: C3
+        lado: s
+      ejes:
+      - salas|rooms
+      - minutos por sala|minutes per room
+      alto: 260
+  fila:
+  - '1'
+  - a b c
+  - d f g h i
+  - e
+  - ''
+  texto: 'Vuelta 1. Cada ejemplo se va con el centro más cercano. |Pass 1. Each example goes with the
+    nearest centre. '
+- figura:
+    grafica:
+      descripcion: 'Los ejemplos y los centros C1: (9; 2); C2: (2,8; 4,2); C3: (1; 9).|The examples and
+        the centres C1: (9; 2); C2: (2,8; 4,2); C3: (1; 9).'
+      x:
+      - 0
+      - 11
+      y:
+      - 0
+      - 10
+      puntos:
+      - x: 8.0
+        y: 2.0
+        color: 0
+        etiqueta: a
+      - x: 9.0
+        y: 1.0
+        color: 0
+        etiqueta: b
+      - x: 10.0
+        y: 3.0
+        color: 0
+        etiqueta: c
+      - x: 2.0
+        y: 8.0
+        color: 3
+        etiqueta: d
+      - x: 1.0
+        y: 9.0
+        color: 2
+        etiqueta: e
+      - x: 3.0
+        y: 7.0
+        color: 3
+        etiqueta: f
+      - x: 2.0
+        y: 2.0
+        color: 3
+        etiqueta: g
+      - x: 3.0
+        y: 1.0
+        color: 3
+        etiqueta: h
+      - x: 4.0
+        y: 3.0
+        color: 3
+        etiqueta: i
+      - x: 9.0
+        y: 2.0
+        color: 0
+        abierto: true
+        etiqueta: C1
+        lado: s
+      - x: 2.8
+        y: 4.2
+        color: 3
+        abierto: true
+        etiqueta: C2
+        lado: s
+      - x: 1.0
+        y: 9.0
+        color: 2
+        abierto: true
+        etiqueta: C3
+        lado: s
+      ejes:
+      - salas|rooms
+      - minutos por sala|minutes per room
+      alto: 260
+  fila:
+  - ''
+  - a b c
+  - d f g h i
+  - e
+  - 'C1: (9; 2); C2: (2,8; 4,2); C3: (1; 9)'
+  texto: Cada centro se mueve a la media de su grupo.|Each centre moves to the mean of its group.
+- figura:
+    grafica:
+      descripcion: 'Los ejemplos y los centros C1: (9; 2); C2: (2,8; 4,2); C3: (1; 9).|The examples and
+        the centres C1: (9; 2); C2: (2,8; 4,2); C3: (1; 9).'
+      x:
+      - 0
+      - 11
+      y:
+      - 0
+      - 10
+      puntos:
+      - x: 8.0
+        y: 2.0
+        color: 0
+        etiqueta: a
+      - x: 9.0
+        y: 1.0
+        color: 0
+        etiqueta: b
+      - x: 10.0
+        y: 3.0
+        color: 0
+        etiqueta: c
+      - x: 2.0
+        y: 8.0
+        color: 2
+        etiqueta: d
+      - x: 1.0
+        y: 9.0
+        color: 2
+        etiqueta: e
+      - x: 3.0
+        y: 7.0
+        color: 3
+        etiqueta: f
+      - x: 2.0
+        y: 2.0
+        color: 3
+        etiqueta: g
+      - x: 3.0
+        y: 1.0
+        color: 3
+        etiqueta: h
+      - x: 4.0
+        y: 3.0
+        color: 3
+        etiqueta: i
+      - x: 9.0
+        y: 2.0
+        color: 0
+        abierto: true
+        etiqueta: C1
+        lado: s
+      - x: 2.8
+        y: 4.2
+        color: 3
+        abierto: true
+        etiqueta: C2
+        lado: s
+      - x: 1.0
+        y: 9.0
+        color: 2
+        abierto: true
+        etiqueta: C3
+        lado: s
+      ejes:
+      - salas|rooms
+      - minutos por sala|minutes per room
+      alto: 260
+  fila:
+  - '2'
+  - a b c
+  - f g h i
+  - d e
+  - ''
+  texto: 'Vuelta 2. Cada ejemplo se va con el centro más cercano. Cambian de grupo: d.|Pass 2. Each example
+    goes with the nearest centre. These change group: d.'
+- figura:
+    grafica:
+      descripcion: 'Los ejemplos y los centros C1: (9; 2); C2: (3; 3,25); C3: (1,5; 8,5).|The examples
+        and the centres C1: (9; 2); C2: (3; 3,25); C3: (1,5; 8,5).'
+      x:
+      - 0
+      - 11
+      y:
+      - 0
+      - 10
+      puntos:
+      - x: 8.0
+        y: 2.0
+        color: 0
+        etiqueta: a
+      - x: 9.0
+        y: 1.0
+        color: 0
+        etiqueta: b
+      - x: 10.0
+        y: 3.0
+        color: 0
+        etiqueta: c
+      - x: 2.0
+        y: 8.0
+        color: 2
+        etiqueta: d
+      - x: 1.0
+        y: 9.0
+        color: 2
+        etiqueta: e
+      - x: 3.0
+        y: 7.0
+        color: 3
+        etiqueta: f
+      - x: 2.0
+        y: 2.0
+        color: 3
+        etiqueta: g
+      - x: 3.0
+        y: 1.0
+        color: 3
+        etiqueta: h
+      - x: 4.0
+        y: 3.0
+        color: 3
+        etiqueta: i
+      - x: 9.0
+        y: 2.0
+        color: 0
+        abierto: true
+        etiqueta: C1
+        lado: s
+      - x: 3.0
+        y: 3.25
+        color: 3
+        abierto: true
+        etiqueta: C2
+        lado: s
+      - x: 1.5
+        y: 8.5
+        color: 2
+        abierto: true
+        etiqueta: C3
+        lado: s
+      ejes:
+      - salas|rooms
+      - minutos por sala|minutes per room
+      alto: 260
+  fila:
+  - ''
+  - a b c
+  - f g h i
+  - d e
+  - 'C1: (9; 2); C2: (3; 3,25); C3: (1,5; 8,5)'
+  texto: Cada centro se mueve a la media de su grupo.|Each centre moves to the mean of its group.
+- figura:
+    grafica:
+      descripcion: 'Los ejemplos y los centros C1: (9; 2); C2: (3; 3,25); C3: (1,5; 8,5).|The examples
+        and the centres C1: (9; 2); C2: (3; 3,25); C3: (1,5; 8,5).'
+      x:
+      - 0
+      - 11
+      y:
+      - 0
+      - 10
+      puntos:
+      - x: 8.0
+        y: 2.0
+        color: 0
+        etiqueta: a
+      - x: 9.0
+        y: 1.0
+        color: 0
+        etiqueta: b
+      - x: 10.0
+        y: 3.0
+        color: 0
+        etiqueta: c
+      - x: 2.0
+        y: 8.0
+        color: 2
+        etiqueta: d
+      - x: 1.0
+        y: 9.0
+        color: 2
+        etiqueta: e
+      - x: 3.0
+        y: 7.0
+        color: 2
+        etiqueta: f
+      - x: 2.0
+        y: 2.0
+        color: 3
+        etiqueta: g
+      - x: 3.0
+        y: 1.0
+        color: 3
+        etiqueta: h
+      - x: 4.0
+        y: 3.0
+        color: 3
+        etiqueta: i
+      - x: 9.0
+        y: 2.0
+        color: 0
+        abierto: true
+        etiqueta: C1
+        lado: s
+      - x: 3.0
+        y: 3.25
+        color: 3
+        abierto: true
+        etiqueta: C2
+        lado: s
+      - x: 1.5
+        y: 8.5
+        color: 2
+        abierto: true
+        etiqueta: C3
+        lado: s
+      ejes:
+      - salas|rooms
+      - minutos por sala|minutes per room
+      alto: 260
+  fila:
+  - '3'
+  - a b c
+  - g h i
+  - d e f
+  - ''
+  texto: 'Vuelta 3. Cada ejemplo se va con el centro más cercano. Cambian de grupo: f.|Pass 3. Each example
+    goes with the nearest centre. These change group: f.'
+- figura:
+    grafica:
+      descripcion: 'Los ejemplos y los centros C1: (9; 2); C2: (3; 2); C3: (2; 8).|The examples and the
+        centres C1: (9; 2); C2: (3; 2); C3: (2; 8).'
+      x:
+      - 0
+      - 11
+      y:
+      - 0
+      - 10
+      puntos:
+      - x: 8.0
+        y: 2.0
+        color: 0
+        etiqueta: a
+      - x: 9.0
+        y: 1.0
+        color: 0
+        etiqueta: b
+      - x: 10.0
+        y: 3.0
+        color: 0
+        etiqueta: c
+      - x: 2.0
+        y: 8.0
+        color: 2
+        etiqueta: d
+      - x: 1.0
+        y: 9.0
+        color: 2
+        etiqueta: e
+      - x: 3.0
+        y: 7.0
+        color: 2
+        etiqueta: f
+      - x: 2.0
+        y: 2.0
+        color: 3
+        etiqueta: g
+      - x: 3.0
+        y: 1.0
+        color: 3
+        etiqueta: h
+      - x: 4.0
+        y: 3.0
+        color: 3
+        etiqueta: i
+      - x: 9.0
+        y: 2.0
+        color: 0
+        abierto: true
+        etiqueta: C1
+        lado: s
+      - x: 3.0
+        y: 2.0
+        color: 3
+        abierto: true
+        etiqueta: C2
+        lado: s
+      - x: 2.0
+        y: 8.0
+        color: 2
+        abierto: true
+        etiqueta: C3
+        lado: s
+      ejes:
+      - salas|rooms
+      - minutos por sala|minutes per room
+      alto: 260
+  fila:
+  - ''
+  - a b c
+  - g h i
+  - d e f
+  - 'C1: (9; 2); C2: (3; 2); C3: (2; 8)'
+  texto: Cada centro se mueve a la media de su grupo.|Each centre moves to the mean of its group.
+- figura:
+    grafica:
+      descripcion: 'Los ejemplos y los centros C1: (9; 2); C2: (3; 2); C3: (2; 8).|The examples and the
+        centres C1: (9; 2); C2: (3; 2); C3: (2; 8).'
+      x:
+      - 0
+      - 11
+      y:
+      - 0
+      - 10
+      puntos:
+      - x: 8.0
+        y: 2.0
+        color: 0
+        etiqueta: a
+      - x: 9.0
+        y: 1.0
+        color: 0
+        etiqueta: b
+      - x: 10.0
+        y: 3.0
+        color: 0
+        etiqueta: c
+      - x: 2.0
+        y: 8.0
+        color: 2
+        etiqueta: d
+      - x: 1.0
+        y: 9.0
+        color: 2
+        etiqueta: e
+      - x: 3.0
+        y: 7.0
+        color: 2
+        etiqueta: f
+      - x: 2.0
+        y: 2.0
+        color: 3
+        etiqueta: g
+      - x: 3.0
+        y: 1.0
+        color: 3
+        etiqueta: h
+      - x: 4.0
+        y: 3.0
+        color: 3
+        etiqueta: i
+      - x: 9.0
+        y: 2.0
+        color: 0
+        abierto: true
+        etiqueta: C1
+        lado: s
+      - x: 3.0
+        y: 2.0
+        color: 3
+        abierto: true
+        etiqueta: C2
+        lado: s
+      - x: 2.0
+        y: 8.0
+        color: 2
+        abierto: true
+        etiqueta: C3
+        lado: s
+      ejes:
+      - salas|rooms
+      - minutos por sala|minutes per room
+      alto: 260
+  fila:
+  - '4'
+  - a b c
+  - g h i
+  - d e f
+  - 'C1: (9; 2); C2: (3; 2); C3: (2; 8)'
+  texto: 'Al repartir otra vez, nadie cambia de grupo: se acaba.|When they are shared out again, nobody
+    changes group: it finishes.'

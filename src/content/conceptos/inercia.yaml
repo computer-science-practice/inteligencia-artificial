@@ -1,0 +1,10 @@
+nombre: { es: "Inercia", en: "Inertia" }
+tipo: definicion
+definicion:
+  es: "La suma de los cuadrados de las distancias de cada ejemplo al centro de su grupo."
+  en: "The sum of the squares of the distances from each example to the centre of its group."
+formula: "I = \\sum_x d(x, c_x)^2"
+relacionados: [k-medias, metodo-del-codo]
+errores:
+  - es: "Elegir k por la inercia más baja: siempre baja al añadir grupos."
+    en: "Choosing k by the lowest inertia: it always goes down when groups are added."

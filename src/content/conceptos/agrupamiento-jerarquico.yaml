@@ -1,0 +1,7 @@
+nombre: { es: "Agrupamiento jerárquico", en: "Hierarchical clustering" }
+tipo: metodo
+definicion:
+  es: "Une una y otra vez los dos grupos más cercanos y lo dibuja en un dendrograma."
+  en: "It merges the two nearest groups again and again and draws it in a dendrogram."
+alias: { es: ["Dendrograma", "enlace simple", "enlace completo"], en: ["Dendrogram", "single linkage", "complete linkage"] }
+relacionados: [agrupamiento, distancias]

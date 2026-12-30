@@ -1,0 +1,9 @@
+nombre: { es: "Centroide", en: "Centroid" }
+tipo: definicion
+definicion:
+  es: "El punto medio de un grupo: la media de cada columna."
+  en: "The middle point of a group: the mean of each column."
+relacionados: [k-medias, inercia]
+errores:
+  - es: "Pensar que tiene que ser uno de los ejemplos."
+    en: "Thinking that it has to be one of the examples."

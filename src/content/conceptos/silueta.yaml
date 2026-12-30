@@ -1,0 +1,7 @@
+nombre: { es: "Silueta", en: "Silhouette" }
+tipo: definicion
+definicion:
+  es: "Compara lo cerca que está un ejemplo de su grupo y del otro más cercano; de −1 a 1."
+  en: "It compares how close an example is to its group and to the nearest other one; from −1 to 1."
+formula: "s = \\dfrac{b - a}{\\max(a, b)}"
+relacionados: [metodo-del-codo, agrupamiento]

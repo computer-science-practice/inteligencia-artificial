@@ -1,0 +1,11 @@
+nombre: { es: "c-medias difuso", en: "Fuzzy c-means" }
+tipo: metodo
+definicion:
+  es: "Da a cada ejemplo un grado de pertenencia a cada grupo; suman 1."
+  en: "It gives each example a degree of membership in each group; they add up to 1."
+formula: "u_i = \\dfrac{1/d_i^2}{\\sum_j 1/d_j^2}"
+alias: { es: ["Fuzzy c-means"], en: ["Fuzzy clustering"] }
+relacionados: [k-medias, conjunto-difuso]
+errores:
+  - es: "Repartir según la distancia en vez de según su inverso al cuadrado."
+    en: "Sharing according to the distance instead of its inverse square."

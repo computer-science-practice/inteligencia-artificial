@@ -1,0 +1,229 @@
+---
+title: 'Tema 22. Agrupamiento'
+description: 'Encontrar grupos en datos que nadie ha etiquetado: k-medias, cómo elegir el número de grupos, grupos difusos y grupos dentro de grupos.'
+sidebar:
+  label: '22. Agrupamiento'
+  order: 22
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+El museo quiere ofrecer recorridos distintos según el tipo de visitante, pero nadie sabe **qué tipos** hay. Solo tienen los datos de nueve visitas: cuántas salas vio cada persona y cuántos minutos, de media, pasó en cada una.
+
+<Grafica
+  descripcion={"Nueve visitas, de la a a la i. Tres abajo a la derecha: a (8, 2), b (9, 1) y c (10, 3). Tres arriba a la izquierda: d (2, 8), e (1, 9) y f (3, 7). Tres abajo a la izquierda: g (2, 2), h (3, 1) e i (4, 3)."}
+  x={[0, 11]}
+  y={[0, 10]}
+  puntos={[{"x": 8.0, "y": 2.0, "color": 1, "etiqueta": "a"}, {"x": 9.0, "y": 1.0, "color": 1, "etiqueta": "b"}, {"x": 10.0, "y": 3.0, "color": 1, "etiqueta": "c"}, {"x": 2.0, "y": 8.0, "color": 1, "etiqueta": "d"}, {"x": 1.0, "y": 9.0, "color": 1, "etiqueta": "e"}, {"x": 3.0, "y": 7.0, "color": 1, "etiqueta": "f"}, {"x": 2.0, "y": 2.0, "color": 1, "etiqueta": "g"}, {"x": 3.0, "y": 1.0, "color": 1, "etiqueta": "h"}, {"x": 4.0, "y": 3.0, "color": 1, "etiqueta": "i"}]}
+  ejes={["salas", "minutos por sala"]}
+/>
+
+Hasta ahora, cada ejemplo traía su respuesta: óleo o acrílico, avisar o no. Aquí no hay respuesta buena que copiar. Es aprendizaje **no supervisado**, del que hablamos en el tema 18.
+
+<Explica concepto="agrupamiento">
+
+El **agrupamiento** (*clustering*) reparte los ejemplos en **grupos**, de modo que los de un mismo grupo se parezcan entre sí y se diferencien de los demás. No hay etiquetas: el método propone los grupos, y las personas les ponen nombre, si lo tienen.
+
+</Explica>
+
+Parecerse es estar cerca, con las distancias del tema 19. Por eso aquí también hay que **normalizar** cuando las columnas tienen escalas distintas.
+
+## k-medias
+
+<Explica concepto="centroide">
+
+El **centroide** de un grupo es su punto medio: la media de cada columna. No tiene por qué ser uno de los ejemplos.
+
+</Explica>
+
+Por ejemplo, el de $a$, $b$ y $c$ es $\left( \dfrac{8 + 9 + 10}{3}, \dfrac{2 + 1 + 3}{3} \right) = (9, 2)$.
+
+
+<Explica concepto="k-medias">
+
+**k-medias** (*k-means*) busca $k$ grupos. Se eligen $k$ centros de partida y se repite:
+
+1. **repartir**: cada ejemplo va al grupo del centro más cercano;
+2. **mover**: cada centro pasa a ser el centroide de su grupo.
+
+Se acaba cuando nadie cambia de grupo.
+
+</Explica>
+
+Vamos a buscar $k = 3$ grupos empezando con los centros en $c$, $d$ y $e$, elegidos al azar. Los círculos vacíos son los centros:
+
+<Recorrido nombre="tema-22/kmedias" />
+
+El principio era malo, con dos centros juntos arriba, y aun así ha encontrado los tres grupos.
+
+
+```python
+from math import dist
+
+visitas = {"a": (8, 2), "b": (9, 1), "c": (10, 3), "d": (2, 8),
+           "e": (1, 9), "f": (3, 7), "g": (2, 2), "h": (3, 1),
+           "i": (4, 3)}
+
+def cerca(p, centros):
+    ds = [dist(p, c) for c in centros]
+    return ds.index(min(ds))
+
+def media(puntos):
+    n = len(puntos)
+    return (sum(p[0] for p in puntos) / n,
+            sum(p[1] for p in puntos) / n)
+
+centros = [visitas[n] for n in "cde"]
+antes = None
+while True:
+    reparte = [cerca(p, centros) for p in visitas.values()]
+    if reparte == antes:
+        break
+    antes = reparte
+    grupos = [[] for _ in centros]
+    for p, g in zip(visitas.values(), reparte):
+        grupos[g].append(p)
+    centros = [media(g) for g in grupos]
+
+print(reparte)
+print(centros)
+```
+
+```text
+[0, 0, 0, 2, 2, 2, 1, 1, 1]
+[(9.0, 2.0), (3.0, 2.0), (2.0, 8.0)]
+```
+
+(Si un grupo se quedara **vacío**, no tendría media. Lo normal es darle como centro algún ejemplo que esté lejos del suyo.)
+
+## ¿Han salido buenos grupos?
+
+<Explica concepto="inercia">
+
+La **inercia** es la suma de los cuadrados de las distancias de cada ejemplo al centro de su grupo. Cuanto más pequeña, más apretados están los grupos.
+
+$$
+I = \sum_{\text{ejemplos } x} d(x, \text{su centro})^2
+$$
+
+</Explica>
+
+Los tres grupos de antes tienen inercia $12$. En cada vuelta de k-medias, la inercia baja o se queda igual, y por eso siempre termina. Pero solo llega a un **mínimo local**: si empezamos en $d$, $e$ y $f$, los tres de arriba, acaba con $\lbrace d, f\rbrace $, $\lbrace e\rbrace $ y todos los demás juntos, con inercia $63$.
+
+
+Hay dos remedios: **repetir** con varios comienzos y quedarse con el de menor inercia, y **separar** los centros de partida, eligiendo con más probabilidad ejemplos que estén lejos de los ya elegidos (*k-means++*).
+
+## ¿Cuántos grupos?
+
+$k$ lo tenemos que dar nosotros. No vale elegir la inercia más baja: con un grupo por ejemplo, sería $0$.
+
+<Explica concepto="metodo-del-codo">
+
+El **método del codo** calcula la inercia con $k = 1, 2, 3, …$ y elige el punto a partir del cual **deja de bajar mucho**.
+
+</Explica>
+
+<Grafica
+  descripcion={"La mejor inercia según k: 170 con un grupo, 66 con dos, 12 con tres, 9 con cuatro y 6 con cinco. Baja muy deprisa hasta k = 3 y casi nada después."}
+  x={[0, 6]}
+  y={[0, 180]}
+  paso={[1, 20]}
+  ejes={["k", "inercia"]}
+  puntos={[{"x": 1, "y": 170, "color": 0}, {"x": 2, "y": 66, "color": 0}, {"x": 3, "y": 12, "color": 0}, {"x": 4, "y": 9, "color": 0}, {"x": 5, "y": 6, "color": 0}]}
+  segmentos={[{"desde": [1, 170], "hasta": [2, 66]}, {"desde": [2, 66], "hasta": [3, 12]}, {"desde": [3, 12], "hasta": [4, 9]}, {"desde": [4, 9], "hasta": [5, 6]}]}
+  alto={260}
+/>
+
+
+El codo está en $k = 3$. No siempre se ve tan claro, y entonces ayuda otra medida:
+
+<Explica concepto="silueta">
+
+La **silueta** de un ejemplo compara la distancia media a los de **su** grupo, $a$, con la distancia media a los del **otro** grupo más cercano, $b$:
+
+$$
+s = \dfrac{b - a}{\max(a, b)}
+$$
+
+Va de $-1$ a $1$. Cerca de $1$, está muy bien colocado; cerca de $0$, en la frontera; si es negativa, quizá debería estar en el otro grupo.
+
+</Explica>
+
+La visita $i$ está a $2{,}24$ de media de $g$ y $h$, y a $5{,}17$ de $a$, $b$ y $c$, que es el grupo más cercano: $s = \dfrac{5{,}17 - 2{,}24}{5{,}17} ≈ 0{,}57$. Con la media de todas las siluetas se comparan distintos valores de $k$: esta vez, gana la **más alta**.
+
+
+Las cuentas ayudan, pero lo que decide es si los grupos **sirven**. Con nueve recorridos distintos la inercia sería perfecta, y el museo no podría ofrecerlos.
+
+## Grupos sin frontera clara
+
+Llega otra visita: $7$ salas a $2$ minutos. Está más cerca de $(9, 2)$ que de $(3, 2)$, pero no mucho más. k-medias la mete entera en un grupo.
+
+<Explica concepto="c-medias-difuso">
+
+**c-medias difuso** (*fuzzy c-means*) da a cada ejemplo un **grado de pertenencia** a cada grupo, entre $0$ y $1$, y todos los de un ejemplo **suman $1$**. Con el valor habitual del parámetro de borrosidad, $m = 2$:
+
+$$
+u_i = \dfrac{1 / d_i^2}{\sum_j 1 / d_j^2}
+$$
+
+donde $d_i$ es la distancia al centro $i$. Cada centro nuevo es la media de **todos** los ejemplos, con peso $u^2$. Se repite hasta que apenas cambia nada.
+
+</Explica>
+
+Los cuadrados de las distancias de la visita nueva a los tres centros son $4$, $61$ y $16$:
+
+| centro | $d^2$ | $1 / d^2$ | pertenencia |
+|---|---|---|---|
+| $(9, 2)$ | $4$ | $0{,}250$ | $0{,}76$ |
+| $(2, 8)$ | $61$ | $0{,}016$ | $0{,}05$ |
+| $(3, 2)$ | $16$ | $0{,}063$ | $0{,}19$ |
+
+
+Son grados como los del tema 16, con una diferencia: allí una temperatura podía ser $0{,}8$ "templada" y $0{,}6$ "alta" a la vez; aquí la suma tiene que ser $1$. Con $m$ cerca de $1$ se parece a k-medias; con $m$ grande, todos pertenecen un poco a todo.
+
+## Grupos dentro de grupos
+
+Otra pregunta: entre quienes llegan por la mañana, ¿quiénes venían juntos? Se han apuntado los minutos de llegada después de las diez: $1$, $2$, $5$, $9$ y $11$.
+
+<Explica concepto="agrupamiento-jerarquico">
+
+El **agrupamiento jerárquico** empieza con un grupo por ejemplo y va **uniendo los dos más cercanos** hasta que queda uno solo. El dibujo de las uniones es un **dendrograma**. La distancia entre dos grupos se puede medir de varias maneras:
+
+- **enlace simple**: la de sus dos ejemplos **más cercanos**;
+- **enlace completo**: la de sus dos ejemplos **más lejanos**;
+- **enlace medio**: la media de todas.
+
+</Explica>
+
+Con enlace simple: primero se unen $1$ y $2$ (distancia $1$); después, $9$ y $11$ (distancia $2$); el $5$ se une a $\lbrace 1, 2\rbrace $ (distancia $3$), y por último, todo (de $5$ a $9$, distancia $4$).
+
+<Diagrama nombre="tema-22/dendrograma" />
+
+
+No hace falta decidir $k$ antes. Se **corta** el dendrograma a la altura que interese: si solo se aceptan uniones de hasta $2{,}5$ minutos, quedan tres grupos, $\lbrace 1, 2\rbrace $, $\lbrace 5\rbrace $ y $\lbrace 9, 11\rbrace $. A cambio, hay que comparar todas las parejas, y con muchos ejemplos es lento.
+
+## Cuando los grupos no son redondos
+
+k-medias supone grupos **redondeados** y de tamaño parecido. Un anillo alrededor de otro grupo, o dos medias lunas, los parte mal. Un ejemplo muy raro también tira del centro hacia él.
+
+<Explica concepto="agrupamiento-por-densidad">
+
+El **agrupamiento por densidad** (el más conocido es DBSCAN) forma los grupos donde los ejemplos están **apretados**, y sigue mientras haya vecinos cerca. Los grupos pueden tener cualquier forma, no se da $k$, y los ejemplos aislados se quedan fuera, como **ruido**. Hay que decir, en cambio, cuánto es "cerca" y cuántos vecinos hacen falta.
+
+</Explica>
+
+## Los recorridos del museo
+
+Con los tres grupos en la mano, Vera les ha puesto nombre: visitas **rápidas** (muchas salas y poco tiempo), **tranquilas** (pocas salas y mucho tiempo) y **de paso** (poco de todo). Ahora Tilo puede proponer tres recorridos. Para una visita nueva basta mirar qué centro tiene más cerca, y si las pertenencias están repartidas, preguntar.
+
+El nombre lo ha puesto una persona. El programa solo ha dicho qué puntos están juntos, y habría dado tres grupos aunque no los hubiera: con $k = 3$, k-medias **siempre** encuentra tres.
+
+## Para practicar
+
+- Sigue a mano k-medias con $k = 2$, empezando en $a$ y $e$. ¿Con quién se van las visitas de paso?
+- Añade al programa la inercia de cada vuelta y comprueba que nunca sube.
+- Haz el dendrograma de las llegadas con enlace completo. ¿Cambia el orden de las uniones?
+- Multiplica por $60$ los minutos por sala, para tenerlos en segundos. ¿Salen los mismos grupos?

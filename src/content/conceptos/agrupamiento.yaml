@@ -1,0 +1,10 @@
+nombre: { es: "Agrupamiento", en: "Clustering" }
+tipo: definicion
+definicion:
+  es: "Repartir ejemplos sin etiqueta en grupos de ejemplos parecidos."
+  en: "Sharing unlabelled examples out into groups of similar ones."
+alias: { es: ["Clustering"], en: ["Cluster analysis"] }
+relacionados: [tipos-de-aprendizaje, distancias, k-medias]
+errores:
+  - es: "Creer que los grupos salen ya con nombre."
+    en: "Believing that the groups come with names."

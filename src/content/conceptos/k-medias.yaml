@@ -1,0 +1,10 @@
+nombre: { es: "k-medias", en: "k-means" }
+tipo: metodo
+definicion:
+  es: "Reparte cada ejemplo al centro más cercano y mueve cada centro a la media de su grupo, hasta que nadie cambia."
+  en: "It sends each example to the nearest centre and moves each centre to the mean of its group, until nobody changes."
+alias: { es: ["k-means"], en: ["k-means clustering"] }
+relacionados: [centroide, inercia, metodo-del-codo]
+errores:
+  - es: "Mover los centros mientras se reparte, en vez de al acabar."
+    en: "Moving the centres while sharing out, instead of at the end."

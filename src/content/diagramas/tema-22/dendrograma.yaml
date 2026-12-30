@@ -1,0 +1,25 @@
+tipo: arbol
+forma: caja
+raiz:
+  n: '4'
+  h:
+  - n: '2'
+    h:
+    - n: '9'
+      marca: true
+    - n: '11'
+      marca: true
+  - n: '3'
+    h:
+    - n: '5'
+      marca: true
+    - n: '1'
+      h:
+      - n: '1'
+        marca: true
+      - n: '2'
+        marca: true
+descripcion: 'Dendrograma de las llegadas con enlace simple. En cada unión, su distancia: 1 y 2 se unen
+  a distancia 1; con ellos, el 5, a distancia 3; 9 y 11, a distancia 2, y los dos grupos, a distancia
+  4|Dendrogram of the arrivals with single linkage. At each merge, its distance: 1 and 2 merge at distance
+  1; the 5 joins them at distance 3; 9 and 11, at distance 2, and the two groups, at distance 4'
