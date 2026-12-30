@@ -1,0 +1,9 @@
+nombre: { es: "Árbol de juego", en: "Game tree" }
+tipo: definicion
+definicion:
+  es: "Árbol con la posición actual en la raíz y, como hijos de cada nodo, las posiciones a las que lleva cada jugada. Los niveles alternan entre MAX y MIN."
+  en: "Tree with the current position at the root and, as children of each node, the positions each move leads to. Levels alternate between MAX and MIN."
+relacionados: [funcion-de-utilidad, minimax, espacio-de-estados]
+errores:
+  - es: "Confundir los niveles: los hijos de un nodo MAX son nodos MIN."
+    en: "Mixing up the levels: the children of a MAX node are MIN nodes."

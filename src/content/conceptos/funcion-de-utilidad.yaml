@@ -1,0 +1,12 @@
+nombre: { es: "Utilidad", en: "Utility" }
+tipo: definicion
+definicion:
+  es: "Valor de un final de partida para MAX: alto si le conviene, bajo si no."
+  en: "Value of the end of a game for MAX: high if it suits it, low if not."
+ejemplo:
+  es: "+1 si gana, 0 si empata y −1 si pierde."
+  en: "+1 for a win, 0 for a draw and −1 for a loss."
+relacionados: [minimax, evaluacion-de-posiciones, juego-de-suma-cero]
+errores:
+  - es: "Cambiar el signo cuando juega MIN: la utilidad es siempre para MAX."
+    en: "Changing the sign when MIN plays: utility is always for MAX."

@@ -1,0 +1,9 @@
+nombre: { es: "Función de evaluación de un juego", en: "Evaluation function of a game" }
+tipo: definicion
+definicion:
+  es: "Estimación de lo buena que es una posición para MAX cuando no se puede llegar al final. Se usa en las hojas al cortar el árbol."
+  en: "Estimate of how good a position is for MAX when the end cannot be reached. It is used at the leaves when the tree is cut."
+ejemplo:
+  es: "En ajedrez, el valor de las piezas propias menos el de las contrarias."
+  en: "In chess, the value of your own pieces minus that of the opponent's."
+relacionados: [funcion-de-utilidad, heuristica, efecto-horizonte, minimax]

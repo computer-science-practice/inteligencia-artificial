@@ -1,0 +1,172 @@
+---
+title: 'Tema 7. Juegos: minimax'
+description: 'Cómo decide una máquina en un juego de dos: el árbol de juego, minimax y qué hacer cuando el árbol no cabe.'
+sidebar:
+  label: '7. Juegos: minimax'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+En la sala infantil del museo hay un juego. Sobre la mesa se ponen fichas; dos jugadores se turnan, cada uno retira **una o dos**, y gana quien retira la última. Hoy hay $4$ fichas, y Vera, una visitante, reta a Tilo. Empieza Tilo. ¿Cuántas retira?
+
+Hasta ahora, Tilo buscaba solo: el museo no se movía para molestarlo. Aquí hay alguien enfrente que también piensa, y que quiere justo lo contrario.
+
+## Un contrincante enfrente
+
+<Explica concepto="juego-de-suma-cero">
+
+Estudiamos juegos de **dos jugadores** que se **turnan**, con **información perfecta** (los dos lo ven todo), sin azar y de **suma cero**: lo que gana uno lo pierde el otro.
+
+**Ejemplos.** El ajedrez, las damas y el tres en raya. No lo es el parchís, que tiene dados, ni el mus, que tiene cartas ocultas.
+
+</Explica>
+
+Llamamos **MAX** al jugador que decide por nosotros, aquí Tilo, y **MIN** al contrario.
+
+<Explica concepto="arbol-de-juego">
+
+El **árbol de juego** tiene en la raíz la posición actual. Los hijos de cada nodo son las posiciones que salen con cada jugada posible, y los turnos se alternan por niveles: MAX, MIN, MAX…
+
+Las hojas son los finales de partida.
+
+</Explica>
+
+<Explica concepto="funcion-de-utilidad">
+
+La **utilidad** dice cuánto vale un final **para MAX**: por ejemplo, $+1$ si gana, $-1$ si pierde y $0$ si empatan. Un número alto es bueno para MAX y malo para MIN.
+
+</Explica>
+
+Este es el árbol del juego de Tilo. Cada nodo dice cuántas fichas quedan; cada rama, cuántas se retiran, y las hojas, quién ha ganado. El triángulo hacia arriba es MAX, y hacia abajo, MIN:
+
+<Diagrama nombre="tema-7/fichas" />
+
+## Minimax
+
+¿Qué vale una posición que no es un final? Depende de quién juegue. Si juega MAX, elegirá lo mejor para él. Si juega MIN, lo peor para MAX.
+
+<Explica concepto="minimax">
+
+El algoritmo **minimax** calcula el valor de cada nodo desde las hojas hacia arriba:
+
+- en una hoja, su utilidad;
+- en un nodo MAX, el **mayor** de los valores de sus hijos;
+- en un nodo MIN, el **menor**.
+
+La mejor jugada es la que lleva al hijo con el valor de la raíz. Supone que el contrario juega **perfectamente**.
+
+</Explica>
+
+<Recorrido nombre="tema-7/valores" />
+
+La raíz vale $6$: MAX tiene que ir a `D`. En `C` está el $13$, el número más alto de todos, pero no lo conseguiría nunca: MIN elegiría el $4$. Ir a `C` "por si acaso" es jugar mal.
+
+
+¿Y si MIN se equivoca? Entonces MAX consigue $6$ **o más**. Minimax asegura un mínimo contra cualquiera.
+
+## Tilo contra Vera
+
+Con las fichas, los valores salen así:
+
+<Diagrama nombre="tema-7/valores-fichas" />
+
+Tilo retira **una** ficha y deja $3$. Haga lo que haga Vera, quedan una o dos, y Tilo se las lleva. Si hubiera retirado dos, Vera se habría llevado las otras dos.
+
+
+Con más fichas se ve una regla: quien deja a su rival un **múltiplo de tres** gana siempre. Minimax no la conoce, pero acaba jugando como si la supiera.
+
+
+## Un juego de verdad
+
+Este programa juega al **tres en raya**. `X` es MAX y `O` es MIN. El tablero son nueve caracteres, por filas, con un espacio en cada casilla libre:
+
+```python
+from functools import cache
+
+lineas = [(0, 1, 2), (3, 4, 5), (6, 7, 8), (0, 3, 6),
+          (1, 4, 7), (2, 5, 8), (0, 4, 8), (2, 4, 6)]
+
+def gana(tablero, j):
+    return any(all(tablero[i] == j for i in l) for l in lineas)
+
+def jugadas(tablero):
+    return [i for i in range(9) if tablero[i] == " "]
+
+def turno(tablero):
+    return "X" if tablero.count(" ") % 2 == 1 else "O"
+
+def hijos(tablero):
+    j = turno(tablero)
+    return [tablero[:i] + j + tablero[i + 1:]
+            for i in jugadas(tablero)]
+
+@cache
+def minimax(tablero):
+    if gana(tablero, "X"):
+        return 1
+    if gana(tablero, "O"):
+        return -1
+    if not jugadas(tablero):
+        return 0
+    valores = [minimax(t) for t in hijos(tablero)]
+    return max(valores) if turno(tablero) == "X" else min(valores)
+
+print(minimax(" " * 9))
+print([minimax(t) for t in hijos("X   O    ")])
+print([minimax(t) for t in hijos("X  O     ")])
+```
+
+```text
+0
+[0, 0, 0, 0, 0, 0, 0]
+[1, 1, 1, 0, 0, 0, 0]
+```
+
+- El tablero vacío vale $0$: si los dos juegan bien, el tres en raya siempre acaba en empate.
+- Si `X` empieza en una esquina y `O` responde en el centro, todas las jugadas de `X` llevan al empate.
+- Si `O` responde en el lado de abajo de esa esquina, varias jugadas de `X` valen $1$: gana seguro.
+
+El decorador `@cache` guarda los valores ya calculados. Sin él habría que recorrer las $255168$ partidas posibles; con él basta con mirar las posiciones distintas, que son $5478$.
+
+## Cuando el árbol no cabe
+
+En el tres en raya se llega hasta el final. En el ajedrez hay unas $35$ jugadas por turno, y una partida dura unos $80$ turnos: ningún ordenador puede llegar a las hojas.
+
+<Explica concepto="evaluacion-de-posiciones">
+
+Si no se puede llegar al final, se corta a una **profundidad** fija y se pone en esas hojas el valor de una **función de evaluación**: una estimación de lo buena que es la posición para MAX. Es la heurística de los juegos.
+
+**Ejemplo.** En el ajedrez, sumar el valor de las piezas propias y restar el de las contrarias: peón $1$, caballo y alfil $3$, torre $5$, dama $9$.
+
+</Explica>
+
+En el tres en raya se suele usar esta: líneas que aún puede hacer `X` menos líneas que aún puede hacer `O`. En este tablero, a `X` le quedan cuatro abiertas y a `O`, cinco:
+
+<Diagrama nombre="tema-7/abiertas" />
+
+
+<Explica concepto="efecto-horizonte">
+
+El **efecto horizonte** aparece al cortar: justo detrás de la última jugada que se mira puede haber algo decisivo que el programa no ve. A veces hasta juega para **retrasarlo** más allá de lo que mira, y cree que lo ha evitado.
+
+</Explica>
+
+Para evitarlo, se siguen mirando un poco más las posiciones **movidas**, como las que tienen una captura pendiente, hasta que se calman.
+
+¿Cuánto cuesta minimax? Con $b$ jugadas por turno y profundidad $m$, mira del orden de $b^m$ nodos. Lo recorre en profundidad, así que la memoria es poca: del orden de $b · m$. El problema es el tiempo.
+
+## La partida
+
+Tilo retira una ficha. Vera duda, retira dos, y Tilo se lleva la última. "Otra vez", dice Vera, "pero empiezo yo". Con $4$ fichas y empezando ella, si juega bien gana Vera, y Tilo no puede hacer nada: minimax no hace milagros, solo juega lo mejor posible.
+
+Con las fichas, el árbol es pequeño. En el tema 8 vemos cómo mirar mucho menos árbol y llegar a la **misma** jugada, y qué hacer si además hay dados.
+
+## Para practicar
+
+- Dibuja el árbol del juego de las fichas con $5$ y calcula sus valores. ¿Cuántas hay que retirar?
+- ¿Qué cambia si **pierde** quien retira la última?
+- En el árbol de los valores, ¿qué número habría que cambiar en `C` para que MAX fuera allí?
+- Inventa una función de evaluación para las damas.

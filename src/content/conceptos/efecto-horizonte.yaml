@@ -1,0 +1,9 @@
+nombre: { es: "Efecto horizonte", en: "Horizon effect" }
+tipo: definicion
+definicion:
+  es: "Error que aparece al cortar el árbol: algo decisivo queda justo detrás de la última jugada que se mira."
+  en: "Error that appears when the tree is cut: something decisive lies just beyond the last move looked at."
+ejemplo:
+  es: "Creer que se gana una torre sin ver que en la jugada siguiente se pierde la dama."
+  en: "Thinking you win a rook without seeing that you lose the queen on the next move."
+relacionados: [evaluacion-de-posiciones, minimax]

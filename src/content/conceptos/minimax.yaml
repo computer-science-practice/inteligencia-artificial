@@ -1,0 +1,9 @@
+nombre: { es: "Minimax", en: "Minimax" }
+tipo: metodo
+definicion:
+  es: "Calcula el valor de cada posición desde las hojas: el mayor de los hijos si juega MAX y el menor si juega MIN. Supone que el contrario juega perfectamente."
+  en: "It computes the value of each position from the leaves: the highest of the children if MAX plays and the lowest if MIN plays. It assumes that the opponent plays perfectly."
+relacionados: [arbol-de-juego, funcion-de-utilidad, evaluacion-de-posiciones]
+errores:
+  - es: "Ir hacia la hoja más alta del árbol: el contrario no dejará llegar a ella."
+    en: "Going towards the highest leaf in the tree: the opponent will not let you reach it."

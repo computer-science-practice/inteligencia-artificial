@@ -1,0 +1,49 @@
+tipo: arbol
+raiz:
+  n: '4'
+  t: max
+  h:
+  - n: '3'
+    t: min
+    h:
+    - n: '2'
+      t: max
+      h:
+      - n: '1'
+        t: min
+        h:
+        - n: '0'
+          v: -1
+          e: −1
+        e: −1
+      - n: '0'
+        v: 1
+        e: −2
+      e: −1
+    - n: '1'
+      t: max
+      h:
+      - n: '0'
+        v: 1
+        e: −1
+      e: −2
+    e: −1
+  - n: '2'
+    t: min
+    h:
+    - n: '1'
+      t: max
+      h:
+      - n: '0'
+        v: 1
+        e: −1
+      e: −1
+    - n: '0'
+      v: -1
+      e: −2
+    e: −2
+niveles:
+- MAX
+- MIN
+- MAX
+- MIN

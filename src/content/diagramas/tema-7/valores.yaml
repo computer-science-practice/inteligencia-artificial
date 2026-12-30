@@ -1,0 +1,153 @@
+tipo: recorrido
+descripcion: Minimax en un árbol de dos niveles|Minimax on a two-level tree
+columnas:
+- Nodo|Node
+- Juega|Player
+- Valor|Value
+pasos:
+- figura:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 5
+        - v: 9
+        - v: 11
+        n: B
+        v: 5
+        marca: true
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+        - v: 7
+        n: C
+      - t: min
+        h:
+        - v: 12
+        - v: 6
+        - v: 10
+        n: D
+      n: A
+    niveles:
+    - MAX
+    - MIN
+  fila:
+  - B
+  - MIN
+  - 5
+  texto: 'En `B` juega MIN: se queda con el menor de $5$, $9$, $11$.|At `B` it is MIN''s turn: it keeps
+    the lowest of $5$, $9$, $11$.'
+- figura:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 5
+        - v: 9
+        - v: 11
+        n: B
+        v: 5
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+        - v: 7
+        n: C
+        v: 4
+        marca: true
+      - t: min
+        h:
+        - v: 12
+        - v: 6
+        - v: 10
+        n: D
+      n: A
+    niveles:
+    - MAX
+    - MIN
+  fila:
+  - C
+  - MIN
+  - 4
+  texto: 'En `C` juega MIN: se queda con el menor de $4$, $13$, $7$.|At `C` it is MIN''s turn: it keeps
+    the lowest of $4$, $13$, $7$.'
+- figura:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 5
+        - v: 9
+        - v: 11
+        n: B
+        v: 5
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+        - v: 7
+        n: C
+        v: 4
+      - t: min
+        h:
+        - v: 12
+        - v: 6
+        - v: 10
+        n: D
+        v: 6
+        marca: true
+      n: A
+    niveles:
+    - MAX
+    - MIN
+  fila:
+  - D
+  - MIN
+  - 6
+  texto: 'En `D` juega MIN: se queda con el menor de $12$, $6$, $10$.|At `D` it is MIN''s turn: it keeps
+    the lowest of $12$, $6$, $10$.'
+- figura:
+    tipo: arbol
+    raiz:
+      t: max
+      h:
+      - t: min
+        h:
+        - v: 5
+        - v: 9
+        - v: 11
+        n: B
+        v: 5
+      - t: min
+        h:
+        - v: 4
+        - v: 13
+        - v: 7
+        n: C
+        v: 4
+      - t: min
+        h:
+        - v: 12
+        - v: 6
+        - v: 10
+        n: D
+        v: 6
+      n: A
+      v: 6
+      marca: true
+    niveles:
+    - MAX
+    - MIN
+  fila:
+  - A
+  - MAX
+  - 6
+  texto: 'En `A` juega MAX: se queda con el mayor de $5$, $4$, $6$.|At `A` it is MAX''s turn: it keeps
+    the highest of $5$, $4$, $6$.'

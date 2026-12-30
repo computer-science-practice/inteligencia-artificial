@@ -1,0 +1,10 @@
+nombre: { es: "Juego de suma cero", en: "Zero-sum game" }
+tipo: definicion
+definicion:
+  es: "Juego en el que lo que gana un jugador lo pierde el otro."
+  en: "Game in which what one player wins the other loses."
+ejemplo:
+  es: "El ajedrez: si uno gana, el otro pierde; si empatan, los dos se quedan igual."
+  en: "Chess: if one wins, the other loses; if they draw, both are level."
+alias: { es: ["información perfecta", "MAX y MIN"], en: ["perfect information", "MAX and MIN"] }
+relacionados: [arbol-de-juego, funcion-de-utilidad, minimax]

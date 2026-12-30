@@ -1,0 +1,6 @@
+tipo: tablero
+filas:
+- X..
+- .O.
+- '...'
+ejes: true

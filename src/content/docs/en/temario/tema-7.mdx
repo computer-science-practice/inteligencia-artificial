@@ -1,0 +1,168 @@
+---
+title: 'Topic 7. Games: minimax'
+description: 'How a machine decides in a two-player game: the game tree, minimax and what to do when the tree does not fit.'
+sidebar:
+  label: '7. Games: minimax'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+There is a game in the children's room of the museum. Some counters are placed on the table; two players take turns, each one removes **one or two**, and whoever removes the last one wins. Today there are $4$ counters, and Vera, a visitor, challenges Tilo. Tilo goes first. How many does it remove?
+
+Until now, Tilo searched alone: the museum did not move to get in its way. Here there is someone opposite who also thinks, and who wants exactly the contrary.
+
+## An opponent across the table
+
+<Explica concepto="juego-de-suma-cero">
+
+We study games for **two players** who take **turns**, with **perfect information** (both see everything), without chance and **zero-sum**: what one wins, the other loses.
+
+**Examples.** Chess, draughts and noughts and crosses. Ludo is not one, as it has dice, nor is poker, which has hidden cards.
+
+</Explica>
+
+We call the player who decides for us **MAX**, here Tilo, and the opponent **MIN**.
+
+<Explica concepto="arbol-de-juego">
+
+The **game tree** has the current position at its root. The children of each node are the positions obtained with each possible move, and turns alternate by levels: MAX, MIN, MAX…
+
+The leaves are the ends of the game.
+
+</Explica>
+
+<Explica concepto="funcion-de-utilidad">
+
+The **utility** says how much an ending is worth **to MAX**: for example, $+1$ for a win, $-1$ for a loss and $0$ for a draw. A high number is good for MAX and bad for MIN.
+
+</Explica>
+
+This is the tree of Tilo's game. Each node says how many counters are left; each branch, how many are removed, and the leaves, who has won. The triangle pointing up is MAX, and pointing down, MIN:
+
+<Diagrama nombre="tema-7/fichas" />
+
+## Minimax
+
+What is a position worth if it is not an ending? It depends on whose turn it is. If MAX plays, it will choose the best for itself. If MIN plays, the worst for MAX.
+
+<Explica concepto="minimax">
+
+The **minimax** algorithm computes the value of each node from the leaves upwards:
+
+- at a leaf, its utility;
+- at a MAX node, the **highest** of its children's values;
+- at a MIN node, the **lowest**.
+
+The best move is the one that leads to the child with the value of the root. It assumes that the opponent plays **perfectly**.
+
+</Explica>
+
+<Recorrido nombre="tema-7/valores" />
+
+The root is worth $6$: MAX has to go to `D`. The $13$, the highest number of all, is in `C`, but MAX would never get it: MIN would choose the $4$. Going to `C` "just in case" is bad play.
+
+And if MIN makes a mistake? Then MAX gets $6$ **or more**. Minimax guarantees a minimum against anyone.
+
+## Tilo against Vera
+
+With the counters, the values come out like this:
+
+<Diagrama nombre="tema-7/valores-fichas" />
+
+Tilo removes **one** counter and leaves $3$. Whatever Vera does, one or two are left, and Tilo takes them. Had it removed two, Vera would have taken the other two.
+
+With more counters a rule can be seen: whoever leaves the rival a **multiple of three** always wins. Minimax does not know it, but it ends up playing as if it did.
+
+## A real game
+
+This program plays **noughts and crosses**. `X` is MAX and `O` is MIN. The board is nine characters, by rows, with a space in each free square:
+
+```python
+from functools import cache
+
+lines = [(0, 1, 2), (3, 4, 5), (6, 7, 8), (0, 3, 6),
+          (1, 4, 7), (2, 5, 8), (0, 4, 8), (2, 4, 6)]
+
+def wins(board, j):
+    return any(all(board[i] == j for i in l) for l in lines)
+
+def moves(board):
+    return [i for i in range(9) if board[i] == " "]
+
+def turn(board):
+    return "X" if board.count(" ") % 2 == 1 else "O"
+
+def children(board):
+    j = turn(board)
+    return [board[:i] + j + board[i + 1:]
+            for i in moves(board)]
+
+@cache
+def minimax(board):
+    if wins(board, "X"):
+        return 1
+    if wins(board, "O"):
+        return -1
+    if not moves(board):
+        return 0
+    values = [minimax(t) for t in children(board)]
+    return max(values) if turn(board) == "X" else min(values)
+
+print(minimax(" " * 9))
+print([minimax(t) for t in children("X   O    ")])
+print([minimax(t) for t in children("X  O     ")])
+```
+
+```text
+0
+[0, 0, 0, 0, 0, 0, 0]
+[1, 1, 1, 0, 0, 0, 0]
+```
+
+- The empty board is worth $0$: if both play well, noughts and crosses always ends in a draw.
+- If `X` starts in a corner and `O` replies in the centre, all of `X`'s moves lead to a draw.
+- If `O` replies on the side below that corner, several of `X`'s moves are worth $1$: a sure win.
+
+The decorator `@cache` stores the values already computed. Without it, all $255168$ possible games would have to be gone through; with it, looking at the different positions is enough, and there are $5478$.
+
+## When the tree does not fit
+
+In noughts and crosses the end is reached. In chess there are about $35$ moves per turn, and a game lasts about $80$ turns: no computer can reach the leaves.
+
+<Explica concepto="evaluacion-de-posiciones">
+
+If the end cannot be reached, the search is cut at a fixed **depth** and those leaves are given the value of an **evaluation function**: an estimate of how good the position is for MAX. It is the heuristic of games.
+
+**Example.** In chess, adding up the value of your own pieces and subtracting that of the opponent's: pawn $1$, knight and bishop $3$, rook $5$, queen $9$.
+
+</Explica>
+
+In noughts and crosses this one is often used: lines `X` can still make minus lines `O` can still make. On this board, `X` still has four open and `O`, five:
+
+<Diagrama nombre="tema-7/abiertas" />
+
+<Explica concepto="efecto-horizonte">
+
+The **horizon effect** appears when cutting: just beyond the last move looked at there may be something decisive that the program does not see. Sometimes it even plays to **delay** it beyond what it looks at, and thinks it has avoided it.
+
+</Explica>
+
+To avoid it, **lively** positions, such as those with a pending capture, are looked at a little further, until they calm down.
+
+How much does minimax cost? With $b$ moves per turn and depth $m$, it looks at on the order of $b^m$ nodes. It goes through them depth-first, so little memory is needed: on the order of $b · m$. The problem is time.
+
+## The game
+
+Tilo removes one counter. Vera hesitates, removes two, and Tilo takes the last one. "Again," says Vera, "but I go first". With $4$ counters and her starting, if she plays well Vera wins, and there is nothing Tilo can do: minimax does not work miracles, it just plays as well as possible.
+
+With the counters, the tree is small. In topic 8 we see how to look at much less of the tree and reach the **same** move, and what to do if there are dice as well.
+
+## To practise
+
+- Draw the tree of the counters game with $5$ and compute its values. How many have to be removed?
+- What changes if whoever removes the last one **loses**?
+- In the tree of values, which number would have to be changed in `C` for MAX to go there?
+- Make up an evaluation function for draughts.
