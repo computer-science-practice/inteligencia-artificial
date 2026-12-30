@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entrenar-un-modelo-de-lenguaje
+enunciado:
+  es: ¿Qué hace el modelo en el **preentrenamiento**?
+  en: What does the model do in **pre-training**?
+opciones:
+- texto:
+    es: Contestar preguntas que corrige una persona
+    en: Answer questions marked by a person
+  porque:
+    es: Eso viene después.
+    en: That comes later.
+- texto:
+    es: Adivinar el token siguiente en muchísimo texto
+    en: Guess the next token in a huge amount of text
+  correcta: true
+  porque:
+    es: La respuesta es el propio texto.
+    en: The answer is the text itself.
+- texto:
+    es: Aprenderse las reglas de la gramática
+    en: Learn the rules of grammar
+  porque:
+    es: Nadie se las da escritas.
+    en: Nobody gives them to it in writing.
+- texto:
+    es: Buscar en internet lo que no sabe
+    en: Search the internet for what it does not know
+  porque:
+    es: No busca.
+    en: It does not search.
+explicacion:
+  es: Nadie tiene que etiquetar nada ([[entrenar-un-modelo-de-lenguaje|entrenar]]).
+  en: Nobody has to label anything ([[entrenar-un-modelo-de-lenguaje|training]]).

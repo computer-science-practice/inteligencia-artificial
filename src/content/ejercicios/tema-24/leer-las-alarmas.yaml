@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- alucinacion
+enunciado:
+  es: ¿Qué respuesta de un asistente sin búsqueda hay que comprobar **primero**?
+  en: Which answer from an assistant without search needs to be checked **first**?
+opciones:
+- texto:
+    es: '"Aquí tienes tres ideas de nombre para tu cafetería"'
+    en: '"Here are three ideas for the name of your café"'
+  porque:
+    es: No son datos.
+    en: They are not facts.
+- texto:
+    es: '"El agua hierve a unos $100$ grados al nivel del mar"'
+    en: '"Water boils at about $100$ degrees at sea level"'
+  porque:
+    es: Es muy conocido.
+    en: It is very well known.
+- texto:
+    es: '"La sentencia 412/2019 dice, en su página 7, que esto es legal"'
+    en: '"Judgment 412/2019 says, on page 7, that this is legal"'
+  correcta: true
+  porque:
+    es: Es muy concreta, importante y sin enlace.
+    en: It is very specific, important and has no link.
+- texto:
+    es: '"Ese dato no lo sé; míralo en la web oficial"'
+    en: '"I do not know that; look at the official website"'
+  porque:
+    es: Ya avisa.
+    en: It already warns you.
+pistas:
+- es: Busca lo más concreto y lo que más daño haría si fuera falso.
+  en: Look for the most specific thing and what would do most harm if false.
+explicacion:
+  es: Los detalles exactos dan confianza, y son fáciles de inventar ([[alucinacion|alucinación]]).
+  en: Exact details inspire confidence, and are easy to make up ([[alucinacion|hallucination]]).

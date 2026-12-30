@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- difusion
+- ia-generativa
+enunciado:
+  es: En una red antagónica, la que detecta falsificaciones acierta ya solo el $50 \%$ de las veces, con
+    la mitad de las imágenes falsas. ¿Qué significa?
+  en: In an adversarial network, the one that detects fakes is now right only $50 \%$ of the time, with
+    half of the images being fake. What does it mean?
+opciones:
+- texto:
+    es: 'Que las distingue bastante bien: acierta la mitad'
+    en: 'That it tells them apart quite well: it gets half right'
+  porque:
+    es: Al azar se acierta la mitad.
+    en: Half are right by chance.
+- texto:
+    es: Que las dos redes se han entrenado mal
+    en: That both networks have been trained wrongly
+  porque:
+    es: Es justo lo que se buscaba.
+    en: It is exactly what was wanted.
+- texto:
+    es: 'Que no las distingue: la otra red ya crea imágenes muy buenas'
+    en: 'That it cannot tell them apart: the other network now creates very good images'
+  correcta: true
+  porque:
+    es: Es como tirar una moneda.
+    en: It is like tossing a coin.
+- texto:
+    es: Que las falsas son malas, porque se detecta la mitad
+    en: That the fakes are bad, because half are detected
+  porque:
+    es: Si fueran malas se detectarían casi todas.
+    en: If they were bad almost all would be detected.
+pistas:
+- es: ¿Cuánto acertaría alguien que contesta al azar?
+  en: How often would somebody answering at random be right?
+explicacion:
+  es: Las dos mejoran compitiendo hasta que ya no se notan las falsas ([[difusion|difusión]]).
+  en: Both improve by competing until the fakes can no longer be told apart ([[difusion|diffusion]]).

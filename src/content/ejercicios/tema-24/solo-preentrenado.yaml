@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrenar-un-modelo-de-lenguaje
+enunciado:
+  es: 'A un modelo que **solo** se ha preentrenado se le escribe: "¿Cómo se hace una tortilla?". Responde:
+    "¿Cómo se hace un flan? ¿Cómo se hace el pan?". ¿Por qué?'
+  en: 'A model that has **only** been pre-trained is asked: "How do you make an omelette?". It answers:
+    "How do you make a flan? How do you make bread?". Why?'
+opciones:
+- texto:
+    es: No sabe nada de cocina
+    en: It knows nothing about cooking
+  porque:
+    es: Puede saber mucho.
+    en: It may know a lot.
+- texto:
+    es: Continúa el texto como una lista de preguntas
+    en: It continues the text as a list of questions
+  correcta: true
+  porque:
+    es: 'Es lo que ha aprendido a hacer: seguir.'
+    en: 'It is what it has learnt to do: carry on.'
+- texto:
+    es: Tiene la temperatura demasiado baja
+    en: Its temperature is too low
+  porque:
+    es: No es cuestión de azar.
+    en: It is not a matter of chance.
+- texto:
+    es: La pregunta no cabe en la ventana
+    en: The question does not fit in the window
+  porque:
+    es: Es muy corta.
+    en: It is very short.
+pistas:
+- es: ¿Para qué se entrena en esa fase?
+  en: What is it trained for in that stage?
+explicacion:
+  es: Las fases siguientes le enseñan a contestar ([[entrenar-un-modelo-de-lenguaje|entrenar]]).
+  en: The following stages teach it to answer ([[entrenar-un-modelo-de-lenguaje|training]]).

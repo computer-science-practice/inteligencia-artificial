@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- atencion
+enunciado:
+  es: La pregunta de un token es $q = (1; 2)$. Las claves de otros dos son $(3; 0)$ y $(1; 1)$. ¿Qué nota
+    tiene cada uno? ¿Y qué peso, después de softmax?
+  en: The query of a token is $q = (1; 2)$. The keys of two others are $(3; 0)$ and $(1; 1)$. What is
+    the score of each? And the weight, after softmax?
+casillas:
+- nombre:
+    es: nota 1
+    en: score 1
+  respuesta: 3
+- nombre:
+    es: nota 2
+    en: score 2
+  respuesta: 3
+- nombre:
+    es: peso 1
+    en: weight 1
+  respuesta: 0.5
+pistas:
+- es: La nota es la suma de los productos, componente a componente.
+  en: The score is the sum of the products, component by component.
+explicacion:
+  es: '$1 · 3 + 2 · 0 = 3$ y $1 · 1 + 2 · 1 = 3$: empatan, y cada uno pesa la mitad ([[atencion|atención]]).'
+  en: '$1 · 3 + 2 · 0 = 3$ and $1 · 1 + 2 · 1 = 3$: they tie, and each weighs half ([[atencion|attention]]).'

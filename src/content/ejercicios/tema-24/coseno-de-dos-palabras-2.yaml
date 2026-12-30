@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- vector-de-una-palabra
+enunciado:
+  es: Dos palabras tienen los vectores $(6; 8)$ y $(3; 4)$. ¿Cuánto vale su coseno? Usa dos decimales
+    si hace falta.
+  en: Two words have the vectors $(6; 8)$ and $(3; 4)$. What is their cosine? Use two decimals if needed.
+casillas:
+- respuesta: 1
+explicacion:
+  es: El producto es $50$ y las longitudes, $10$ y $5$ ([[vector-de-una-palabra|vector de una palabra]]).
+  en: The product is $50$ and the lengths, $10$ and $5$ ([[vector-de-una-palabra|word vector]]).

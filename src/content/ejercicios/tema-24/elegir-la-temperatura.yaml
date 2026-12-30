@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- temperatura
+enunciado:
+  es: Se quiere sacar la fecha y el importe de miles de facturas con un modelo de lenguaje. ¿Qué temperatura
+    conviene?
+  en: A language model is to be used to extract the date and the amount from thousands of invoices. What
+    temperature is best?
+opciones:
+- texto:
+    es: 'Da igual: la temperatura solo cambia la longitud'
+    en: 'It does not matter: temperature only changes the length'
+  porque:
+    es: Cambia el azar.
+    en: It changes the randomness.
+- texto:
+    es: Alta, porque hay muchas facturas distintas
+    en: High, because there are many different invoices
+  porque:
+    es: El azar no ayuda a leerlas.
+    en: Chance does not help to read them.
+- texto:
+    es: Baja, para que el resultado sea siempre el más probable
+    en: Low, so that the result is always the most likely one
+  correcta: true
+  porque:
+    es: No se quiere variedad.
+    en: Variety is not wanted.
+- texto:
+    es: Alta, para que se fije mejor en los detalles
+    en: High, so that it pays more attention to detail
+  porque:
+    es: Solo añade azar.
+    en: It only adds chance.
+pistas:
+- es: ¿Quieres que la misma factura dé dos resultados?
+  en: Do you want the same invoice to give two results?
+explicacion:
+  es: Aun así hay que comprobar los datos ([[temperatura|temperatura]]).
+  en: Even so, the data has to be checked ([[temperatura|temperature]]).

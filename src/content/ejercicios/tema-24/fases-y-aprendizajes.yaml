@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrenar-un-modelo-de-lenguaje
+- tipos-de-aprendizaje
+enunciado:
+  es: Las personas comparan dos respuestas del modelo y dicen cuál prefieren, y con eso se le premia.
+    ¿Qué fase es?
+  en: People compare two answers from the model and say which one they prefer, and it is rewarded with
+    that. Which stage is it?
+opciones:
+- texto:
+    es: La de preferencias, con aprendizaje por refuerzo
+    en: Preferences, with reinforcement learning
+  correcta: true
+  porque:
+    es: La opinión hace de recompensa.
+    en: The opinion acts as the reward.
+- texto:
+    es: El preentrenamiento, con aprendizaje autosupervisado
+    en: Pre-training, with self-supervised learning
+  porque:
+    es: Ahí no opina nadie.
+    en: Nobody gives an opinion there.
+- texto:
+    es: 'Ninguna: eso es cambiar la instrucción'
+    en: 'None: that is changing the prompt'
+  porque:
+    es: Aquí sí cambian los pesos.
+    en: Here the weights do change.
+- texto:
+    es: El ajuste, con agrupamiento
+    en: Fine-tuning, with clustering
+  porque:
+    es: El ajuste usa respuestas buenas escritas.
+    en: Fine-tuning uses good written answers.
+pistas:
+- es: ¿Se le da la respuesta correcta o una puntuación?
+  en: Is it given the right answer or a score?
+explicacion:
+  es: Primero adivina, después imita y por último busca gustar ([[entrenar-un-modelo-de-lenguaje|entrenar]]).
+  en: First it guesses, then it imitates and finally it tries to please ([[entrenar-un-modelo-de-lenguaje|training]]).

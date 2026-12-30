@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- transformador
+enunciado:
+  es: ¿Qué hay en cada bloque de un transformador?
+  en: What is there in each block of a transformer?
+opciones:
+- texto:
+    es: Un corrector y un traductor
+    en: A spell checker and a translator
+  porque:
+    es: Eso serían usos.
+    en: Those would be uses.
+- texto:
+    es: Atención y una red neuronal
+    en: Attention and a neural network
+  correcta: true
+  porque:
+    es: Una mezcla tokens y la otra trabaja cada uno.
+    en: One mixes tokens and the other works on each one.
+- texto:
+    es: Un árbol de decisión y reglas
+    en: A decision tree and rules
+  porque:
+    es: No hay reglas escritas.
+    en: There are no written rules.
+- texto:
+    es: Una base de datos con frases
+    en: A database of sentences
+  porque:
+    es: Solo hay pesos.
+    en: There are only weights.
+explicacion:
+  es: Y se repite muchas veces ([[transformador|transformador]]).
+  en: And it is repeated many times ([[transformador|transformer]]).

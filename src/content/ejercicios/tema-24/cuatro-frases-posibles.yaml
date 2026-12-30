@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- modelo-de-lenguaje
+enunciado:
+  es: Un modelo mira solo la palabra anterior. Tras "la" vienen "sala" ($0{,}75$) o "tienda" ($0{,}25$);
+    tras las dos, "está"; tras "está", "abierta" ($0{,}6$) o "cerrada" ($0{,}4$). ¿Qué probabilidad hay
+    de que diga que la tienda está abierta, empezando por "la"? ¿Y de que diga que algo está cerrado?
+  en: A model looks only at the previous word. After "the" come "room" ($0{,}75$) or "shop" ($0{,}25$);
+    after both, "is"; after "is", "open" ($0{,}6$) or "closed" ($0{,}4$). What is the probability that
+    it says the shop is open, starting from "the"? And that it says something is closed?
+casillas:
+- nombre:
+    es: tienda abierta
+    en: shop open
+  respuesta: 0.15
+- nombre:
+    es: algo cerrado
+    en: something closed
+  respuesta: 0.4
+pistas:
+- es: Para la segunda, suma las dos frases que acaban en "cerrada".
+  en: For the second, add the two sentences ending in "closed".
+explicacion:
+  es: '$0{,}25 · 0{,}6 = 0{,}15$, y $0{,}3 + 0{,}1 = 0{,}4$: no depende de lo que esté cerrado, porque
+    el modelo ya no se acuerda ([[modelo-de-lenguaje|modelo de lenguaje]]).'
+  en: '$0{,}25 · 0{,}6 = 0{,}15$, and $0{,}3 + 0{,}1 = 0{,}4$: it does not depend on what is closed, because
+    the model no longer remembers ([[modelo-de-lenguaje|language model]]).'

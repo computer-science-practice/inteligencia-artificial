@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- alucinacion
+enunciado:
+  es: Un asistente cita un libro con autora, año y editorial, y ese libro no existe. ¿Cómo se llama eso?
+  en: An assistant quotes a book with author, year and publisher, and that book does not exist. What is
+    that called?
+opciones:
+- texto:
+    es: Un sobreajuste
+    en: Overfitting
+  porque:
+    es: Eso es aprenderse los datos.
+    en: That is learning the data by heart.
+- texto:
+    es: Una alucinación
+    en: A hallucination
+  correcta: true
+  porque:
+    es: Suena bien y es falso.
+    en: It sounds good and is false.
+- texto:
+    es: Un ajuste fino
+    en: Fine-tuning
+  porque:
+    es: Es una fase de entrenamiento.
+    en: It is a training stage.
+- texto:
+    es: Una difusión
+    en: Diffusion
+  porque:
+    es: Eso es para crear imágenes.
+    en: That is for creating images.
+explicacion:
+  es: Hay que comprobar las citas ([[alucinacion|alucinación]]).
+  en: Quotations have to be checked ([[alucinacion|hallucination]]).

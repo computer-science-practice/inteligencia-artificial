@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- atencion
+enunciado:
+  es: 'La pregunta es $q = (1; 1)$. Hay dos tokens: uno con clave $(2; 0)$ y valor $(10; 0)$, y otro con
+    clave $(0; 0)$ y valor $(0; 10)$. ¿Cuál es el resultado de la atención, sin dividir las notas? Usa
+    dos decimales.'
+  en: 'The query is $q = (1; 1)$. There are two tokens: one with key $(2; 0)$ and value $(10; 0)$, and
+    another with key $(0; 0)$ and value $(0; 10)$. What is the result of attention, without dividing the
+    scores? Use two decimals.'
+casillas:
+- nombre:
+    es: primero
+    en: first
+  respuesta: 8.80797078
+- nombre:
+    es: segundo
+    en: second
+  respuesta: 1.19202922
+pistas:
+- es: Las notas son $2$ y $0$; después, softmax y la media de los valores.
+  en: The scores are $2$ and $0$; then, softmax and the average of the values.
+explicacion:
+  es: Los pesos son $\frac{e^2}{e^2 + 1} ≈ 0{,}881$ y $0{,}119$ ([[atencion|atención]]).
+  en: The weights are $\frac{e^2}{e^2 + 1} ≈ 0{,}881$ and $0{,}119$ ([[atencion|attention]]).

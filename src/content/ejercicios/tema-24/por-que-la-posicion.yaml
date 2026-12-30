@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- transformador
+enunciado:
+  es: Un transformador mira todos los tokens a la vez. Si **no** se añadiera la posición, ¿qué no podría
+    distinguir?
+  en: A transformer looks at all the tokens at once. If the position were **not** added, what could it
+    not tell apart?
+opciones:
+- texto:
+    es: Una palabra de sus sinónimos
+    en: A word from its synonyms
+  porque:
+    es: Son tokens distintos.
+    en: They are different tokens.
+- texto:
+    es: '"El perro duerme" de "el gato duerme"'
+    en: '"The dog sleeps" from "the cat sleeps"'
+  porque:
+    es: Cambia un token.
+    en: One token changes.
+- texto:
+    es: Una frase de cinco palabras de otra de diez
+    en: A five-word sentence from a ten-word one
+  porque:
+    es: Tienen distinta cantidad de tokens.
+    en: They have a different number of tokens.
+- texto:
+    es: '"El perro sigue al gato" de "el gato sigue al perro"'
+    en: '"The dog follows the cat" from "the cat follows the dog"'
+  correcta: true
+  porque:
+    es: Tienen los mismos tokens.
+    en: They have the same tokens.
+pistas:
+- es: ¿Qué par de frases tiene exactamente las mismas palabras?
+  en: Which pair of sentences has exactly the same words?
+explicacion:
+  es: El orden da significado, y hay que decírselo ([[transformador|transformador]]).
+  en: Order gives meaning, and it has to be told ([[transformador|transformer]]).

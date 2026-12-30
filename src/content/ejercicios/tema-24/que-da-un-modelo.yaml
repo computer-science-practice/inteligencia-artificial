@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-de-lenguaje
+enunciado:
+  es: ¿Qué calcula un modelo de lenguaje en cada paso?
+  en: What does a language model compute in each step?
+opciones:
+- texto:
+    es: La probabilidad de cada palabra siguiente
+    en: The probability of each next word
+  correcta: true
+  porque:
+    es: Después elige una.
+    en: Then it chooses one.
+- texto:
+    es: El significado de cada palabra en el diccionario
+    en: The dictionary meaning of each word
+  porque:
+    es: No tiene un diccionario.
+    en: It has no dictionary.
+- texto:
+    es: Si la frase anterior es verdadera o falsa
+    en: Whether the previous sentence is true or false
+  porque:
+    es: No lo comprueba.
+    en: It does not check that.
+- texto:
+    es: La página web que contesta a la pregunta
+    en: The web page that answers the question
+  porque:
+    es: No es un buscador.
+    en: It is not a search engine.
+explicacion:
+  es: Escribe palabra a palabra ([[modelo-de-lenguaje|modelo de lenguaje]]).
+  en: It writes word by word ([[modelo-de-lenguaje|language model]]).

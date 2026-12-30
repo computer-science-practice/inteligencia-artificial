@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- buscar-antes-de-responder
+- alucinacion
+enunciado:
+  es: Un asistente se equivoca al multiplicar números de seis cifras. ¿Cuál es la mejor solución?
+  en: An assistant gets multiplications of six-digit numbers wrong. What is the best solution?
+opciones:
+- texto:
+    es: Que pida la cuenta a una calculadora y use el resultado
+    en: Have it ask a calculator and use the result
+  correcta: true
+  porque:
+    es: Usa una herramienta exacta.
+    en: It uses an exact tool.
+- texto:
+    es: Que repita que el resultado es correcto
+    en: Have it repeat that the result is correct
+  porque:
+    es: Decirlo no lo hace cierto.
+    en: Saying so does not make it true.
+- texto:
+    es: Que lo intente con una temperatura más alta
+    en: Have it try with a higher temperature
+  porque:
+    es: Fallaría más.
+    en: It would fail more.
+- texto:
+    es: Que la haga tres veces y dé la que más se repita
+    en: Have it do it three times and give the most repeated answer
+  porque:
+    es: Mejora algo, pero no es seguro.
+    en: It helps a little, but it is not certain.
+pistas:
+- es: El modelo escribe lo probable. ¿Quién calcula de verdad?
+  en: The model writes what is likely. What really calculates?
+explicacion:
+  es: Un programa ejecuta la herramienta y le devuelve el dato ([[buscar-antes-de-responder|usar herramientas]]).
+  en: A program runs the tool and gives it back the result ([[buscar-antes-de-responder|using tools]]).

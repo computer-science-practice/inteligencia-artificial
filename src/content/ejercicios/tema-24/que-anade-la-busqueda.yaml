@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- buscar-antes-de-responder
+enunciado:
+  es: ¿Qué recibe el modelo en la generación con búsqueda (RAG), además de la pregunta?
+  en: What does the model receive in retrieval-augmented generation (RAG), besides the question?
+opciones:
+- texto:
+    es: Unos pesos nuevos, entrenados para esa pregunta
+    en: New weights, trained for that question
+  porque:
+    es: No se entrena nada.
+    en: Nothing is trained.
+- texto:
+    es: Una temperatura distinta para cada palabra
+    en: A different temperature for each word
+  porque:
+    es: No tiene que ver.
+    en: It has nothing to do with it.
+- texto:
+    es: Los trozos de documento que tratan de ella
+    en: The pieces of document about it
+  correcta: true
+  porque:
+    es: Y responde a partir de ellos.
+    en: And it answers from them.
+- texto:
+    es: La respuesta correcta, escrita por una persona
+    en: The right answer, written by a person
+  porque:
+    es: Entonces no haría falta.
+    en: Then it would not be needed.
+explicacion:
+  es: Primero se busca y después se escribe ([[buscar-antes-de-responder|RAG]]).
+  en: First comes the search and then the writing ([[buscar-antes-de-responder|RAG]]).

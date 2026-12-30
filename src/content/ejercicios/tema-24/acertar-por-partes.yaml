@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- buscar-antes-de-responder
+- alucinacion
+enunciado:
+  es: En un asistente con búsqueda, el trozo bueno se recupera en el $90 \%$ de las preguntas. Si lo tiene,
+    contesta bien el $95 \%$ de las veces; si no, el $10 \%$. ¿Qué porcentaje de respuestas es correcto?
+  en: In an assistant with search, the right piece is retrieved for $90 \%$ of the questions. If it has
+    it, it answers correctly $95 \%$ of the time; if not, $10 \%$. What percentage of answers is correct?
+casillas:
+- respuesta: 86.5
+pistas:
+- es: Suma los dos caminos por los que puede acertar.
+  en: Add the two ways in which it can be right.
+explicacion:
+  es: $0{,}9 · 0{,}95 + 0{,}1 · 0{,}1 = 0{,}865$ ([[buscar-antes-de-responder|RAG]]).
+  en: $0{,}9 · 0{,}95 + 0{,}1 · 0{,}1 = 0{,}865$ ([[buscar-antes-de-responder|RAG]]).

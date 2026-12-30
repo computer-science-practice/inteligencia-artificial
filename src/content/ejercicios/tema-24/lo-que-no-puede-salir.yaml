@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- modelo-de-lenguaje
+enunciado:
+  es: Con un modelo que solo cuenta qué palabra sigue a cuál en "Ana lee cartas . Luis escribe cartas
+    . Ana escribe cuentos .", ¿qué frase **no** puede crear?
+  en: With a model that only counts which word follows which in "Ana reads letters . Luis writes letters
+    . Ana writes stories .", which sentence can it **not** create?
+opciones:
+- texto:
+    es: '"Luis lee cuentos"'
+    en: '"Luis reads stories"'
+  correcta: true
+  porque:
+    es: '"Lee" nunca sigue a "Luis".'
+    en: '"Reads" never follows "Luis".'
+- texto:
+    es: '"Ana escribe cartas"'
+    en: '"Ana writes letters"'
+  porque:
+    es: Cada paso está en el texto.
+    en: Each step is in the text.
+- texto:
+    es: '"Ana lee cartas"'
+    en: '"Ana reads letters"'
+  porque:
+    es: Está tal cual.
+    en: It is there as it is.
+- texto:
+    es: '"Luis escribe cuentos"'
+    en: '"Luis writes stories"'
+  porque:
+    es: No la ha visto, pero cada paso sí.
+    en: It has not seen it, but it has seen each step.
+pistas:
+- es: Mira cada pareja de palabras seguidas.
+  en: Look at each pair of consecutive words.
+explicacion:
+  es: Basta un paso de probabilidad $0$ para que el producto sea $0$ ([[modelo-de-lenguaje|modelo de lenguaje]]).
+  en: One step with probability $0$ is enough to make the product $0$ ([[modelo-de-lenguaje|language model]]).

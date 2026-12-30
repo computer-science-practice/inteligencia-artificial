@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ia-generativa
+enunciado:
+  es: ¿Cuál de estos programas es de **IA generativa**?
+  en: Which of these programs is **generative AI**?
+opciones:
+- texto:
+    es: El que dice si un correo es basura
+    en: The one that says whether an email is spam
+  porque:
+    es: Clasifica.
+    en: It classifies.
+- texto:
+    es: El que escribe la descripción de una casa en venta
+    en: The one that writes the description of a house for sale
+  correcta: true
+  porque:
+    es: Crea un texto nuevo.
+    en: It creates a new text.
+- texto:
+    es: El que calcula la ruta más corta a casa
+    en: The one that finds the shortest way home
+  porque:
+    es: Busca.
+    en: It searches.
+- texto:
+    es: El que agrupa clientes que compran parecido
+    en: The one that groups customers who buy alike
+  porque:
+    es: Agrupa.
+    en: It clusters.
+explicacion:
+  es: Crea ejemplos nuevos parecidos a los que ha visto ([[ia-generativa|IA generativa]]).
+  en: It creates new examples similar to those it has seen ([[ia-generativa|generative AI]]).

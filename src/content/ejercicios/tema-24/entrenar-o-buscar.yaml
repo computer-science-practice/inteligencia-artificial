@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- buscar-antes-de-responder
+enunciado:
+  es: Una tienda quiere un asistente que conteste con los precios de hoy, que cambian cada día. ¿Qué conviene?
+  en: A shop wants an assistant that answers with today's prices, which change every day. What is best?
+opciones:
+- texto:
+    es: Pedirle en la instrucción que no se equivoque
+    en: Ask it in the prompt not to make mistakes
+  porque:
+    es: No sabe los precios.
+    en: It does not know the prices.
+- texto:
+    es: Bajar la temperatura hasta que acierte
+    en: Lower the temperature until it gets it right
+  porque:
+    es: No le da el dato.
+    en: That does not give it the data.
+- texto:
+    es: Buscar el precio en la base de datos y dárselo al modelo
+    en: Look up the price in the database and give it to the model
+  correcta: true
+  porque:
+    es: El dato está siempre al día.
+    en: The data is always up to date.
+- texto:
+    es: Ajustar el modelo una vez con los precios de hoy
+    en: Fine-tune the model once with today's prices
+  porque:
+    es: Mañana estarían mal.
+    en: They would be wrong tomorrow.
+pistas:
+- es: ¿Dónde está el dato bueno en cada momento?
+  en: Where is the right data at each moment?
+explicacion:
+  es: Lo que cambia va fuera del modelo ([[buscar-antes-de-responder|RAG]]).
+  en: What changes stays outside the model ([[buscar-antes-de-responder|RAG]]).

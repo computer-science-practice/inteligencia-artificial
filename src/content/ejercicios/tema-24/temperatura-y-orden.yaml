@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- temperatura
+enunciado:
+  es: Con $T = 1$, un modelo da $0{,}5$, $0{,}3$ y $0{,}2$ a tres tokens. ¿Qué probabilidades pueden salir
+    con **otra** temperatura?
+  en: With $T = 1$, a model gives $0{,}5$, $0{,}3$ and $0{,}2$ to three tokens. Which probabilities can
+    come out with **another** temperature?
+opciones:
+- texto:
+    es: $0{,}3$, $0{,}5$ y $0{,}2$, con una temperatura más alta
+    en: $0{,}3$, $0{,}5$ and $0{,}2$, with a higher temperature
+  porque:
+    es: El orden no cambia nunca.
+    en: The order never changes.
+- texto:
+    es: $0{,}658$, $0{,}237$ y $0{,}105$, con una temperatura más alta
+    en: $0{,}658$, $0{,}237$ and $0{,}105$, with a higher temperature
+  porque:
+    es: Al subirla se igualan.
+    en: Raising it evens them out.
+- texto:
+    es: $0{,}7$, $0{,}4$ y $0{,}3$, con una temperatura más baja
+    en: $0{,}7$, $0{,}4$ and $0{,}3$, with a lower temperature
+  porque:
+    es: Suman más de $1$.
+    en: They add up to more than $1$.
+- texto:
+    es: $0{,}658$, $0{,}237$ y $0{,}105$, con una temperatura más baja
+    en: $0{,}658$, $0{,}237$ and $0{,}105$, with a lower temperature
+  correcta: true
+  porque:
+    es: El primero gana peso y el orden se mantiene.
+    en: The first gains weight and the order is kept.
+pistas:
+- es: Bajar la temperatura separa; subirla iguala.
+  en: Lowering the temperature separates; raising it evens out.
+explicacion:
+  es: 'Con $T = 0{,}5$ se eleva cada probabilidad al cuadrado y se normaliza: $\frac{0{,}25}{0{,}38} ≈
+    0{,}658$ ([[temperatura|temperatura]]).'
+  en: 'With $T = 0{,}5$ each probability is squared and normalised: $\frac{0{,}25}{0{,}38} ≈ 0{,}658$
+    ([[temperatura|temperature]]).'

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- buscar-antes-de-responder
+- entrenar-un-modelo-de-lenguaje
+- instrucciones-a-un-modelo
+enunciado:
+  es: 'Una empresa quiere que su asistente: 1, use los datos de un catálogo que cambia cada semana; 2,
+    conteste hoy en verso, solo en esta campaña; 3, imite siempre un estilo muy particular del que hay
+    $20000$ ejemplos. ¿Qué va con cada cosa?'
+  en: 'A company wants its assistant to: 1, use the data of a catalogue that changes every week; 2, answer
+    in verse today, only for this campaign; 3, always imitate a very particular style of which there are
+    $20000$ examples. What goes with each?'
+opciones:
+- texto:
+    es: 1, búsqueda; 2, instrucción; 3, ajuste
+    en: 1, search; 2, prompt; 3, fine-tuning
+  correcta: true
+  porque:
+    es: Datos fuera, encargo puntual y hábito aprendido.
+    en: External data, one-off request and learnt habit.
+- texto:
+    es: 1, búsqueda; 2, ajuste; 3, instrucción
+    en: 1, search; 2, fine-tuning; 3, prompt
+  porque:
+    es: Para un solo día no se entrena, y $20000$ ejemplos no caben bien.
+    en: You do not train for a single day, and $20000$ examples do not fit well.
+- texto:
+    es: 1, ajuste; 2, instrucción; 3, búsqueda
+    en: 1, fine-tuning; 2, prompt; 3, search
+  porque:
+    es: Habría que ajustar cada semana.
+    en: It would have to be fine-tuned every week.
+- texto:
+    es: 1, instrucción; 2, búsqueda; 3, ajuste
+    en: 1, prompt; 2, search; 3, fine-tuning
+  porque:
+    es: El verso no está en ningún documento.
+    en: Verse is not in any document.
+pistas:
+- es: Empieza por lo más barato que sirva para cada caso.
+  en: Start with the cheapest thing that works in each case.
+explicacion:
+  es: Primero la instrucción, después la búsqueda y, si no basta, el ajuste ([[buscar-antes-de-responder|RAG]]).
+  en: First the prompt, then the search and, if that is not enough, fine-tuning ([[buscar-antes-de-responder|RAG]]).

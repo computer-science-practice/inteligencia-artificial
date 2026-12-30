@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- atencion
+enunciado:
+  es: Los pesos de la atención son $0{,}7$, $0{,}2$ y $0{,}1$, y los valores, $(10; 0)$, $(0; 10)$ y $(10;
+    10)$. ¿Cuál es el resultado?
+  en: The attention weights are $0{,}7$, $0{,}2$ and $0{,}1$, and the values, $(10; 0)$, $(0; 10)$ and
+    $(10; 10)$. What is the result?
+casillas:
+- nombre:
+    es: primero
+    en: first
+  respuesta: 8
+- nombre:
+    es: segundo
+    en: second
+  respuesta: 3
+pistas:
+- es: Es una media con pesos, componente a componente.
+  en: It is a weighted average, component by component.
+explicacion:
+  es: $7 + 0 + 1 = 8$ y $0 + 2 + 1 = 3$ ([[atencion|atención]]).
+  en: $7 + 0 + 1 = 8$ and $0 + 2 + 1 = 3$ ([[atencion|attention]]).

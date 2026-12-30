@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- atencion
+enunciado:
+  es: '"Las llaves que dejó el portero sobre la mesa estaban **oxidadas**." Si la atención funciona bien,
+    ¿qué palabra pesa más para "oxidadas"?'
+  en: '"The keys that the porter left on the table were **rusty**." If attention works well, which word
+    weighs most for "rusty"?'
+opciones:
+- texto:
+    es: '"Portero", porque es quien hace la acción'
+    en: '"Porter", because they carry out the action'
+  porque:
+    es: No está oxidado.
+    en: The porter is not rusty.
+- texto:
+    es: '"Mesa", porque está más cerca'
+    en: '"Table", because it is closer'
+  porque:
+    es: La distancia no manda.
+    en: Distance does not decide.
+- texto:
+    es: '"Llaves"'
+    en: '"Keys"'
+  correcta: true
+  porque:
+    es: Es lo que está oxidado.
+    en: It is what is rusty.
+- texto:
+    es: Todas pesan lo mismo
+    en: They all weigh the same
+  porque:
+    es: Entonces no serviría de nada.
+    en: Then it would be no use.
+pistas:
+- es: ¿Qué palabra necesitas para saber de qué se habla?
+  en: Which word do you need in order to know what is being talked about?
+explicacion:
+  es: La atención llega a cualquier sitio de la frase ([[atencion|atención]]).
+  en: Attention reaches anywhere in the sentence ([[atencion|attention]]).

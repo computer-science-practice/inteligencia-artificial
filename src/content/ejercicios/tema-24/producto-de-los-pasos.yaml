@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- modelo-de-lenguaje
+enunciado:
+  es: Un modelo ha elegido tres palabras seguidas, con probabilidades $0{,}5$, $0{,}4$ y $0{,}9$. ¿Qué
+    probabilidad tenía ese trozo entero?
+  en: A model has chosen three words in a row, with probabilities $0{,}5$, $0{,}4$ and $0{,}9$. What was
+    the probability of that whole piece?
+casillas:
+- respuesta: 0.18
+explicacion:
+  es: Se multiplican los pasos ([[modelo-de-lenguaje|modelo de lenguaje]]).
+  en: The steps are multiplied ([[modelo-de-lenguaje|language model]]).

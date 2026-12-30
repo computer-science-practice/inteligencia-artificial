@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- atencion
+enunciado:
+  es: ¿Para qué sirve la **atención**?
+  en: What is **attention** for?
+opciones:
+- texto:
+    es: Para elegir la palabra más corta
+    en: To choose the shortest word
+  porque:
+    es: La longitud da igual.
+    en: Length does not matter.
+- texto:
+    es: Para que el modelo no se distraiga con anuncios
+    en: So that the model is not distracted by adverts
+  porque:
+    es: Es solo un nombre.
+    en: It is only a name.
+- texto:
+    es: Para que cada token mire a los que le importan
+    en: So that each token looks at those that matter to it
+  correcta: true
+  porque:
+    es: Aunque estén lejos.
+    en: Even if they are far away.
+- texto:
+    es: Para avisar cuando un dato es falso
+    en: To warn when a fact is false
+  porque:
+    es: No comprueba nada.
+    en: It checks nothing.
+explicacion:
+  es: Mezcla la información según lo que encaja ([[atencion|atención]]).
+  en: It mixes information according to what fits ([[atencion|attention]]).

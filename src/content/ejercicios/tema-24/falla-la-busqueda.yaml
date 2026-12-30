@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- buscar-antes-de-responder
+enunciado:
+  es: 'Un asistente con búsqueda responde: "La garantía es de un año", y cita el manual. En el manual,
+    un año es la garantía de **otro** modelo; la de este es de tres. ¿Dónde está el fallo?'
+  en: 'An assistant with search answers: "The warranty is one year", and quotes the manual. In the manual,
+    one year is the warranty of **another** model; this one''s is three. Where is the fault?'
+opciones:
+- texto:
+    es: En la temperatura, que tendría que haber sido mayor
+    en: In the temperature, which should have been higher
+  porque:
+    es: No añade datos.
+    en: It does not add data.
+- texto:
+    es: En la búsqueda, que trajo un trozo que no era
+    en: In the search, which brought the wrong piece
+  correcta: true
+  porque:
+    es: El modelo repitió lo que le dieron.
+    en: The model repeated what it was given.
+- texto:
+    es: En la ventana de contexto, que era demasiado grande
+    en: In the context window, which was too large
+  porque:
+    es: No es un problema de tamaño.
+    en: It is not a size problem.
+- texto:
+    es: 'En ningún sitio: si cita una fuente, es correcto'
+    en: 'Nowhere: if it quotes a source, it is correct'
+  porque:
+    es: La cita existe, pero no contesta.
+    en: The quotation exists, but does not answer.
+pistas:
+- es: El dato está en el documento. ¿Contesta a la pregunta?
+  en: The fact is in the document. Does it answer the question?
+explicacion:
+  es: Una cita ayuda a comprobar, pero hay que mirarla ([[buscar-antes-de-responder|RAG]]).
+  en: A quotation helps to check, but you have to look at it ([[buscar-antes-de-responder|RAG]]).

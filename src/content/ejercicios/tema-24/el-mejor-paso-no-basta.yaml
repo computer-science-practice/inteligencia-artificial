@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- modelo-de-lenguaje
+enunciado:
+  es: Para empezar, "A" tiene probabilidad $0{,}6$ y "B", $0{,}4$. Después de "A" hay tres finales con
+    $0{,}4$, $0{,}3$ y $0{,}3$; después de "B", uno con $0{,}9$ y otro con $0{,}1$. ¿Qué probabilidad
+    tiene la frase que sale cogiendo siempre lo más probable? ¿Y la frase más probable de todas?
+  en: To start, "A" has probability $0{,}6$ and "B", $0{,}4$. After "A" there are three endings with $0{,}4$,
+    $0{,}3$ and $0{,}3$; after "B", one with $0{,}9$ and another with $0{,}1$. What is the probability
+    of the sentence that comes from always taking the most likely? And of the most likely sentence of
+    all?
+casillas:
+- nombre:
+    es: cogiendo lo mejor
+    en: taking the best
+  respuesta: 0.24
+- nombre:
+    es: la más probable
+    en: the most likely
+  respuesta: 0.36
+pistas:
+- es: Calcula el producto de cada frase entera.
+  en: Work out the product of each whole sentence.
+explicacion:
+  es: 'Es como la búsqueda voraz: lo mejor de cada paso no da siempre lo mejor en total ([[modelo-de-lenguaje|modelo
+    de lenguaje]]).'
+  en: 'It is like greedy search: the best of each step does not always give the best overall ([[modelo-de-lenguaje|language
+    model]]).'

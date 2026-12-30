@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- temperatura
+enunciado:
+  es: Un modelo duda entre dos tokens, con notas $3$ y $0$. Con temperatura $3$, ¿qué probabilidad tiene
+    el primero? Usa tres decimales.
+  en: A model hesitates between two tokens, with scores $3$ and $0$. With temperature $3$, what is the
+    probability of the first? Use three decimals.
+casillas:
+- respuesta: 0.73105858
+pistas:
+- es: Divide las notas entre $T$ antes de aplicar softmax.
+  en: Divide the scores by $T$ before applying softmax.
+explicacion:
+  es: Las notas quedan en $1$ y $0$, y $\frac{e^{1}}{e^{1} + e^{0}} ≈ 0{,}731$ ([[temperatura|temperatura]]).
+  en: The scores become $1$ and $0$, and $\frac{e^{1}}{e^{1} + e^{0}} ≈ 0{,}731$ ([[temperatura|temperature]]).

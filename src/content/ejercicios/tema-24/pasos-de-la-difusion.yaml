@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- difusion
+enunciado:
+  es: Un modelo de difusión quita en cada paso la mitad del ruido que queda. Empieza con $100$. ¿Tras
+    cuántos pasos queda **menos de** $1$?
+  en: A diffusion model removes half of the remaining noise in each step. It starts with $100$. After
+    how many steps is there **less than** $1$ left?
+casillas:
+- respuesta: 7
+pistas:
+- es: 'Ve partiendo por la mitad: $50$, $25$…'
+  en: 'Keep halving: $50$, $25$…'
+explicacion:
+  es: Tras $6$ pasos quedan $1{,}5625$, y tras $7$, $0{,}78125$. Por eso crear una imagen cuesta muchas
+    pasadas de la red ([[difusion|difusión]]).
+  en: After $6$ steps $1{,}5625$ is left, and after $7$, $0{,}78125$. That is why creating an image takes
+    many passes through the network ([[difusion|diffusion]]).

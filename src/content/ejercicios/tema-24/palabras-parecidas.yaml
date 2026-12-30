@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vector-de-una-palabra
+enunciado:
+  es: ¿Qué pareja tendrá probablemente los vectores más parecidos?
+  en: Which pair will probably have the most similar vectors?
+opciones:
+- texto:
+    es: '"Lunes" y "lunares"'
+    en: '"Monday" and "monkey"'
+  porque:
+    es: Se parecen las letras, no el uso.
+    en: The letters are similar, not the use.
+- texto:
+    es: '"Martes" y "tornillo"'
+    en: '"Tuesday" and "screw"'
+  porque:
+    es: Se usan para cosas distintas.
+    en: They are used for different things.
+- texto:
+    es: '"Tornillo" y "tornado"'
+    en: '"Screw" and "scream"'
+  porque:
+    es: Solo empiezan igual.
+    en: They only start the same.
+- texto:
+    es: '"Lunes" y "martes"'
+    en: '"Monday" and "Tuesday"'
+  correcta: true
+  porque:
+    es: Salen en frases casi iguales.
+    en: They appear in almost identical sentences.
+explicacion:
+  es: Cuenta en qué frases aparecen, no cómo se escriben ([[vector-de-una-palabra|vector de una palabra]]).
+  en: What counts is the sentences they appear in, not how they are spelt ([[vector-de-una-palabra|word
+    vector]]).

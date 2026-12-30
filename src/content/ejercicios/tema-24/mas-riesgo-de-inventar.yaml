@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- alucinacion
+enunciado:
+  es: ¿Con qué pregunta hay **más** riesgo de que un modelo sin búsqueda se invente la respuesta?
+  en: Which question carries the **greatest** risk of a model without search making up the answer?
+opciones:
+- texto:
+    es: '"Escribe un poema corto sobre el mar y sus barcos"'
+    en: '"Write a short poem about the sea and its boats"'
+  porque:
+    es: Aquí inventar es lo que se pide.
+    en: Here inventing is what is asked for.
+- texto:
+    es: '"¿Cuál es la capital de Francia y qué río pasa por ella?"'
+    en: '"What is the capital of France and which river runs through it?"'
+  porque:
+    es: Lo ha visto millones de veces.
+    en: It has seen it millions of times.
+- texto:
+    es: '"Pon en plural esta frase"'
+    en: '"Put this sentence in the plural"'
+  porque:
+    es: Lo tiene todo delante.
+    en: It has everything in front of it.
+- texto:
+    es: '"¿Quién ganó el concurso de poesía de este pueblo en 1987?"'
+    en: '"Who won this village''s poetry competition in 1987?"'
+  correcta: true
+  porque:
+    es: Casi no hay nada escrito.
+    en: There is hardly anything written about it.
+pistas:
+- es: Busca el dato concreto del que se ha escrito menos.
+  en: Look for the specific fact least written about.
+explicacion:
+  es: Lo raro y concreto es lo más peligroso ([[alucinacion|alucinación]]).
+  en: What is rare and specific is the most dangerous ([[alucinacion|hallucination]]).

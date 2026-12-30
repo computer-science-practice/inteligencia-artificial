@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- ventana-de-contexto
+- buscar-antes-de-responder
+enunciado:
+  es: Un manual tiene $400$ páginas de $600$ tokens. La ventana es de $32000$, y se reservan $2000$ para
+    la instrucción y la respuesta. ¿Cuántas páginas enteras caben? ¿Qué porcentaje del manual es?
+  en: A manual has $400$ pages of $600$ tokens. The window is $32000$, and $2000$ are reserved for the
+    prompt and the answer. How many whole pages fit? What percentage of the manual is that?
+casillas:
+- nombre:
+    es: páginas
+    en: pages
+  respuesta: 50
+- nombre:
+    es: '% del manual'
+    en: '% of the manual'
+  respuesta: 12.5
+pistas:
+- es: Resta primero lo reservado.
+  en: Subtract what is reserved first.
+explicacion:
+  es: '$\frac{30000}{600} = 50$. Hay que elegir qué páginas: para eso está la búsqueda ([[ventana-de-contexto|ventana
+    de contexto]]).'
+  en: '$\frac{30000}{600} = 50$. You have to choose which pages: that is what the search is for ([[ventana-de-contexto|context
+    window]]).'

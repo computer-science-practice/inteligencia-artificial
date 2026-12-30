@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- difusion
+enunciado:
+  es: ¿De qué parte un modelo de difusión para crear una imagen?
+  en: What does a diffusion model start from to create an image?
+opciones:
+- texto:
+    es: De una foto de internet
+    en: A photo from the internet
+  porque:
+    es: No copia una foto.
+    en: It does not copy a photo.
+- texto:
+    es: De los bordes dibujados a mano
+    en: Outlines drawn by hand
+  porque:
+    es: No hacen falta.
+    en: They are not needed.
+- texto:
+    es: De ruido puro
+    en: Pure noise
+  correcta: true
+  porque:
+    es: Y lo va limpiando.
+    en: And it gradually cleans it.
+- texto:
+    es: De un lienzo en blanco
+    en: A blank canvas
+  porque:
+    es: Empieza con ruido.
+    en: It starts with noise.
+explicacion:
+  es: Quita el ruido paso a paso, guiado por la descripción ([[difusion|difusión]]).
+  en: It removes the noise step by step, guided by the description ([[difusion|diffusion]]).

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- token
+enunciado:
+  es: ¿Por qué un modelo de lenguaje puede equivocarse al contar las letras de una palabra?
+  en: Why can a language model get the number of letters in a word wrong?
+opciones:
+- texto:
+    es: Porque la temperatura es muy baja
+    en: Because the temperature is very low
+  porque:
+    es: No tiene que ver.
+    en: It has nothing to do with it.
+- texto:
+    es: Porque ve trozos, no letras
+    en: Because it sees pieces, not letters
+  correcta: true
+  porque:
+    es: La palabra le llega ya cortada.
+    en: The word reaches it already cut up.
+- texto:
+    es: Porque no se ha entrenado con esa palabra
+    en: Because it was not trained with that word
+  porque:
+    es: Le pasa también con las comunes.
+    en: It happens with common ones too.
+- texto:
+    es: Porque la palabra no cabe en la ventana
+    en: Because the word does not fit in the window
+  porque:
+    es: Cabe de sobra.
+    en: It fits easily.
+explicacion:
+  es: Un token es un número en una lista, sin sus letras ([[token|token]]).
+  en: A token is a number in a list, without its letters ([[token|token]]).

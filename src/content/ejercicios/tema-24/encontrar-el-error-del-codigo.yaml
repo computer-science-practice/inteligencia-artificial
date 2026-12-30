@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-de-lenguaje
+enunciado:
+  es: Este programa tendría que elegir la palabra siguiente según su probabilidad, pero la misma pregunta
+    da siempre el mismo texto. ¿Por qué?
+  en: This program should choose the next word according to its probability, but the same question always
+    gives the same text. Why?
+figura:
+  codigo:
+    es: "while frase[-1] != \".\":\n    opciones = sigue[frase[-1]]\n    palabra = max(opciones, key=opciones.get)\n\
+      \    frase.append(palabra)"
+    en: "while sentence[-1] != \".\":\n    options = follows[sentence[-1]]\n    word = max(options, key=options.get)\n\
+      \    sentence.append(word)"
+opciones:
+- texto:
+    es: Solo mira la última palabra de la frase
+    en: It only looks at the last word of the sentence
+  porque:
+    es: Con azar habría variedad igual.
+    en: With chance there would still be variety.
+- texto:
+    es: '`append` cambia la frase y borra las opciones'
+    en: '`append` changes the sentence and deletes the options'
+  porque:
+    es: Solo añade al final.
+    en: It only adds at the end.
+- texto:
+    es: El bucle acaba demasiado pronto, en el primer punto
+    en: The loop ends too soon, at the first full stop
+  porque:
+    es: Es donde tiene que acabar.
+    en: That is where it should end.
+- texto:
+    es: '`max` coge siempre la más frecuente, sin azar'
+    en: '`max` always takes the most frequent one, without chance'
+  correcta: true
+  porque:
+    es: Es como una temperatura de casi $0$.
+    en: It is like a temperature of almost $0$.
+pistas:
+- es: ¿En qué línea se elige la palabra?
+  en: On which line is the word chosen?
+explicacion:
+  es: Habría que elegir al azar con esas cuentas como pesos ([[modelo-de-lenguaje|modelo de lenguaje]]).
+  en: It should choose at random with those counts as weights ([[modelo-de-lenguaje|language model]]).

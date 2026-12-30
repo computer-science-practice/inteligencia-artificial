@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- temperatura
+enunciado:
+  es: Se sube la temperatura de un modelo. ¿Qué se nota?
+  en: The temperature of a model is raised. What do you notice?
+opciones:
+- texto:
+    es: Siempre la misma respuesta
+    en: Always the same answer
+  porque:
+    es: Eso, al bajarla mucho.
+    en: That is when it is lowered a lot.
+- texto:
+    es: Respuestas más rápidas
+    en: Faster answers
+  porque:
+    es: Cuesta lo mismo.
+    en: It takes the same.
+- texto:
+    es: Respuestas más largas siempre
+    en: Always longer answers
+  porque:
+    es: No regula la longitud.
+    en: It does not control length.
+- texto:
+    es: Respuestas más variadas
+    en: More varied answers
+  correcta: true
+  porque:
+    es: Y más errores.
+    en: And more mistakes.
+explicacion:
+  es: Las palabras poco probables salen más a menudo ([[temperatura|temperatura]]).
+  en: Unlikely words come up more often ([[temperatura|temperature]]).

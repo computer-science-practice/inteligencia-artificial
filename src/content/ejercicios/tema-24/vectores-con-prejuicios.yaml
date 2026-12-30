@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vector-de-una-palabra
+enunciado:
+  es: En unos vectores aprendidos de textos antiguos, "enfermería" queda mucho más cerca de "mujer" que
+    de "hombre". ¿Por qué?
+  en: In some vectors learnt from old texts, "nursing" is much closer to "woman" than to "man". Why?
+opciones:
+- texto:
+    es: Porque el coseno mide lo que es verdad en el mundo
+    en: Because the cosine measures what is true in the world
+  porque:
+    es: Mide el uso en los textos.
+    en: It measures use in the texts.
+- texto:
+    es: Porque alguien escribió esos números a propósito
+    en: Because somebody wrote those numbers on purpose
+  porque:
+    es: Se aprenden solos.
+    en: They are learnt automatically.
+- texto:
+    es: Porque esas palabras tienen letras parecidas
+    en: Because those words have similar letters
+  porque:
+    es: Las letras no cuentan.
+    en: Letters do not count.
+- texto:
+    es: Porque en esos textos las palabras salían juntas más a menudo
+    en: Because in those texts the words appeared together more often
+  correcta: true
+  porque:
+    es: Los vectores copian cómo se usan.
+    en: The vectors copy how they are used.
+pistas:
+- es: ¿De dónde salen los números de un vector?
+  en: Where do the numbers in a vector come from?
+explicacion:
+  es: Un modelo aprende también los prejuicios de sus datos ([[vector-de-una-palabra|vector de una palabra]]).
+  en: A model also learns the prejudices in its data ([[vector-de-una-palabra|word vector]]).

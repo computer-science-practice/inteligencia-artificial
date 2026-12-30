@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-de-lenguaje
+- test-de-turing
+enunciado:
+  es: Un asistente mantiene una charla de cinco minutos y la mitad de la gente cree que es una persona.
+    ¿Qué se puede concluir con seguridad?
+  en: An assistant holds a five-minute chat and half the people believe it is a person. What can be concluded
+    for certain?
+opciones:
+- texto:
+    es: Que su conversación se parece a la humana en esa prueba
+    en: That its conversation resembles a human one in that test
+  correcta: true
+  porque:
+    es: Eso es lo que mide el test de Turing.
+    en: That is what the Turing test measures.
+- texto:
+    es: Que entiende lo que dice, porque si no fallaría
+    en: That it understands what it says, because otherwise it would fail
+  porque:
+    es: Es justo lo que discute la habitación china.
+    en: That is exactly what the Chinese room disputes.
+- texto:
+    es: Que lo que ha dicho es verdad, porque ha convencido
+    en: That what it said is true, because it was convincing
+  porque:
+    es: Convencer no es acertar.
+    en: Convincing is not being right.
+- texto:
+    es: Que es una IA fuerte, capaz de cualquier tarea
+    en: That it is strong AI, capable of any task
+  porque:
+    es: Solo se ha probado una charla.
+    en: Only a chat has been tested.
+pistas:
+- es: Separa cómo se comporta de lo que hay dentro.
+  en: Separate how it behaves from what is inside.
+explicacion:
+  es: Imitar bien no demuestra ni comprensión ni verdad ([[test-de-turing|test de Turing]]).
+  en: Imitating well proves neither understanding nor truth ([[test-de-turing|Turing test]]).

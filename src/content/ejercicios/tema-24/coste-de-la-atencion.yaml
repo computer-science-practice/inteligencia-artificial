@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- atencion
+- transformador
+enunciado:
+  es: En la atención, cada token se compara con todos, también consigo mismo. ¿Cuántas comparaciones hacen
+    falta con $1000$ tokens? ¿Y por cuánto se multiplican si el texto es el **triple** de largo?
+  en: In attention, each token is compared with all of them, including itself. How many comparisons are
+    needed with $1000$ tokens? And by how much are they multiplied if the text is **three times** as long?
+casillas:
+- nombre:
+    es: con 1000
+    en: with 1000
+  respuesta: 1000000
+- nombre:
+    es: se multiplican por
+    en: multiplied by
+  respuesta: 9
+pistas:
+- es: Son $n · n$ comparaciones.
+  en: There are $n · n$ comparisons.
+explicacion:
+  es: 'Crecen con el cuadrado: por eso las ventanas muy largas son caras ([[atencion|atención]]).'
+  en: 'They grow with the square: that is why very long windows are expensive ([[atencion|attention]]).'

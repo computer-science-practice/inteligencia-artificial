@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- alucinacion
+- temperatura
+enunciado:
+  es: 'Alguien dice: "Con temperatura casi $0$, el modelo ya no se inventa nada". ¿Es así?'
+  en: 'Somebody says: "With a temperature of almost $0$, the model no longer makes anything up". Is that
+    so?'
+opciones:
+- texto:
+    es: 'Sí: sin azar solo puede decir lo que ha leído'
+    en: 'Yes: without chance it can only say what it has read'
+  porque:
+    es: Puede juntar trozos y crear algo falso.
+    en: It can join pieces and create something false.
+- texto:
+    es: 'Sí: los errores vienen todos de elegir palabras raras'
+    en: 'Yes: all the mistakes come from choosing unusual words'
+  porque:
+    es: Muchos, no.
+    en: Many do not.
+- texto:
+    es: 'No: dará siempre lo más probable, que puede ser falso'
+    en: 'No: it will always give the most likely thing, which can be false'
+  correcta: true
+  porque:
+    es: Se equivoca siempre igual.
+    en: It always makes the same mistake.
+- texto:
+    es: 'No: con $T$ baja se inventa más que con $T$ alta'
+    en: 'No: with a low $T$ it makes up more than with a high one'
+  porque:
+    es: Tampoco.
+    en: That is not right either.
+pistas:
+- es: ¿Lo más probable es siempre lo verdadero?
+  en: Is the most likely thing always the true one?
+explicacion:
+  es: La temperatura regula el azar, no la verdad ([[alucinacion|alucinación]]).
+  en: Temperature controls chance, not truth ([[alucinacion|hallucination]]).

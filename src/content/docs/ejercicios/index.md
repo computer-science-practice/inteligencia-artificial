@@ -47,3 +47,7 @@ tabla, escribes un número o completas un árbol de juego. En los números se ad
 21. [Redes neuronales y aprendizaje profundo](tema-21/) · [examen](tema-21/examen/)
 22. [Agrupamiento](tema-22/) · [examen](tema-22/examen/)
 23. [Aprendizaje por refuerzo](tema-23/) · [examen](tema-23/examen/)
+
+## La IA hoy
+
+24. [IA generativa y modelos de lenguaje](tema-24/) · [examen](tema-24/examen/)

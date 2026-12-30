@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- modelo-de-lenguaje
+enunciado:
+  es: En unos textos, después de "buenos" aparece $30$ veces "días", $15$ veces "consejos" y $5$ veces
+    "amigos". Contando, ¿qué probabilidad tiene "días"?
+  en: In some texts, after "good" the word "morning" appears $30$ times, "advice" $15$ times and "friends"
+    $5$ times. By counting, what is the probability of "morning"?
+casillas:
+- respuesta: 0.6
+explicacion:
+  es: $\frac{30}{50} = 0{,}6$ ([[modelo-de-lenguaje|modelo de lenguaje]]).
+  en: $\frac{30}{50} = 0{,}6$ ([[modelo-de-lenguaje|language model]]).

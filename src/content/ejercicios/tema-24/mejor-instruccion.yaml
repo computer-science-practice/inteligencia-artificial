@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- instrucciones-a-un-modelo
+enunciado:
+  es: ¿Qué instrucción dará seguramente un resultado más útil?
+  en: Which prompt will probably give a more useful result?
+opciones:
+- texto:
+    es: '"Resume este texto en tres frases para niños de diez años"'
+    en: '"Summarise this text in three sentences for ten-year-olds"'
+  correcta: true
+  porque:
+    es: Dice qué, cuánto y para quién.
+    en: It says what, how much and for whom.
+- texto:
+    es: '"Resume"'
+    en: '"Summarise"'
+  porque:
+    es: Falta el resto.
+    en: The rest is missing.
+- texto:
+    es: '"Escribe el mejor resumen del mundo, por favor"'
+    en: '"Write the best summary in the world, please"'
+  porque:
+    es: No dice cómo tiene que ser.
+    en: It does not say what it should be like.
+- texto:
+    es: '"Haz algo con este texto, lo que te parezca mejor"'
+    en: '"Do something with this text, whatever you think best"'
+  porque:
+    es: No se sabe qué se quiere.
+    en: It is not clear what is wanted.
+explicacion:
+  es: Concreta tarea, formato y lector ([[instrucciones-a-un-modelo|instrucciones]]).
+  en: It specifies task, format and reader ([[instrucciones-a-un-modelo|prompting]]).

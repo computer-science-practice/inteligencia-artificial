@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- token
+enunciado:
+  es: ¿Qué es un **token**?
+  en: What is a **token**?
+opciones:
+- texto:
+    es: Una frase completa, hasta el punto
+    en: A complete sentence, up to the full stop
+  porque:
+    es: Es mucho más corto.
+    en: It is much shorter.
+- texto:
+    es: Una respuesta del modelo
+    en: An answer from the model
+  porque:
+    es: Una respuesta tiene muchos.
+    en: An answer has many.
+- texto:
+    es: Una contraseña para usar el modelo
+    en: A password for using the model
+  porque:
+    es: En otras materias, sí; aquí, no.
+    en: In other subjects, yes; not here.
+- texto:
+    es: 'Un trozo de texto: una palabra o parte de ella'
+    en: 'A piece of text: a word or part of one'
+  correcta: true
+  porque:
+    es: También un signo.
+    en: Or a punctuation mark.
+explicacion:
+  es: Es lo que el modelo lee y escribe de una en una ([[token|token]]).
+  en: It is what the model reads and writes one at a time ([[token|token]]).

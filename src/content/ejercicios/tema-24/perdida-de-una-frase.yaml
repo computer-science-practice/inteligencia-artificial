@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- entrenar-un-modelo-de-lenguaje
+- modelo-de-lenguaje
+enunciado:
+  es: Al entrenar, el modelo dio $0{,}5$, $0{,}25$ y $0{,}5$ a los tres tokens que venían de verdad. ¿Cuál
+    es la **media** de la pérdida $-\ln p$? Usa tres decimales.
+  en: In training, the model gave $0{,}5$, $0{,}25$ and $0{,}5$ to the three tokens that really came next.
+    What is the **average** of the loss $-\ln p$? Use three decimals.
+casillas:
+- respuesta: 0.92419624
+pistas:
+- es: $-\ln 0{,}25$ es el doble de $-\ln 0{,}5$.
+  en: $-\ln 0{,}25$ is twice $-\ln 0{,}5$.
+explicacion:
+  es: $\frac{4 · 0{,}693}{3} ≈ 0{,}924$. Sumar las pérdidas es lo mismo que $-\ln$ del producto ([[entrenar-un-modelo-de-lenguaje|entrenar]]).
+  en: $\frac{4 · 0{,}693}{3} ≈ 0{,}924$. Adding the losses is the same as $-\ln$ of the product ([[entrenar-un-modelo-de-lenguaje|training]]).

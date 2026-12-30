@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- modelo-de-lenguaje
+- entrenar-un-modelo-de-lenguaje
+- alucinacion
+enunciado:
+  es: ¿Qué frases son verdad?
+  en: Which statements are true?
+opciones:
+- texto:
+    es: F Si contesta con seguridad, es que ha comprobado el dato
+    en: If it answers confidently, it has checked the fact
+  correcta: true
+  porque:
+    es: El tono no dice nada.
+    en: The tone says nothing.
+- texto:
+    es: F Conoce lo que ha pasado esta mañana sin que nadie se lo dé
+    en: It knows what happened this morning without anybody telling it
+  correcta: true
+  porque:
+    es: Solo hasta que se entrenó.
+    en: Only up to when it was trained.
+- texto:
+    es: V Un modelo de lenguaje puede crear frases que no estaban en sus textos
+    en: A language model can create sentences that were not in its texts
+  correcta: true
+  porque:
+    es: Junta trozos de forma nueva.
+    en: It joins pieces in a new way.
+- texto:
+    es: V La misma pregunta puede tener respuestas distintas
+    en: The same question can have different answers
+  correcta: true
+  porque:
+    es: Se elige con azar.
+    en: There is chance in the choice.
+pistas:
+- es: 'Piensa en cómo escribe: token a token, por probabilidad.'
+  en: 'Think about how it writes: token by token, by probability.'
+explicacion:
+  es: 'Casi todo sale de una idea: predice, no consulta ([[modelo-de-lenguaje|modelo de lenguaje]]).'
+  en: 'Almost everything comes from one idea: it predicts, it does not look things up ([[modelo-de-lenguaje|language
+    model]]).'

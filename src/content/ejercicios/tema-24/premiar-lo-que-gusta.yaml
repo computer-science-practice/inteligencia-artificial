@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- entrenar-un-modelo-de-lenguaje
+- diseno-de-la-recompensa
+enunciado:
+  es: En la fase de preferencias, quienes puntúan prefieren respuestas seguras y largas, aunque a veces
+    no comprueban los datos. ¿Qué puede aprender el modelo?
+  en: In the preferences stage, those who score prefer confident, long answers, although sometimes they
+    do not check the facts. What may the model learn?
+opciones:
+- texto:
+    es: A sonar convincente también cuando no lo sabe
+    en: To sound convincing even when it does not know
+  correcta: true
+  porque:
+    es: Eso es lo que se ha premiado.
+    en: That is what was rewarded.
+- texto:
+    es: A contestar más corto, para acabar antes
+    en: To answer more briefly, to finish sooner
+  porque:
+    es: Se premia lo largo.
+    en: Long answers are rewarded.
+- texto:
+    es: 'Nada: las preferencias no cambian los pesos'
+    en: 'Nothing: preferences do not change the weights'
+  porque:
+    es: Sí los cambian.
+    en: They do change them.
+- texto:
+    es: A decir siempre la verdad, porque a la gente le gusta
+    en: To always tell the truth, because people like it
+  porque:
+    es: Si no la comprueban, no se premia.
+    en: If they do not check it, it is not rewarded.
+pistas:
+- es: Recuerda el diseño de la recompensa del tema 23.
+  en: Remember reward design from topic 23.
+explicacion:
+  es: Busca lo que se premia, no lo que se quería ([[diseno-de-la-recompensa|diseño de la recompensa]]).
+  en: It seeks what is rewarded, not what was meant ([[diseno-de-la-recompensa|reward design]]).

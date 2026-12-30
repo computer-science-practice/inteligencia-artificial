@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- instrucciones-a-un-modelo
+- alucinacion
+enunciado:
+  es: Dos versiones de un asistente responden $100$ preguntas. La A acierta $80$ y se inventa $20$. La
+    B acierta $75$, dice "no lo sé" en $22$ y se inventa $3$. Es para una farmacia. ¿Cuál conviene?
+  en: Two versions of an assistant answer $100$ questions. A gets $80$ right and makes up $20$. B gets
+    $75$ right, says "I do not know" in $22$ and makes up $3$. It is for a pharmacy. Which is better?
+opciones:
+- texto:
+    es: 'La A: acierta más, y eso es lo que mide la calidad'
+    en: 'A: it gets more right, and that is what quality measures'
+  porque:
+    es: Uno de cada cinco es peligroso.
+    en: One in five is dangerous.
+- texto:
+    es: Las dos son iguales, porque ninguna acierta siempre
+    en: They are the same, because neither is always right
+  porque:
+    es: $20$ errores no son $3$.
+    en: $20$ mistakes are not $3$.
+- texto:
+    es: 'La A: los errores se notan enseguida porque suenan raros'
+    en: 'A: mistakes are spotted at once because they sound odd'
+  porque:
+    es: Suenan igual de bien.
+    en: They sound just as good.
+- texto:
+    es: 'La B: un error inventado puede hacer daño y un "no lo sé" se consulta'
+    en: 'B: a made-up mistake can do harm and an "I do not know" is looked up'
+  correcta: true
+  porque:
+    es: Los errores no cuestan lo mismo.
+    en: Mistakes do not all cost the same.
+pistas:
+- es: ¿Qué cuesta cada tipo de fallo en una farmacia?
+  en: What does each type of failure cost in a pharmacy?
+explicacion:
+  es: 'Como con la precisión y la sensibilidad: depende de lo que cueste cada error ([[instrucciones-a-un-modelo|instrucciones]]).'
+  en: 'As with precision and recall: it depends on the cost of each mistake ([[instrucciones-a-un-modelo|prompting]]).'

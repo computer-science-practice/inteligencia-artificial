@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- buscar-antes-de-responder
+- vector-de-una-palabra
+enunciado:
+  es: El vector de una pregunta es $(3; 4)$, y los de tres trozos de documento, A $(4; -3)$, B $(6; 8)$
+    y C $(0; 5)$. Se recupera el de mayor coseno. ¿Cuál es, y qué coseno tiene **C**?
+  en: The vector of a question is $(3; 4)$, and those of three pieces of document, A $(4; -3)$, B $(6;
+    8)$ and C $(0; 5)$. The one with the highest cosine is retrieved. Which is it, and what is the cosine
+    of **C**?
+opciones:
+- texto:
+    es: B, y C tiene $0{,}8$
+    en: B, and C has $0{,}8$
+  correcta: true
+  porque:
+    es: 'B apunta al mismo sitio: coseno $1$.'
+    en: 'B points the same way: cosine $1$.'
+- texto:
+    es: A, y C tiene $0{,}8$
+    en: A, and C has $0{,}8$
+  porque:
+    es: A tiene $0$.
+    en: A has $0$.
+- texto:
+    es: C, con $0{,}8$
+    en: C, with $0{,}8$
+  porque:
+    es: B tiene $1$.
+    en: B has $1$.
+- texto:
+    es: B, y C tiene $20$
+    en: B, and C has $20$
+  porque:
+    es: Falta dividir entre las longitudes.
+    en: It has not been divided by the lengths.
+pistas:
+- es: El coseno no depende de lo largos que sean los vectores.
+  en: The cosine does not depend on how long the vectors are.
+explicacion:
+  es: $\frac{4 · 5}{5 · 5} = 0{,}8$ para C ([[vector-de-una-palabra|vector de una palabra]]).
+  en: $\frac{4 · 5}{5 · 5} = 0{,}8$ for C ([[vector-de-una-palabra|word vector]]).

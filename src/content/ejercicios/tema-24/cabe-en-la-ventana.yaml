@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- ventana-de-contexto
+enunciado:
+  es: La ventana es de $8000$ tokens. Las instrucciones ocupan $500$ y un documento, $6300$. ¿Cuántos
+    tokens quedan para la respuesta?
+  en: The window is $8000$ tokens. The instructions take up $500$ and a document, $6300$. How many tokens
+    are left for the answer?
+casillas:
+- respuesta: 1200
+explicacion:
+  es: La respuesta también cuenta ([[ventana-de-contexto|ventana de contexto]]).
+  en: The answer counts too ([[ventana-de-contexto|context window]]).

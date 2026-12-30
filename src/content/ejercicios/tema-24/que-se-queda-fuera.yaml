@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ventana-de-contexto
+enunciado:
+  es: Una conversación muy larga ya no cabe en la ventana de contexto. ¿Qué pasa con lo primero que se
+    dijo?
+  en: A very long conversation no longer fits in the context window. What happens to the first things
+    that were said?
+opciones:
+- texto:
+    es: Lo vuelve a pedir
+    en: It asks for it again
+  porque:
+    es: No sabe que falta.
+    en: It does not know it is missing.
+- texto:
+    es: El modelo ya no lo ve
+    en: The model no longer sees it
+  correcta: true
+  porque:
+    es: Para él no existe.
+    en: It does not exist for it.
+- texto:
+    es: Se guarda en los pesos de la red
+    en: It is stored in the weights of the network
+  porque:
+    es: Los pesos no cambian al conversar.
+    en: The weights do not change in a conversation.
+- texto:
+    es: Lo recuerda, pero con menos detalle
+    en: It remembers it, but in less detail
+  porque:
+    es: No tiene otra memoria.
+    en: It has no other memory.
+explicacion:
+  es: Solo cuenta lo que tiene delante ([[ventana-de-contexto|ventana de contexto]]).
+  en: Only what it has in front of it counts ([[ventana-de-contexto|context window]]).

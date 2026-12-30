@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- instrucciones-a-un-modelo
+enunciado:
+  es: En la instrucción se ponen tres ejemplos de cómo clasificar quejas, y el modelo las clasifica bien.
+    Mañana, en una conversación nueva sin los ejemplos, lo hace peor. ¿Por qué?
+  en: The prompt includes three examples of how to classify complaints, and the model classifies them
+    well. Tomorrow, in a new conversation without the examples, it does worse. Why?
+opciones:
+- texto:
+    es: El modelo olvida un poco cada noche
+    en: The model forgets a little every night
+  porque:
+    es: Sus pesos no cambian.
+    en: Its weights do not change.
+- texto:
+    es: Los ejemplos estaban en el contexto, no en los pesos
+    en: The examples were in the context, not in the weights
+  correcta: true
+  porque:
+    es: Hay que volver a ponerlos.
+    en: They have to be included again.
+- texto:
+    es: Las quejas de mañana son siempre más difíciles
+    en: Tomorrow's complaints are always harder
+  porque:
+    es: No hay razón para eso.
+    en: There is no reason for that.
+- texto:
+    es: Hacían falta más de tres ejemplos para que se le quedara
+    en: More than three examples were needed for it to stick
+  porque:
+    es: No se le queda con ninguno.
+    en: It does not stick with any number.
+pistas:
+- es: ¿Se ha entrenado algo al conversar?
+  en: Has anything been trained during the conversation?
+explicacion:
+  es: Una instrucción no entrena ([[instrucciones-a-un-modelo|instrucciones]]).
+  en: A prompt does not train ([[instrucciones-a-un-modelo|prompting]]).

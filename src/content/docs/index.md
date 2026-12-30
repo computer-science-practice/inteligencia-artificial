@@ -70,6 +70,6 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### La IA hoy
 
-24. IA generativa y modelos de lenguaje
+24. [IA generativa y modelos de lenguaje](temario/tema-24/) · [resumen](resumen/tema-24/) · [ejercicios](ejercicios/tema-24/) · [examen](ejercicios/tema-24/examen/)
 25. Sesgos, ética y leyes
 

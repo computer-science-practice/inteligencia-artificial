@@ -48,5 +48,5 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## La IA hoy
 
-24. IA generativa y modelos de lenguaje
+24. [IA generativa y modelos de lenguaje](tema-24/)
 25. Sesgos, ética y leyes

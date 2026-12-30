@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- temperatura
+enunciado:
+  es: Dos tokens tienen notas $3$ y $1$. Con $T = 1$, el primero es $e^2 ≈ 7{,}39$ veces más probable.
+    ¿Con qué temperatura lo es solo $e ≈ 2{,}72$ veces?
+  en: Two tokens have scores $3$ and $1$. With $T = 1$, the first is $e^2 ≈ 7{,}39$ times more likely.
+    With which temperature is it only $e ≈ 2{,}72$ times more likely?
+casillas:
+- respuesta: 2
+pistas:
+- es: La razón entre las dos probabilidades es $e^{(3 - 1) / T}$.
+  en: The ratio between the two probabilities is $e^{(3 - 1) / T}$.
+explicacion:
+  es: $\frac{2}{T} = 1$, así que $T = 2$. Nunca se pondría por delante el segundo ([[temperatura|temperatura]]).
+  en: $\frac{2}{T} = 1$, so $T = 2$. The second would never move ahead ([[temperatura|temperature]]).

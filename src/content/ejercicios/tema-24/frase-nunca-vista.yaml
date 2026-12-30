@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- modelo-de-lenguaje
+enunciado:
+  es: 'Un modelo cuenta qué palabra sigue a cuál en estas frases: "el gato duerme", "el gato come", "el
+    perro duerme" y "el gato duerme". ¿Qué probabilidad da a "perro duerme" y a "gato come" después de
+    "el"?'
+  en: 'A model counts which word follows which in these sentences: "the cat sleeps", "the cat eats", "the
+    dog sleeps" and "the cat sleeps". What probability does it give to "dog sleeps" and to "cat eats"
+    after "the"?'
+casillas:
+- nombre:
+    es: perro duerme
+    en: dog sleeps
+  respuesta: 0.25
+- nombre:
+    es: gato come
+    en: cat eats
+  respuesta: 0.25
+pistas:
+- es: Multiplica la probabilidad de cada palabra por la de la siguiente.
+  en: Multiply the probability of each word by that of the next one.
+explicacion:
+  es: $\frac{1}{4} · 1$ y $\frac{3}{4} · \frac{1}{3}$ ([[modelo-de-lenguaje|modelo de lenguaje]]).
+  en: $\frac{1}{4} · 1$ and $\frac{3}{4} · \frac{1}{3}$ ([[modelo-de-lenguaje|language model]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- difusion
+enunciado:
+  es: ¿Qué se le pide a la red al entrenar un modelo de difusión?
+  en: What is the network asked to do when training a diffusion model?
+opciones:
+- texto:
+    es: Que elija la imagen más bonita de varias
+    en: To choose the prettiest of several images
+  porque:
+    es: No hay concurso.
+    en: There is no contest.
+- texto:
+    es: Que engañe a otra red que busca falsificaciones
+    en: To fool another network that looks for fakes
+  porque:
+    es: Eso es una red antagónica.
+    en: That is an adversarial network.
+- texto:
+    es: Que diga qué objeto hay en la imagen
+    en: To say what object is in the image
+  porque:
+    es: Eso es clasificar.
+    en: That is classifying.
+- texto:
+    es: Que adivine el ruido añadido a una imagen
+    en: To guess the noise added to an image
+  correcta: true
+  porque:
+    es: Así aprende a quitarlo.
+    en: That is how it learns to remove it.
+pistas:
+- es: ¿Qué tiene que saber hacer para pasar de ruido a imagen?
+  en: What does it need to know how to do to go from noise to an image?
+explicacion:
+  es: El ruido lo hemos puesto nosotros, así que sabemos la respuesta ([[difusion|difusión]]).
+  en: We added the noise, so we know the answer ([[difusion|diffusion]]).
