@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: Un triángulo $(3, 6, 8)$. ¿Qué grado tiene $9$?
+  en: A triangle $(3, 6, 8)$. What degree does $9$ have?
+casillas:
+- respuesta: 0
+explicacion:
+  es: Está fuera del soporte, que va de $3$ a $8$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: It is outside the support, which goes from $3$ to $8$ ([[funciones-de-pertenencia|membership shapes]]).

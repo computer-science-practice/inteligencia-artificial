@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conjunto-difuso
+- operaciones-difusas
+enunciado:
+  es: Alguien calcula "llueve y hace frío" con el mínimo, usando $P(\text{lluvia}) = 0{,}5$ y $P(\text{frío})
+    = 0{,}5$. ¿Por qué está mal?
+  en: Someone works out "it is raining and it is cold" with the minimum, using $P(\text{rain}) = 0{,}5$
+    and $P(\text{cold}) = 0{,}5$. Why is it wrong?
+opciones:
+- texto:
+    es: 'Son probabilidades: la de las dos puede ir de $0$ a $0{,}5$'
+    en: 'They are probabilities: that of both can go from $0$ to $0{,}5$'
+  correcta: true
+  porque:
+    es: Depende de cómo se influyan.
+    en: It depends on how they influence each other.
+- texto:
+    es: El mínimo de dos números iguales no se puede calcular
+    en: The minimum of two equal numbers cannot be calculated
+  porque:
+    es: Es $0{,}5$.
+    en: It is $0{,}5$.
+- texto:
+    es: 'No está mal: grados y probabilidades se juntan igual'
+    en: 'It is not wrong: degrees and probabilities combine alike'
+  porque:
+    es: Se juntan de otra manera.
+    en: They combine differently.
+- texto:
+    es: Con probabilidades hay que usar siempre el máximo
+    en: With probabilities the maximum must always be used
+  porque:
+    es: Tampoco.
+    en: Not that either.
+pistas:
+- es: ¿Y si nunca llueve cuando hace frío?
+  en: What if it never rains when it is cold?
+explicacion:
+  es: Las probabilidades se juntan como en el tema 15; los grados, con una t-norma ([[conjunto-difuso|conjunto
+    difuso]]).
+  en: Probabilities are combined as in topic 15; degrees, with a t-norm ([[conjunto-difuso|fuzzy set]]).

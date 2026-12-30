@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: Un trapecio $(2, 5, 9, 12)$. ¿Qué grado tiene $7$?
+  en: A trapezium $(2, 5, 9, 12)$. What degree does $7$ have?
+casillas:
+- respuesta: 1
+explicacion:
+  es: $7$ está entre $5$ y $9$, donde vale $1$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $7$ is between $5$ and $9$, where it is $1$ ([[funciones-de-pertenencia|membership shapes]]).

@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- soporte-nucleo-y-cortes
+enunciado:
+  es: Una etiqueta es el trapecio $(0; 5; 9; 19)$. ¿Dónde empieza y dónde acaba su corte de nivel $0{,}8$?
+  en: A label is the trapezium $(0; 5; 9; 19)$. Where does its cut at level $0{,}8$ start and end?
+casillas:
+- nombre:
+    es: empieza
+    en: starts
+  respuesta: 4
+- nombre:
+    es: acaba
+    en: ends
+  respuesta: 11
+pistas:
+- es: Busca en cada recta el punto que tiene ese grado.
+  en: On each line, find the point with that degree.
+explicacion:
+  es: $0 + 0{,}8 · 5 = 4$ y $19 - 0{,}8 · 10 = 11$ ([[soporte-nucleo-y-cortes|cortes]]).
+  en: $0 + 0{,}8 · 5 = 4$ and $19 - 0{,}8 · 10 = 11$ ([[soporte-nucleo-y-cortes|cuts]]).

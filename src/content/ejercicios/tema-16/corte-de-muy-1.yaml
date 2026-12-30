@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- modificadores
+- soporte-nucleo-y-cortes
+enunciado:
+  es: Una etiqueta es el triángulo $(10; 20; 40)$. ¿Dónde empieza y dónde acaba el corte de nivel $0{,}25$
+    de "**muy**" esa etiqueta?
+  en: A label is the triangle $(10; 20; 40)$. Where does the cut at level $0{,}25$ of "**very**" that
+    label start and end?
+casillas:
+- nombre:
+    es: empieza
+    en: starts
+  respuesta: 15
+- nombre:
+    es: acaba
+    en: ends
+  respuesta: 30
+pistas:
+- es: $μ^2 ≥ 0{,}25$ es lo mismo que $μ ≥ \sqrt{0{,}25}$.
+  en: $μ^2 ≥ 0{,}25$ is the same as $μ ≥ \sqrt{0{,}25}$.
+explicacion:
+  es: 'Es el corte de nivel $0{,}5$ de la etiqueta: de $15$ a $30$ ([[soporte-nucleo-y-cortes|cortes]]).'
+  en: 'It is the cut at level $0{,}5$ of the label: from $15$ to $30$ ([[soporte-nucleo-y-cortes|cuts]]).'

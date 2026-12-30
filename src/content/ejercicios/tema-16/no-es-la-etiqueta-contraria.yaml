@@ -1,0 +1,81 @@
+tipo: test
+dificultad: media
+conceptos:
+- operaciones-difusas
+- variable-linguistica
+enunciado:
+  es: Con las tres etiquetas de la figura, a $24$ grados la sala es "no fría" en grado $1$. ¿Es entonces
+    calurosa en grado $1$?
+  en: With the three labels in the figure, at $24$ degrees the room is "not cold" to degree $1$. Is it
+    then hot to degree $1$?
+figura:
+  grafica:
+    descripcion:
+      es: Tres etiquetas de temperatura.
+      en: Three labels for temperature.
+    x:
+    - 0
+    - 40
+    y:
+    - 0
+    - 1.15
+    curvas:
+    - f: 1 - 0.5 * (abs((x - 10) / 8) - abs((x - 10) / 8 - 1) + 1)
+      color: 0
+      etiqueta:
+        es: fría
+        en: cold
+    - f: 0.5 * (abs((x - 10) / 8) - abs((x - 10) / 8 - 1) + 1) - 0.5 * (abs((x - 22) / 8) - abs((x - 22)
+        / 8 - 1) + 1)
+      color: 1
+      etiqueta:
+        es: templada
+        en: mild
+    - f: 0.5 * (abs((x - 22) / 8) - abs((x - 22) / 8 - 1) + 1)
+      color: 2
+      etiqueta:
+        es: calurosa
+        en: hot
+    paso:
+    - 5
+    - 0.25
+    marcas:
+    - 1
+    - 2
+    alto: 150
+    ejes:
+    - °C
+    - es: grado
+      en: degree
+opciones:
+- texto:
+    es: 'Sí: si no es fría, es calurosa'
+    en: 'Yes: if it is not cold, it is hot'
+  porque:
+    es: Hay una etiqueta en medio.
+    en: There is a label in between.
+- texto:
+    es: 'Sí: los grados de las tres son iguales'
+    en: 'Yes: the degrees of all three are equal'
+  porque:
+    es: Suman $1$, no son iguales.
+    en: They add up to $1$, they are not equal.
+- texto:
+    es: 'No: "no fría" vale $0$ a esa temperatura'
+    en: 'No: "not cold" is $0$ at that temperature'
+  porque:
+    es: Fría vale $0$, y "no fría", $1$.
+    en: Cold is $0$, and "not cold", $1$.
+- texto:
+    es: 'No: también puede ser templada'
+    en: 'No: it can also be mild'
+  correcta: true
+  porque:
+    es: Calurosa vale $0{,}25$.
+    en: Hot is $0{,}25$.
+pistas:
+- es: Lee los tres grados a $24$.
+  en: Read the three degrees at $24$.
+explicacion:
+  es: '"No fría" es templada **o** calurosa ([[operaciones-difusas|operaciones]]).'
+  en: '"Not cold" is mild **or** hot ([[operaciones-difusas|operations]]).'

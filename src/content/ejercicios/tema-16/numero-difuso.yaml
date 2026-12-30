@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: '"Unas $30$ personas" se dibuja como un triángulo simétrico en el que $24$ tiene grado $0{,}25$.
+    ¿A partir de cuántas personas, por debajo de $30$, el grado es mayor que $0$?'
+  en: '"About $30$ people" is drawn as a symmetrical triangle in which $24$ has degree $0{,}25$. Below
+    $30$, from what number of people is the degree greater than $0$?'
+casillas:
+- respuesta: 22
+pistas:
+- es: De $24$ a $30$ el grado sube $0{,}75$.
+  en: From $24$ to $30$ the degree goes up by $0{,}75$.
+explicacion:
+  es: 'Sube $0{,}125$ por persona: $30 - \frac{1}{0{,}125} = 22$ ([[funciones-de-pertenencia|formas de
+    pertenencia]]).'
+  en: 'It goes up $0{,}125$ per person: $30 - \frac{1}{0{,}125} = 22$ ([[funciones-de-pertenencia|membership
+    shapes]]).'

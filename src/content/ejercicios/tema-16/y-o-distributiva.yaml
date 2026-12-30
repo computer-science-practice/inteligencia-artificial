@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- operaciones-difusas
+- t-normas
+enunciado:
+  es: ¿Con qué cuentas se cumple siempre que "$A$ y ($B$ o $C$)" es lo mismo que "($A$ y $B$) o ($A$ y
+    $C$)"?
+  en: With which calculations is "$A$ and ($B$ or $C$)" always the same as "($A$ and $B$) or ($A$ and
+    $C$)"?
+opciones:
+- texto:
+    es: Con las de Łukasiewicz
+    en: With the Łukasiewicz ones
+  porque:
+    es: 'Con $0{,}5$ en las tres: $0{,}5$ y $0$.'
+    en: 'With $0{,}5$ in all three: $0{,}5$ and $0$.'
+- texto:
+    es: Con el mínimo y el máximo
+    en: With the minimum and the maximum
+  correcta: true
+  porque:
+    es: Es una de sus ventajas.
+    en: It is one of its advantages.
+- texto:
+    es: Con las tres
+    en: With all three
+  porque:
+    es: Dos fallan.
+    en: Two fail.
+- texto:
+    es: Con el producto y su t-conorma
+    en: With the product and its t-conorm
+  porque:
+    es: 'Con $0{,}5$ en las tres: $0{,}375$ y $0{,}4375$.'
+    en: 'With $0{,}5$ in all three: $0{,}375$ and $0{,}4375$.'
+pistas:
+- es: Prueba con $0{,}5$ en las tres letras.
+  en: Try $0{,}5$ for all three letters.
+explicacion:
+  es: Por eso con mínimo y máximo se pueden reordenar las frases como en la lógica ([[operaciones-difusas|operaciones]]).
+  en: That is why with minimum and maximum sentences can be rearranged as in logic ([[operaciones-difusas|operations]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: '"Agua templada para el baño": de $36$ a $38$ grados está perfecta; a $32$ o a $42$ ya nadie la
+    llama así. ¿Qué forma encaja?'
+  en: '"Lukewarm water for a bath": from $36$ to $38$ degrees it is perfect; at $32$ or $42$ nobody calls
+    it that. Which shape fits?'
+opciones:
+- texto:
+    es: El triángulo $(32, 37, 42)$
+    en: The triangle $(32, 37, 42)$
+  porque:
+    es: Solo $37$ tendría grado $1$.
+    en: Only $37$ would have degree $1$.
+- texto:
+    es: El trapecio $(32, 36, 38, 42)$
+    en: The trapezium $(32, 36, 38, 42)$
+  correcta: true
+  porque:
+    es: Tiene una zona entera de grado $1$.
+    en: It has a whole zone with degree $1$.
+- texto:
+    es: El trapecio $(36, 38, 42, 44)$
+    en: The trapezium $(36, 38, 42, 44)$
+  porque:
+    es: A $36$ daría $0$.
+    en: At $36$ it would give $0$.
+- texto:
+    es: La subida $(32, 36)$
+    en: The rise $(32, 36)$
+  porque:
+    es: A $60$ grados seguiría valiendo $1$.
+    en: At $60$ degrees it would still be $1$.
+pistas:
+- es: ¿Dónde vale $1$ y dónde vale $0$?
+  en: Where is it $1$ and where is it $0$?
+explicacion:
+  es: Núcleo de $36$ a $38$ y soporte de $32$ a $42$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: Core from $36$ to $38$ and support from $32$ to $42$ ([[funciones-de-pertenencia|membership shapes]]).

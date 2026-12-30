@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- particion-difusa
+enunciado:
+  es: Una partición difusa tiene $5$ etiquetas. ¿Cuánto suman los grados de las cinco en un valor cualquiera?
+  en: A fuzzy partition has $5$ labels. What do the degrees of all five add up to at any value?
+casillas:
+- respuesta: 1
+explicacion:
+  es: Siempre $1$, sean cuantas sean ([[particion-difusa|partición difusa]]).
+  en: Always $1$, however many there are ([[particion-difusa|fuzzy partition]]).

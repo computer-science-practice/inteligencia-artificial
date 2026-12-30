@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: '"Lejos" es la subida $(500, 2000)$ metros. Se pasa todo a kilómetros. ¿Qué grado tienen $1{,}1$
+    kilómetros?'
+  en: '"Far" is the rise $(500, 2000)$ metres. Everything is converted to kilometres. What degree do $1{,}1$
+    kilometres have?'
+casillas:
+- respuesta: 0.4
+pistas:
+- es: Cambia también los números de la etiqueta.
+  en: Change the numbers of the label too.
+explicacion:
+  es: $\frac{1{,}1 - 0{,}5}{2 - 0{,}5} = 0{,}4$, lo mismo que con metros ([[funciones-de-pertenencia|formas
+    de pertenencia]]).
+  en: $\frac{1{,}1 - 0{,}5}{2 - 0{,}5} = 0{,}4$, the same as with metres ([[funciones-de-pertenencia|membership
+    shapes]]).

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- operaciones-difusas
+enunciado:
+  es: Con el máximo, ¿puede "$A$ o $B$" valer menos que "$A$ y $B$"?
+  en: With the maximum, can "$A$ or $B$" be worth less than "$A$ and $B$"?
+opciones:
+- texto:
+    es: Sí, si suman más de $1$
+    en: Yes, if they add up to more than $1$
+  porque:
+    es: No influye.
+    en: It has no influence.
+- texto:
+    es: Sí, si uno es $0$
+    en: Yes, if one is $0$
+  porque:
+    es: '"Y" sería $0$.'
+    en: '"And" would be $0$.'
+- texto:
+    es: No, nunca
+    en: No, never
+  correcta: true
+  porque:
+    es: El mayor no es menor que el menor.
+    en: The larger is not less than the smaller.
+- texto:
+    es: Sí, si los dos son iguales
+    en: Yes, if both are equal
+  porque:
+    es: Entonces coinciden.
+    en: Then they match.
+explicacion:
+  es: Coinciden cuando los dos grados son iguales ([[operaciones-difusas|operaciones]]).
+  en: They match when both degrees are equal ([[operaciones-difusas|operations]]).

@@ -1,0 +1,26 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- t-normas
+enunciado:
+  es: Calcula "y" para $0{,}6$ y $0{,}7$ con las tres t-normas.
+  en: Work out "and" for $0{,}6$ and $0{,}7$ with the three t-norms.
+columnas:
+- es: Mínimo
+  en: Minimum
+- es: Producto
+  en: Product
+- es: Łukasiewicz
+  en: Łukasiewicz
+filas:
+- - ?0,6
+  - ?0,42
+  - ?0,3
+casillas: num
+pistas:
+- es: 'Łukasiewicz: $\max(0; a + b - 1)$.'
+  en: 'Łukasiewicz: $\max(0; a + b - 1)$.'
+explicacion:
+  es: El menor; $0{,}6 · 0{,}7 = 0{,}42$; $0{,}6 + 0{,}7 - 1 = 0{,}3$. Van siempre de mayor a menor ([[t-normas|t-normas]]).
+  en: The smaller; $0{,}6 · 0{,}7 = 0{,}42$; $0{,}6 + 0{,}7 - 1 = 0{,}3$. They always go from largest
+    to smallest ([[t-normas|t-norms]]).

@@ -1,0 +1,57 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- operaciones-difusas
+- funciones-de-pertenencia
+enunciado:
+  es: La figura muestra $A$ y $B$. ¿Qué punto cumple mejor "$A$ **y** $B$", con el mínimo, y en qué grado?
+  en: The figure shows $A$ and $B$. Which point best satisfies "$A$ **and** $B$", with the minimum, and
+    to what degree?
+figura:
+  grafica:
+    descripcion:
+      es: Dos conjuntos difusos, A y B.
+      en: Two fuzzy sets, A and B.
+    x:
+    - 0
+    - 14
+    y:
+    - 0
+    - 1.15
+    curvas:
+    - f: 1 - 0.5 * (abs((x - 4) / 8) - abs((x - 4) / 8 - 1) + 1)
+      color: 0
+      etiqueta: A
+    - f: 0.5 * (abs((x - 6) / 4) - abs((x - 6) / 4 - 1) + 1)
+      color: 1
+      etiqueta: B
+    paso:
+    - 2
+    - 0.25
+    marcas:
+    - 1
+    - 2
+    alto: 150
+    ejes:
+    - x
+    - es: grado
+      en: degree
+casillas:
+- nombre:
+    es: punto
+    en: point
+  respuesta: 8
+  tolerancia: 0.01
+- nombre:
+    es: grado
+    en: degree
+  respuesta: 0.5
+  tolerancia: 0.01
+pistas:
+- es: Es donde se cruzan la bajada de $A$ y la subida de $B$.
+  en: It is where $A$'s way down and $B$'s way up cross.
+- es: Escribe las dos rectas e iguálalas.
+  en: Write the two lines and set them equal.
+explicacion:
+  es: Las dos rectas valen lo mismo en $8$, donde el grado es $0{,}5$ ([[operaciones-difusas|operaciones]]).
+  en: The two lines are equal at $8$, where the degree is $0{,}5$ ([[operaciones-difusas|operations]]).

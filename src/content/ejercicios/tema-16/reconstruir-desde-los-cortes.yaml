@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- soporte-nucleo-y-cortes
+enunciado:
+  es: De un triángulo se sabe que su corte de nivel $0{,}2$ va de $6$ a $26$ y el de nivel $0{,}6$, de
+    $8$ a $18$. ¿Dónde está el pico?
+  en: Of a triangle it is known that its cut at level $0{,}2$ goes from $6$ to $26$ and the one at level
+    $0{,}6$, from $8$ to $18$. Where is the peak?
+casillas:
+- respuesta: 10
+pistas:
+- es: Por la izquierda, el grado sube $0{,}4$ en $2$ unidades.
+  en: On the left, the degree goes up $0{,}4$ in $2$ units.
+- es: Sigue la recta hasta el grado $1$.
+  en: Follow the line up to degree $1$.
+explicacion:
+  es: 'Sube $0{,}2$ por unidad: de $0{,}6$ a $1$ faltan $2$, y $8 + 2 = 10$. Por la derecha sale lo mismo:
+    $18 - 8 = 10$ ([[soporte-nucleo-y-cortes|cortes]]).'
+  en: 'It goes up $0{,}2$ per unit: from $0{,}6$ to $1$ takes $2$ more, and $8 + 2 = 10$. The right side
+    gives the same: $18 - 8 = 10$ ([[soporte-nucleo-y-cortes|cuts]]).'

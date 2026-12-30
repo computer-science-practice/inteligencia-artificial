@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: Una etiqueta vale $0$ hasta 0, sube en línea recta y vale $1$ desde 8. ¿Qué grado tiene 6?
+  en: A label is $0$ up to 0, goes up in a straight line and is $1$ from 8. What degree does 6 have?
+casillas:
+- respuesta: 0.75
+explicacion:
+  es: $\frac{6 - 0}{8 - 0} = 0{,}75$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $\frac{6 - 0}{8 - 0} = 0{,}75$ ([[funciones-de-pertenencia|membership shapes]]).

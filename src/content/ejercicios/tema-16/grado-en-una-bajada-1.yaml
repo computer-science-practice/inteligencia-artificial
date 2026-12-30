@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: Una etiqueta vale $1$ hasta 5, baja en línea recta y vale $0$ desde 15. ¿Qué grado tiene 9?
+  en: A label is $1$ up to 5, goes down in a straight line and is $0$ from 15. What degree does 9 have?
+casillas:
+- respuesta: 0.6
+explicacion:
+  es: $\frac{15 - 9}{15 - 5} = 0{,}6$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $\frac{15 - 9}{15 - 5} = 0{,}6$ ([[funciones-de-pertenencia|membership shapes]]).

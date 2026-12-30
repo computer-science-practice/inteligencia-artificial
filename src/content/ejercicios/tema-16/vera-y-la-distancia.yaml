@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- modificadores
+- operaciones-difusas
+enunciado:
+  es: '"Cerca" es la bajada $(1, 3)$ metros. Se quiere "cerca y no muy cerca" con el **producto**: $μ
+    · (1 - μ^2)$. ¿Qué vale a $1$ metro y a $2$ metros?'
+  en: '"Near" is the fall $(1, 3)$ metres. We want "near and not very near" with the **product**: $μ ·
+    (1 - μ^2)$. What is it at $1$ metre and at $2$ metres?'
+casillas:
+- nombre:
+    es: 1 m
+    en: 1 m
+  respuesta: 0
+- nombre:
+    es: 2 m
+    en: 2 m
+  respuesta: 0.375
+pistas:
+- es: A $1$ metro, $μ = 1$; a $2$ metros, $μ = 0{,}5$.
+  en: At $1$ metre, $μ = 1$; at $2$ metres, $μ = 0{,}5$.
+explicacion:
+  es: '$1 · (1 - 1) = 0$ y $0{,}5 · (1 - 0{,}25) = 0{,}375$: del todo cerca es demasiado cerca ([[modificadores|modificadores]]).'
+  en: '$1 · (1 - 1) = 0$ and $0{,}5 · (1 - 0{,}25) = 0{,}375$: completely near is too near ([[modificadores|modifiers]]).'

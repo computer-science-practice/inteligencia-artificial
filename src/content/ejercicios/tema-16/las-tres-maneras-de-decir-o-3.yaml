@@ -1,0 +1,25 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- t-normas
+enunciado:
+  es: Calcula "o" para $0{,}9$ y $0{,}6$ con las tres t-conormas.
+  en: Work out "or" for $0{,}9$ and $0{,}6$ with the three t-conorms.
+columnas:
+- es: Máximo
+  en: Maximum
+- es: Producto
+  en: Product
+- es: Łukasiewicz
+  en: Łukasiewicz
+filas:
+- - ?0,9
+  - ?0,96
+  - ?1
+casillas: num
+pistas:
+- es: 'Producto: $a + b - a · b$. Łukasiewicz: $\min(1; a + b)$.'
+  en: 'Product: $a + b - a · b$. Łukasiewicz: $\min(1; a + b)$.'
+explicacion:
+  es: El mayor; $0{,}9 + 0{,}6 - 0{,}54 = 0{,}96$; $0{,}9 + 0{,}6 = 1{,}5$, que se queda en $1$ ([[t-normas|t-conormas]]).
+  en: The larger; $0{,}9 + 0{,}6 - 0{,}54 = 0{,}96$; $0{,}9 + 0{,}6 = 1{,}5$, which stays at $1$ ([[t-normas|t-conorms]]).

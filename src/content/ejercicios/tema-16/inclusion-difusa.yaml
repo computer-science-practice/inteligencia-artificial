@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conjunto-difuso
+- modificadores
+enunciado:
+  es: Se dice que $A$ está **contenido** en $B$ si el grado en $A$ nunca supera al grado en $B$. ¿Cuál
+    es verdad para cualquier etiqueta?
+  en: $A$ is said to be **contained** in $B$ if the degree in $A$ never exceeds the degree in $B$. Which
+    is true for any label?
+opciones:
+- texto:
+    es: '"Más o menos alto" está contenido en "alto"'
+    en: '"More or less tall" is contained in "tall"'
+  porque:
+    es: La raíz es mayor.
+    en: The root is larger.
+- texto:
+    es: '"No alto" está contenido en "alto"'
+    en: '"Not tall" is contained in "tall"'
+  porque:
+    es: Con grado $0$, "no alto" vale $1$.
+    en: With degree $0$, "not tall" is $1$.
+- texto:
+    es: '"Muy alto" está contenido en "alto"'
+    en: '"Very tall" is contained in "tall"'
+  correcta: true
+  porque:
+    es: $μ^2 ≤ μ$ entre $0$ y $1$.
+    en: $μ^2 ≤ μ$ between $0$ and $1$.
+- texto:
+    es: '"Alto" está contenido en "muy alto"'
+    en: '"Tall" is contained in "very tall"'
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+pistas:
+- es: Compara los grados para $μ = 0{,}5$.
+  en: Compare the degrees for $μ = 0{,}5$.
+explicacion:
+  es: Quien es muy alto es alto, también con grados ([[modificadores|modificadores]]).
+  en: Whoever is very tall is tall, with degrees too ([[modificadores|modifiers]]).

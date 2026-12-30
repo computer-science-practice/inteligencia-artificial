@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- soporte-nucleo-y-cortes
+enunciado:
+  es: Se sube el nivel de un corte de $0{,}4$ a $0{,}7$. ¿Qué le puede pasar?
+  en: The level of a cut is raised from $0{,}4$ to $0{,}7$. What can happen to it?
+opciones:
+- texto:
+    es: Ganar elementos, o quedarse igual
+    en: Gain elements, or stay the same
+  porque:
+    es: Sería al bajar el nivel.
+    en: That would be on lowering the level.
+- texto:
+    es: Perder elementos, o quedarse igual
+    en: Lose elements, or stay the same
+  correcta: true
+  porque:
+    es: Se pide más.
+    en: More is asked for.
+- texto:
+    es: Quedarse siempre vacío
+    en: Always be left empty
+  porque:
+    es: Los de grado $1$ siguen.
+    en: Those with degree $1$ remain.
+- texto:
+    es: Cambiar los grados de sus elementos
+    en: Change the degrees of its elements
+  porque:
+    es: El corte no los toca.
+    en: The cut does not touch them.
+pistas:
+- es: ¿Quién tiene al menos $0{,}7$ y no al menos $0{,}4$?
+  en: Who has at least $0{,}7$ and not at least $0{,}4$?
+explicacion:
+  es: Los cortes van unos dentro de otros ([[soporte-nucleo-y-cortes|cortes]]).
+  en: Cuts are nested one inside another ([[soporte-nucleo-y-cortes|cuts]]).

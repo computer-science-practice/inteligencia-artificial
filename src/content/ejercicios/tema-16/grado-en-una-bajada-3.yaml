@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: Una etiqueta vale $1$ hasta 2, baja en línea recta y vale $0$ desde 10. ¿Qué grado tiene 4?
+  en: A label is $1$ up to 2, goes down in a straight line and is $0$ from 10. What degree does 4 have?
+casillas:
+- respuesta: 0.75
+explicacion:
+  es: $\frac{10 - 4}{10 - 2} = 0{,}75$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $\frac{10 - 4}{10 - 2} = 0{,}75$ ([[funciones-de-pertenencia|membership shapes]]).

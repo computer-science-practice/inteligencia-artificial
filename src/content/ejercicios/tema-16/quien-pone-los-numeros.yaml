@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- variable-linguistica
+enunciado:
+  es: ¿De dónde sale que "alto" empiece a subir en $1{,}70$ metros?
+  en: Where does it come from that "tall" starts going up at $1{,}70$ metres?
+opciones:
+- texto:
+    es: De una fórmula que da el valor exacto
+    en: From a formula that gives the exact value
+  porque:
+    es: No la hay.
+    en: There is none.
+- texto:
+    es: De la altura media multiplicada por $1$
+    en: From the average height multiplied by $1$
+  porque:
+    es: Ayuda, pero no lo decide.
+    en: It helps, but does not decide it.
+- texto:
+    es: De cómo usa la palabra quien va a usar el sistema
+    en: From how whoever will use the system uses the word
+  correcta: true
+  porque:
+    es: En otro sitio sería distinto.
+    en: It would be different elsewhere.
+- texto:
+    es: De la t-norma que se haya elegido
+    en: From the t-norm that was chosen
+  porque:
+    es: Esa sirve para juntar grados.
+    en: That is for combining degrees.
+explicacion:
+  es: Se pregunta y se ajusta ([[variable-linguistica|variable lingüística]]).
+  en: You ask and adjust ([[variable-linguistica|linguistic variable]]).

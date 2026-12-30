@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- operaciones-difusas
+- funciones-de-pertenencia
+enunciado:
+  es: $A$ es la bajada $(0, 10)$ y $B$, la subida $(5, 15)$. ¿Cuál es el mayor grado que alcanza "$A$
+    y $B$" con el **producto**, sabiendo que lo hace en $x = 7{,}5$?
+  en: $A$ is the fall $(0, 10)$ and $B$, the rise $(5, 15)$. What is the highest degree that "$A$ and
+    $B$" reaches with the **product**, knowing that it does so at $x = 7{,}5$?
+casillas:
+- respuesta: 0.0625
+pistas:
+- es: Calcula los dos grados en $7{,}5$.
+  en: Work out the two degrees at $7{,}5$.
+explicacion:
+  es: $0{,}25 · 0{,}25 = 0{,}0625$. Con el mínimo sería $0{,}25$ ([[operaciones-difusas|operaciones]]).
+  en: $0{,}25 · 0{,}25 = 0{,}0625$. With the minimum it would be $0{,}25$ ([[operaciones-difusas|operations]]).

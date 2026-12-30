@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- soporte-nucleo-y-cortes
+- operaciones-difusas
+enunciado:
+  es: $A$ es el trapecio $(0, 2, 5, 7)$ y $B$, el $(4, 6, 8, 9)$. ¿Dónde empieza y dónde acaba el núcleo
+    de "$A$ **o** $B$", con el máximo? (Tiene un hueco en medio.)
+  en: $A$ is the trapezium $(0, 2, 5, 7)$ and $B$ is $(4, 6, 8, 9)$. Where does the core of "$A$ **or**
+    $B$" start and end, with the maximum? (It has a gap in the middle.)
+casillas:
+- nombre:
+    es: empieza
+    en: starts
+  respuesta: 2
+- nombre:
+    es: acaba
+    en: ends
+  respuesta: 8
+pistas:
+- es: Basta con que uno de los dos valga $1$.
+  en: It is enough for one of the two to be $1$.
+explicacion:
+  es: 'Los dos núcleos juntos: de $2$ a $5$ y de $6$ a $8$ ([[soporte-nucleo-y-cortes|núcleo]]).'
+  en: 'The two cores together: from $2$ to $5$ and from $6$ to $8$ ([[soporte-nucleo-y-cortes|core]]).'

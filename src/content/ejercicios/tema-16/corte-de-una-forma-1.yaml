@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- soporte-nucleo-y-cortes
+enunciado:
+  es: Una etiqueta es el triángulo $(4; 10; 20)$. ¿Dónde empieza y dónde acaba su corte de nivel $0{,}5$?
+  en: A label is the triangle $(4; 10; 20)$. Where does its cut at level $0{,}5$ start and end?
+casillas:
+- nombre:
+    es: empieza
+    en: starts
+  respuesta: 7
+- nombre:
+    es: acaba
+    en: ends
+  respuesta: 15
+pistas:
+- es: Busca en cada recta el punto que tiene ese grado.
+  en: On each line, find the point with that degree.
+explicacion:
+  es: $4 + 0{,}5 · 6 = 7$ y $20 - 0{,}5 · 10 = 15$ ([[soporte-nucleo-y-cortes|cortes]]).
+  en: $4 + 0{,}5 · 6 = 7$ and $20 - 0{,}5 · 10 = 15$ ([[soporte-nucleo-y-cortes|cuts]]).

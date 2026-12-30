@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conjunto-difuso
+enunciado:
+  es: ¿Cuál de estos conjuntos es **nítido**?
+  en: Which of these sets is **crisp**?
+opciones:
+- texto:
+    es: Las sopas calientes
+    en: Hot soups
+  porque:
+    es: Hay grados.
+    en: There are degrees.
+- texto:
+    es: Las personas jóvenes
+    en: Young people
+  porque:
+    es: No hay una edad exacta.
+    en: There is no exact age.
+- texto:
+    es: Las salas llenas
+    en: Full rooms
+  porque:
+    es: ¿Con cuánta gente empieza?
+    en: With how many people does it start?
+- texto:
+    es: Los números pares
+    en: The even numbers
+  correcta: true
+  porque:
+    es: Un número es par o no lo es.
+    en: A number is even or it is not.
+explicacion:
+  es: En un conjunto nítido, el grado es $0$ o $1$ ([[conjunto-difuso|conjunto difuso]]).
+  en: In a crisp set, the degree is $0$ or $1$ ([[conjunto-difuso|fuzzy set]]).

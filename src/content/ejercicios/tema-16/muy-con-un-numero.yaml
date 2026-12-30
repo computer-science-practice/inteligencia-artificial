@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- modificadores
+enunciado:
+  es: Una maleta es pesada en grado $0{,}8$. ¿En qué grado es **muy** pesada?
+  en: A suitcase is heavy to degree $0{,}8$. To what degree is it **very** heavy?
+casillas:
+- respuesta: 0.64
+explicacion:
+  es: '$0{,}8^2 = 0{,}64$: "muy" pide más, y el grado baja ([[modificadores|modificadores]]).'
+  en: '$0{,}8^2 = 0{,}64$: "very" asks for more, and the degree goes down ([[modificadores|modifiers]]).'

@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: ¿Qué grado tiene 5 en el triángulo $(2; 6; 8)$?
+  en: What degree does 5 have in the triangle $(2; 6; 8)$?
+casillas:
+- respuesta: 0.75
+  tolerancia: 0.01
+pistas:
+- es: ¿Está antes o después de $6$?
+  en: Is it before or after $6$?
+explicacion:
+  es: $\frac{5 - 2}{6 - 2} = 0{,}75$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $\frac{5 - 2}{6 - 2} = 0{,}75$ ([[funciones-de-pertenencia|membership shapes]]).

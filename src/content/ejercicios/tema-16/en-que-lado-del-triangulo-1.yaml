@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: ¿Qué grado tiene 28 en el triángulo $(10; 20; 40)$?
+  en: What degree does 28 have in the triangle $(10; 20; 40)$?
+casillas:
+- respuesta: 0.6
+  tolerancia: 0.01
+pistas:
+- es: ¿Está antes o después de $20$?
+  en: Is it before or after $20$?
+explicacion:
+  es: $\frac{40 - 28}{40 - 20} = 0{,}6$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $\frac{40 - 28}{40 - 20} = 0{,}6$ ([[funciones-de-pertenencia|membership shapes]]).

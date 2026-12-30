@@ -36,3 +36,4 @@ accepted. When there is a tie, the question says what to choose.
 ## Reasoning under uncertainty
 
 15. [Probability and Bayesian networks](tema-15/) · [exam](tema-15/examen/)
+16. [Fuzzy sets](tema-16/) · [exam](tema-16/examen/)

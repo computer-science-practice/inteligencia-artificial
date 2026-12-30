@@ -1,0 +1,25 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- t-normas
+enunciado:
+  es: Calcula "o" para $0{,}7$ y $0{,}2$ con las tres t-conormas.
+  en: Work out "or" for $0{,}7$ and $0{,}2$ with the three t-conorms.
+columnas:
+- es: Máximo
+  en: Maximum
+- es: Producto
+  en: Product
+- es: Łukasiewicz
+  en: Łukasiewicz
+filas:
+- - ?0,7
+  - ?0,76
+  - ?0,9
+casillas: num
+pistas:
+- es: 'Producto: $a + b - a · b$. Łukasiewicz: $\min(1; a + b)$.'
+  en: 'Product: $a + b - a · b$. Łukasiewicz: $\min(1; a + b)$.'
+explicacion:
+  es: El mayor; $0{,}7 + 0{,}2 - 0{,}14 = 0{,}76$; $0{,}7 + 0{,}2 = 0{,}9$ ([[t-normas|t-conormas]]).
+  en: The larger; $0{,}7 + 0{,}2 - 0{,}14 = 0{,}76$; $0{,}7 + 0{,}2 = 0{,}9$ ([[t-normas|t-conorms]]).

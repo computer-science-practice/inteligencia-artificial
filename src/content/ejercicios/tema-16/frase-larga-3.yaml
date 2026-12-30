@@ -1,0 +1,64 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- modificadores
+- operaciones-difusas
+- variable-linguistica
+enunciado:
+  es: 'Con las etiquetas de la figura, ¿en qué grado cumple 57 la frase "(no muy mediana) y (joven o mayor)"?
+
+
+    Usa mínimo, máximo y $1 - a$.'
+  en: 'With the labels in the figure, to what degree does 57 satisfy the sentence "(not very middle-aged)
+    and (young or older)"?
+
+
+    Use minimum, maximum and $1 - a$.'
+figura:
+  grafica:
+    descripcion:
+      es: Tres etiquetas.
+      en: Three labels.
+    x:
+    - 0
+    - 90
+    y:
+    - 0
+    - 1.15
+    curvas:
+    - f: 1 - 0.5 * (abs((x - 25) / 20) - abs((x - 25) / 20 - 1) + 1)
+      color: 0
+      etiqueta:
+        es: joven
+        en: young
+    - f: 0.5 * (abs((x - 25) / 20) - abs((x - 25) / 20 - 1) + 1) - 0.5 * (abs((x - 45) / 20) - abs((x
+        - 45) / 20 - 1) + 1)
+      color: 1
+      etiqueta:
+        es: mediana
+        en: middle-aged
+    - f: 0.5 * (abs((x - 45) / 20) - abs((x - 45) / 20 - 1) + 1)
+      color: 2
+      etiqueta:
+        es: mayor
+        en: older
+    paso:
+    - 10
+    - 0.25
+    marcas:
+    - 1
+    - 2
+    alto: 150
+    ejes:
+    - es: años
+      en: years
+    - es: grado
+      en: degree
+casillas:
+- respuesta: 0.6
+pistas:
+- es: Lee los tres grados y después resuelve los paréntesis.
+  en: Read the three degrees and then work out the brackets.
+explicacion:
+  es: 'Los grados son $0$, $0{,}4$ y $0{,}6$: $\min(1 - 0{,}4^2; 0{,}6) = 0{,}6$ ([[modificadores|modificadores]]).'
+  en: 'The degrees are $0$, $0{,}4$ and $0{,}6$: $\min(1 - 0{,}4^2; 0{,}6) = 0{,}6$ ([[modificadores|modifiers]]).'

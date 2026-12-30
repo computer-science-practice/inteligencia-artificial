@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conjunto-difuso
+enunciado:
+  es: '"Esta sopa está caliente en grado $0{,}8$". ¿Qué quiere decir?'
+  en: '"This soup is hot to degree $0{,}8$". What does it mean?'
+opciones:
+- texto:
+    es: Que está a $80$ grados centígrados
+    en: That it is at $80$ degrees Celsius
+  porque:
+    es: Es otro tipo de grado.
+    en: That is another kind of degree.
+- texto:
+    es: Que quema en $8$ de $10$ cucharadas
+    en: That $8$ in $10$ spoonfuls burn
+  porque:
+    es: Eso sería una frecuencia.
+    en: That would be a frequency.
+- texto:
+    es: Que está bastante caliente
+    en: That it is quite hot
+  correcta: true
+  porque:
+    es: El grado mide palabras sin borde.
+    en: The degree measures words with no edge.
+- texto:
+    es: Que gusta a un $80 \%$ de la gente
+    en: That $80 \%$ of people like it
+  porque:
+    es: No habla de eso.
+    en: It does not talk about that.
+explicacion:
+  es: De $0$ (nada) a $1$ (del todo) ([[conjunto-difuso|conjunto difuso]]).
+  en: From $0$ (not at all) to $1$ (completely) ([[conjunto-difuso|fuzzy set]]).

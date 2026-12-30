@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- modificadores
+enunciado:
+  es: Una cosa es "más o menos (muy pesada)" en grado $0{,}65$. ¿En qué grado es pesada?
+  en: Something is "more or less (very heavy)" to degree $0{,}65$. To what degree is it heavy?
+casillas:
+- respuesta: 0.65
+pistas:
+- es: Escribe las dos cuentas seguidas.
+  en: Write the two calculations one after the other.
+explicacion:
+  es: '$\sqrt{μ^2} = μ$: uno deshace al otro ([[modificadores|modificadores]]).'
+  en: '$\sqrt{μ^2} = μ$: one undoes the other ([[modificadores|modifiers]]).'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- t-normas
+enunciado:
+  es: ¿Por qué la media no sirve como "y"?
+  en: Why does the average not work as "and"?
+opciones:
+- texto:
+    es: Con $0{,}2$ y $1$ da más de $1$, y eso no es un grado
+    en: With $0{,}2$ and $1$ it gives more than $1$, and that is not a degree
+  porque:
+    es: Da $0{,}6$.
+    en: It gives $0{,}6$.
+- texto:
+    es: No da lo mismo si se cambian de orden los grados
+    en: It does not give the same if the degrees are swapped
+  porque:
+    es: Sí da lo mismo.
+    en: It does give the same.
+- texto:
+    es: Si un grado sube, la media puede bajar
+    en: If one degree goes up, the average may go down
+  porque:
+    es: También sube.
+    en: It goes up too.
+- texto:
+    es: 'Con $0{,}2$ y $1$ da $0{,}6$: el $1$ debería dejar el $0{,}2$'
+    en: 'With $0{,}2$ and $1$ it gives $0{,}6$: the $1$ should leave the $0{,}2$'
+  correcta: true
+  porque:
+    es: Falla una de las cuatro reglas.
+    en: One of the four rules fails.
+pistas:
+- es: Prueba a juntar un grado con $1$.
+  en: Try combining a degree with $1$.
+explicacion:
+  es: La media puede servir para otras cosas, como puntuar, pero no es una t-norma ([[t-normas|t-normas]]).
+  en: The average may be useful for other things, such as scoring, but it is not a t-norm ([[t-normas|t-norms]]).

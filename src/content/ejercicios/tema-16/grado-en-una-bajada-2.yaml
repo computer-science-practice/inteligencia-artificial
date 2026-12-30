@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: Una etiqueta vale $1$ hasta 30, baja en línea recta y vale $0$ desde 50. ¿Qué grado tiene 48?
+  en: A label is $1$ up to 30, goes down in a straight line and is $0$ from 50. What degree does 48 have?
+casillas:
+- respuesta: 0.1
+explicacion:
+  es: $\frac{50 - 48}{50 - 30} = 0{,}1$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $\frac{50 - 48}{50 - 30} = 0{,}1$ ([[funciones-de-pertenencia|membership shapes]]).

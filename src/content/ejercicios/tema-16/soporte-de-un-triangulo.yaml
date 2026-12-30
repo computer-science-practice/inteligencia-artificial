@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- soporte-nucleo-y-cortes
+enunciado:
+  es: Un triángulo $(12, 20, 31)$. ¿Entre qué valores está su soporte?
+  en: A triangle $(12, 20, 31)$. Between which values is its support?
+casillas:
+- nombre:
+    es: empieza
+    en: starts
+  respuesta: 12
+- nombre:
+    es: acaba
+    en: ends
+  respuesta: 31
+explicacion:
+  es: Ahí el grado es mayor que $0$ (sin contar los extremos). El núcleo es solo $20$ ([[soporte-nucleo-y-cortes|soporte]]).
+  en: The degree is greater than $0$ there (not including the ends). The core is just $20$ ([[soporte-nucleo-y-cortes|support]]).

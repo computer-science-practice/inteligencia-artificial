@@ -1,0 +1,68 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- variable-linguistica
+- particion-difusa
+enunciado:
+  es: ¿En qué grado cumple 52 cada etiqueta?
+  en: To what degree does 52 satisfy each label?
+figura:
+  grafica:
+    descripcion:
+      es: Tres etiquetas de velocidad.
+      en: Three labels for speed.
+    x:
+    - 0
+    - 90
+    y:
+    - 0
+    - 1.15
+    curvas:
+    - f: 1 - 0.5 * (abs((x - 20) / 20) - abs((x - 20) / 20 - 1) + 1)
+      color: 0
+      etiqueta:
+        es: lenta
+        en: slow
+    - f: 0.5 * (abs((x - 20) / 20) - abs((x - 20) / 20 - 1) + 1) - 0.5 * (abs((x - 40) / 30) - abs((x
+        - 40) / 30 - 1) + 1)
+      color: 1
+      etiqueta:
+        es: normal
+        en: normal
+    - f: 0.5 * (abs((x - 40) / 30) - abs((x - 40) / 30 - 1) + 1)
+      color: 2
+      etiqueta:
+        es: rápida
+        en: fast
+    paso:
+    - 10
+    - 0.25
+    marcas:
+    - 1
+    - 2
+    alto: 150
+    ejes:
+    - es: velocidad
+      en: speed
+    - es: grado
+      en: degree
+columnas:
+- es: lenta
+  en: slow
+- es: normal
+  en: normal
+- es: rápida
+  en: fast
+filas:
+- - ?0
+  - ?0,6
+  - ?0,4
+casillas: num
+pistas:
+- es: Lee en la gráfica dónde empieza y dónde acaba cada recta.
+  en: Read on the graph where each line starts and ends.
+- es: Las tres tienen que sumar $1$.
+  en: The three must add up to $1$.
+explicacion:
+  es: 'Es normal en 0,6 y rápida en 0,4: suman $1$ ([[particion-difusa|partición difusa]]).'
+  en: 'It is normal to 0,6 and fast to 0,4: they add up to $1$ ([[particion-difusa|fuzzy partition]]).'

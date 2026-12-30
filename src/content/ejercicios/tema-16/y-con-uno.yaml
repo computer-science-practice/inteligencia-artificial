@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- t-normas
+enunciado:
+  es: Con cualquier t-norma, ¿cuánto vale "y" para $0{,}37$ y $1$?
+  en: With any t-norm, what is "and" for $0{,}37$ and $1$?
+casillas:
+- respuesta: 0.37
+explicacion:
+  es: Juntar con $1$ no cambia nada ([[t-normas|t-normas]]).
+  en: Combining with $1$ changes nothing ([[t-normas|t-norms]]).

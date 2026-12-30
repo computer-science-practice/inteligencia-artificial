@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- operaciones-difusas
+enunciado:
+  es: Un vino es "caro" en grado $0{,}9$ y "bueno" en grado $0{,}3$. ¿En qué grado es "caro **y** bueno",
+    con el mínimo?
+  en: A wine is "expensive" to degree $0{,}9$ and "good" to degree $0{,}3$. To what degree is it "expensive
+    **and** good", with the minimum?
+casillas:
+- respuesta: 0.3
+explicacion:
+  es: Manda lo que peor se cumple ([[operaciones-difusas|operaciones]]).
+  en: What holds least is what counts ([[operaciones-difusas|operations]]).

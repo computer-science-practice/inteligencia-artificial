@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conjunto-difuso
+enunciado:
+  es: Una regla dice "caro es más de $100$ euros". ¿Qué tiene de raro?
+  en: A rule says "expensive is more than $100$ euros". What is odd about it?
+opciones:
+- texto:
+    es: No usa ningún número
+    en: It uses no numbers
+  porque:
+    es: Usa el $100$.
+    en: It uses $100$.
+- texto:
+    es: No se puede calcular
+    en: It cannot be calculated
+  porque:
+    es: Es muy fácil.
+    en: It is very easy.
+- texto:
+    es: Da grados mayores que $1$
+    en: It gives degrees greater than $1$
+  porque:
+    es: Solo da $0$ o $1$.
+    en: It only gives $0$ or $1$.
+- texto:
+    es: Un céntimo lo cambia todo
+    en: One cent changes it all
+  correcta: true
+  porque:
+    es: Pasa de nada a todo.
+    en: It goes from nothing to everything.
+explicacion:
+  es: Un conjunto difuso cambia poco a poco ([[conjunto-difuso|conjunto difuso]]).
+  en: A fuzzy set changes little by little ([[conjunto-difuso|fuzzy set]]).

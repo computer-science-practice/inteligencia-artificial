@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- modificadores
+enunciado:
+  es: Una sala está llena en grado $0{,}49$. ¿En qué grado está **más o menos** llena?
+  en: A room is full to degree $0{,}49$. To what degree is it **more or less** full?
+casillas:
+- respuesta: 0.7
+explicacion:
+  es: '$\sqrt{0{,}49} = 0{,}7$: pide menos, y el grado sube ([[modificadores|modificadores]]).'
+  en: '$\sqrt{0{,}49} = 0{,}7$: it asks for less, and the degree goes up ([[modificadores|modifiers]]).'

@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- particion-difusa
+enunciado:
+  es: 'Tres etiquetas forman una partición difusa hecha con rectas: baja, bajada $(20, 35)$; media, trapecio
+    $(20, 35, 50, 80)$. ¿Entre qué valores sube la tercera, alta?'
+  en: 'Three labels form a fuzzy partition made with straight lines: low, fall $(20, 35)$; medium, trapezium
+    $(20, 35, 50, 80)$. Between which values does the third, high, go up?'
+casillas:
+- nombre:
+    es: empieza
+    en: starts
+  respuesta: 50
+- nombre:
+    es: acaba
+    en: ends
+  respuesta: 80
+pistas:
+- es: Lo que pierde media tiene que ganarlo alta.
+  en: What medium loses, high must gain.
+explicacion:
+  es: Sube justo mientras media baja, de $50$ a $80$ ([[particion-difusa|partición difusa]]).
+  en: It goes up just while medium goes down, from $50$ to $80$ ([[particion-difusa|fuzzy partition]]).

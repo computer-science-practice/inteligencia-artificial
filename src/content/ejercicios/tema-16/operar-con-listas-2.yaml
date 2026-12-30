@@ -1,0 +1,48 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- operaciones-difusas
+enunciado:
+  es: 'Los grados de cuatro elementos en $A$ y en $B$ son:
+
+
+    | | p | q | r | s |
+
+    |---|---|---|---|---|
+
+    | A | 0 | 0,9 | 0,4 | 0,8 |
+
+    | B | 1 | 0,3 | 0,6 | 0,8 |
+
+
+    Escribe los de "$A$ y no $B$", con mínimo y $1 - b$.'
+  en: 'The degrees of four elements in $A$ and in $B$ are:
+
+
+    | | p | q | r | s |
+
+    |---|---|---|---|---|
+
+    | A | 0 | 0,9 | 0,4 | 0,8 |
+
+    | B | 1 | 0,3 | 0,6 | 0,8 |
+
+
+    Write those of "$A$ and not $B$", with minimum and $1 - b$.'
+columnas:
+- p
+- q
+- r
+- s
+filas:
+- - ?0
+  - ?0,7
+  - ?0,4
+  - ?0,2
+casillas: num
+pistas:
+- es: Primero "no $B$".
+  en: '"Not $B$" first.'
+explicacion:
+  es: 'No $B$: $0$; $0{,}7$; $0{,}4$; $0{,}2$. Después, el menor de cada pareja ([[operaciones-difusas|operaciones]]).'
+  en: 'Not $B$: $0$; $0{,}7$; $0{,}4$; $0{,}2$. Then, the smaller of each pair ([[operaciones-difusas|operations]]).'

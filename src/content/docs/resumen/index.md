@@ -34,7 +34,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## Razonar con dudas
 
 15. [Probabilidad y redes bayesianas](tema-15/)
-16. Conjuntos difusos
+16. [Conjuntos difusos](tema-16/)
 17. Sistemas difusos
 
 ## Aprender de los datos

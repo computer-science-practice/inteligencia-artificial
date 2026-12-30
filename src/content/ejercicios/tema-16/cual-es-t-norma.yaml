@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- t-normas
+enunciado:
+  es: ¿Cuál de estas cuentas **no** es una t-norma?
+  en: Which of these calculations is **not** a t-norm?
+opciones:
+- texto:
+    es: La cuenta $a · b · (a + b) / 2$
+    en: The calculation $a · b · (a + b) / 2$
+  correcta: true
+  porque:
+    es: Con $1$ da $\frac{a(a + 1)}{2}$, y tendría que dar $a$.
+    en: With $1$ it gives $\frac{a(a + 1)}{2}$, and it should give $a$.
+- texto:
+    es: La cuenta $\frac{a · b}{a + b - a · b}$, y $0$ si los dos son $0$
+    en: The calculation $\frac{a · b}{a + b - a · b}$, and $0$ if both are $0$
+  porque:
+    es: Con $1$ da $\frac{a}{1} = a$, y cumple lo demás.
+    en: With $1$ it gives $\frac{a}{1} = a$, and it satisfies the rest.
+- texto:
+    es: La cuenta $\min(a, b)$
+    en: The calculation $\min(a, b)$
+  porque:
+    es: Es la del mínimo.
+    en: It is the minimum one.
+- texto:
+    es: La cuenta $a · b$
+    en: The calculation $a · b$
+  porque:
+    es: Es la del producto.
+    en: It is the product one.
+pistas:
+- es: Prueba con $b = 1$.
+  en: Try $b = 1$.
+explicacion:
+  es: Juntar con $1$ tiene que dejar el grado igual ([[t-normas|t-normas]]).
+  en: Combining with $1$ must leave the degree the same ([[t-normas|t-norms]]).

@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- modificadores
+- soporte-nucleo-y-cortes
+enunciado:
+  es: Una etiqueta es el triángulo $(0; 6; 9)$. ¿Dónde empieza y dónde acaba el corte de nivel $0{,}09$
+    de "**muy**" esa etiqueta?
+  en: A label is the triangle $(0; 6; 9)$. Where does the cut at level $0{,}09$ of "**very**" that label
+    start and end?
+casillas:
+- nombre:
+    es: empieza
+    en: starts
+  respuesta: 1.8
+- nombre:
+    es: acaba
+    en: ends
+  respuesta: 8.1
+pistas:
+- es: $μ^2 ≥ 0{,}09$ es lo mismo que $μ ≥ \sqrt{0{,}09}$.
+  en: $μ^2 ≥ 0{,}09$ is the same as $μ ≥ \sqrt{0{,}09}$.
+explicacion:
+  es: 'Es el corte de nivel $0{,}3$ de la etiqueta: de $1{,}8$ a $8{,}1$ ([[soporte-nucleo-y-cortes|cortes]]).'
+  en: 'It is the cut at level $0{,}3$ of the label: from $1{,}8$ to $8{,}1$ ([[soporte-nucleo-y-cortes|cuts]]).'

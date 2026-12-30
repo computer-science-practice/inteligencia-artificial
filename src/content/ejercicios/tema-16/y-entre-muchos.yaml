@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- t-normas
+enunciado:
+  es: Se juntan diez condiciones, todas en grado $0{,}9$. ¿Qué da el producto, con dos decimales? ¿Y el
+    mínimo?
+  en: Ten conditions are combined, all to degree $0{,}9$. What does the product give, with two decimals?
+    And the minimum?
+casillas:
+- nombre:
+    es: producto
+    en: product
+  respuesta: 0.34867844
+  tolerancia: 0.01
+- nombre:
+    es: mínimo
+    en: minimum
+  respuesta: 0.9
+pistas:
+- es: El producto se repite diez veces.
+  en: The product is repeated ten times.
+explicacion:
+  es: $0{,}9^{10} ≈ 0{,}35$. Con el producto, muchas condiciones casi cumplidas dan poco ([[t-normas|t-normas]]).
+  en: $0{,}9^{10} ≈ 0{,}35$. With the product, many almost-satisfied conditions give little ([[t-normas|t-norms]]).

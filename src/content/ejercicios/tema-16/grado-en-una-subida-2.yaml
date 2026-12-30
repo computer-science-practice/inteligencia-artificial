@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: Una etiqueta vale $0$ hasta 150, sube en línea recta y vale $1$ desde 190. ¿Qué grado tiene 160?
+  en: A label is $0$ up to 150, goes up in a straight line and is $1$ from 190. What degree does 160 have?
+casillas:
+- respuesta: 0.25
+explicacion:
+  es: $\frac{160 - 150}{190 - 150} = 0{,}25$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $\frac{160 - 150}{190 - 150} = 0{,}25$ ([[funciones-de-pertenencia|membership shapes]]).

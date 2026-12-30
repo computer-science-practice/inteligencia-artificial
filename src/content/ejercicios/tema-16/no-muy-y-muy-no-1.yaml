@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- modificadores
+- operaciones-difusas
+enunciado:
+  es: Una calle es ruidosa en grado $0{,}6$. ¿En qué grado es "no muy ruidosa" y en qué grado "muy no
+    ruidosa" (el "muy" se aplica a "no ruidosa")?
+  en: A street is noisy to degree $0{,}6$. To what degree is it "not very noisy" and to what degree "very
+    not noisy" ("very" applied to "not noisy")?
+casillas:
+- nombre:
+    es: no muy
+    en: not very
+  respuesta: 0.64
+- nombre:
+    es: muy no
+    en: very not
+  respuesta: 0.16
+pistas:
+- es: Haz las cuentas de dentro hacia fuera.
+  en: Work from the inside out.
+explicacion:
+  es: $1 - 0{,}6^2 = 0{,}64$ y $(1 - 0{,}6)^2 = 0{,}16$ ([[modificadores|modificadores]]).
+  en: $1 - 0{,}6^2 = 0{,}64$ and $(1 - 0{,}6)^2 = 0{,}16$ ([[modificadores|modifiers]]).

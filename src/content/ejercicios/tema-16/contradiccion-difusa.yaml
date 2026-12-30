@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- operaciones-difusas
+enunciado:
+  es: 'Algo es $A$ en grado $0{,}45$. ¿En qué grado es "$A$ y no $A$"?
+
+
+    Usa mínimo, máximo y $1 - a$.'
+  en: 'Something is $A$ to degree $0{,}45$. To what degree is it "$A$ and not $A$"?
+
+
+    Use minimum, maximum and $1 - a$.'
+casillas:
+- respuesta: 0.45
+pistas:
+- es: Calcula "no $A$" y quédate con el menor.
+  en: Work out "not $A$" and keep the smaller.
+explicacion:
+  es: $\min(0{,}45; 0{,}55) = 0{,}45$. Con conjuntos nítidos sería siempre $0$ ([[operaciones-difusas|operaciones]]).
+  en: $\min(0{,}45; 0{,}55) = 0{,}45$. With crisp sets it would always be $0$ ([[operaciones-difusas|operations]]).

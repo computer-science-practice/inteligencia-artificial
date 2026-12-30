@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- variable-linguistica
+enunciado:
+  es: Alguien define la temperatura de una sala con $25$ etiquetas distintas. ¿Cuál es el problema?
+  en: Someone defines the temperature of a room with $25$ different labels. What is the problem?
+opciones:
+- texto:
+    es: Habría que usar números negativos
+    en: Negative numbers would have to be used
+  porque:
+    es: No tiene nada que ver.
+    en: It has nothing to do with it.
+- texto:
+    es: Una variable lingüística solo admite tres
+    en: A linguistic variable only admits three
+  porque:
+    es: Admite las que se quieran.
+    en: It admits as many as you like.
+- texto:
+    es: Nadie distingue tantas palabras
+    en: Nobody can tell that many words apart
+  correcta: true
+  porque:
+    es: 'Y harían falta muchísimas reglas: lo normal son de tres a siete.'
+    en: 'And a huge number of rules would be needed: three to seven is normal.'
+- texto:
+    es: Con tantas, los grados ya no pueden sumar $1$
+    en: With so many, the degrees can no longer add up to $1$
+  porque:
+    es: Se puede hacer.
+    en: It can be done.
+pistas:
+- es: ¿Para qué se usan palabras en lugar de números?
+  en: Why use words instead of numbers?
+explicacion:
+  es: La gracia es que se entienda ([[variable-linguistica|variable lingüística]]).
+  en: The point is that it can be understood ([[variable-linguistica|linguistic variable]]).

@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- funciones-de-pertenencia
+- variable-linguistica
+enunciado:
+  es: Un aparato mide la distancia con un error de hasta $0{,}1$ metros. ¿Cuánto puede cambiar como mucho
+    el grado de "cerca", si es la bajada $(1, 2)$? ¿Y si fuera $(1{,}4; 1{,}6)$?
+  en: A device measures distance with an error of up to $0{,}1$ metres. At most how much can the degree
+    of "near" change, if it is the fall $(1, 2)$? And if it were $(1{,}4; 1{,}6)$?
+casillas:
+- nombre:
+    es: (1; 2)
+    en: (1; 2)
+  respuesta: 0.1
+- nombre:
+    es: (1,4; 1,6)
+    en: (1,4; 1,6)
+  respuesta: 0.5
+pistas:
+- es: ¿Cuánto baja el grado por cada metro?
+  en: How much does the degree drop per metre?
+explicacion:
+  es: $\frac{0{,}1}{1} = 0{,}1$ y $\frac{0{,}1}{0{,}2} = 0{,}5$. Las rectas suaves perdonan los errores
+    de medida ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $\frac{0{,}1}{1} = 0{,}1$ and $\frac{0{,}1}{0{,}2} = 0{,}5$. Gentle lines forgive measurement errors
+    ([[funciones-de-pertenencia|membership shapes]]).

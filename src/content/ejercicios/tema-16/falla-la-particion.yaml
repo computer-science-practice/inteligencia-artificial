@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- particion-difusa
+enunciado:
+  es: 'Tres etiquetas del peso: ligero, bajada $(2, 5)$; medio, triángulo $(3, 5, 8)$; pesado, subida
+    $(5, 8)$. ¿Forman una partición difusa?'
+  en: 'Three labels for weight: light, fall $(2, 5)$; medium, triangle $(3, 5, 8)$; heavy, rise $(5, 8)$.
+    Do they form a fuzzy partition?'
+opciones:
+- texto:
+    es: 'Sí: son tres y cubren todos los pesos'
+    en: 'Yes: there are three and they cover every weight'
+  porque:
+    es: Tienen que sumar $1$ siempre.
+    en: They must always add up to $1$.
+- texto:
+    es: 'No: a $3$ kilos suman menos de $1$'
+    en: 'No: at $3$ kilos they add up to less than $1$'
+  correcta: true
+  porque:
+    es: Ligero da $\frac{2}{3}$ y medio, $0$.
+    en: Light gives $\frac{2}{3}$ and medium, $0$.
+- texto:
+    es: 'No: a $5$ kilos suman más de $1$'
+    en: 'No: at $5$ kilos they add up to more than $1$'
+  porque:
+    es: Suman exactamente $1$.
+    en: They add up to exactly $1$.
+- texto:
+    es: 'Sí: cada una acaba donde empieza otra'
+    en: 'Yes: each ends where another starts'
+  porque:
+    es: Medio empieza a subir demasiado tarde.
+    en: Medium starts going up too late.
+pistas:
+- es: Prueba con algún valor entre $2$ y $5$.
+  en: Try some value between $2$ and $5$.
+explicacion:
+  es: Medio tendría que empezar en $2$ ([[particion-difusa|partición difusa]]).
+  en: Medium would have to start at $2$ ([[particion-difusa|fuzzy partition]]).

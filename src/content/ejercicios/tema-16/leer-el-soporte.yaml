@@ -1,0 +1,16 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- soporte-nucleo-y-cortes
+enunciado:
+  es: 'Los grados son: `a`, $0$; `b`, $0{,}3$; `c`, $1$; `d`, $0{,}6$; `e`, $1$. ¿Cuál es el **núcleo**?'
+  en: 'The degrees are: `a`, $0$; `b`, $0{,}3$; `c`, $1$; `d`, $0{,}6$; `e`, $1$. What is the **core**?'
+columnas:
+- es: Núcleo
+  en: Core
+filas:
+- - ?c, e
+casillas: conjunto
+explicacion:
+  es: Los de grado $1$. El soporte tiene además `b` y `d` ([[soporte-nucleo-y-cortes|núcleo]]).
+  en: Those with degree $1$. The support also has `b` and `d` ([[soporte-nucleo-y-cortes|core]]).

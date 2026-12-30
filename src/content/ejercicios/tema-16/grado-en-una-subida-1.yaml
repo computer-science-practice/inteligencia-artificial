@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: Una etiqueta vale $0$ hasta 10, sube en línea recta y vale $1$ desde 20. ¿Qué grado tiene 16?
+  en: A label is $0$ up to 10, goes up in a straight line and is $1$ from 20. What degree does 16 have?
+casillas:
+- respuesta: 0.6
+explicacion:
+  es: $\frac{16 - 10}{20 - 10} = 0{,}6$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $\frac{16 - 10}{20 - 10} = 0{,}6$ ([[funciones-de-pertenencia|membership shapes]]).

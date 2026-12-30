@@ -1,0 +1,24 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- operaciones-difusas
+enunciado:
+  es: Algo es $A$ en grado $0{,}9$ y $B$ en grado $0{,}6$. ¿Qué grado tienen "no $A$", "$A$ y $B$" y "$A$
+    o $B$", con mínimo y máximo?
+  en: Something is $A$ to degree $0{,}9$ and $B$ to degree $0{,}6$. What are the degrees of "not $A$",
+    "$A$ and $B$" and "$A$ or $B$", with minimum and maximum?
+columnas:
+- es: no A
+  en: not A
+- es: A y B
+  en: A and B
+- es: A o B
+  en: A or B
+filas:
+- - ?0,1
+  - ?0,6
+  - ?0,9
+casillas: num
+explicacion:
+  es: $1 - 0{,}9 = 0{,}1$, el menor y el mayor ([[operaciones-difusas|operaciones]]).
+  en: $1 - 0{,}9 = 0{,}1$, the smaller and the larger ([[operaciones-difusas|operations]]).

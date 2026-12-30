@@ -34,7 +34,7 @@ A full explanation of each topic in the subject.
 ## Reasoning under uncertainty
 
 15. [Probability and Bayesian networks](tema-15/)
-16. Fuzzy sets
+16. [Fuzzy sets](tema-16/)
 17. Fuzzy systems
 
 ## Learning from data

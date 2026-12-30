@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- t-normas
+enunciado:
+  es: Con la t-conorma del producto, $a + b - a · b$, "A o B" vale $0{,}88$ y $a = 0{,}4$. ¿Cuánto vale
+    $b$?
+  en: With the product t-conorm, $a + b - a · b$, "A or B" is $0{,}88$ and $a = 0{,}4$. What is $b$?
+casillas:
+- respuesta: 0.8
+pistas:
+- es: Saca $b$ factor común.
+  en: Take $b$ out as a common factor.
+explicacion:
+  es: $0{,}4 + 0{,}6b = 0{,}88$, así que $b = 0{,}8$. Es la misma cuenta que refuerza dos reglas en el
+    tema 12 ([[t-normas|t-conormas]]).
+  en: $0{,}4 + 0{,}6b = 0{,}88$, so $b = 0{,}8$. It is the same calculation that reinforces two rules
+    in topic 12 ([[t-normas|t-conorms]]).

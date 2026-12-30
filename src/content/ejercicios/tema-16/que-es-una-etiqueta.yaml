@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- variable-linguistica
+enunciado:
+  es: '"Edad" puede ser joven, mediana o mayor. ¿Qué es "joven"?'
+  en: '"Age" can be young, middle-aged or older. What is "young"?'
+opciones:
+- texto:
+    es: Una partición difusa
+    en: A fuzzy partition
+  porque:
+    es: La forman las tres juntas.
+    en: The three together form it.
+- texto:
+    es: Una variable lingüística
+    en: A linguistic variable
+  porque:
+    es: La variable es "edad".
+    en: The variable is "age".
+- texto:
+    es: Una etiqueta de la variable
+    en: A label of the variable
+  correcta: true
+  porque:
+    es: Y es un conjunto difuso de años.
+    en: And it is a fuzzy set of years.
+- texto:
+    es: Un modificador
+    en: A modifier
+  porque:
+    es: '"Muy" sí lo es.'
+    en: '"Very" is one.'
+explicacion:
+  es: Los valores son palabras ([[variable-linguistica|variable lingüística]]).
+  en: The values are words ([[variable-linguistica|linguistic variable]]).

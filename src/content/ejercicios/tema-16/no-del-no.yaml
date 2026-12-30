@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- operaciones-difusas
+enunciado:
+  es: Algo es $A$ en grado $0{,}28$. ¿En qué grado es "no (no $A$)"?
+  en: Something is $A$ to degree $0{,}28$. To what degree is it "not (not $A$)"?
+casillas:
+- respuesta: 0.28
+explicacion:
+  es: Dos "no" seguidos se anulan, como siempre ([[operaciones-difusas|operaciones]]).
+  en: Two "nots" in a row cancel out, as usual ([[operaciones-difusas|operations]]).

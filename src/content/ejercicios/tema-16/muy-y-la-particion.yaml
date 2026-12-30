@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- particion-difusa
+- modificadores
+enunciado:
+  es: Tres etiquetas forman una partición difusa. Se cambia cada una por su "muy". ¿Siguen formando una?
+  en: Three labels form a fuzzy partition. Each is replaced by its "very". Do they still form one?
+opciones:
+- texto:
+    es: 'No: pasan a sumar más de $1$ en todas partes'
+    en: 'No: they now add up to more than $1$ everywhere'
+  porque:
+    es: Suman menos o igual.
+    en: They add up to less or the same.
+- texto:
+    es: 'Sí: todas cambian de la misma manera'
+    en: 'Yes: they all change in the same way'
+  porque:
+    es: La suma de cuadrados no es $1$.
+    en: The sum of squares is not $1$.
+- texto:
+    es: Sí, salvo donde una de ellas vale $1$
+    en: Yes, except where one of them is $1$
+  porque:
+    es: Es justo donde sí suman $1$.
+    en: That is precisely where they do add up to $1$.
+- texto:
+    es: 'No: donde hay dos a medias suman $0{,}5$'
+    en: 'No: where two are at half they add up to $0{,}5$'
+  correcta: true
+  porque:
+    es: $0{,}5^2 + 0{,}5^2 = 0{,}5$.
+    en: $0{,}5^2 + 0{,}5^2 = 0{,}5$.
+pistas:
+- es: Prueba con grados $0{,}5$ y $0{,}5$.
+  en: Try degrees $0{,}5$ and $0{,}5$.
+explicacion:
+  es: Los cuadrados de números entre $0$ y $1$ suman menos ([[particion-difusa|partición difusa]]).
+  en: The squares of numbers between $0$ and $1$ add up to less ([[particion-difusa|fuzzy partition]]).

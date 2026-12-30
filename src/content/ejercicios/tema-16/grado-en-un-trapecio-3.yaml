@@ -1,0 +1,51 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funciones-de-pertenencia
+- modificadores
+enunciado:
+  es: Una etiqueta es el trapecio $(100; 140; 160; 200)$. ¿Qué grado tiene 110 en ella? ¿Y en "muy"?
+  en: A label is the trapezium $(100; 140; 160; 200)$. What degree does 110 have in it? And in "very"?
+figura:
+  grafica:
+    descripcion:
+      es: Un trapecio.
+      en: A trapezium.
+    x:
+    - 0
+    - 220
+    y:
+    - 0
+    - 1.15
+    curvas:
+    - f: 0.5 * (abs((x - 100) / 40) - abs((x - 100) / 40 - 1) + 1) - 0.5 * (abs((x - 160) / 40) - abs((x
+        - 160) / 40 - 1) + 1)
+      color: 0
+    paso:
+    - 20
+    - 0.25
+    marcas:
+    - 1
+    - 2
+    alto: 150
+    ejes:
+    - x
+    - es: grado
+      en: degree
+casillas:
+- nombre:
+    es: grado
+    en: degree
+  respuesta: 0.25
+- nombre:
+    es: muy
+    en: very
+  respuesta: 0.0625
+pistas:
+- es: Mira si 110 está en la subida o en la bajada.
+  en: See whether 110 is on the way up or down.
+explicacion:
+  es: $\frac{110 - 100}{140 - 100} = 0{,}25$ y $0{,}25^2 = 0{,}0625$ ([[funciones-de-pertenencia|formas
+    de pertenencia]]).
+  en: $\frac{110 - 100}{140 - 100} = 0{,}25$ and $0{,}25^2 = 0{,}0625$ ([[funciones-de-pertenencia|membership
+    shapes]]).

@@ -1,0 +1,26 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- t-normas
+enunciado:
+  es: 'Tres pisos cumplen "barato" y "céntrico" en grados: P, $0{,}5$ y $0{,}5$; Q, $0{,}4$ y $1$; R,
+    $0{,}6$ y $0{,}45$. ¿Cuál gana con el mínimo, y cuál con el producto?'
+  en: 'Three flats satisfy "cheap" and "central" to degrees: P, $0{,}5$ and $0{,}5$; Q, $0{,}4$ and $1$;
+    R, $0{,}6$ and $0{,}45$. Which wins with the minimum, and which with the product?'
+columnas:
+- es: Mínimo
+  en: Minimum
+- es: Producto
+  en: Product
+filas:
+- - ?P
+  - ?Q
+casillas: texto
+pistas:
+- es: Haz las dos cuentas para los tres.
+  en: Do both calculations for all three.
+explicacion:
+  es: 'Mínimo: $0{,}5$; $0{,}4$; $0{,}45$. Producto: $0{,}25$; $0{,}4$; $0{,}27$. El producto tiene en
+    cuenta los dos grados ([[t-normas|t-normas]]).'
+  en: 'Minimum: $0{,}5$; $0{,}4$; $0{,}45$. Product: $0{,}25$; $0{,}4$; $0{,}27$. The product takes both
+    degrees into account ([[t-normas|t-norms]]).'

@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- soporte-nucleo-y-cortes
+- operaciones-difusas
+enunciado:
+  es: $A$ es el triángulo $(1, 3, 5)$ y $B$, el $(4, 6, 9)$. ¿Dónde empieza y dónde acaba el soporte de
+    "$A$ **y** $B$"?
+  en: $A$ is the triangle $(1, 3, 5)$ and $B$ is $(4, 6, 9)$. Where does the support of "$A$ **and** $B$"
+    start and end?
+casillas:
+- nombre:
+    es: empieza
+    en: starts
+  respuesta: 4
+- nombre:
+    es: acaba
+    en: ends
+  respuesta: 5
+pistas:
+- es: Los dos grados tienen que ser mayores que $0$.
+  en: Both degrees must be greater than $0$.
+explicacion:
+  es: Solo entre $4$ y $5$ se cumplen un poco las dos cosas ([[soporte-nucleo-y-cortes|soporte]]).
+  en: Only between $4$ and $5$ do both things hold a little ([[soporte-nucleo-y-cortes|support]]).

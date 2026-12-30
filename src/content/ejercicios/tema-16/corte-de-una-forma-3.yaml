@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- soporte-nucleo-y-cortes
+enunciado:
+  es: Una etiqueta es el triángulo $(1; 6; 16)$. ¿Dónde empieza y dónde acaba su corte de nivel $0{,}3$?
+  en: A label is the triangle $(1; 6; 16)$. Where does its cut at level $0{,}3$ start and end?
+casillas:
+- nombre:
+    es: empieza
+    en: starts
+  respuesta: 2.5
+- nombre:
+    es: acaba
+    en: ends
+  respuesta: 13
+pistas:
+- es: Busca en cada recta el punto que tiene ese grado.
+  en: On each line, find the point with that degree.
+explicacion:
+  es: $1 + 0{,}3 · 5 = 2{,}5$ y $16 - 0{,}3 · 10 = 13$ ([[soporte-nucleo-y-cortes|cortes]]).
+  en: $1 + 0{,}3 · 5 = 2{,}5$ and $16 - 0{,}3 · 10 = 13$ ([[soporte-nucleo-y-cortes|cuts]]).

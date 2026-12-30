@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: '"Calor" sube en línea recta de $0$, a $24$ grados, a $1$, a $34$. ¿A qué temperatura vale $0{,}3$?'
+  en: '"Hot" goes up in a straight line from $0$, at $24$ degrees, to $1$, at $34$. At what temperature
+    is it $0{,}3$?'
+casillas:
+- respuesta: 27
+pistas:
+- es: Despeja $x$ en $\frac{x - 24}{10} = 0{,}3$.
+  en: Solve for $x$ in $\frac{x - 24}{10} = 0{,}3$.
+explicacion:
+  es: $24 + 0{,}3 · 10 = 27$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $24 + 0{,}3 · 10 = 27$ ([[funciones-de-pertenencia|membership shapes]]).

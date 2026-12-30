@@ -1,0 +1,68 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- variable-linguistica
+- particion-difusa
+enunciado:
+  es: ¿En qué grado cumple 40 cada etiqueta?
+  en: To what degree does 40 satisfy each label?
+figura:
+  grafica:
+    descripcion:
+      es: Tres etiquetas de edad.
+      en: Three labels for age.
+    x:
+    - 0
+    - 90
+    y:
+    - 0
+    - 1.15
+    curvas:
+    - f: 1 - 0.5 * (abs((x - 25) / 20) - abs((x - 25) / 20 - 1) + 1)
+      color: 0
+      etiqueta:
+        es: joven
+        en: young
+    - f: 0.5 * (abs((x - 25) / 20) - abs((x - 25) / 20 - 1) + 1) - 0.5 * (abs((x - 45) / 20) - abs((x
+        - 45) / 20 - 1) + 1)
+      color: 1
+      etiqueta:
+        es: mediana
+        en: middle-aged
+    - f: 0.5 * (abs((x - 45) / 20) - abs((x - 45) / 20 - 1) + 1)
+      color: 2
+      etiqueta:
+        es: mayor
+        en: older
+    paso:
+    - 10
+    - 0.25
+    marcas:
+    - 1
+    - 2
+    alto: 150
+    ejes:
+    - es: edad
+      en: age
+    - es: grado
+      en: degree
+columnas:
+- es: joven
+  en: young
+- es: mediana
+  en: middle-aged
+- es: mayor
+  en: older
+filas:
+- - ?0,25
+  - ?0,75
+  - ?0
+casillas: num
+pistas:
+- es: Lee en la gráfica dónde empieza y dónde acaba cada recta.
+  en: Read on the graph where each line starts and ends.
+- es: Las tres tienen que sumar $1$.
+  en: The three must add up to $1$.
+explicacion:
+  es: 'Es joven en 0,25 y mediana en 0,75: suman $1$ ([[particion-difusa|partición difusa]]).'
+  en: 'It is young to 0,25 and middle-aged to 0,75: they add up to $1$ ([[particion-difusa|fuzzy partition]]).'

@@ -57,7 +57,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### Reasoning under uncertainty
 
 15. [Probability and Bayesian networks](temario/tema-15/) · [summary](resumen/tema-15/) · [exercises](ejercicios/tema-15/) · [exam](ejercicios/tema-15/examen/)
-16. Fuzzy sets
+16. [Fuzzy sets](temario/tema-16/) · [summary](resumen/tema-16/) · [exercises](ejercicios/tema-16/) · [exam](ejercicios/tema-16/examen/)
 17. Fuzzy systems
 
 ### Learning from data

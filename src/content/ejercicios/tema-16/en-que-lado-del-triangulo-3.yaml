@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: ¿Qué grado tiene 58 en el triángulo $(0; 50; 60)$?
+  en: What degree does 58 have in the triangle $(0; 50; 60)$?
+casillas:
+- respuesta: 0.2
+  tolerancia: 0.01
+pistas:
+- es: ¿Está antes o después de $50$?
+  en: Is it before or after $50$?
+explicacion:
+  es: $\frac{60 - 58}{60 - 50} = 0{,}2$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $\frac{60 - 58}{60 - 50} = 0{,}2$ ([[funciones-de-pertenencia|membership shapes]]).

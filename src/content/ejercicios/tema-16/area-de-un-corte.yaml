@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- soporte-nucleo-y-cortes
+enunciado:
+  es: El corte de nivel $0{,}6$ de un triángulo simétrico va de $14$ a $22$. ¿Entre qué valores está su
+    soporte?
+  en: The cut at level $0{,}6$ of a symmetrical triangle goes from $14$ to $22$. Between which values
+    is its support?
+casillas:
+- nombre:
+    es: empieza
+    en: starts
+  respuesta: 8
+- nombre:
+    es: acaba
+    en: ends
+  respuesta: 28
+pistas:
+- es: El pico está en el centro, en $18$.
+  en: The peak is at the centre, at $18$.
+- es: A nivel $0{,}6$, la mitad del ancho es el $0{,}4$ de la mitad del soporte.
+  en: At level $0{,}6$, half the width is $0{,}4$ of half the support.
+explicacion:
+  es: '$\frac{4}{0{,}4} = 10$ a cada lado: de $8$ a $28$ ([[soporte-nucleo-y-cortes|soporte]]).'
+  en: '$\frac{4}{0{,}4} = 10$ on each side: from $8$ to $28$ ([[soporte-nucleo-y-cortes|support]]).'

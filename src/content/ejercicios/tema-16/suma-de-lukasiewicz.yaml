@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- t-normas
+enunciado:
+  es: Con la t-norma de Łukasiewicz, $\max(0; a + b - 1)$, ¿cuánto vale "y" para $0{,}3$ y $0{,}5$?
+  en: With the Łukasiewicz t-norm, $\max(0; a + b - 1)$, what is "and" for $0{,}3$ and $0{,}5$?
+casillas:
+- respuesta: 0
+explicacion:
+  es: $0{,}3 + 0{,}5 - 1 = -0{,}2$, que es menor que $0$ ([[t-normas|t-normas]]).
+  en: $0{,}3 + 0{,}5 - 1 = -0{,}2$, which is less than $0$ ([[t-normas|t-norms]]).

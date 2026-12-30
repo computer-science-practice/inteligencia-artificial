@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- t-normas
+- operaciones-difusas
+enunciado:
+  es: ¿Con cuál de las tres t-normas "$A$ y no $A$" vale **siempre** $0$, como en la lógica de siempre?
+  en: With which of the three t-norms is "$A$ and not $A$" **always** $0$, as in ordinary logic?
+opciones:
+- texto:
+    es: Con la del producto
+    en: With the product one
+  porque:
+    es: Con $0{,}5$ da $0{,}25$.
+    en: With $0{,}5$ it gives $0{,}25$.
+- texto:
+    es: Con la del mínimo
+    en: With the minimum one
+  porque:
+    es: Con $0{,}5$ da $0{,}5$.
+    en: With $0{,}5$ it gives $0{,}5$.
+- texto:
+    es: Con la de Łukasiewicz
+    en: With the Łukasiewicz one
+  correcta: true
+  porque:
+    es: $a + (1 - a) - 1 = 0$.
+    en: $a + (1 - a) - 1 = 0$.
+- texto:
+    es: Con ninguna
+    en: With none
+  porque:
+    es: Hay una que sí.
+    en: There is one that does.
+pistas:
+- es: Pon $b = 1 - a$ en cada cuenta.
+  en: Put $b = 1 - a$ in each calculation.
+explicacion:
+  es: 'A cambio, con ella "$A$ y $A$" puede dar menos que $A$: no se puede tener todo ([[t-normas|t-normas]]).'
+  en: 'In exchange, with it "$A$ and $A$" may give less than $A$: you cannot have everything ([[t-normas|t-norms]]).'

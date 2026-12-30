@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- t-normas
+enunciado:
+  es: ¿Con cuál de las tres t-normas "$A$ y $A$" vale siempre lo mismo que $A$?
+  en: With which of the three t-norms is "$A$ and $A$" always the same as $A$?
+opciones:
+- texto:
+    es: Con el mínimo y el producto
+    en: With the minimum and the product
+  porque:
+    es: $0{,}5 · 0{,}5 = 0{,}25$.
+    en: $0{,}5 · 0{,}5 = 0{,}25$.
+- texto:
+    es: Con las tres
+    en: With all three
+  porque:
+    es: Con Łukasiewicz, $0{,}5$ y $0{,}5$ dan $0$.
+    en: With Łukasiewicz, $0{,}5$ and $0{,}5$ give $0$.
+- texto:
+    es: Solo con el mínimo
+    en: Only with the minimum
+  correcta: true
+  porque:
+    es: $\min(a, a) = a$.
+    en: $\min(a, a) = a$.
+- texto:
+    es: Con ninguna
+    en: With none
+  porque:
+    es: El mínimo lo cumple.
+    en: The minimum satisfies it.
+pistas:
+- es: Prueba con $a = 0{,}5$.
+  en: Try $a = 0{,}5$.
+explicacion:
+  es: Con las otras, repetir una condición la hace más exigente ([[t-normas|t-normas]]).
+  en: With the others, repeating a condition makes it more demanding ([[t-normas|t-norms]]).

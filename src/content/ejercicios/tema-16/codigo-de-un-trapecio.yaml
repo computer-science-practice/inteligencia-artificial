@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funciones-de-pertenencia
+enunciado:
+  es: ¿Qué escribe este programa?
+  en: What does this program print?
+figura:
+  codigo:
+    es: "def f(x):\n    return max(0, min(1, (x - 2) / 4, (12 - x) / 5))\n\nprint(f(4) + f(7) + f(11))"
+    en: "def f(x):\n    return max(0, min(1, (x - 2) / 4, (12 - x) / 5))\n\nprint(f(4) + f(7) + f(11))"
+casillas:
+- respuesta: 1.7
+pistas:
+- es: Es el trapecio $(2, 6, 7, 12)$.
+  en: It is the trapezium $(2, 6, 7, 12)$.
+explicacion:
+  es: $0{,}5 + 1 + 0{,}2 = 1{,}7$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $0{,}5 + 1 + 0{,}2 = 1{,}7$ ([[funciones-de-pertenencia|membership shapes]]).

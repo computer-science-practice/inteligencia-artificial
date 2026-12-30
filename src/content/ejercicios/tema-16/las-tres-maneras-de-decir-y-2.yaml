@@ -1,0 +1,26 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- t-normas
+enunciado:
+  es: Calcula "y" para $0{,}9$ y $0{,}5$ con las tres t-normas.
+  en: Work out "and" for $0{,}9$ and $0{,}5$ with the three t-norms.
+columnas:
+- es: Mínimo
+  en: Minimum
+- es: Producto
+  en: Product
+- es: Łukasiewicz
+  en: Łukasiewicz
+filas:
+- - ?0,5
+  - ?0,45
+  - ?0,4
+casillas: num
+pistas:
+- es: 'Łukasiewicz: $\max(0; a + b - 1)$.'
+  en: 'Łukasiewicz: $\max(0; a + b - 1)$.'
+explicacion:
+  es: El menor; $0{,}9 · 0{,}5 = 0{,}45$; $0{,}9 + 0{,}5 - 1 = 0{,}4$. Van siempre de mayor a menor ([[t-normas|t-normas]]).
+  en: The smaller; $0{,}9 · 0{,}5 = 0{,}45$; $0{,}9 + 0{,}5 - 1 = 0{,}4$. They always go from largest
+    to smallest ([[t-normas|t-norms]]).

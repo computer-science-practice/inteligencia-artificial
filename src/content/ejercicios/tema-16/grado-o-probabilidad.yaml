@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- conjunto-difuso
+enunciado:
+  es: ¿En qué frase el $0{,}6$ es un **grado** y no una probabilidad?
+  en: In which sentence is $0{,}6$ a **degree** and not a probability?
+opciones:
+- texto:
+    es: '"La carta sale roja con $0{,}6$"'
+    en: '"The card is red with $0{,}6$"'
+  porque:
+    es: Al darle la vuelta se sabe.
+    en: It is known on turning it over.
+- texto:
+    es: '"El tren va lleno con $0{,}6$, no lo he visto"'
+    en: '"The train is full with $0{,}6$, I have not seen it"'
+  porque:
+    es: Habla de lo que no se sabe.
+    en: It talks about what is not known.
+- texto:
+    es: '"Mañana lloverá con $0{,}6$"'
+    en: '"It will rain tomorrow with $0{,}6$"'
+  porque:
+    es: Mañana se sabrá.
+    en: Tomorrow it will be known.
+- texto:
+    es: '"Este paraguas es grande en $0{,}6$"'
+    en: '"This umbrella is large to $0{,}6$"'
+  correcta: true
+  porque:
+    es: 'Se ve el paraguas: no hay nada que averiguar.'
+    en: 'You can see the umbrella: there is nothing to find out.'
+pistas:
+- es: ¿En cuál desaparece el número al mirar?
+  en: In which does the number disappear when you look?
+explicacion:
+  es: La probabilidad mide dudas; el grado, palabras sin borde ([[conjunto-difuso|conjunto difuso]]).
+  en: Probability measures doubts; the degree, words with no edge ([[conjunto-difuso|fuzzy set]]).

@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- particion-difusa
+enunciado:
+  es: Tres etiquetas forman una partición difusa. Para un valor, la primera da $0{,}35$ y la tercera,
+    $0$. ¿Qué da la segunda?
+  en: Three labels form a fuzzy partition. For one value, the first gives $0{,}35$ and the third, $0$.
+    What does the second give?
+casillas:
+- respuesta: 0.65
+explicacion:
+  es: Las tres suman $1$ ([[particion-difusa|partición difusa]]).
+  en: The three add up to $1$ ([[particion-difusa|fuzzy partition]]).

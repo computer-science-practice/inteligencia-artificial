@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- operaciones-difusas
+- t-normas
+enunciado:
+  es: Se eligen salas "tranquilas y (cerca o con ascensor)" con el **producto** y su t-conorma. Una es
+    tranquila en $0{,}9$, cerca en $0{,}5$ y tiene ascensor en $0{,}4$. ¿Qué grado saca?
+  en: Rooms that are "quiet and (near or with a lift)" are chosen with the **product** and its t-conorm.
+    One is quiet to $0{,}9$, near to $0{,}5$ and has a lift to $0{,}4$. What degree does it get?
+casillas:
+- respuesta: 0.63
+pistas:
+- es: '"O" con el producto: $a + b - a · b$.'
+  en: '"Or" with the product: $a + b - a · b$.'
+explicacion:
+  es: $0{,}5 + 0{,}4 - 0{,}2 = 0{,}7$ y $0{,}9 · 0{,}7 = 0{,}63$ ([[t-normas|t-normas]]).
+  en: $0{,}5 + 0{,}4 - 0{,}2 = 0{,}7$ and $0{,}9 · 0{,}7 = 0{,}63$ ([[t-normas|t-norms]]).

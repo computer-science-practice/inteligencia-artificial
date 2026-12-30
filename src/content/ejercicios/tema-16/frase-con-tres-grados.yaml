@@ -1,0 +1,23 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- operaciones-difusas
+enunciado:
+  es: 'Una película es larga en grado $0{,}7$, divertida en $0{,}4$ y antigua en $0{,}2$. ¿En qué grado
+    es "larga y (divertida o antigua)"?
+
+
+    Usa mínimo, máximo y $1 - a$.'
+  en: 'A film is long to degree $0{,}7$, funny to $0{,}4$ and old to $0{,}2$. To what degree is it "long
+    and (funny or old)"?
+
+
+    Use minimum, maximum and $1 - a$.'
+casillas:
+- respuesta: 0.4
+pistas:
+- es: Empieza por el paréntesis.
+  en: Start with the bracket.
+explicacion:
+  es: $\max(0{,}4; 0{,}2) = 0{,}4$ y $\min(0{,}7; 0{,}4) = 0{,}4$ ([[operaciones-difusas|operaciones]]).
+  en: $\max(0{,}4; 0{,}2) = 0{,}4$ and $\min(0{,}7; 0{,}4) = 0{,}4$ ([[operaciones-difusas|operations]]).

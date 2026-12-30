@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- t-normas
+enunciado:
+  es: Con la t-norma del producto, ¿cuánto vale "y" para $0{,}5$ y $0{,}6$?
+  en: With the product t-norm, what is "and" for $0{,}5$ and $0{,}6$?
+casillas:
+- respuesta: 0.3
+explicacion:
+  es: $0{,}5 · 0{,}6 = 0{,}3$ ([[t-normas|t-normas]]).
+  en: $0{,}5 · 0{,}6 = 0{,}3$ ([[t-normas|t-norms]]).

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- modificadores
+enunciado:
+  es: '"Muy, muy frío" aplica "muy" dos veces. Si el grado de "frío" es $0{,}9$, ¿cuál es el de "muy,
+    muy frío", con cuatro decimales?'
+  en: '"Very, very cold" applies "very" twice. If the degree of "cold" is $0{,}9$, what is that of "very,
+    very cold", with four decimals?'
+casillas:
+- respuesta: 0.6561
+pistas:
+- es: El cuadrado del cuadrado.
+  en: The square of the square.
+explicacion:
+  es: $(0{,}9^2)^2 = 0{,}81^2 = 0{,}6561$ ([[modificadores|modificadores]]).
+  en: $(0{,}9^2)^2 = 0{,}81^2 = 0{,}6561$ ([[modificadores|modifiers]]).

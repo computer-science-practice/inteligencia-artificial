@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modificadores
+enunciado:
+  es: Para un grado entre $0$ y $1$ (sin contarlos), ¿cuál es el mayor?
+  en: For a degree between $0$ and $1$ (not including them), which is the largest?
+opciones:
+- texto:
+    es: Los tres son iguales
+    en: All three are equal
+  porque:
+    es: Solo en $0$ y en $1$.
+    en: Only at $0$ and at $1$.
+- texto:
+    es: El de "muy alto"
+    en: That of "very tall"
+  porque:
+    es: Es el menor.
+    en: It is the smallest.
+- texto:
+    es: El de "más o menos alto"
+    en: That of "more or less tall"
+  correcta: true
+  porque:
+    es: La raíz sube el grado.
+    en: The root raises the degree.
+- texto:
+    es: El de "alto"
+    en: That of "tall"
+  porque:
+    es: Queda en medio.
+    en: It is in the middle.
+explicacion:
+  es: Cuanto menos se pide, más se cumple ([[modificadores|modificadores]]).
+  en: The less you ask for, the more it holds ([[modificadores|modifiers]]).

@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- operaciones-difusas
+- t-normas
+enunciado:
+  es: $a = 0{,}8$ y $b = 0{,}3$. ¿Cuánto vale "no ($A$ y $B$)", con el mínimo?
+  en: $a = 0{,}8$ and $b = 0{,}3$. What is "not ($A$ and $B$)", with the minimum?
+casillas:
+- respuesta: 0.7
+pistas:
+- es: También es "no $A$ o no $B$".
+  en: It is also "not $A$ or not $B$".
+explicacion:
+  es: $1 - \min(0{,}8; 0{,}3) = 0{,}7$, y $\max(0{,}2; 0{,}7) = 0{,}7$ ([[operaciones-difusas|operaciones]]).
+  en: $1 - \min(0{,}8; 0{,}3) = 0{,}7$, and $\max(0{,}2; 0{,}7) = 0{,}7$ ([[operaciones-difusas|operations]]).

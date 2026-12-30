@@ -1,0 +1,18 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- soporte-nucleo-y-cortes
+enunciado:
+  es: 'Los grados son: `a`, $0{,}2$; `b`, $0{,}5$; `c`, $0{,}9$; `d`, $0{,}4$; `e`, $1$. ¿Cuál es el corte
+    de nivel $0{,}5$?'
+  en: 'The degrees are: `a`, $0{,}2$; `b`, $0{,}5$; `c`, $0{,}9$; `d`, $0{,}4$; `e`, $1$. What is the
+    cut at level $0{,}5$?'
+columnas:
+- es: Corte 0,5
+  en: Cut 0.5
+filas:
+- - ?b, c, e
+casillas: conjunto
+explicacion:
+  es: 'Los que tienen **al menos** $0{,}5$: `b` entra ([[soporte-nucleo-y-cortes|cortes]]).'
+  en: 'Those with **at least** $0{,}5$: `b` is in ([[soporte-nucleo-y-cortes|cuts]]).'

@@ -1,0 +1,50 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funciones-de-pertenencia
+- modificadores
+enunciado:
+  es: Una etiqueta es el trapecio $(1; 3; 4; 8)$. ¿Qué grado tiene 5 en ella? ¿Y en "muy"?
+  en: A label is the trapezium $(1; 3; 4; 8)$. What degree does 5 have in it? And in "very"?
+figura:
+  grafica:
+    descripcion:
+      es: Un trapecio.
+      en: A trapezium.
+    x:
+    - 0
+    - 10
+    y:
+    - 0
+    - 1.15
+    curvas:
+    - f: 0.5 * (abs((x - 1) / 2) - abs((x - 1) / 2 - 1) + 1) - 0.5 * (abs((x - 4) / 4) - abs((x - 4) /
+        4 - 1) + 1)
+      color: 0
+    paso:
+    - 1
+    - 0.25
+    marcas:
+    - 1
+    - 2
+    alto: 150
+    ejes:
+    - x
+    - es: grado
+      en: degree
+casillas:
+- nombre:
+    es: grado
+    en: degree
+  respuesta: 0.75
+- nombre:
+    es: muy
+    en: very
+  respuesta: 0.5625
+pistas:
+- es: Mira si 5 está en la subida o en la bajada.
+  en: See whether 5 is on the way up or down.
+explicacion:
+  es: $\frac{8 - 5}{8 - 4} = 0{,}75$ y $0{,}75^2 = 0{,}5625$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $\frac{8 - 5}{8 - 4} = 0{,}75$ and $0{,}75^2 = 0{,}5625$ ([[funciones-de-pertenencia|membership
+    shapes]]).

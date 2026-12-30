@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conjunto-difuso
+enunciado:
+  es: '"Si quito un grano a un montón, sigue siendo un montón." Repitiéndolo, un solo grano sería un montón.
+    ¿Cómo lo evita un conjunto difuso?'
+  en: '"If I take one grain from a heap, it is still a heap." Repeating it, a single grain would be a
+    heap. How does a fuzzy set avoid it?'
+opciones:
+- texto:
+    es: Prohíbe quitar granos de uno en uno
+    en: It forbids taking grains one at a time
+  porque:
+    es: No hace falta.
+    en: There is no need.
+- texto:
+    es: Da a todos los montones el grado $0{,}5$
+    en: It gives every heap degree $0{,}5$
+  porque:
+    es: El grado depende de los granos.
+    en: The degree depends on the grains.
+- texto:
+    es: Cada grano baja un poquito el grado de ser montón
+    en: Each grain lowers the degree of being a heap a tiny bit
+  correcta: true
+  porque:
+    es: Muchos poquitos llegan a $0$.
+    en: Many tiny bits reach $0$.
+- texto:
+    es: Fija el número exacto de granos en el que deja de serlo
+    en: It sets the exact number of grains at which it stops being one
+  porque:
+    es: Eso es un conjunto nítido.
+    en: That is a crisp set.
+pistas:
+- es: ¿Es del todo cierta la frase, o casi del todo?
+  en: Is the sentence completely true, or almost completely?
+explicacion:
+  es: La frase es cierta en un grado casi $1$, y repetida miles de veces pierde fuerza ([[conjunto-difuso|conjunto
+    difuso]]).
+  en: The sentence is true to a degree of almost $1$, and repeated thousands of times it loses strength
+    ([[conjunto-difuso|fuzzy set]]).

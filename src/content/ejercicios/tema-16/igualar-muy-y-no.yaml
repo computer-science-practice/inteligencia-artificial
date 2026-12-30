@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- modificadores
+enunciado:
+  es: ¿Para qué grado de "alto" se cumplen por igual "muy alto" y "no alto", con tres decimales?
+  en: For what degree of "tall" do "very tall" and "not tall" hold equally, with three decimals?
+casillas:
+- respuesta: 0.61804
+  tolerancia: 0.005
+pistas:
+- es: Resuelve $μ^2 = 1 - μ$.
+  en: Solve $μ^2 = 1 - μ$.
+explicacion:
+  es: $μ = \frac{-1 + \sqrt{5}}{2} ≈ 0{,}618$ ([[modificadores|modificadores]]).
+  en: $μ = \frac{-1 + \sqrt{5}}{2} ≈ 0{,}618$ ([[modificadores|modifiers]]).

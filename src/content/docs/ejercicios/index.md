@@ -36,3 +36,4 @@ tabla, escribes un número o completas un árbol de juego. En los números se ad
 ## Razonar con dudas
 
 15. [Probabilidad y redes bayesianas](tema-15/) · [examen](tema-15/examen/)
+16. [Conjuntos difusos](tema-16/) · [examen](tema-16/examen/)

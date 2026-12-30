@@ -1,0 +1,50 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- funciones-de-pertenencia
+- modificadores
+enunciado:
+  es: Una etiqueta es el trapecio $(5; 10; 20; 30)$. ¿Qué grado tiene 24 en ella? ¿Y en "muy"?
+  en: A label is the trapezium $(5; 10; 20; 30)$. What degree does 24 have in it? And in "very"?
+figura:
+  grafica:
+    descripcion:
+      es: Un trapecio.
+      en: A trapezium.
+    x:
+    - 0
+    - 32
+    y:
+    - 0
+    - 1.15
+    curvas:
+    - f: 0.5 * (abs((x - 5) / 5) - abs((x - 5) / 5 - 1) + 1) - 0.5 * (abs((x - 20) / 10) - abs((x - 20)
+        / 10 - 1) + 1)
+      color: 0
+    paso:
+    - 5
+    - 0.25
+    marcas:
+    - 1
+    - 2
+    alto: 150
+    ejes:
+    - x
+    - es: grado
+      en: degree
+casillas:
+- nombre:
+    es: grado
+    en: degree
+  respuesta: 0.6
+- nombre:
+    es: muy
+    en: very
+  respuesta: 0.36
+pistas:
+- es: Mira si 24 está en la subida o en la bajada.
+  en: See whether 24 is on the way up or down.
+explicacion:
+  es: $\frac{30 - 24}{30 - 20} = 0{,}6$ y $0{,}6^2 = 0{,}36$ ([[funciones-de-pertenencia|formas de pertenencia]]).
+  en: $\frac{30 - 24}{30 - 20} = 0{,}6$ and $0{,}6^2 = 0{,}36$ ([[funciones-de-pertenencia|membership
+    shapes]]).
