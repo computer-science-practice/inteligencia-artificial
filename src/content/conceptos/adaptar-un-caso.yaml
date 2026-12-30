@@ -1,0 +1,6 @@
+nombre: { es: "Adaptar un caso", en: "Adapting a case" }
+tipo: definicion
+definicion:
+  es: "Cambiar la solución antigua para el problema nuevo: copiar, sustituir una parte, recalcular o repetir los pasos."
+  en: "Changing the old solution for the new problem: copying, substituting a part, recalculating or repeating the steps."
+relacionados: [razonamiento-basado-en-casos]

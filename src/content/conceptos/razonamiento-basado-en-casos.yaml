@@ -1,0 +1,7 @@
+nombre: { es: "Razonamiento basado en casos", en: "Case-based reasoning" }
+tipo: metodo
+definicion:
+  es: "Resolver un problema nuevo con otros parecidos ya resueltos: recuperar, reutilizar, revisar y retener."
+  en: "Solving a new problem with other similar ones already solved: retrieve, reuse, revise and retain."
+alias: { es: ["CBR"], en: ["CBR"] }
+relacionados: [semejanza-entre-casos, adaptar-un-caso, mantener-los-casos]

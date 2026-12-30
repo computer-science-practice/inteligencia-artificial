@@ -1,0 +1,229 @@
+---
+title: 'Topic 14. Reasoning with cases and with models'
+description: 'Two ways of solving a problem without having rules: remembering a similar one that has already been solved, or knowing how the thing works inside and looking for the part that is not doing its job.'
+sidebar:
+  label: '14. Reasoning with cases and with models'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Tilo has stopped in the middle of room 2 and is making a strange noise. There is no rule saying what to do. The museum's technician does not draw a blank: "This is like what happened in March". Out comes the notebook of breakdowns, that one is found and the same repair is tried.
+
+At other times nobody has seen the problem before. Then the technician does something else: takes the plans and reasons out which part must be failing.
+
+These are two ways of reasoning **without rules**. We look at both.
+
+## Remembering cases
+
+<Explica concepto="razonamiento-basado-en-casos">
+
+**Case-based reasoning** solves a new problem starting from other similar ones already solved. Each **case** stores the problem, the solution and how it turned out. The work has four steps:
+
+1. **retrieve** the most similar cases;
+2. **reuse** their solution, adapting it;
+3. **revise** whether it has worked;
+4. **retain** the new case, if it teaches something.
+
+</Explica>
+
+Nobody needs to write rules: it is enough to store what happens. It is how a hospital, a garage or a customer service desk works.
+
+Tilo's notebook of breakdowns:
+
+| Case | Noise | Battery (%) | Floor | Repair |
+|---|---|---|---|---|
+| C1 | yes | 80 | wood | clean the wheel |
+| C2 | no | 10 | stone | charge the battery |
+| C3 | yes | 30 | stone | replace the left wheel |
+| C4 | no | 60 | wood | restart the sensor |
+| **today** | yes | 70 | stone | ? |
+
+## Which case is most similar
+
+<Explica concepto="semejanza-entre-casos">
+
+The **similarity** between two cases goes from $0$ (nothing alike) to $1$ (identical). They are compared attribute by attribute:
+
+- if it is a word, $1$ if it is the same and $0$ if not;
+- if it is a number, $1 - \dfrac{\text{difference}}{\text{range}}$, where the range is the largest possible difference.
+
+Each attribute has a **weight**, depending on how much it matters. The similarity is the **weighted average**: the sum of each weight times its similarity, over the sum of the weights.
+
+</Explica>
+
+Here noise matters a lot (weight $3$), the battery, somewhat ($2$), and the floor, little ($1$). The battery's range is $100$. With C1, the noise matches, the battery is similar by $1 - \frac{10}{100} = 0{,}9$ and the floor does not match:
+
+$$
+\frac{3 · 1 + 2 · 0{,}9 + 1 · 0}{3 + 2 + 1} = \frac{4{,}8}{6} = 0{,}8
+$$
+
+With C3, $\frac{3 + 2 · 0,6 + 1}{6} ≈ 0,867$; with C2 and with C4, $0,3$. The most similar is **C3**.
+
+In Python:
+
+```python
+cases = {"C1": (["yes", 80, "wood"], "clean"),
+         "C2": (["no", 10, "stone"], "charge"),
+         "C3": (["yes", 30, "stone"], "replace"),
+         "C4": (["no", 60, "wood"], "restart")}
+weights = [3, 2, 1]
+
+def similarity(a, b):
+    parts = [a[0] == b[0],
+              1 - abs(a[1] - b[1]) / 100,
+              a[2] == b[2]]
+    total = sum(p * x for p, x in zip(weights, parts))
+    return total / sum(weights)
+
+new = ["yes", 70, "stone"]
+for c in cases:
+    print(c, round(similarity(cases[c][0], new), 3))
+best = max(cases, key=lambda c: similarity(cases[c][0], new))
+print(best, cases[best][1])
+```
+
+```text
+C1 0.8
+C2 0.3
+C3 0.867
+C4 0.3
+C3 replace
+```
+
+The weights are set by someone who knows the problem, or adjusted with the stored cases. If they are wrong, a case that does not help is retrieved. With thousands of cases they are not all compared: **indexes** are used, as in a database, to look only at those that share the main thing.
+
+## Adapting, testing and storing
+
+In C3 the left wheel was replaced. Today the noise comes from the right.
+
+<Explica concepto="adaptar-un-caso">
+
+**Adapting** is changing the old solution so that it works today. From less to more work:
+
+- **copying** it as it is;
+- **substituting** a part: the right wheel instead of the left one;
+- **recalculating** a number: if $20$ people needed one guide, $60$ need three;
+- repeating **the steps** that led to it, with today's data.
+
+</Explica>
+
+The right wheel is replaced and tested. The noise is gone. Had it failed, that would be worth knowing too: a case that went wrong prevents the mistake from being repeated.
+
+<Explica concepto="mantener-los-casos">
+
+When **retaining** you have to choose. A case identical to another teaches nothing and makes the search slower. Those that are different from the existing ones, or that need a different solution, are kept. And those that become out of date are deleted.
+
+</Explica>
+
+Today's is kept: the solution has changed. With each breakdown, the notebook knows more. It is a simple way of **learning**.
+
+## Knowing how it works
+
+The screen at the entrance shows how many people have arrived today, worked out in two ways so that it can be checked. The counters on the doors read $40$ at the north one, $25$ at the south one and $10$ at the garden one. Four adders do the rest:
+
+<Diagrama nombre="tema-14/puertas" />
+
+Both results should be $75$. Today $p = 75$ and $q = 65$. Which adder is wrong?
+
+<Explica concepto="modelo-de-un-sistema">
+
+A **model** says what a thing is like inside: which **parts** it is made of, how they are **connected** and what each one does when it works **well**.
+
+With it you **predict** what should happen. If what is observed is different, some part is not doing its job.
+
+</Explica>
+
+A rule such as "if $q$ is wrong, replace S4" captures experience, but does not know why. It is called **shallow** knowledge. The model is **deep** knowledge: it works for breakdowns nobody has seen and for brand-new devices, for which there are no cases.
+
+## Finding the culprit
+
+<Explica concepto="grupo-sospechoso">
+
+The **suspect group** of a measurement that comes out wrong is made up of the parts it depends on. One of them is failing: if they all worked, the measurement would have come out right. (In books it is called a **conflict**.)
+
+</Explica>
+
+$q$ is reached through S2 and S4. The group is \{S2, S4\}.
+
+<Explica concepto="diagnostico-con-un-modelo">
+
+A **diagnosis** is a group of parts that, if they are wrong, explains everything that has been seen. It has to include **at least one part from each suspect group**.
+
+The **minimal** ones are of interest: those that stop working if a part is removed from them. Among them, those with fewer parts are preferred, because it is rare for several to break at once.
+
+</Explica>
+
+With a single group, the minimal diagnoses are \{S2\} and \{S4\}. **Another measurement** is needed to decide. Where? Between S2 and S4: if S2 works, there must be $25 + 10 = 35$ there.
+
+- If there is $35$, S2 is fine: S4 is failing.
+- If there is $25$, S2 is failing: it does not add the garden.
+
+A good measurement is one that splits the suspects into two halves: whatever comes out, half are ruled out.
+
+When several measurements fail, each gives its own group. If they are \{A, B\} and \{A, C\}, the minimal diagnoses are \{A\} and \{B, C\}: either the one in both is failing, or one from each. In Python the groups of parts are tried from smallest to largest:
+
+```python
+from itertools import combinations
+
+def diagnoses(groups):
+    pieces = sorted(set().union(*groups))
+    smaller = []
+    for n in range(1, len(pieces) + 1):
+        for d in combinations(pieces, n):
+            explains = all(set(d) & group for group in groups)
+            spare = any(set(m) <= set(d) for m in smaller)
+            if explains and not spare:
+                smaller.append(d)
+    return smaller
+
+print(diagnoses([{"S2", "S4"}]))
+print(diagnoses([{"A", "B"}, {"A", "C"}]))
+```
+
+```text
+[('S2',), ('S4',)]
+[('A',), ('B', 'C')]
+```
+
+A measurement that comes out right does not **prove** that its parts are fine, because two errors can cancel out, but it makes it very likely.
+
+## Reasoning without numbers
+
+Sometimes the amounts are not known, only which way they are going. If more people come into the room and the ventilation is left alone, the air gets worse. No number is needed.
+
+<Explica concepto="razonamiento-cualitativo">
+
+**Qualitative reasoning** uses only the sign of the changes: it goes up ($+$), down ($-$) or does not change ($0$). Two effects are combined like this:
+
+- $+$ with $+$ gives $+$; $-$ with $-$ gives $-$;
+- with $0$, the other one is left;
+- $+$ with $-$ gives **?**: it is not known, it depends on which weighs more.
+
+</Explica>
+
+The humidity in the room goes up with visitors and down with the dehumidifier. If more people come in **and** the device is turned up, the result is "?". It is a useful answer: it says that this is where you do have to measure.
+
+## Which one to use
+
+| | Rules | Cases | Models |
+|---|---|---|---|
+| What is needed | someone who can explain what they do | problems already solved | knowing how it works inside |
+| Works well | on stable subjects, with clear regulations | when there is experience and few regulations | in devices and networks designed by someone |
+| Faced with something new | is left without an answer | adapts the most similar thing | can reason it out |
+| Explains with | the chain of rules | "it is like this one" | the part that fails and why |
+| Finds it hard | to maintain thousands of rules | to choose the similarity | to build the model; to calculate with many parts |
+
+They are often combined: first an identical case is looked for, which is quick, and if there is none, the model is used to reason. Whatever comes out is stored as one more case.
+
+## Tilo is on the move again
+
+The noise was fixed with an adapted memory, and the screen, with the plans and one measurement: S2 had stopped adding the garden door. The technician writes both things down in the notebook. Next time, the second one will also be just a memory.
+
+## To practise
+
+- Change the weights to $1$, $4$ and $1$. Which case is now the most similar to today's breakdown?
+- Which attributes would you store in the cases of a library that recommends books? How would you compare two authors?
+- Suppose that today $p = 65$ and $q = 65$. Write the two groups and the minimal diagnoses.
+- Give an example of "?" with something that often happens to you: how long you take to get somewhere, how much you spend.

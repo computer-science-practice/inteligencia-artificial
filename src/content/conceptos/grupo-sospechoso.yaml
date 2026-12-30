@@ -1,0 +1,10 @@
+nombre: { es: "Grupo sospechoso", en: "Suspect group" }
+tipo: definicion
+definicion:
+  es: "Las piezas de las que depende una medida que ha salido mal: al menos una falla."
+  en: "The parts that a wrong measurement depends on: at least one is failing."
+alias: { es: ["Conflicto"], en: ["Conflict"] }
+relacionados: [modelo-de-un-sistema, diagnostico-con-un-modelo]
+errores:
+  - es: "Sospechar solo de la última pieza antes de la medida."
+    en: "Suspecting only the last part before the measurement."

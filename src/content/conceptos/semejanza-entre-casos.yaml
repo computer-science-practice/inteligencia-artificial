@@ -1,0 +1,10 @@
+nombre: { es: "Semejanza entre casos", en: "Similarity between cases" }
+tipo: regla
+definicion:
+  es: "Media con pesos del parecido de cada atributo, de 0 a 1."
+  en: "Weighted average of the similarity of each attribute, from 0 to 1."
+formula: "\\text{semejanza} = \\dfrac{\\sum p_i · s_i}{\\sum p_i} || \\text{similarity} = \\dfrac{\\sum p_i · s_i}{\\sum p_i}"
+relacionados: [razonamiento-basado-en-casos]
+errores:
+  - es: "Olvidar dividir entre la suma de los pesos, o restar números sin dividir entre el rango."
+    en: "Forgetting to divide by the sum of the weights, or subtracting numbers without dividing by the range."

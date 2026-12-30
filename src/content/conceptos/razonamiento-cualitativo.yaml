@@ -1,0 +1,9 @@
+nombre: { es: "Razonamiento cualitativo", en: "Qualitative reasoning" }
+tipo: definicion
+definicion:
+  es: "Razonar solo con el sentido de los cambios: sube, baja o no cambia. Si dos efectos van en contra, no se sabe."
+  en: "Reasoning only with the direction of the changes: up, down or no change. If two effects go against each other, it is not known."
+relacionados: [modelo-de-un-sistema]
+errores:
+  - es: "Dar por hecho que dos efectos contrarios se anulan."
+    en: "Taking for granted that two opposite effects cancel out."

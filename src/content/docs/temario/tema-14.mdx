@@ -1,0 +1,232 @@
+---
+title: 'Tema 14. Razonar con casos y con modelos'
+description: 'Dos maneras de resolver un problema sin tener reglas: recordar uno parecido que ya se resolvió, o saber cómo funciona la cosa por dentro y buscar qué pieza no hace lo suyo.'
+sidebar:
+  label: '14. Razonar con casos y con modelos'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Tilo se ha parado en medio de la sala 2 y hace un ruido raro. No hay ninguna regla que diga qué hacer. La técnica del museo no se queda en blanco: "Esto se parece a lo de marzo". Abre el cuaderno de averías, busca aquella y prueba el mismo arreglo.
+
+Otras veces nadie ha visto antes el problema. Entonces hace otra cosa: coge los planos y razona qué pieza tiene que estar fallando.
+
+Son dos formas de razonar **sin reglas**. Vemos las dos.
+
+## Recordar casos
+
+<Explica concepto="razonamiento-basado-en-casos">
+
+El **razonamiento basado en casos** resuelve un problema nuevo a partir de otros parecidos ya resueltos. Cada **caso** guarda el problema, la solución y cómo salió. El trabajo tiene cuatro pasos:
+
+1. **recuperar** los casos más parecidos;
+2. **reutilizar** su solución, adaptándola;
+3. **revisar** si ha funcionado;
+4. **retener** el caso nuevo, si enseña algo.
+
+</Explica>
+
+No hace falta que nadie escriba reglas: basta con guardar lo que pasa. Es como trabajan en un hospital, en un taller o en un servicio de atención al cliente.
+
+El cuaderno de averías de Tilo:
+
+| Caso | Ruido | Batería (%) | Suelo | Arreglo |
+|---|---|---|---|---|
+| C1 | sí | 80 | madera | limpiar la rueda |
+| C2 | no | 10 | piedra | cargar la batería |
+| C3 | sí | 30 | piedra | cambiar la rueda izquierda |
+| C4 | no | 60 | madera | reiniciar el sensor |
+| **hoy** | sí | 70 | piedra | ? |
+
+## Qué caso se parece más
+
+<Explica concepto="semejanza-entre-casos">
+
+La **semejanza** entre dos casos va de $0$ (nada) a $1$ (iguales). Se compara atributo por atributo:
+
+- si es una palabra, $1$ si es la misma y $0$ si no;
+- si es un número, $1 - \dfrac{\text{diferencia}}{\text{rango}}$, donde el rango es la mayor diferencia posible.
+
+Cada atributo lleva un **peso**, según lo que importe. La semejanza es la **media con pesos**: la suma de cada peso por su parecido, entre la suma de los pesos.
+
+</Explica>
+
+Aquí el ruido importa mucho (peso $3$), la batería, algo ($2$), y el suelo, poco ($1$). El rango de la batería es $100$. Con C1, el ruido coincide, la batería se parece $1 - \frac{10}{100} = 0{,}9$ y el suelo no coincide:
+
+$$
+\frac{3 · 1 + 2 · 0{,}9 + 1 · 0}{3 + 2 + 1} = \frac{4{,}8}{6} = 0{,}8
+$$
+
+Con C3, $\frac{3 + 2 · 0{,}6 + 1}{6} ≈ 0{,}867$; con C2 y con C4, $0{,}3$. El más parecido es **C3**.
+
+
+En Python:
+
+```python
+casos = {"C1": (["sí", 80, "madera"], "limpiar"),
+         "C2": (["no", 10, "piedra"], "cargar"),
+         "C3": (["sí", 30, "piedra"], "cambiar"),
+         "C4": (["no", 60, "madera"], "reiniciar")}
+pesos = [3, 2, 1]
+
+def parecido(a, b):
+    partes = [a[0] == b[0],
+              1 - abs(a[1] - b[1]) / 100,
+              a[2] == b[2]]
+    total = sum(p * x for p, x in zip(pesos, partes))
+    return total / sum(pesos)
+
+nuevo = ["sí", 70, "piedra"]
+for c in casos:
+    print(c, round(parecido(casos[c][0], nuevo), 3))
+mejor = max(casos, key=lambda c: parecido(casos[c][0], nuevo))
+print(mejor, casos[mejor][1])
+```
+
+```text
+C1 0.8
+C2 0.3
+C3 0.867
+C4 0.3
+C3 cambiar
+```
+
+Los pesos los pone quien conoce el problema, o se ajustan con los casos guardados. Si están mal, se recupera un caso que no ayuda. Con miles de casos no se comparan todos: se usan **índices**, igual que en una base de datos, para mirar solo los que comparten lo principal.
+
+## Adaptar, probar y guardar
+
+En C3 se cambió la rueda izquierda. Hoy el ruido viene de la derecha.
+
+<Explica concepto="adaptar-un-caso">
+
+**Adaptar** es cambiar la solución antigua para que sirva hoy. De menos a más trabajo:
+
+- **copiarla** tal cual;
+- **sustituir** una parte: la rueda derecha en lugar de la izquierda;
+- **recalcular** un número: si para $20$ personas hizo falta una guía, para $60$ hacen falta tres;
+- repetir **los pasos** que llevaron a ella, con los datos de ahora.
+
+</Explica>
+
+Se cambia la rueda derecha y se prueba. Ya no hay ruido. Si hubiera fallado, también interesaría saberlo: un caso que salió mal evita repetir el error.
+
+<Explica concepto="mantener-los-casos">
+
+Al **retener** hay que elegir. Un caso idéntico a otro no enseña nada y hace más lenta la búsqueda. Se guardan los que son distintos de los que hay, o los que piden una solución distinta. Y se borran los que se quedan antiguos.
+
+</Explica>
+
+El de hoy se guarda: la solución ha cambiado. Con cada avería, el cuaderno sabe más. Es una forma sencilla de **aprender**.
+
+## Saber cómo funciona
+
+La pantalla de la entrada muestra cuánta gente ha llegado hoy, calculada de dos maneras para poder comprobarla. Los contadores de las puertas marcan $40$ en la norte, $25$ en la sur y $10$ en la del jardín. Cuatro sumadores hacen el resto:
+
+<Diagrama nombre="tema-14/puertas" />
+
+Los dos resultados deberían ser $75$. Hoy sale $p = 75$ y $q = 65$. ¿Qué sumador está mal?
+
+<Explica concepto="modelo-de-un-sistema">
+
+Un **modelo** dice cómo es una cosa por dentro: de qué **piezas** está hecha, cómo están **conectadas** y qué hace cada una cuando funciona **bien**.
+
+Con él se **predice** lo que debería pasar. Si lo que se observa es distinto, hay una pieza que no hace lo suyo.
+
+</Explica>
+
+Una regla como "si $q$ está mal, cambia S4" recoge la experiencia, pero no sabe por qué. Se llama conocimiento **superficial**. El modelo es conocimiento **profundo**: sirve para averías que nadie ha visto y para aparatos recién estrenados, de los que no hay casos.
+
+## Encontrar al culpable
+
+<Explica concepto="grupo-sospechoso">
+
+El **grupo sospechoso** de una medida que sale mal lo forman las piezas de las que depende. Alguna de ellas falla: si todas funcionaran, la medida habría salido bien. (En los libros se llama **conflicto**.)
+
+</Explica>
+
+A $q$ se llega por S2 y S4. El grupo es \{S2, S4\}.
+
+<Explica concepto="diagnostico-con-un-modelo">
+
+Un **diagnóstico** es un grupo de piezas que, si están mal, explica todo lo que se ha visto. Tiene que incluir **al menos una pieza de cada grupo sospechoso**.
+
+Interesan los **mínimos**: los que dejan de servir si se les quita una pieza. Entre ellos se prefieren los de menos piezas, porque es raro que se estropeen varias a la vez.
+
+</Explica>
+
+Con un solo grupo, los diagnósticos mínimos son \{S2\} y \{S4\}. Para decidir hace falta **otra medida**. ¿Dónde? Entre S2 y S4: si S2 funciona, ahí tiene que haber $25 + 10 = 35$.
+
+- Si hay $35$, S2 está bien: falla S4.
+- Si hay $25$, falla S2: no suma el jardín.
+
+
+Una buena medida es la que reparte a los sospechosos en dos mitades: salga lo que salga, se descarta a la mitad.
+
+Cuando fallan varias medidas, cada una da su grupo. Si son \{A, B\} y \{A, C\}, los diagnósticos mínimos son \{A\} y \{B, C\}: o falla la que está en los dos, o una de cada. En Python se prueban los grupos de piezas de menor a mayor:
+
+```python
+from itertools import combinations
+
+def diagnosticos(grupos):
+    piezas = sorted(set().union(*grupos))
+    menores = []
+    for n in range(1, len(piezas) + 1):
+        for d in combinations(piezas, n):
+            explica = all(set(d) & grupo for grupo in grupos)
+            sobra = any(set(m) <= set(d) for m in menores)
+            if explica and not sobra:
+                menores.append(d)
+    return menores
+
+print(diagnosticos([{"S2", "S4"}]))
+print(diagnosticos([{"A", "B"}, {"A", "C"}]))
+```
+
+```text
+[('S2',), ('S4',)]
+[('A',), ('B', 'C')]
+```
+
+
+Una medida que sale bien no **demuestra** que sus piezas estén bien, porque dos errores se pueden compensar, pero lo hace muy probable.
+
+## Razonar sin números
+
+A veces no se saben las cantidades, solo hacia dónde van. Si en la sala entra más gente y no se toca la ventilación, el aire empeora. No hace falta ningún número.
+
+<Explica concepto="razonamiento-cualitativo">
+
+El **razonamiento cualitativo** usa solo el signo de los cambios: sube ($+$), baja ($-$) o no cambia ($0$). Dos efectos se juntan así:
+
+- $+$ con $+$ da $+$; $-$ con $-$ da $-$;
+- con $0$, queda el otro;
+- $+$ con $-$ da **?**: no se sabe, depende de cuál pese más.
+
+</Explica>
+
+La humedad de la sala sube con las visitas y baja con el deshumidificador. Si entra más gente **y** se pone el aparato más fuerte, sale "?". Es una respuesta útil: dice que ahí sí hay que medir.
+
+## Cuál usar
+
+| | Reglas | Casos | Modelos |
+|---|---|---|---|
+| Hace falta | alguien que sepa explicar lo que hace | problemas ya resueltos | saber cómo funciona por dentro |
+| Va bien | en temas estables, con normas claras | cuando hay experiencia y pocas normas | en aparatos y redes diseñados por alguien |
+| Ante algo nuevo | se queda sin respuesta | adapta lo más parecido | puede razonarlo |
+| Explica con | la cadena de reglas | "se parece a este" | la pieza que falla y por qué |
+| Le cuesta | mantener miles de reglas | elegir la semejanza | construir el modelo; calcular con muchas piezas |
+
+Se combinan a menudo: primero se busca un caso igual, que es rápido, y si no lo hay se razona con el modelo. Lo que salga se guarda como un caso más.
+
+## Tilo vuelve a andar
+
+El ruido se arregló con un recuerdo adaptado, y la pantalla, con los planos y una medida: S2 había dejado de sumar la puerta del jardín. La técnica apunta las dos cosas en el cuaderno. La próxima vez, la segunda también será solo un recuerdo.
+
+## Para practicar
+
+- Cambia los pesos a $1$, $4$ y $1$. ¿Qué caso sale ahora el más parecido a la avería de hoy?
+- ¿Qué atributos guardarías en los casos de una biblioteca que recomienda libros? ¿Cómo compararías dos autoras?
+- Supón que hoy $p = 65$ y $q = 65$. Escribe los dos grupos y los diagnósticos mínimos.
+- Pon un ejemplo de "?" con algo que te pase a menudo: el tiempo que tardas en llegar, lo que gastas.

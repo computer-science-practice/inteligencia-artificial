@@ -1,0 +1,7 @@
+nombre: { es: "Modelo de un sistema", en: "Model of a system" }
+tipo: definicion
+definicion:
+  es: "Las piezas, cómo están conectadas y qué hace cada una cuando funciona bien. Sirve para predecir y comparar con lo observado."
+  en: "The parts, how they are connected and what each one does when it works well. It is used to predict and compare with what is observed."
+alias: { es: ["Conocimiento profundo", "conocimiento superficial"], en: ["Deep knowledge", "shallow knowledge"] }
+relacionados: [grupo-sospechoso, regla-de-produccion]

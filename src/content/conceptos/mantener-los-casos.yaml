@@ -1,0 +1,7 @@
+nombre: { es: "Mantener la base de casos", en: "Maintaining the case base" }
+tipo: definicion
+definicion:
+  es: "Guardar los casos que enseñan algo y quitar los repetidos o antiguos. Los fallos también se guardan."
+  en: "Keeping the cases that teach something and removing repeated or outdated ones. Failures are kept too."
+alias: { es: ["Retener"], en: ["Retain"] }
+relacionados: [razonamiento-basado-en-casos]

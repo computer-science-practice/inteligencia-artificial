@@ -1,0 +1,65 @@
+tipo: conceptos
+columna: 135
+fila: 75
+nodos:
+  norte:
+    en:
+    - 0
+    - 0
+    nombre: norte 40|north 40
+    forma: ovalo
+  sur:
+    en:
+    - 0
+    - 1
+    nombre: sur 25|south 25
+    forma: ovalo
+  jardin:
+    en:
+    - 0
+    - 2
+    nombre: jardín 10|garden 10
+    forma: ovalo
+  S1:
+    en:
+    - 1.2
+    - 0.3
+    nombre: S1
+  S2:
+    en:
+    - 1.2
+    - 1.7
+    nombre: S2
+  S3:
+    en:
+    - 2.4
+    - 0.3
+    nombre: S3
+  S4:
+    en:
+    - 2.4
+    - 1.7
+    nombre: S4
+  p:
+    en:
+    - 3.4
+    - 0.3
+    nombre: p
+    forma: ovalo
+  q:
+    en:
+    - 3.4
+    - 1.7
+    nombre: q
+    forma: ovalo
+arcos:
+- norte -> S1
+- sur -> S1
+- sur -> S2
+- jardin -> S2
+- S1 -> S3
+- jardin -> S3
+- S2 -> S4
+- norte -> S4
+- S3 -> p
+- S4 -> q

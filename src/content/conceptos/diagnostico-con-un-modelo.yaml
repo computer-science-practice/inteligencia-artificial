@@ -1,0 +1,7 @@
+nombre: { es: "Diagnóstico con un modelo", en: "Diagnosis with a model" }
+tipo: metodo
+definicion:
+  es: "Un grupo de piezas con al menos una de cada grupo sospechoso. Mínimo: si se quita una, ya no sirve."
+  en: "A group of parts with at least one from each suspect group. Minimal: if one is removed, it no longer works."
+alias: { es: ["Diagnóstico mínimo"], en: ["Minimal diagnosis"] }
+relacionados: [grupo-sospechoso, modelo-de-un-sistema]
