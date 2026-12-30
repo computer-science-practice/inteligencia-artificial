@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- marco
+- guion
+enunciado:
+  es: 'Hay que guardar: (1) $3000$ modelos de lavadora, muy parecidos; (2) qué hacer según la avería;
+    (3) cómo suele ir una visita del servicio técnico. ¿Qué conviene para cada cosa?'
+  en: 'To be stored: (1) $3000$ washing machine models, all very similar; (2) what to do depending on
+    the fault; (3) how a repair visit usually goes. What is best for each?'
+opciones:
+- texto:
+    es: Un guion, reglas y marcos
+    en: A script, rules and frames
+  porque:
+    es: Un modelo no es una situación.
+    en: A model is not a situation.
+- texto:
+    es: Reglas, marcos y un guion
+    en: Rules, frames and a script
+  porque:
+    es: $3000$ modelos en reglas serían un lío.
+    en: $3000$ models as rules would be a mess.
+- texto:
+    es: Marcos, reglas y un guion
+    en: Frames, rules and a script
+  correcta: true
+  porque:
+    es: Cosas, decisiones y situaciones.
+    en: Things, decisions and situations.
+- texto:
+    es: Marcos, un guion y reglas
+    en: Frames, a script and rules
+  porque:
+    es: La visita tiene escenas; la avería, condiciones.
+    en: The visit has scenes; the fault, conditions.
+pistas:
+- es: ¿Qué se describe, qué se decide y qué se espera?
+  en: What is described, what is decided and what is expected?
+explicacion:
+  es: Muchos sistemas combinan las tres ([[marco|marco]]).
+  en: Many systems combine all three ([[marco|frame]]).

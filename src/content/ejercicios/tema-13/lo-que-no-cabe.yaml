@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- marco
+enunciado:
+  es: ¿Qué frase **no** se puede guardar bien en marcos?
+  en: Which sentence can **not** be stored well in frames?
+opciones:
+- texto:
+    es: '"La llave está en la sala 1 o en la 2"'
+    en: '"The key is in room 1 or room 2"'
+  correcta: true
+  porque:
+    es: Una ranura no admite un "o".
+    en: A slot does not admit an "or".
+- texto:
+    es: '"La llave maestra es una llave"'
+    en: '"The master key is a key"'
+  porque:
+    es: Es "es un".
+    en: It is "is a".
+- texto:
+    es: '"Las llaves suelen ser de metal"'
+    en: '"Keys are usually made of metal"'
+  porque:
+    es: Es un valor por defecto.
+    en: It is a default value.
+- texto:
+    es: '"La llave de la sala 1 es de hierro"'
+    en: '"The key to room 1 is made of iron"'
+  porque:
+    es: 'Es una ranura: material.'
+    en: 'It is a slot: material.'
+pistas:
+- es: ¿Qué escribirías en la ranura `sala`?
+  en: What would you write in the slot `room`?
+explicacion:
+  es: Para lo que no se sabe del todo, la lógica dice más ([[marco|marco]]).
+  en: For what is not fully known, logic says more ([[marco|frame]]).

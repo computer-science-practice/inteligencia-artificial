@@ -1,0 +1,95 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- orden-de-precedencia
+enunciado:
+  es: 'Escribe el orden de precedencia de G, empezando por él.
+
+
+    Si un marco cuelga de varios, van en su lista de izquierda a derecha.'
+  en: 'Write the precedence order of G, starting with it.
+
+
+    If a frame hangs from several, they are in its list from left to right.'
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 110
+    fila: 78
+    nodos:
+      G:
+        en:
+        - 1
+        - 4
+        nombre: G
+      K:
+        en:
+        - 2
+        - 3
+        nombre: K
+      H:
+        en:
+        - 0
+        - 3
+        nombre: H
+      L:
+        en:
+        - 1
+        - 2
+        nombre: L
+      N:
+        en:
+        - 2
+        - 1
+        nombre: N
+      M:
+        en:
+        - 0
+        - 1
+        nombre: M
+      P:
+        en:
+        - 1
+        - 0
+        nombre: P
+    arcos:
+    - G -> H
+    - G -> K
+    - K -> L
+    - H -> L
+    - L -> M
+    - L -> N
+    - N -> P
+    - M -> P
+columnas:
+- es: 1.º
+  en: '1'
+- es: 2.º
+  en: '2'
+- es: 3.º
+  en: '3'
+- es: 4.º
+  en: '4'
+- es: 5.º
+  en: '5'
+- es: 6.º
+  en: '6'
+- es: 7.º
+  en: '7'
+filas:
+- - ?G
+  - ?H
+  - ?K
+  - ?L
+  - ?M
+  - ?N
+  - ?P
+casillas: texto
+pistas:
+- es: En cada paso, busca los que no tienen a nadie pendiente justo debajo.
+  en: At each step, look for those with none pending just below.
+- es: Si el último escrito no tiene a nadie libre encima, vuelve al anterior.
+  en: If the last one written has none free above it, go back to the previous one.
+explicacion:
+  es: G, H, K, L, M, N, P ([[orden-de-precedencia|orden de precedencia]]).
+  en: G, H, K, L, M, N, P ([[orden-de-precedencia|precedence order]]).

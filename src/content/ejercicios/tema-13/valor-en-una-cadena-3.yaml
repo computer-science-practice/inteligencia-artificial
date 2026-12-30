@@ -1,0 +1,44 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- orden-de-precedencia
+- marco
+enunciado:
+  es: El número es el valor de una ranura en los marcos que la tienen escrita. ¿Qué valor tiene en R?
+  en: The number is the value of a slot in the frames where it is written. What is its value in R?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 78
+    nodos:
+      R:
+        en:
+        - 0
+        - 3
+        nombre: R · 3
+      S:
+        en:
+        - 0
+        - 2
+        nombre: S · 8
+      T:
+        en:
+        - 0
+        - 1
+        nombre: T
+      U:
+        en:
+        - 0
+        - 0
+        nombre: U · 5
+    arcos:
+    - R -> S
+    - S -> T
+    - T -> U
+casillas:
+- respuesta: 3
+explicacion:
+  es: Se sube desde R y vale el primero que aparece, el de R ([[orden-de-precedencia|orden de precedencia]]).
+  en: You go up from R and the first one to appear counts, that of R ([[orden-de-precedencia|precedence
+    order]]).

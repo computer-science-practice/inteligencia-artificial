@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conflicto-de-herencia
+enunciado:
+  es: Las tiendas del centro suelen abrir los domingos; las librerías no suelen abrir. Una tienda es las
+    dos cosas, y no se sabe nada más. ¿Qué debería contestar un sistema prudente si le preguntan si abre?
+  en: Shops in the centre usually open on Sundays; bookshops usually do not. A shop is both, and nothing
+    else is known. What should a cautious system answer if asked whether it opens?
+opciones:
+- texto:
+    es: Que hay razones en los dos sentidos y no se puede decidir
+    en: That there are reasons both ways and it cannot be decided
+  correcta: true
+  porque:
+    es: Ninguna clase es más concreta.
+    en: Neither class is more specific.
+- texto:
+    es: Que los datos están mal, porque ninguna puede ser las dos cosas
+    en: That the data is wrong, because none can be both
+  porque:
+    es: Las dos frases dicen solo lo normal.
+    en: Both sentences only say what is usual.
+- texto:
+    es: Que no abre, porque un "no" pesa más que un "sí"
+    en: That it does not open, because a "no" weighs more than a "yes"
+  porque:
+    es: No hay ninguna norma así.
+    en: There is no such rule.
+- texto:
+    es: Que abre, porque esa clase está escrita antes en la lista
+    en: That it opens, because that class is written first in the list
+  porque:
+    es: Sería decidir por casualidad.
+    en: That would be deciding by chance.
+pistas:
+- es: ¿Está una de las clases por debajo de la otra?
+  en: Is one of the classes below the other?
+explicacion:
+  es: Con una lista de precedencia saldría una respuesta, pero sin ninguna razón detrás ([[conflicto-de-herencia|conflicto]]).
+  en: A precedence list would give an answer, but with no reason behind it ([[conflicto-de-herencia|conflict]]).

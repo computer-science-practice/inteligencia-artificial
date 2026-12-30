@@ -1,0 +1,86 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- orden-de-precedencia
+enunciado:
+  es: 'Escribe el orden de precedencia de N, empezando por él.
+
+
+    Si un marco cuelga de varios, van en su lista de izquierda a derecha.'
+  en: 'Write the precedence order of N, starting with it.
+
+
+    If a frame hangs from several, they are in its list from left to right.'
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 78
+    nodos:
+      N:
+        en:
+        - 1
+        - 3
+        nombre: N
+      T:
+        en:
+        - 0
+        - 2
+        nombre: T
+      R:
+        en:
+        - 2
+        - 2
+        nombre: R
+      S:
+        en:
+        - 0
+        - 1
+        nombre: S
+      P:
+        en:
+        - 2
+        - 1
+        nombre: P
+      Q:
+        en:
+        - 1
+        - 0
+        nombre: Q
+    arcos:
+    - N -> T
+    - N -> R
+    - T -> S
+    - R -> S
+    - R -> P
+    - S -> Q
+    - P -> Q
+columnas:
+- es: 1.º
+  en: '1'
+- es: 2.º
+  en: '2'
+- es: 3.º
+  en: '3'
+- es: 4.º
+  en: '4'
+- es: 5.º
+  en: '5'
+- es: 6.º
+  en: '6'
+filas:
+- - ?N
+  - ?T
+  - ?R
+  - ?S
+  - ?P
+  - ?Q
+casillas: texto
+pistas:
+- es: Tacha cada marco al escribirlo. Solo valen los que no tienen ninguno sin tachar justo debajo.
+  en: Cross out each frame as you write it. Only those with none left uncrossed just below are valid.
+- es: Si hay dos, el que esté justo encima del último escrito.
+  en: If there are two, the one just above the last one written.
+explicacion:
+  es: N, T, R, S, P, Q ([[orden-de-precedencia|orden de precedencia]]).
+  en: N, T, R, S, P, Q ([[orden-de-precedencia|precedence order]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- marco
+- herencia-multiple
+enunciado:
+  es: 'Alguien escribe: `Marea` es un `óleo`, `óleo` es un `cuadro`, y "`cuadro` tiene $312$ piezas en
+    el museo". ¿Qué se hereda mal?'
+  en: 'Someone writes: `Marea` is an `oil_painting`, `oil_painting` is a `picture`, and "`picture` has
+    $312$ pieces in the museum". What is wrongly inherited?'
+opciones:
+- texto:
+    es: 'Nada: todo lo que está en una clase vale para todos sus ejemplares'
+    en: 'Nothing: everything in a class holds for all its instances'
+  porque:
+    es: Este dato es la excepción.
+    en: This figure is the exception.
+- texto:
+    es: 'Que `Marea` tiene $312$ piezas: ese dato es de la clase, no de cada cuadro'
+    en: 'That `Marea` has $312$ pieces: that figure is the class''s, not each picture''s'
+  correcta: true
+  porque:
+    es: No se debería heredar.
+    en: It should not be inherited.
+- texto:
+    es: 'Que `Marea` es un cuadro: eso solo se puede decir de los óleos en general'
+    en: 'That `Marea` is a picture: that can only be said of oil paintings in general'
+  porque:
+    es: Eso es correcto.
+    en: That is correct.
+- texto:
+    es: 'Que un óleo es un cuadro: haría falta escribirlo en cada uno'
+    en: 'That an oil painting is a picture: it would have to be written in each one'
+  porque:
+    es: Basta con decirlo una vez.
+    en: Saying it once is enough.
+pistas:
+- es: ¿Tiene sentido preguntar cuántas piezas es `Marea`?
+  en: Does it make sense to ask how many pieces `Marea` is?
+explicacion:
+  es: Hay ranuras propias de la clase (cuántos hay, el más antiguo) y ranuras para sus ejemplares ([[marco|marco]]).
+  en: There are slots that belong to the class (how many there are, the oldest one) and slots for its
+    instances ([[marco|frame]]).

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- herencia-multiple
+enunciado:
+  es: '`animal` tiene $4$ ranuras; `mamífero` y `volador`, que son animales, añaden $3$ y $2$ nuevas.
+    `murciélago` es las dos cosas y añade $1$. Ninguna se repite. ¿Cuántas ranuras tiene?'
+  en: '`animal` has $4$ slots; `mammal` and `flyer`, which are animals, add $3$ and $2$ new ones. `bat`
+    is both and adds $1$. None is repeated. How many slots does it have?'
+casillas:
+- respuesta: 10
+pistas:
+- es: ¿Se cuentan dos veces las de `animal`?
+  en: Are those of `animal` counted twice?
+explicacion:
+  es: '$1 + 3 + 2 + 4 = 10$: las de `animal` llegan por dos caminos, pero son las mismas ([[herencia-multiple|herencia
+    múltiple]]).'
+  en: '$1 + 3 + 2 + 4 = 10$: those of `animal` arrive by two paths, but they are the same ones ([[herencia-multiple|multiple
+    inheritance]]).'

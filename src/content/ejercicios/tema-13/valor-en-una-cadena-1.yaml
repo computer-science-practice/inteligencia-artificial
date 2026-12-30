@@ -1,0 +1,44 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- orden-de-precedencia
+- marco
+enunciado:
+  es: El número es el valor de una ranura en los marcos que la tienen escrita. ¿Qué valor tiene en X?
+  en: The number is the value of a slot in the frames where it is written. What is its value in X?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 78
+    nodos:
+      X:
+        en:
+        - 0
+        - 3
+        nombre: X
+      A:
+        en:
+        - 0
+        - 2
+        nombre: A · 4
+      B:
+        en:
+        - 0
+        - 1
+        nombre: B
+      C:
+        en:
+        - 0
+        - 0
+        nombre: C · 9
+    arcos:
+    - X -> A
+    - A -> B
+    - B -> C
+casillas:
+- respuesta: 4
+explicacion:
+  es: Se sube desde X y vale el primero que aparece, el de A ([[orden-de-precedencia|orden de precedencia]]).
+  en: You go up from X and the first one to appear counts, that of A ([[orden-de-precedencia|precedence
+    order]]).

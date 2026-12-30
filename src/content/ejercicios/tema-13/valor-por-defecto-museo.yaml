@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- ranura-y-faceta
+enunciado:
+  es: Las salas abren a las $10$ por defecto. La sala 4 tiene escrito $12$. ¿A qué hora abre la sala 4?
+  en: Rooms open at $10$ by default. Room 4 has $12$ written. At what time does room 4 open?
+casillas:
+- respuesta: 12
+explicacion:
+  es: El valor por defecto solo se usa mientras no haya otro ([[ranura-y-faceta|valor por defecto]]).
+  en: The default value is only used as long as there is no other ([[ranura-y-faceta|default value]]).

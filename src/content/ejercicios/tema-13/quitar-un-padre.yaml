@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- orden-de-precedencia
+- herencia-multiple
+enunciado:
+  es: X cuelga de A y de B, en ese orden. A cuelga de C; B, de C y de D; D, de E. ¿En qué puesto está
+    D en la lista de X, y en cuál si se quita la flecha de B a C?
+  en: X hangs from A and B, in that order. A hangs from C; B, from C and D; D, from E. In which position
+    is D in X's list, and in which if the arrow from B to C is removed?
+casillas:
+- nombre:
+    es: antes
+    en: before
+  respuesta: 5
+- nombre:
+    es: después
+    en: after
+  respuesta: 5
+pistas:
+- es: Haz las dos listas.
+  en: Make both lists.
+explicacion:
+  es: 'Antes: X, A, B, C, D, E. Después, C ya no espera a B: X, A, C, B, D, E. D sigue en el puesto $5$,
+    pero C ha pasado por delante de B ([[orden-de-precedencia|orden de precedencia]]).'
+  en: 'Before: X, A, B, C, D, E. After, C no longer waits for B: X, A, C, B, D, E. D is still in position
+    $5$, but C has moved ahead of B ([[orden-de-precedencia|precedence order]]).'

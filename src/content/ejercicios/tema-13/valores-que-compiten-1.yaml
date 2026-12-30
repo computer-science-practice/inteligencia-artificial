@@ -1,0 +1,73 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- conflicto-de-herencia
+enunciado:
+  es: El número es el valor de una ranura en los marcos que la tienen escrita. ¿Entre qué marcos hay conflicto
+    para X, y qué valor sale con la lista de izquierda a derecha? Si no hay conflicto, escribe "no".
+  en: The number is the value of a slot in the frames where it is written. Between which frames is there
+    a conflict for X, and which value results with the left-to-right list? If there is no conflict, write
+    "no".
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 115
+    fila: 78
+    nodos:
+      X:
+        en:
+        - 1
+        - 3
+        nombre: X
+      A:
+        en:
+        - 0
+        - 2
+        nombre: A
+      B:
+        en:
+        - 2
+        - 2
+        nombre: B
+      C:
+        en:
+        - 0
+        - 1
+        nombre: C · 7
+      D:
+        en:
+        - 2
+        - 1
+        nombre: D · 3
+      E:
+        en:
+        - 1
+        - 0
+        nombre: E · 1
+    arcos:
+    - X -> A
+    - X -> B
+    - A -> C
+    - A -> D
+    - B -> D
+    - C -> E
+    - D -> E
+columnas:
+- es: Conflicto entre
+  en: Conflict between
+- es: Valor
+  en: Value
+filas:
+- - ?C, D
+  - ?7
+casillas:
+- conjunto
+- num
+pistas:
+- es: Quita los marcos con valor que tengan otro con valor por debajo.
+  en: Remove the frames with a value that have another with a value below them.
+- es: Si quedan dos con valores distintos, hay conflicto.
+  en: If two with different values are left, there is a conflict.
+explicacion:
+  es: Quedan C y D, y ninguno está por debajo del otro. La lista es X, A, C, B, D, E ([[conflicto-de-herencia|conflicto]]).
+  en: C and D are left, and neither is below the other. The list is X, A, C, B, D, E ([[conflicto-de-herencia|conflict]]).

@@ -1,0 +1,77 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- orden-de-precedencia
+- herencia-multiple
+enunciado:
+  es: 'Un programa busca el valor subiendo por el primer camino hasta arriba del todo, y solo después
+    prueba el segundo. ¿Qué valor le sale para X y cuál debería salir?
+
+
+    Si un marco cuelga de varios, van en su lista de izquierda a derecha.'
+  en: 'A program looks for the value by going up the first path all the way to the top, and only then
+    tries the second. Which value does it get for X and which should it get?
+
+
+    If a frame hangs from several, they are in its list from left to right.'
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 115
+    fila: 78
+    nodos:
+      X:
+        en:
+        - 1
+        - 3
+        nombre: X
+      A:
+        en:
+        - 0
+        - 2
+        nombre: A
+      B:
+        en:
+        - 2
+        - 2
+        nombre: B
+      C:
+        en:
+        - 0
+        - 1
+        nombre: C
+      D:
+        en:
+        - 2
+        - 1
+        nombre: D · 2
+      E:
+        en:
+        - 1
+        - 0
+        nombre: E · 7
+    arcos:
+    - X -> A
+    - X -> B
+    - A -> C
+    - B -> C
+    - B -> D
+    - C -> E
+    - D -> E
+columnas:
+- es: Le sale
+  en: It gets
+- es: Debería salir
+  en: It should get
+filas:
+- - ?7
+  - ?2
+casillas: num
+pistas:
+- es: El primer camino llega hasta un marco que tenía que esperar.
+  en: The first path reaches a frame that had to wait.
+explicacion:
+  es: Visita X, A, C, E, B, D; lo correcto es X, A, B, C, D, E. D está por debajo de E y tiene que ir
+    antes ([[orden-de-precedencia|orden de precedencia]]).
+  en: It visits X, A, C, E, B, D; the right order is X, A, B, C, D, E. D is below E and has to go first
+    ([[orden-de-precedencia|precedence order]]).

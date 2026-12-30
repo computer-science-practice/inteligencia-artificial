@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- orden-de-precedencia
+- herencia-multiple
+enunciado:
+  es: '`vehículo` dice `carnet = sí`; `bici`, que es un vehículo, `carnet = no`. `bici_eléctrica` es un
+    `aparato_eléctrico` (que no dice nada del carnet) y una `bici`, en ese orden. ¿Qué pasa si se cambia
+    el orden de la lista?'
+  en: '`vehicle` says `licence = yes`; `bike`, which is a vehicle, `licence = no`. `electric_bike` is
+    an `electrical_device` (which says nothing about a licence) and a `bike`, in that order. What happens
+    if the order of the list is changed?'
+opciones:
+- texto:
+    es: Se queda sin valor
+    en: It is left without a value
+  porque:
+    es: '`bici` lo tiene.'
+    en: '`bike` has it.'
+- texto:
+    es: 'Nada: sigue siendo "no"'
+    en: 'Nothing: it is still "no"'
+  correcta: true
+  porque:
+    es: Solo `bici` y `vehículo` lo dicen, y `bici` va antes.
+    en: Only `bike` and `vehicle` say so, and `bike` goes first.
+- texto:
+    es: Pasa de "sí" a "no"
+    en: It goes from "yes" to "no"
+  porque:
+    es: Ya era "no".
+    en: It was already "no".
+- texto:
+    es: Pasa de "no" a "sí"
+    en: It goes from "no" to "yes"
+  porque:
+    es: '`vehículo` va siempre después de `bici`.'
+    en: '`vehicle` always goes after `bike`.'
+pistas:
+- es: ¿Qué marcos tienen la ranura?
+  en: Which frames have the slot?
+explicacion:
+  es: 'No hay conflicto: uno está por debajo del otro ([[orden-de-precedencia|orden de precedencia]]).'
+  en: 'There is no conflict: one is below the other ([[orden-de-precedencia|precedence order]]).'

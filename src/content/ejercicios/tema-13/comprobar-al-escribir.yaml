@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ranura-y-faceta
+enunciado:
+  es: '`edad` tiene tipo número, valores de $0$ a $120$ y un solo valor. ¿Qué se rechaza **por la cantidad**
+    de valores?'
+  en: '`age` has type number, values from $0$ to $120$ and a single value. What is rejected **because
+    of the number** of values?'
+opciones:
+- texto:
+    es: No escribir nada
+    en: Writing nothing
+  porque:
+    es: No se rechaza.
+    en: Not rejected.
+- texto:
+    es: Escribir $150$
+    en: Writing $150$
+  porque:
+    es: Se rechaza por los valores permitidos.
+    en: Rejected by the allowed values.
+- texto:
+    es: Escribir $34$ y también $35$
+    en: Writing $34$ and also $35$
+  correcta: true
+  porque:
+    es: Solo admite uno.
+    en: It only admits one.
+- texto:
+    es: Escribir "treinta"
+    en: Writing "thirty"
+  porque:
+    es: Se rechaza por el tipo.
+    en: Rejected by the type.
+pistas:
+- es: ¿Qué faceta mira cuántos hay?
+  en: Which facet looks at how many there are?
+explicacion:
+  es: Cada faceta vigila una cosa distinta ([[ranura-y-faceta|facetas]]).
+  en: Each facet watches a different thing ([[ranura-y-faceta|facets]]).

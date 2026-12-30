@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ranura-y-faceta
+enunciado:
+  es: 'En la ranura `nota` se escribe: "de $0$ a $10$". ¿Qué faceta es?'
+  en: 'In the slot `mark` it says: "from $0$ to $10$". Which facet is it?'
+opciones:
+- texto:
+    es: Cuántos valores admite
+    en: How many values it admits
+  porque:
+    es: Admite una nota.
+    en: It admits one mark.
+- texto:
+    es: El valor por defecto
+    en: The default value
+  porque:
+    es: No supone ninguno.
+    en: It assumes none.
+- texto:
+    es: Un "si se necesita"
+    en: An "if needed"
+  porque:
+    es: No calcula nada.
+    en: It works nothing out.
+- texto:
+    es: Los valores permitidos
+    en: The allowed values
+  correcta: true
+  porque:
+    es: Rechaza un $12$.
+    en: It rejects a $12$.
+explicacion:
+  es: Sirve para detectar errores al escribir ([[ranura-y-faceta|facetas]]).
+  en: It is for detecting mistakes when writing ([[ranura-y-faceta|facets]]).

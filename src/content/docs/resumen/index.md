@@ -28,7 +28,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 11. [Lógica, redes semánticas y ontologías](tema-11/)
 12. [Sistemas de reglas](tema-12/)
-13. Marcos
+13. [Marcos](tema-13/)
 14. Razonar con casos y con modelos
 
 ## Razonar con dudas

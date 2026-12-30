@@ -1,0 +1,70 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- orden-de-precedencia
+- herencia-multiple
+enunciado:
+  es: 'El número es el valor de una ranura en los marcos que la tienen escrita. ¿Qué valor tiene en M
+    y de qué marco sale?
+
+
+    Si un marco cuelga de varios, van en su lista de izquierda a derecha.'
+  en: 'The number is the value of a slot in the frames where it is written. What is its value in M and
+    which frame does it come from?
+
+
+    If a frame hangs from several, they are in its list from left to right.'
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 78
+    nodos:
+      M:
+        en:
+        - 1
+        - 3
+        nombre: M
+      R:
+        en:
+        - 0
+        - 2
+        nombre: R
+      N:
+        en:
+        - 2
+        - 2
+        nombre: N
+      P:
+        en:
+        - 2
+        - 1
+        nombre: P · 8
+      Q:
+        en:
+        - 1
+        - 0
+        nombre: Q · 5
+    arcos:
+    - M -> R
+    - M -> N
+    - R -> Q
+    - N -> P
+    - P -> Q
+columnas:
+- es: Valor
+  en: Value
+- es: Marco
+  en: Frame
+filas:
+- - ?8
+  - ?P
+casillas:
+- num
+- texto
+pistas:
+- es: Escribe primero la lista entera.
+  en: Write the whole list first.
+explicacion:
+  es: La lista es M, R, N, P, Q. El primero con valor es P ([[orden-de-precedencia|orden de precedencia]]).
+  en: The list is M, R, N, P, Q. The first with a value is P ([[orden-de-precedencia|precedence order]]).

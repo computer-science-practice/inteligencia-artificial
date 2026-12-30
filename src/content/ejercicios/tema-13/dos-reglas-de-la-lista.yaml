@@ -1,0 +1,70 @@
+tipo: test
+dificultad: media
+conceptos:
+- orden-de-precedencia
+enunciado:
+  es: ¿Qué lista **no** puede ser un orden de precedencia de X, sea cual sea el orden de izquierda a derecha?
+  en: Which list can **not** be a precedence order of X, whatever the left-to-right order?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 78
+    nodos:
+      X:
+        en:
+        - 1
+        - 2
+        nombre: X
+      A:
+        en:
+        - 0
+        - 1
+        nombre: A
+      B:
+        en:
+        - 2
+        - 1
+        nombre: B
+      C:
+        en:
+        - 1
+        - 0
+        nombre: C
+    arcos:
+    - X -> A
+    - X -> B
+    - A -> C
+    - B -> C
+opciones:
+- texto:
+    es: La lista X, A, B, C
+    en: The list X, A, B, C
+  porque:
+    es: Vale con A a la izquierda.
+    en: Valid with A on the left.
+- texto:
+    es: La lista X, A, C, B
+    en: The list X, A, C, B
+  correcta: true
+  porque:
+    es: C va antes que B, que está por debajo.
+    en: C goes before B, which is below it.
+- texto:
+    es: Ninguna de las otras tres
+    en: None of the other three
+  porque:
+    es: Una de ellas falla.
+    en: One of them fails.
+- texto:
+    es: La lista X, B, A, C
+    en: The list X, B, A, C
+  porque:
+    es: Vale con B a la izquierda.
+    en: Valid with B on the left.
+pistas:
+- es: ¿A quién tiene que esperar C?
+  en: Whom does C have to wait for?
+explicacion:
+  es: 'C está por encima de A y de B: siempre va después de los dos ([[orden-de-precedencia|orden de precedencia]]).'
+  en: 'C is above A and B: it always goes after both ([[orden-de-precedencia|precedence order]]).'

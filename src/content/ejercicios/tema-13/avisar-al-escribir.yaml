@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- procedimiento-asociado
+enunciado:
+  es: Al escribir la fecha de una exposición, se manda un correo a la imprenta. ¿Qué procedimiento es?
+  en: When the date of an exhibition is written, an email is sent to the printer's. Which procedure is
+    it?
+opciones:
+- texto:
+    es: Si se necesita
+    en: If needed
+  porque:
+    es: Eso es al leer.
+    en: That is on reading.
+- texto:
+    es: Valores permitidos
+    en: Allowed values
+  porque:
+    es: No comprueba la fecha.
+    en: It does not check the date.
+- texto:
+    es: Si se añade
+    en: If added
+  correcta: true
+  porque:
+    es: Se pone en marcha al escribir.
+    en: It starts on writing.
+- texto:
+    es: Un guion
+    en: A script
+  porque:
+    es: Eso describe una situación.
+    en: That describes a situation.
+explicacion:
+  es: Nadie tiene que acordarse de avisar ([[procedimiento-asociado|procedimiento asociado]]).
+  en: Nobody has to remember to give notice ([[procedimiento-asociado|attached procedure]]).

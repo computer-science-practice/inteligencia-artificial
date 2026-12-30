@@ -1,0 +1,86 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- orden-de-precedencia
+enunciado:
+  es: 'Escribe el orden de precedencia de X, empezando por él.
+
+
+    Si un marco cuelga de varios, van en su lista de izquierda a derecha.'
+  en: 'Write the precedence order of X, starting with it.
+
+
+    If a frame hangs from several, they are in its list from left to right.'
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 78
+    nodos:
+      X:
+        en:
+        - 1
+        - 3
+        nombre: X
+      A:
+        en:
+        - 0
+        - 2
+        nombre: A
+      B:
+        en:
+        - 2
+        - 2
+        nombre: B
+      C:
+        en:
+        - 0
+        - 1
+        nombre: C
+      D:
+        en:
+        - 2
+        - 1
+        nombre: D
+      E:
+        en:
+        - 1
+        - 0
+        nombre: E
+    arcos:
+    - X -> A
+    - X -> B
+    - A -> C
+    - A -> D
+    - B -> D
+    - C -> E
+    - D -> E
+columnas:
+- es: 1.º
+  en: '1'
+- es: 2.º
+  en: '2'
+- es: 3.º
+  en: '3'
+- es: 4.º
+  en: '4'
+- es: 5.º
+  en: '5'
+- es: 6.º
+  en: '6'
+filas:
+- - ?X
+  - ?A
+  - ?C
+  - ?B
+  - ?D
+  - ?E
+casillas: texto
+pistas:
+- es: Tacha cada marco al escribirlo. Solo valen los que no tienen ninguno sin tachar justo debajo.
+  en: Cross out each frame as you write it. Only those with none left uncrossed just below are valid.
+- es: Si hay dos, el que esté justo encima del último escrito.
+  en: If there are two, the one just above the last one written.
+explicacion:
+  es: X, A, C, B, D, E ([[orden-de-precedencia|orden de precedencia]]).
+  en: X, A, C, B, D, E ([[orden-de-precedencia|precedence order]]).

@@ -1,0 +1,95 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- orden-de-precedencia
+enunciado:
+  es: 'Escribe el orden de precedencia de S, empezando por él.
+
+
+    Si un marco cuelga de varios, van en su lista de izquierda a derecha.'
+  en: 'Write the precedence order of S, starting with it.
+
+
+    If a frame hangs from several, they are in its list from left to right.'
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 110
+    fila: 78
+    nodos:
+      S:
+        en:
+        - 1
+        - 3
+        nombre: S
+      R:
+        en:
+        - 2
+        - 2
+        nombre: R
+      P:
+        en:
+        - 1
+        - 2
+        nombre: P
+      N:
+        en:
+        - 0
+        - 2
+        nombre: N
+      Q:
+        en:
+        - 1.5
+        - 1
+        nombre: Q
+      M:
+        en:
+        - 0
+        - 1
+        nombre: M
+      T:
+        en:
+        - 0.8
+        - 0
+        nombre: T
+    arcos:
+    - S -> N
+    - S -> P
+    - S -> R
+    - R -> Q
+    - P -> Q
+    - N -> M
+    - Q -> T
+    - M -> T
+columnas:
+- es: 1.º
+  en: '1'
+- es: 2.º
+  en: '2'
+- es: 3.º
+  en: '3'
+- es: 4.º
+  en: '4'
+- es: 5.º
+  en: '5'
+- es: 6.º
+  en: '6'
+- es: 7.º
+  en: '7'
+filas:
+- - ?S
+  - ?N
+  - ?M
+  - ?P
+  - ?R
+  - ?Q
+  - ?T
+casillas: texto
+pistas:
+- es: En cada paso, busca los que no tienen a nadie pendiente justo debajo.
+  en: At each step, look for those with none pending just below.
+- es: Si el último escrito no tiene a nadie libre encima, vuelve al anterior.
+  en: If the last one written has none free above it, go back to the previous one.
+explicacion:
+  es: S, N, M, P, R, Q, T ([[orden-de-precedencia|orden de precedencia]]).
+  en: S, N, M, P, R, Q, T ([[orden-de-precedencia|precedence order]]).

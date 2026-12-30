@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- orden-de-precedencia
+enunciado:
+  es: Un marco M cuelga de cinco marcos distintos, y los cinco cuelgan solo de `cosa`. ¿En qué puesto
+    de la lista de M aparece `cosa`?
+  en: A frame M hangs from five different frames, and all five hang only from `thing`. In which position
+    of M's list does `thing` appear?
+casillas:
+- respuesta: 7
+pistas:
+- es: ¿Quién tiene que ir antes que `cosa`?
+  en: Who has to go before `thing`?
+explicacion:
+  es: Van M, los cinco y después `cosa` ([[orden-de-precedencia|orden de precedencia]]).
+  en: M goes first, then the five, and then `thing` ([[orden-de-precedencia|precedence order]]).

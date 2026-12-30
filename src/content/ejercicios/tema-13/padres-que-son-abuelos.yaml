@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- herencia-multiple
+- orden-de-precedencia
+enunciado:
+  es: P cuelga de Q y también, directamente, de R. Además, Q cuelga de R. ¿Qué cambia si se quita la flecha
+    directa de P a R?
+  en: P hangs from Q and also, directly, from R. Besides, Q hangs from R. What changes if the direct arrow
+    from P to R is removed?
+opciones:
+- texto:
+    es: Aparece un conflicto
+    en: A conflict appears
+  porque:
+    es: No hay marcos nuevos.
+    en: There are no new frames.
+- texto:
+    es: R pasa a ir antes que Q
+    en: R now goes before Q
+  porque:
+    es: R está por encima de Q.
+    en: R is above Q.
+- texto:
+    es: 'Nada: R ya iba después de Q'
+    en: 'Nothing: R already went after Q'
+  correcta: true
+  porque:
+    es: El orden es P, Q, R en los dos casos.
+    en: The order is P, Q, R in both cases.
+- texto:
+    es: P deja de heredar de R
+    en: P stops inheriting from R
+  porque:
+    es: Hereda a través de Q.
+    en: It inherits through Q.
+pistas:
+- es: Escribe las dos listas.
+  en: Write the two lists.
+explicacion:
+  es: La flecha directa sobra ([[orden-de-precedencia|orden de precedencia]]).
+  en: The direct arrow is superfluous ([[orden-de-precedencia|precedence order]]).

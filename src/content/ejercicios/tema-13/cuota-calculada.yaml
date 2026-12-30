@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- procedimiento-asociado
+enunciado:
+  es: En `producto`, `iva` se calcula como el $21 \%$ del precio. `mesa` es un producto de $300$ euros.
+    ¿Cuánto vale `iva` en `mesa`?
+  en: In `product`, `vat` is worked out as $21 \%$ of the price. `table` is a product costing $300$ euros.
+    What is `vat` in `table`?
+casillas:
+- respuesta: 63
+explicacion:
+  es: 'El procedimiento es de `producto` y el precio, de `mesa`: $0{,}21 · 300 = 63$ ([[procedimiento-asociado|procedimiento
+    asociado]]).'
+  en: 'The procedure belongs to `product` and the price, to `table`: $0{,}21 · 300 = 63$ ([[procedimiento-asociado|attached
+    procedure]]).'

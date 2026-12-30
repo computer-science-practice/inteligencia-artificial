@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- procedimiento-asociado
+enunciado:
+  es: El área de un cuadro se calcula con su alto y su ancho cuando alguien la pide. ¿Qué procedimiento
+    es?
+  en: The area of a picture is worked out from its height and width when someone asks for it. Which procedure
+    is it?
+opciones:
+- texto:
+    es: Si se quita
+    en: If removed
+  porque:
+    es: Eso es al borrar.
+    en: That is on deleting.
+- texto:
+    es: Si se necesita
+    en: If needed
+  correcta: true
+  porque:
+    es: Se pone en marcha al leer.
+    en: It starts on reading.
+- texto:
+    es: Si se añade
+    en: If added
+  porque:
+    es: Eso es al escribir.
+    en: That is on writing.
+- texto:
+    es: Valor por defecto
+    en: Default value
+  porque:
+    es: No es un valor fijo.
+    en: It is not a fixed value.
+explicacion:
+  es: Así no se guarda un dato que puede quedarse antiguo ([[procedimiento-asociado|procedimiento asociado]]).
+  en: That way you do not store data that may become out of date ([[procedimiento-asociado|attached procedure]]).

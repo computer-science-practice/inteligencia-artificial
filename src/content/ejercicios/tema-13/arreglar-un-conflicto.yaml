@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- conflicto-de-herencia
+enunciado:
+  es: Una empleada que también es alumna hereda `descuento = 20` de `empleada` y `descuento = 50` de `alumna`.
+    ¿Cuál es la mejor forma de arreglarlo?
+  en: An employee who is also a student inherits `discount = 20` from `employee` and `discount = 50` from
+    `student`. What is the best way to fix it?
+opciones:
+- texto:
+    es: Escribir el descuento en `empleada_alumna`
+    en: Write the discount in `student_employee`
+  correcta: true
+  porque:
+    es: Se decide una vez y queda claro.
+    en: It is decided once and is clear.
+- texto:
+    es: Dejar que gane la primera de la lista
+    en: Let the first in the list win
+  porque:
+    es: Nadie sabrá por qué.
+    en: Nobody will know why.
+- texto:
+    es: Sumar los dos descuentos
+    en: Add the two discounts
+  porque:
+    es: Los marcos no suman valores.
+    en: Frames do not add up values.
+- texto:
+    es: Borrar el descuento de `alumna`
+    en: Delete the discount from `student`
+  porque:
+    es: Se estropea para las demás.
+    en: It is spoiled for the others.
+pistas:
+- es: ¿Dónde se juntan los dos marcos?
+  en: Where do the two frames meet?
+explicacion:
+  es: Un valor propio gana a los heredados ([[conflicto-de-herencia|conflicto]]).
+  en: A frame's own value beats inherited ones ([[conflicto-de-herencia|conflict]]).

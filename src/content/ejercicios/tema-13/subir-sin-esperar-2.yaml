@@ -1,0 +1,82 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- orden-de-precedencia
+- herencia-multiple
+enunciado:
+  es: 'Un programa busca el valor subiendo por el primer camino hasta arriba del todo, y solo después
+    prueba el segundo. ¿Qué valor le sale para M y cuál debería salir?
+
+
+    Si un marco cuelga de varios, van en su lista de izquierda a derecha.'
+  en: 'A program looks for the value by going up the first path all the way to the top, and only then
+    tries the second. Which value does it get for M and which should it get?
+
+
+    If a frame hangs from several, they are in its list from left to right.'
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 115
+    fila: 78
+    nodos:
+      M:
+        en:
+        - 1
+        - 4
+        nombre: M
+      N:
+        en:
+        - 0
+        - 3
+        nombre: N
+      P:
+        en:
+        - 2
+        - 3
+        nombre: P
+      Q:
+        en:
+        - 0
+        - 2
+        nombre: Q
+      R:
+        en:
+        - 2
+        - 2
+        nombre: R · 4
+      S:
+        en:
+        - 1
+        - 1
+        nombre: S
+      T:
+        en:
+        - 1
+        - 0
+        nombre: T · 9
+    arcos:
+    - M -> N
+    - M -> P
+    - N -> Q
+    - Q -> S
+    - P -> R
+    - R -> S
+    - S -> T
+columnas:
+- es: Le sale
+  en: It gets
+- es: Debería salir
+  en: It should get
+filas:
+- - ?9
+  - ?4
+casillas: num
+pistas:
+- es: El primer camino llega hasta un marco que tenía que esperar.
+  en: The first path reaches a frame that had to wait.
+explicacion:
+  es: Visita M, N, Q, S, T, P, R; lo correcto es M, N, Q, P, R, S, T. R está por debajo de T y tiene que
+    ir antes ([[orden-de-precedencia|orden de precedencia]]).
+  en: It visits M, N, Q, S, T, P, R; the right order is M, N, Q, P, R, S, T. R is below T and has to go
+    first ([[orden-de-precedencia|precedence order]]).

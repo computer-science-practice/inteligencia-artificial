@@ -1,0 +1,44 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- orden-de-precedencia
+- marco
+enunciado:
+  es: El número es el valor de una ranura en los marcos que la tienen escrita. ¿Qué valor tiene en M?
+  en: The number is the value of a slot in the frames where it is written. What is its value in M?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 78
+    nodos:
+      M:
+        en:
+        - 0
+        - 3
+        nombre: M
+      N:
+        en:
+        - 0
+        - 2
+        nombre: N
+      P:
+        en:
+        - 0
+        - 1
+        nombre: P · 7
+      Q:
+        en:
+        - 0
+        - 0
+        nombre: Q · 2
+    arcos:
+    - M -> N
+    - N -> P
+    - P -> Q
+casillas:
+- respuesta: 7
+explicacion:
+  es: Se sube desde M y vale el primero que aparece, el de P ([[orden-de-precedencia|orden de precedencia]]).
+  en: You go up from M and the first one to appear counts, that of P ([[orden-de-precedencia|precedence
+    order]]).

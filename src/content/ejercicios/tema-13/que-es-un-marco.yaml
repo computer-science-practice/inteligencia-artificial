@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- marco
+enunciado:
+  es: ¿Qué es un marco?
+  en: What is a frame?
+opciones:
+- texto:
+    es: Una ficha con ranuras que se rellenan
+    en: A card with slots that are filled in
+  correcta: true
+  porque:
+    es: Reúne lo que se sabe de una cosa.
+    en: It gathers what is known about a thing.
+- texto:
+    es: Un programa que busca caminos
+    en: A program that looks for paths
+  porque:
+    es: No busca nada.
+    en: It does not look for anything.
+- texto:
+    es: Una tripleta con tres partes
+    en: A triple with three parts
+  porque:
+    es: Una tripleta es un solo dato.
+    en: A triple is a single piece of data.
+- texto:
+    es: Una regla con varias condiciones
+    en: A rule with several conditions
+  porque:
+    es: Eso es de los sistemas de reglas.
+    en: That belongs to rule-based systems.
+explicacion:
+  es: El nombre, de qué es un caso y sus ranuras ([[marco|marco]]).
+  en: The name, what it is a case of and its slots ([[marco|frame]]).

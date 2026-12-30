@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- herencia-multiple
+enunciado:
+  es: ¿En qué caso hay herencia múltiple?
+  en: In which case is there multiple inheritance?
+opciones:
+- texto:
+    es: Un coche tiene cuatro ruedas
+    en: A car has four wheels
+  porque:
+    es: '"Tiene" no es "es un".'
+    en: '"Has" is not "is a".'
+- texto:
+    es: Un gorrión es un ave, y un ave, un animal
+    en: A sparrow is a bird, and a bird, an animal
+  porque:
+    es: 'Es una cadena: de uno en uno.'
+    en: 'It is a chain: one at a time.'
+- texto:
+    es: Un hidroavión es un avión y un barco
+    en: A seaplane is a plane and a boat
+  correcta: true
+  porque:
+    es: Cuelga directamente de dos.
+    en: It hangs directly from two.
+- texto:
+    es: Hay tres ejemplares de cuadro
+    en: There are three instances of picture
+  porque:
+    es: Tres cuelgan de uno.
+    en: Three hang from one.
+explicacion:
+  es: Varios padres **directos** ([[herencia-multiple|herencia múltiple]]).
+  en: Several **direct** parents ([[herencia-multiple|multiple inheritance]]).

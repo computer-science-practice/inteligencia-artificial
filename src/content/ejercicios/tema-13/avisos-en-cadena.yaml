@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- procedimiento-asociado
+enunciado:
+  es: Al cambiar `sala` se cambia `planta`; al cambiar `planta`, `mapa` y `horario`; al cambiar `horario`,
+    `cartel`. Cada cambio pone en marcha su "si se añade" una vez. ¿Cuántas ranuras se escriben en total
+    al mover una obra de sala?
+  en: Changing `room` changes `floor`; changing `floor`, `map` and `timetable`; changing `timetable`,
+    `poster`. Each change starts its "if added" once. How many slots are written in all when a work is
+    moved to another room?
+casillas:
+- respuesta: 5
+pistas:
+- es: Cuenta también la primera.
+  en: Count the first one too.
+explicacion:
+  es: '`sala`, `planta`, `mapa`, `horario` y `cartel`. Es cómodo, pero cuesta seguir quién ha cambiado
+    qué ([[procedimiento-asociado|procedimiento asociado]]).'
+  en: '`room`, `floor`, `map`, `timetable` and `poster`. It is convenient, but it is hard to follow who
+    changed what ([[procedimiento-asociado|attached procedure]]).'

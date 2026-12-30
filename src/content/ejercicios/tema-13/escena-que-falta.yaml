@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- guion
+enunciado:
+  es: 'El guion de coger un avión: facturar, pasar el control, embarcar, volar, recoger la maleta. ¿Qué
+    frase lo contradice, en lugar de solo dejar algo sin contar?'
+  en: 'The script for catching a plane: checking in, going through security, boarding, flying, picking
+    up the suitcase. Which sentence contradicts it, rather than just leaving something untold?'
+opciones:
+- texto:
+    es: '"Volé sin pasar por el control"'
+    en: '"I flew without going through security"'
+  correcta: true
+  porque:
+    es: Niega una escena.
+    en: It denies a scene.
+- texto:
+    es: '"Facturé y embarqué"'
+    en: '"I checked in and boarded"'
+  porque:
+    es: Se supone el control.
+    en: Security is assumed.
+- texto:
+    es: '"Embarqué muy tarde"'
+    en: '"I boarded very late"'
+  porque:
+    es: Solo añade un detalle.
+    en: It only adds a detail.
+- texto:
+    es: '"Volé y recogí la maleta"'
+    en: '"I flew and picked up my suitcase"'
+  porque:
+    es: Se supone lo de antes.
+    en: What went before is assumed.
+pistas:
+- es: Callar una escena no es negarla.
+  en: Leaving out a scene is not denying it.
+explicacion:
+  es: Lo que rompe el guion es lo que merece una pregunta ([[guion|guion]]).
+  en: What breaks the script is what deserves a question ([[guion|script]]).

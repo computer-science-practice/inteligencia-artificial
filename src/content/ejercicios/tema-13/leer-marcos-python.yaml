@@ -1,0 +1,30 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- procedimiento-asociado
+- orden-de-precedencia
+enunciado:
+  es: ¿Qué escribe este programa?
+  en: What does this program print?
+figura:
+  codigo:
+    es: "m = {\"figura\": (None, {\"lados\": 4}),\n     \"caja\": (\"figura\", {\"area\": lambda f: valor(f,\
+      \ \"a\") ** 2}),\n     \"c1\": (\"caja\", {\"a\": 5})}\n\ndef valor(marco, ranura):\n    actual\
+      \ = marco\n    while ranura not in m[actual][1]:\n        actual = m[actual][0]\n    v = m[actual][1][ranura]\n\
+      \    return v(marco) if callable(v) else v\n\nprint(valor(\"c1\", \"area\") + valor(\"c1\", \"lados\"\
+      ))"
+    en: "m = {\"shape\": (None, {\"sides\": 4}),\n     \"box\": (\"shape\", {\"area\": lambda f: value_of(f,\
+      \ \"a\") ** 2}),\n     \"c1\": (\"box\", {\"a\": 5})}\n\ndef value_of(frame, slot):\n    current\
+      \ = frame\n    while slot not in m[current][1]:\n        current = m[current][0]\n    v = m[current][1][slot]\n\
+      \    return v(frame) if callable(v) else v\n\nprint(value_of(\"c1\", \"area\") + value_of(\"c1\"\
+      , \"sides\"))"
+casillas:
+- respuesta: 29
+pistas:
+- es: Sigue cada petición desde `c1`.
+  en: Follow each request from `c1`.
+explicacion:
+  es: '`area` se calcula con el `a` de `c1`: $25$. `lados` se hereda: $4$ ([[procedimiento-asociado|procedimiento
+    asociado]]).'
+  en: '`area` is worked out with `c1`''s `a`: $25$. `sides` is inherited: $4$ ([[procedimiento-asociado|attached
+    procedure]]).'

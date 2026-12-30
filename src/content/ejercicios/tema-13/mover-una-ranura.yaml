@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- marco
+- ranura-y-faceta
+enunciado:
+  es: En las $40$ fichas de acuarelas pone `luz = 50`. ¿Qué conviene hacer?
+  en: All $40$ watercolour cards say `light = 50`. What should be done?
+opciones:
+- texto:
+    es: 'Dejarlo así: es más seguro repetirlo'
+    en: 'Leave it like that: repeating is safer'
+  porque:
+    es: Un cambio pediría $40$ cambios.
+    en: One change would need $40$ changes.
+- texto:
+    es: Escribirlo una vez en el marco `acuarela`
+    en: Write it once in the `watercolour` frame
+  correcta: true
+  porque:
+    es: Todas lo heredan.
+    en: They all inherit it.
+- texto:
+    es: Escribirlo en `obra`, que está más arriba
+    en: Write it in `work`, which is higher up
+  porque:
+    es: Lo tendrían también las esculturas.
+    en: Sculptures would have it too.
+- texto:
+    es: 'Borrarlo: ya se supone solo'
+    en: 'Delete it: it is assumed on its own'
+  porque:
+    es: Alguien tiene que decirlo.
+    en: Someone has to say it.
+pistas:
+- es: ¿Para quién vale siempre?
+  en: For whom does it always hold?
+explicacion:
+  es: Cada cosa, en el marco más general en el que siempre vale ([[marco|marco]]).
+  en: Each thing, in the most general frame where it always holds ([[marco|frame]]).

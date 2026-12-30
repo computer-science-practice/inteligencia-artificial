@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- guion
+enunciado:
+  es: '"Fuimos al cine y la película era malísima." ¿Qué ayuda a suponer que compraron entradas?'
+  en: '"We went to the cinema and the film was terrible." What helps to assume that they bought tickets?'
+opciones:
+- texto:
+    es: La herencia múltiple
+    en: Multiple inheritance
+  porque:
+    es: Nadie cuelga de dos marcos.
+    en: Nothing hangs from two frames.
+- texto:
+    es: Un "si se necesita"
+    en: An "if needed"
+  porque:
+    es: No hay nada que calcular.
+    en: There is nothing to work out.
+- texto:
+    es: El guion de ir al cine
+    en: The script for going to the cinema
+  correcta: true
+  porque:
+    es: Sabe qué escenas hay.
+    en: It knows which scenes there are.
+- texto:
+    es: Una faceta de la película
+    en: A facet of the film
+  porque:
+    es: No habla de comprar.
+    en: It does not talk about buying.
+explicacion:
+  es: Un guion rellena lo que no se cuenta ([[guion|guion]]).
+  en: A script fills in what is not told ([[guion|script]]).

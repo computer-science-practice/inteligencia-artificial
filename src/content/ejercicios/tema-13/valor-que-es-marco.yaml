@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ranura-y-faceta
+- marco
+enunciado:
+  es: ¿Puede el valor de una ranura ser otro marco?
+  en: Can the value of a slot be another frame?
+opciones:
+- texto:
+    es: Sí, pero solo su propio marco
+    en: Yes, but only its own frame
+  porque:
+    es: Puede ser cualquiera.
+    en: It can be any.
+- texto:
+    es: 'No: solo números y textos'
+    en: 'No: only numbers and text'
+  porque:
+    es: También marcos.
+    en: Frames too.
+- texto:
+    es: 'Sí: así se enlazan las fichas'
+    en: 'Yes: that is how cards are linked'
+  correcta: true
+  porque:
+    es: La autora de un cuadro tiene su ficha.
+    en: A picture's author has a card.
+- texto:
+    es: 'No: para eso está "es un"'
+    en: 'No: that is what "is a" is for'
+  porque:
+    es: '"Es un" es otra relación.'
+    en: '"Is a" is another relation.'
+explicacion:
+  es: Y se puede seguir de ficha en ficha ([[ranura-y-faceta|ranura]]).
+  en: And you can go from card to card ([[ranura-y-faceta|slot]]).

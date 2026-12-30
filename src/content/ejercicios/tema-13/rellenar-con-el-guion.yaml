@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- guion
+enunciado:
+  es: 'El guion de un restaurante: entrar, pedir, comer, pagar, salir. Alguien cuenta: "Pedí sopa, y me
+    fui sin pagar". ¿Qué se puede suponer?'
+  en: 'The script of a restaurant: going in, ordering, eating, paying, leaving. Someone says: "I ordered
+    soup, and left without paying". What can be assumed?'
+opciones:
+- texto:
+    es: Que no era un restaurante
+    en: That it was not a restaurant
+  porque:
+    es: Pidió sopa.
+    en: They ordered soup.
+- texto:
+    es: 'Nada: el guion ya no sirve'
+    en: 'Nothing: the script is no longer any use'
+  porque:
+    es: Sirve para lo demás.
+    en: It serves for the rest.
+- texto:
+    es: Que entró, y que al final pagó
+    en: That they went in, and paid in the end
+  porque:
+    es: Ha dicho lo contrario.
+    en: They said the opposite.
+- texto:
+    es: 'Que entró; pagar, ya no: lo ha dicho'
+    en: 'That they went in; not that they paid: they said so'
+  correcta: true
+  porque:
+    es: Lo que se cuenta corrige al guion.
+    en: What is told corrects the script.
+pistas:
+- es: Un guion guarda lo que se espera, no lo que pasa siempre.
+  en: A script stores what is expected, not what always happens.
+explicacion:
+  es: Las escenas son valores por defecto ([[guion|guion]]).
+  en: Scenes are default values ([[guion|script]]).

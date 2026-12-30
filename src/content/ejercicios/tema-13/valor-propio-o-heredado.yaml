@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conflicto-de-herencia
+- ranura-y-faceta
+enunciado:
+  es: En `Eco` alguien borra `distancia = 4`, que estaba escrito en su ficha. ¿Qué responde ahora el sistema
+    si le preguntan la distancia?
+  en: In `Eco` someone deletes `distance = 4`, which was written on its card. What does the system answer
+    now if asked for the distance?
+opciones:
+- texto:
+    es: $4$, porque es el último valor que se ha sabido
+    en: $4$, because it is the last value that was known
+  porque:
+    es: Ya no está escrito.
+    en: It is no longer written.
+- texto:
+    es: $0$, porque es lo que vale una ranura que no tiene valor
+    en: $0$, because that is what a slot with no value is worth
+  porque:
+    es: Un hueco no es un $0$.
+    en: A gap is not a $0$.
+- texto:
+    es: La que se herede, si alguno de los marcos de arriba la tiene
+    en: The inherited one, if any of the frames above has it
+  correcta: true
+  porque:
+    es: Borrar lo propio deja ver lo heredado.
+    en: Deleting its own value uncovers the inherited one.
+- texto:
+    es: Que no se sabe, porque la ranura se ha quedado vacía
+    en: That it is not known, because the slot has been left empty
+  porque:
+    es: Se sigue buscando hacia arriba.
+    en: The search goes on upwards.
+pistas:
+- es: ¿Dónde se busca después de la propia ficha?
+  en: Where is it looked for after its own card?
+explicacion:
+  es: La búsqueda sigue por el orden de precedencia ([[ranura-y-faceta|ranura]]).
+  en: The search goes on along the precedence order ([[ranura-y-faceta|slot]]).

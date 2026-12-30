@@ -50,7 +50,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 11. [Lógica, redes semánticas y ontologías](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)
 12. [Sistemas de reglas](temario/tema-12/) · [resumen](resumen/tema-12/) · [ejercicios](ejercicios/tema-12/) · [examen](ejercicios/tema-12/examen/)
-13. Marcos
+13. [Marcos](temario/tema-13/) · [resumen](resumen/tema-13/) · [ejercicios](ejercicios/tema-13/) · [examen](ejercicios/tema-13/examen/)
 14. Razonar con casos y con modelos
 
 ### Razonar con dudas

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- marco
+- procedimiento-asociado
+enunciado:
+  es: ¿En qué se diferencia un demonio de un método de un objeto?
+  en: How does a demon differ from a method of an object?
+opciones:
+- texto:
+    es: El demonio no se hereda y el método, sí
+    en: The demon is not inherited and the method is
+  porque:
+    es: Los dos se heredan.
+    en: Both are inherited.
+- texto:
+    es: El método siempre devuelve algo y el demonio, nunca
+    en: The method always returns something and the demon never does
+  porque:
+    es: '"Si se necesita" devuelve el valor.'
+    en: '"If needed" returns the value.'
+- texto:
+    es: El demonio no puede usar los valores de otras ranuras
+    en: The demon cannot use the values of other slots
+  porque:
+    es: 'Sí puede: la cuota usa el precio.'
+    en: 'It can: the fee uses the price.'
+- texto:
+    es: El demonio se pone en marcha al leer o escribir una ranura
+    en: The demon starts on reading or writing a slot
+  correcta: true
+  porque:
+    es: Nadie lo llama por su nombre.
+    en: Nobody calls it by name.
+pistas:
+- es: ¿Quién decide cuándo se ejecuta?
+  en: Who decides when it runs?
+explicacion:
+  es: Un método se llama; un demonio está atento ([[procedimiento-asociado|procedimiento asociado]]).
+  en: A method is called; a demon is on the watch ([[procedimiento-asociado|attached procedure]]).

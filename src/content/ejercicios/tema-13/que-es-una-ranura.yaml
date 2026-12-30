@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ranura-y-faceta
+enunciado:
+  es: En el marco `bici` pone `ruedas = 2`. ¿Qué es `ruedas`?
+  en: The frame `bike` says `wheels = 2`. What is `wheels`?
+opciones:
+- texto:
+    es: Una ranura
+    en: A slot
+  correcta: true
+  porque:
+    es: Una propiedad con nombre.
+    en: A property with a name.
+- texto:
+    es: Un demonio
+    en: A demon
+  porque:
+    es: No hay ningún programa.
+    en: There is no program.
+- texto:
+    es: Un marco
+    en: A frame
+  porque:
+    es: El marco es `bici`.
+    en: The frame is `bike`.
+- texto:
+    es: Una faceta
+    en: A facet
+  porque:
+    es: Las facetas hablan de la ranura.
+    en: Facets talk about the slot.
+explicacion:
+  es: Y $2$ es su valor ([[ranura-y-faceta|ranura]]).
+  en: And $2$ is its value ([[ranura-y-faceta|slot]]).

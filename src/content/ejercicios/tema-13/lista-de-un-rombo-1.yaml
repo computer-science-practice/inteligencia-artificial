@@ -1,0 +1,65 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- orden-de-precedencia
+- herencia-multiple
+enunciado:
+  es: 'Escribe el orden de precedencia de X, empezando por él.
+
+
+    Si un marco cuelga de varios, van en su lista de izquierda a derecha.'
+  en: 'Write the precedence order of X, starting with it.
+
+
+    If a frame hangs from several, they are in its list from left to right.'
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 78
+    nodos:
+      X:
+        en:
+        - 1
+        - 2
+        nombre: X
+      A:
+        en:
+        - 0
+        - 1
+        nombre: A
+      B:
+        en:
+        - 2
+        - 1
+        nombre: B
+      C:
+        en:
+        - 1
+        - 0
+        nombre: C
+    arcos:
+    - X -> A
+    - X -> B
+    - A -> C
+    - B -> C
+columnas:
+- es: 1.º
+  en: '1'
+- es: 2.º
+  en: '2'
+- es: 3.º
+  en: '3'
+- es: 4.º
+  en: '4'
+filas:
+- - ?X
+  - ?A
+  - ?B
+  - ?C
+casillas: texto
+explicacion:
+  es: X, A, B, C. Cada marco espera a que estén todos los que tiene justo debajo ([[orden-de-precedencia|orden
+    de precedencia]]).
+  en: X, A, B, C. Each frame waits until all those just below it are there ([[orden-de-precedencia|precedence
+    order]]).

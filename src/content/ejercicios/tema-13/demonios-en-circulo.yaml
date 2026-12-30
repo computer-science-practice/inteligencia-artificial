@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- procedimiento-asociado
+enunciado:
+  es: '`con_iva` se calcula como `sin_iva` $· 1{,}21$, y `sin_iva`, como `con_iva` $/ 1{,}21$. En una
+    ficha no hay escrito ninguno de los dos. ¿Qué pasa al pedir `con_iva`?'
+  en: '`with_vat` is worked out as `without_vat` $· 1{,}21$, and `without_vat`, as `with_vat` $/ 1{,}21$.
+    Neither is written on a card. What happens when `with_vat` is asked for?'
+opciones:
+- texto:
+    es: Sale $1{,}21$, que es lo único que se sabe
+    en: The result is $1{,}21$, the only thing known
+  porque:
+    es: Eso es el factor, no el precio.
+    en: That is the factor, not the price.
+- texto:
+    es: Sale $0$, porque no hay ningún dato
+    en: The result is $0$, because there is no data
+  porque:
+    es: Nadie ha dicho $0$.
+    en: Nobody has said $0$.
+- texto:
+    es: Se piden uno al otro sin terminar nunca
+    en: They ask each other without ever ending
+  correcta: true
+  porque:
+    es: Hace falta que uno esté escrito.
+    en: One of them has to be written.
+- texto:
+    es: Se usa el valor por defecto de la clase
+    en: The default value of the class is used
+  porque:
+    es: No se ha dicho que lo haya.
+    en: It is not said that there is one.
+pistas:
+- es: Sigue las peticiones una por una.
+  en: Follow the requests one by one.
+explicacion:
+  es: Si uno de los dos está escrito, funciona en los dos sentidos ([[procedimiento-asociado|procedimiento
+    asociado]]).
+  en: If one of the two is written, it works both ways ([[procedimiento-asociado|attached procedure]]).

@@ -1,0 +1,85 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conflicto-de-herencia
+enunciado:
+  es: Solo C tiene la ranura escrita, y ahora se le quiere poner también a otro marco. ¿En cuál se crea
+    un conflicto para X si el valor es distinto del de C?
+  en: Only C has the slot written, and now it is to be written in another frame too. In which one is a
+    conflict created for X if the value is different from C's?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 78
+    nodos:
+      X:
+        en:
+        - 1
+        - 3
+        nombre: X
+      A:
+        en:
+        - 0
+        - 2
+        nombre: A
+      B:
+        en:
+        - 2
+        - 2
+        nombre: B
+      C:
+        en:
+        - 0
+        - 1
+        nombre: C · 5
+      D:
+        en:
+        - 2
+        - 1
+        nombre: D
+      E:
+        en:
+        - 1
+        - 0
+        nombre: E
+    arcos:
+    - X -> A
+    - X -> B
+    - A -> C
+    - B -> C
+    - B -> D
+    - C -> E
+    - D -> E
+opciones:
+- texto:
+    es: En A
+    en: In A
+  porque:
+    es: 'A está por debajo de C: gana.'
+    en: 'A is below C: it wins.'
+- texto:
+    es: En E
+    en: In E
+  porque:
+    es: 'E está por encima de C: pierde.'
+    en: 'E is above C: it loses.'
+- texto:
+    es: En B
+    en: In B
+  porque:
+    es: 'B está por debajo de C: gana.'
+    en: 'B is below C: it wins.'
+- texto:
+    es: En D
+    en: In D
+  correcta: true
+  porque:
+    es: C y D están a la misma altura.
+    en: Neither C nor D is below the other.
+pistas:
+- es: Busca el que no está ni por encima ni por debajo de C.
+  en: Look for the one that is neither above nor below C.
+explicacion:
+  es: Con los demás, uno de los dos es más concreto ([[conflicto-de-herencia|conflicto]]).
+  en: With the others, one of the two is more specific ([[conflicto-de-herencia|conflict]]).

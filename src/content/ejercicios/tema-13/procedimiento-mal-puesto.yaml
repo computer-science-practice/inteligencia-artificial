@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- procedimiento-asociado
+enunciado:
+  es: '`total` es la suma de `precio` y `envío`. Se guarda el total al crear la ficha y después cambia
+    el envío. ¿Qué hay que usar para que `total` esté siempre bien?'
+  en: '`total` is the sum of `price` and `shipping`. The total is stored when the card is created and
+    then the shipping changes. What should be used so that `total` is always right?'
+opciones:
+- texto:
+    es: Un valor por defecto en `total`
+    en: A default value in `total`
+  porque:
+    es: Sería un número fijo.
+    en: It would be a fixed number.
+- texto:
+    es: Un tipo numérico en `envío`
+    en: A numeric type in `shipping`
+  porque:
+    es: Comprueba, pero no calcula.
+    en: It checks, but does not work anything out.
+- texto:
+    es: Un "si se necesita" en `total`
+    en: An "if needed" in `total`
+  correcta: true
+  porque:
+    es: Se calcula cada vez con los datos de ahora.
+    en: It is worked out each time with the current data.
+- texto:
+    es: Un "si se quita" en `precio`
+    en: An "if removed" in `price`
+  porque:
+    es: No se quita nada.
+    en: Nothing is removed.
+pistas:
+- es: ¿Cuándo tiene que hacerse la suma?
+  en: When must the sum be done?
+explicacion:
+  es: También valdría un "si se añade" en `precio` **y** otro en `envío` que actualicen el total ([[procedimiento-asociado|procedimiento
+    asociado]]).
+  en: An "if added" in `price` **and** another in `shipping` that update the total would also work ([[procedimiento-asociado|attached
+    procedure]]).

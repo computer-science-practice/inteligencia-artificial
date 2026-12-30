@@ -1,0 +1,24 @@
+tipo: test
+dificultad: baja
+conceptos:
+- marco
+enunciado:
+  es: ¿Verdadero o falso? Los marcos guardan lo que se **espera** de una cosa.
+  en: True or false? Frames store what is **expected** of a thing.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+explicacion:
+  es: 'Por eso los valores por defecto son tan importantes: se suponen hasta que se ve otra cosa ([[marco|marco]]).'
+  en: 'That is why default values matter so much: they are assumed until something else is seen ([[marco|frame]]).'

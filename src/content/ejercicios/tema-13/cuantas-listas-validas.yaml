@@ -1,0 +1,57 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- orden-de-precedencia
+enunciado:
+  es: Solo se exige que cada marco vaya después de todos los que están por debajo de él. ¿Cuántas listas
+    distintas, empezando por X, lo cumplen?
+  en: Only require that each frame go after all those below it. How many different lists, starting with
+    X, satisfy this?
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 120
+    fila: 78
+    nodos:
+      X:
+        en:
+        - 1
+        - 2
+        nombre: X
+      A:
+        en:
+        - 0
+        - 1
+        nombre: A
+      B:
+        en:
+        - 2
+        - 1
+        nombre: B
+      C:
+        en:
+        - 0
+        - 0
+        nombre: C
+      D:
+        en:
+        - 2
+        - 0
+        nombre: D
+    arcos:
+    - X -> A
+    - X -> B
+    - A -> C
+    - B -> D
+casillas:
+- respuesta: 6
+pistas:
+- es: A va antes que C, y B, antes que D. Lo demás es libre.
+  en: A goes before C, and B, before D. The rest is free.
+- es: De los cuatro puestos, elige los dos de A y C.
+  en: Of the four positions, choose the two for A and C.
+explicacion:
+  es: 'Al elegir los dos puestos de A y C queda todo fijado: $\binom{4}{2} = 6$. La segunda regla elige
+    una de ellas ([[orden-de-precedencia|orden de precedencia]]).'
+  en: 'Once the two positions for A and C are chosen everything is fixed: $\binom{4}{2} = 6$. The second
+    rule chooses one of them ([[orden-de-precedencia|precedence order]]).'

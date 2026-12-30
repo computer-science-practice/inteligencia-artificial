@@ -1,0 +1,17 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- orden-de-precedencia
+enunciado:
+  es: El orden de precedencia es X, B, A, C. La ranura está escrita en A y en C. ¿De qué marco sale el
+    valor?
+  en: The precedence order is X, B, A, C. The slot is written in A and in C. Which frame does the value
+    come from?
+respuestas:
+  es:
+  - A
+  en:
+  - A
+explicacion:
+  es: X y B no la tienen; el siguiente es A ([[orden-de-precedencia|orden de precedencia]]).
+  en: X and B do not have it; the next one is A ([[orden-de-precedencia|precedence order]]).

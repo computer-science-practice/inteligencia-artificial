@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conflicto-de-herencia
+enunciado:
+  es: Ave dice `vuela = sí`. Pingüino, que es un ave, dice `vuela = no`. ¿Hay conflicto para un pingüino
+    concreto?
+  en: Bird says `flies = yes`. Penguin, which is a bird, says `flies = no`. Is there a conflict for a
+    particular penguin?
+opciones:
+- texto:
+    es: 'Sí: los valores son distintos'
+    en: 'Yes: the values are different'
+  porque:
+    es: Eso solo no basta.
+    en: That alone is not enough.
+- texto:
+    es: 'No: pingüino es más concreto'
+    en: 'No: penguin is more specific'
+  correcta: true
+  porque:
+    es: Está por debajo de ave.
+    en: It is below bird.
+- texto:
+    es: 'Sí: hay que borrar uno'
+    en: 'Yes: one must be deleted'
+  porque:
+    es: Los dos hacen falta.
+    en: Both are needed.
+- texto:
+    es: 'No: ave gana siempre'
+    en: 'No: bird always wins'
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+explicacion:
+  es: Es una excepción, no un conflicto ([[conflicto-de-herencia|conflicto]]).
+  en: It is an exception, not a conflict ([[conflicto-de-herencia|conflict]]).

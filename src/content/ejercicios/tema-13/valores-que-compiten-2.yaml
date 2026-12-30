@@ -1,0 +1,73 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- conflicto-de-herencia
+enunciado:
+  es: El número es el valor de una ranura en los marcos que la tienen escrita. ¿Entre qué marcos hay conflicto
+    para M, y qué valor sale con la lista de izquierda a derecha? Si no hay conflicto, escribe "no".
+  en: The number is the value of a slot in the frames where it is written. Between which frames is there
+    a conflict for M, and which value results with the left-to-right list? If there is no conflict, write
+    "no".
+figura:
+  diagrama:
+    tipo: conceptos
+    columna: 115
+    fila: 78
+    nodos:
+      M:
+        en:
+        - 1
+        - 3
+        nombre: M
+      N:
+        en:
+        - 0
+        - 2
+        nombre: N
+      P:
+        en:
+        - 2
+        - 2
+        nombre: P · 4
+      Q:
+        en:
+        - 0
+        - 1
+        nombre: Q
+      R:
+        en:
+        - 2
+        - 1
+        nombre: R
+      S:
+        en:
+        - 1
+        - 0
+        nombre: S · 9
+    arcos:
+    - M -> N
+    - M -> P
+    - N -> Q
+    - P -> Q
+    - P -> R
+    - Q -> S
+    - R -> S
+columnas:
+- es: Conflicto entre
+  en: Conflict between
+- es: Valor
+  en: Value
+filas:
+- - ?no
+  - ?4
+casillas:
+- conjunto
+- num
+pistas:
+- es: Quita los marcos con valor que tengan otro con valor por debajo.
+  en: Remove the frames with a value that have another with a value below them.
+- es: Si quedan dos con valores distintos, hay conflicto.
+  en: If two with different values are left, there is a conflict.
+explicacion:
+  es: P está por debajo de los demás que tienen valor. La lista es M, N, P, Q, R, S ([[conflicto-de-herencia|conflicto]]).
+  en: P is below the others that have a value. The list is M, N, P, Q, R, S ([[conflicto-de-herencia|conflict]]).

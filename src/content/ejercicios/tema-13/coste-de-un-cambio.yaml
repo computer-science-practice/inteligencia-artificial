@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- marco
+enunciado:
+  es: En `cuadro` se cambia `luz` de $200$ a $150$. Hay $90$ óleos, que no dicen nada de la luz; $40$
+    acuarelas, y `acuarela` dice $50$; y $10$ óleos con un valor propio. ¿Para cuántas fichas cambia la
+    respuesta?
+  en: In `picture`, `light` is changed from $200$ to $150$. There are $90$ oil paintings, which say nothing
+    about light; $40$ watercolours, and `watercolour` says $50$; and $10$ oil paintings with a value of
+    their own. For how many cards does the answer change?
+casillas:
+- respuesta: 90
+pistas:
+- es: ¿Quién encuentra otro valor antes de llegar a `cuadro`?
+  en: Who finds another value before reaching `picture`?
+explicacion:
+  es: Solo los $90$ que lo heredan de `cuadro`, con un único cambio ([[marco|marco]]).
+  en: Only the $90$ that inherit it from `picture`, with a single change ([[marco|frame]]).

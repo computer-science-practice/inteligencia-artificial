@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- marco
+enunciado:
+  es: Un sistema tiene marcos y reglas. ¿Qué va mejor en una regla?
+  en: A system has frames and rules. What fits better in a rule?
+opciones:
+- texto:
+    es: '"Si hay humo, avisa a los bomberos"'
+    en: '"If there is smoke, call the fire brigade"'
+  correcta: true
+  porque:
+    es: Dice qué hacer.
+    en: It says what to do.
+- texto:
+    es: '"El precio está en euros"'
+    en: '"The price is in euros"'
+  porque:
+    es: Es una faceta.
+    en: It is a facet.
+- texto:
+    es: '"La sala 2 tiene dos puertas"'
+    en: '"Room 2 has two doors"'
+  porque:
+    es: 'Describe una cosa: marco.'
+    en: 'It describes a thing: frame.'
+- texto:
+    es: '"Un extintor es un aparato"'
+    en: '"An extinguisher is a device"'
+  porque:
+    es: 'Es "es un": marco.'
+    en: 'It is "is a": frame.'
+explicacion:
+  es: Los marcos describen; las reglas actúan ([[marco|marco]]).
+  en: Frames describe; rules act ([[marco|frame]]).
