@@ -5,11 +5,9 @@ conceptos:
 - grado-de-activacion
 enunciado:
   es: 'Una tabla dice "parar" en las cuatro casillas de la fila "humo: mucho". ¿Qué regla las sustituye
-    **siempre con el mismo resultado**, con mínimo y máximo, si las etiquetas de la otra entrada **no**
-    forman una partición difusa?'
+    **siempre con el mismo resultado**, con mínimo y máximo?'
   en: 'A table says "stop" in the four cells of the row "smoke: a lot". Which rule replaces them **always
-    with the same result**, with minimum and maximum, if the labels of the other input do **not** form
-    a fuzzy partition?'
+    with the same result**, with minimum and maximum?'
 opciones:
 - texto:
     es: '"Si hay mucho humo, para", con la activación del humo'
