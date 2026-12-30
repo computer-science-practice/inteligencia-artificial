@@ -1,0 +1,12 @@
+nombre: { es: "Problema relajado", en: "Relaxed problem" }
+tipo: metodo
+definicion:
+  es: "El mismo problema con menos restricciones. El coste de su mejor solución es una heurística admisible y consistente."
+  en: "The same problem with fewer restrictions. The cost of its best solution is an admissible and consistent heuristic."
+ejemplo:
+  es: "Quitar los muros de una cuadrícula: queda la distancia de Manhattan."
+  en: "Removing the walls from a grid: the Manhattan distance is left."
+relacionados: [heuristica-admisible, distancia-de-manhattan, heuristica]
+errores:
+  - es: "Añadir restricciones en lugar de quitarlas: entonces el coste sube y puede pasarse."
+    en: "Adding restrictions instead of removing them: then the cost rises and may overshoot."

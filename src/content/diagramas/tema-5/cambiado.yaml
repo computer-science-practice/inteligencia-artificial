@@ -1,0 +1,33 @@
+tipo: mapa
+vertices:
+  E:
+  - 0
+  - 1
+  T:
+  - 1
+  - 2
+  P:
+  - 1
+  - 0
+  R:
+  - 2
+  - 1
+  M:
+  - 2.6
+  - 0
+  S:
+  - 3.2
+  - 2
+  J:
+  - 4.2
+  - 1
+aristas: E-T:2 E-P:3 T-R:5 P-R:2 P-M:4 R-S:4 M-J:6 S-J:1
+heuristica:
+  E: 8
+  T: 9
+  P: 6
+  R: 12
+  M: 4
+  S: 1
+  J: 0
+marcar: R

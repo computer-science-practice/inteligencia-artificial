@@ -1,0 +1,9 @@
+nombre: { es: "IDA*", en: "IDA*" }
+tipo: metodo
+definicion:
+  es: "A* con profundidad iterativa: busca en profundidad y corta cuando f pasa de un límite, que en cada vuelta sube a la menor f que se pasó."
+  en: "A* with iterative deepening: it searches depth-first and cuts off when f goes over a limit, which in each round rises to the lowest f that went over."
+relacionados: [a-estrella, profundidad-iterativa, heuristica-admisible]
+errores:
+  - es: "Subir el límite de uno en uno: sube a la menor f que se pasó."
+    en: "Raising the limit one by one: it rises to the lowest f that went over."

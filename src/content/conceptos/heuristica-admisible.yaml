@@ -1,0 +1,14 @@
+nombre: { es: "Heurística admisible", en: "Admissible heuristic" }
+tipo: definicion
+definicion:
+  es: "La que nunca se pasa: en cada estado vale como mucho el coste real que falta hasta la meta."
+  en: "One that never overshoots: in each state it is at most the real cost left to the goal."
+formula: "0 ≤ h(n) ≤ h^*(n)"
+ejemplo:
+  es: "La línea recta en un mapa: ningún camino es más corto."
+  en: "The straight line on a map: no path is shorter."
+alias: { es: ["optimista"], en: ["optimistic"] }
+relacionados: [heuristica, heuristica-consistente, problema-relajado, a-estrella]
+errores:
+  - es: "Compararla con el coste desde el inicio: se compara con lo que falta."
+    en: "Comparing it with the cost from the start: it is compared with what is left."

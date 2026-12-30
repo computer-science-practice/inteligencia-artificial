@@ -1,0 +1,11 @@
+nombre: { es: "Heurística consistente", en: "Consistent heuristic" }
+tipo: definicion
+definicion:
+  es: "La que, al dar un paso, no baja más de lo que cuesta ese paso, y vale 0 en la meta. Siempre es admisible."
+  en: "One that, when taking a step, does not drop by more than that step costs, and is 0 at the goal. It is always admissible."
+formula: "h(n) ≤ c + h(n')"
+alias: { es: ["monótona"], en: ["monotone"] }
+relacionados: [heuristica-admisible, a-estrella, estados-repetidos]
+errores:
+  - es: "Creer que toda heurística admisible es consistente: solo es cierto al revés."
+    en: "Believing that every admissible heuristic is consistent: only the converse is true."

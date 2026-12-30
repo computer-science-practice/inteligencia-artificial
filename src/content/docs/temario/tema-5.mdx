@@ -1,0 +1,236 @@
+---
+title: 'Tema 5. Cuándo es buena una heurística'
+description: 'Cuándo se puede confiar en una heurística: admisible y consistente. De dónde salen, cómo se comparan y qué hacer si falta memoria o tiempo.'
+sidebar:
+  label: '5. Cuándo es buena una heurística'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+La pista de Tilo decía cuántos minutos faltan **en línea recta** hasta el jardín. Con ella, A* encontró el mejor camino. ¿Fue casualidad?
+
+Un trabajador del museo cambia un número del plano: en la sala de los relojes (`R`) escribe $12$ en lugar de $5$, porque suele haber mucha gente. Tilo repite la búsqueda:
+
+<Diagrama nombre="tema-5/cambiado" />
+
+Ahora `R` tiene $f = 5 + 12 = 17$. Sale antes el jardín, por la sala de máquinas, con $f = 13$. Tilo da un camino de $13$ minutos, y sigue habiendo uno de $10$.
+
+
+Un solo número lo ha estropeado. ¿Qué tenía de malo?
+
+## No pasarse nunca
+
+<Explica concepto="heuristica-admisible">
+
+Una heurística es **admisible** si **nunca se pasa**: en cada estado, $h(n)$ es menor o igual que el coste real que falta.
+
+$$
+0 ≤ h(n) ≤ h^*(n)
+$$
+
+$h^*(n)$ es el coste del mejor camino desde $n$ hasta la meta. Una heurística admisible es **optimista**: puede quedarse corta, pero no decir que falta más de lo que falta.
+
+**Ejemplo.** La línea recta es admisible: ningún pasillo es más corto. Los $12$ minutos de `R` no lo son, porque desde ahí faltan $5$.
+
+</Explica>
+
+Basta con que se pase en **un** estado para que no sea admisible.
+
+¿Por qué es tan importante? Imagina que la meta va a salir de la frontera con un camino malo. Del camino óptimo siempre queda algún nodo $n$ en la frontera. Como $h$ no se pasa, su $f(n) = g(n) + h(n)$ es como mucho el coste óptimo, que es menor que el del camino malo. Entonces sale $n$ antes que la meta. El camino malo no puede ganar.
+
+Por tanto, con una heurística admisible, A* encuentra la solución óptima… con una condición: que pueda **volver a abrir** un estado ya explorado si le llega un camino más barato.
+
+## Un estado que sale demasiado pronto
+
+Nuestra norma dice que un explorado no se vuelve a meter. En este mapa la heurística es admisible, y aun así falla:
+
+<Diagrama nombre="tema-5/inconsistente" />
+
+- Entran `A`, con $4 + 1 = 5$, y `B`, con $2 + 7 = 9$. Sale `A`, y entra `G` con $4 + 6 = 10$.
+- Sale `B`. Por ahí, a `A` se llega con $2 + 1 = 3$, más barato que $4$. Pero `A` ya está explorado.
+- Sale `G`, con $10$. El óptimo es `S-B-A-G`, que cuesta $2 + 1 + 6 = 9$.
+
+
+La pista no es coherente. En `B` dice que faltan $7$, pero a un paso de coste $1$, en `A`, dice que falta $1$. Si en `A` faltara $1$, en `B` faltarían como mucho $2$.
+
+<Explica concepto="heuristica-consistente">
+
+Una heurística es **consistente** si, al dar un paso, no baja más de lo que cuesta el paso. Para cada acción que va de $n$ a $n'$ con coste $c$:
+
+$$
+h(n) ≤ c + h(n')
+$$
+
+y en la meta vale $0$. También se llama **monótona**.
+
+- Toda heurística consistente es admisible. Al revés, no siempre.
+- Con ella, $f$ nunca baja a lo largo de un camino, y cada estado sale ya con su mejor coste: no hay que volver a abrir nada.
+
+</Explica>
+
+La idea es la de un triángulo: ir directo de $n$ a la meta no puede costar más que dar un rodeo por $n'$. Por eso la línea recta y la distancia de Manhattan son consistentes.
+
+| La heurística es… | A* sin volver a abrir | A* que vuelve a abrir |
+|---|---|---|
+| **consistente** | óptima | óptima |
+| solo **admisible** | puede fallar | óptima |
+| **no admisible** | puede fallar | puede fallar |
+
+"Puede fallar" no significa que falle siempre: a veces da el óptimo, pero no se puede asegurar.
+
+## De dónde salen las heurísticas admisibles
+
+<Explica concepto="problema-relajado">
+
+Un **problema relajado** es el mismo problema con **menos restricciones**. Todo lo que valía antes sigue valiendo, así que su solución óptima no puede costar más que la del original. Por eso, su coste es una heurística **admisible**, y también consistente.
+
+**Ejemplo.** Un robot en una cuadrícula con muros. Si se quitan los muros, el coste es la distancia de Manhattan.
+
+</Explica>
+
+En el puzle de ocho, una pieza se mueve a una casilla si está **al lado** y si está **vacía**. Al quitar condiciones salen las dos heurísticas del tema 4:
+
+- Sin "al lado" ni "vacía": cada pieza salta a su sitio de una vez. El coste es el número de piezas **descolocadas**.
+- Sin "vacía": cada pieza camina hasta su sitio, aunque las casillas estén ocupadas. El coste es la suma de distancias de **Manhattan**.
+
+El problema relajado tiene que ser **fácil** de resolver. Si cuesta tanto como el original, no sirve de pista.
+
+## Cuál es mejor
+
+<Explica concepto="heuristica-dominante">
+
+Si dos heurísticas son admisibles y $h_2(n) ≥ h_1(n)$ en **todos** los estados, $h_2$ **domina** a $h_1$. Está más cerca del coste real sin pasarse. Si además las dos son consistentes, A* mira con ella los mismos nodos o menos, salvo por los empates.
+
+Si ninguna domina, se puede usar en cada estado la **mayor** de las dos:
+
+$$
+h(n) = \max(h_1(n), h_2(n))
+$$
+
+También es admisible, y domina a ambas.
+
+</Explica>
+
+La suma de distancias de Manhattan domina a las piezas descolocadas: una pieza descolocada suma $1$ en la segunda y, al menos, $1$ en la primera.
+
+**Sumar** dos heurísticas admisibles, en cambio, no es seguro: puede contar dos veces el mismo trabajo y pasarse.
+
+Vamos a medirlo. Este programa resuelve el mismo puzle con A* y tres pistas: ninguna, descolocadas y Manhattan. Escribe los movimientos y cuántos tableros ha expandido:
+
+```python
+from heapq import heappop, heappush
+
+objetivo = "12345678 "
+
+def sucesores(t):
+    hueco = t.index(" ")
+    for i in range(9):
+        filas = abs(i // 3 - hueco // 3)
+        if filas + abs(i % 3 - hueco % 3) == 1:
+            nuevo = list(t)
+            nuevo[hueco], nuevo[i] = nuevo[i], " "
+            yield "".join(nuevo)
+
+def nada(t):
+    return 0
+
+def descolocadas(t):
+    return sum(a != b for a, b in zip(t, objetivo) if a != " ")
+
+def manhattan(t):
+    total = 0
+    for i, pieza in enumerate(t):
+        if pieza != " ":
+            j = objetivo.index(pieza)
+            total += abs(i // 3 - j // 3) + abs(i % 3 - j % 3)
+    return total
+
+def estrella(inicio, h):
+    frontera = [(h(inicio), 0, inicio)]
+    explorados = set()
+    while frontera:
+        f, g, t = heappop(frontera)
+        if t == objetivo:
+            return g, len(explorados)
+        if t in explorados:
+            continue
+        explorados.add(t)
+        for nuevo in sucesores(t):
+            if nuevo not in explorados:
+                heappush(frontera,
+                         (g + 1 + h(nuevo), g + 1, nuevo))
+
+for h in nada, descolocadas, manhattan:
+    print(estrella("13576482 ", h))
+```
+
+```text
+(14, 3238)
+(14, 246)
+(14, 55)
+```
+
+Las tres encuentran los $14$ movimientos. La mejor pista expande casi sesenta veces menos tableros que buscar a ciegas.
+
+
+<Explica concepto="factor-de-ramificacion-efectivo">
+
+El **factor de ramificación efectivo**, $b^*$, resume lo buena que es una heurística en un solo número. Si la búsqueda ha mirado $N$ nodos y la solución está en el nivel $d$, es el número de hijos que tendría cada nodo en un árbol regular de $N + 1$ nodos y $d$ niveles:
+
+$$
+N + 1 = 1 + b^* + (b^*)^2 + \cdots + (b^*)^d
+$$
+
+Cuanto más cerca de $1$, mejor: la búsqueda va casi derecha a la meta.
+
+</Explica>
+
+En el puzle anterior sale $1{,}67$ sin pista, $1{,}35$ con las piezas descolocadas y $1{,}17$ con Manhattan. Se calcula probando valores con un programa.
+
+
+## Cuando falta memoria o tiempo
+
+A* guarda todos los nodos que descubre. En problemas grandes, lo primero que se acaba es la memoria.
+
+<Explica concepto="ida-estrella">
+
+**IDA\*** es A* con profundidad iterativa. Busca en profundidad y corta cuando $f(n)$ pasa de un **límite**:
+
+- el primer límite es $h$ del inicio;
+- si no encuentra la meta, el nuevo límite es la **menor** $f$ que se ha pasado del anterior.
+
+Gasta muy poca memoria y, con una heurística admisible, da la solución óptima. A cambio, repite trabajo.
+
+</Explica>
+
+En el museo, el primer límite es $h(E) = 8$. Con él, Tilo mira `E`, con $f = 8$. `P` tiene $9$ y `T`, $11$: se pasan. El siguiente límite es $9$, y después, $10$. Ahí encuentra el jardín.
+
+
+<Explica concepto="a-estrella-con-peso">
+
+**A\* con peso** multiplica la heurística por un número $w > 1$:
+
+$$
+f(n) = g(n) + w · h(n)
+$$
+
+Se fía más de la pista, así que suele llegar antes. Ya no asegura el óptimo, pero si $h$ es consistente, el camino cuesta **como mucho** $w$ veces lo que el óptimo.
+
+</Explica>
+
+Con $w = 1{,}5$, un camino óptimo de $20$ minutos podría convertirse en uno de $30$ como mucho. Los videojuegos y los navegadores aceptan a menudo ese trato: una ruta algo peor, pero enseguida.
+
+## Tilo, otra vez con su plano
+
+El $12$ de la sala de los relojes no era una pista: era un consejo. Quería decir "evita esa sala". Pero la heurística no es el sitio para eso. Si pasar por ahí es de verdad más lento, lo que cambia son los **costes** de sus pasillos. La pista tiene que seguir siendo optimista.
+
+Con el $5$ de vuelta en su sitio, Tilo tiene una heurística consistente, y con ella A* no se equivoca.
+
+## Para practicar
+
+- ¿Es admisible una heurística que vale $0$ en todos los estados? ¿Y consistente?
+- Mide $h$ en las siete salas del museo y comprueba, pasillo a pasillo, que es consistente.
+- Si se divide por dos una heurística admisible, ¿sigue siéndolo? ¿Conviene?
+- Busca una heurística para el puzle mejor que Manhattan. Pista: dos piezas en su fila, pero en orden contrario, se estorban.

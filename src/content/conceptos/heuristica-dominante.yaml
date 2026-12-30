@@ -1,0 +1,13 @@
+nombre: { es: "Heurística dominante", en: "Dominant heuristic" }
+tipo: definicion
+definicion:
+  es: "Entre dos admisibles, la que es mayor o igual en todos los estados. A* mira con ella los mismos nodos o menos."
+  en: "Of two admissible ones, the one that is greater or equal in every state. With it, A* looks at the same nodes or fewer."
+formula: "h_2(n) ≥ h_1(n)"
+ejemplo:
+  es: "En el puzle de ocho, la suma de distancias de Manhattan domina a las piezas descolocadas."
+  en: "In the eight-tile puzzle, the sum of Manhattan distances dominates the misplaced tiles."
+relacionados: [heuristica-admisible, factor-de-ramificacion-efectivo]
+errores:
+  - es: "Elegir la mayor sin comprobar que sea admisible."
+    en: "Choosing the larger one without checking that it is admissible."

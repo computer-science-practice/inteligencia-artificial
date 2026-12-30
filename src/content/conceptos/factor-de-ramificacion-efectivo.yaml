@@ -1,0 +1,7 @@
+nombre: { es: "Factor de ramificación efectivo", en: "Effective branching factor" }
+tipo: definicion
+definicion:
+  es: "Los hijos que tendría cada nodo de un árbol regular con los mismos nodos y la solución al mismo nivel. Sirve para comparar heurísticas: mejor cuanto más cerca de 1."
+  en: "The children each node would have in a regular tree with the same nodes and the solution at the same level. It is used to compare heuristics: the closer to 1, the better."
+formula: "N + 1 = 1 + b^* + (b^*)^2 + \\cdots + (b^*)^d"
+relacionados: [heuristica-dominante, factor-de-ramificacion]

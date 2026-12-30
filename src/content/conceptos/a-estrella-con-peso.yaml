@@ -1,0 +1,7 @@
+nombre: { es: "A* con peso", en: "Weighted A*" }
+tipo: metodo
+definicion:
+  es: "A* que multiplica la heurística por un peso w mayor que 1. Suele ser más rápida; con una heurística consistente, el camino cuesta como mucho w veces el óptimo."
+  en: "A* that multiplies the heuristic by a weight w greater than 1. It is usually faster; with a consistent heuristic, the path costs at most w times the optimal one."
+formula: "f(n) = g(n) + w · h(n)"
+relacionados: [a-estrella, heuristica-consistente, busqueda-voraz]

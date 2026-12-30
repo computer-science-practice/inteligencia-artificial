@@ -1,0 +1,231 @@
+---
+title: 'Topic 5. When a heuristic is good'
+description: 'When a heuristic can be trusted: admissible and consistent. Where they come from, how to compare them and what to do when memory or time is short.'
+sidebar:
+  label: '5. When a heuristic is good'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Tilo's hint said how many minutes are left **in a straight line** to the garden. With it, A* found the best path. Was it a coincidence?
+
+A museum worker changes a number on the plan: in the clock room (`R`) they write $12$ instead of $5$, because it is usually crowded. Tilo repeats the search:
+
+<Diagrama nombre="tema-5/cambiado" />
+
+Now `R` has $f = 5 + 12 = 17$. The garden comes out first, through the machine room, with $f = 13$. Tilo gives a $13$-minute path, and there is still one of $10$.
+
+A single number has spoiled it. What was wrong with it?
+
+## Never overshoot
+
+<Explica concepto="heuristica-admisible">
+
+A heuristic is **admissible** if it **never overshoots**: in each state, $h(n)$ is less than or equal to the real cost left.
+
+$$
+0 ≤ h(n) ≤ h^*(n)
+$$
+
+$h^*(n)$ is the cost of the best path from $n$ to the goal. An admissible heuristic is **optimistic**: it may fall short, but it never says that more is left than there really is.
+
+**Example.** The straight line is admissible: no corridor is shorter. The $12$ minutes at `R` are not, because from there $5$ are left.
+
+</Explica>
+
+Overshooting in **one** state is enough for it not to be admissible.
+
+Why does it matter so much? Imagine that the goal is about to come out of the frontier with a bad path. Some node $n$ on the optimal path is always still in the frontier. Since $h$ does not overshoot, its $f(n) = g(n) + h(n)$ is at most the optimal cost, which is lower than that of the bad path. So $n$ comes out before the goal. The bad path cannot win.
+
+Therefore, with an admissible heuristic, A* finds the optimal solution… on one condition: that it can **reopen** an explored state if a cheaper path to it turns up.
+
+## A state that comes out too soon
+
+Our rule says that an explored state is not added again. On this map the heuristic is admissible, and yet it fails:
+
+<Diagrama nombre="tema-5/inconsistente" />
+
+- `A` goes in, with $4 + 1 = 5$, and `B`, with $2 + 7 = 9$. `A` comes out, and `G` goes in with $4 + 6 = 10$.
+- `B` comes out. That way, `A` is reached with $2 + 1 = 3$, cheaper than $4$. But `A` is already explored.
+- `G` comes out, with $10$. The optimum is `S-B-A-G`, which costs $2 + 1 + 6 = 9$.
+
+The hint is not coherent. At `B` it says that $7$ are left, but one step of cost $1$ away, at `A`, it says that $1$ is left. If $1$ were left at `A`, at most $2$ would be left at `B`.
+
+<Explica concepto="heuristica-consistente">
+
+A heuristic is **consistent** if, when taking a step, it does not drop by more than the step costs. For each action from $n$ to $n'$ with cost $c$:
+
+$$
+h(n) ≤ c + h(n')
+$$
+
+and at the goal it is $0$. It is also called **monotone**.
+
+- Every consistent heuristic is admissible. The other way round, not always.
+- With it, $f$ never drops along a path, and each state comes out with its best cost already: nothing has to be reopened.
+
+</Explica>
+
+The idea is that of a triangle: going straight from $n$ to the goal cannot cost more than taking a detour through $n'$. That is why the straight line and the Manhattan distance are consistent.
+
+| The heuristic is… | A* without reopening | A* with reopening |
+|---|---|---|
+| **consistent** | optimal | optimal |
+| only **admissible** | may fail | optimal |
+| **not admissible** | may fail | may fail |
+
+"May fail" does not mean that it always fails: sometimes it gives the optimum, but that cannot be guaranteed.
+
+## Where admissible heuristics come from
+
+<Explica concepto="problema-relajado">
+
+A **relaxed problem** is the same problem with **fewer restrictions**. Everything that was allowed before still is, so its optimal solution cannot cost more than that of the original. That is why its cost is an **admissible** heuristic, and a consistent one too.
+
+**Example.** A robot on a grid with walls. If the walls are removed, the cost is the Manhattan distance.
+
+</Explica>
+
+In the eight-tile puzzle, a tile moves to a square if it is **next to it** and if it is **empty**. Removing conditions gives the two heuristics of topic 4:
+
+- Without "next to it" or "empty": each tile jumps to its place in one go. The cost is the number of **misplaced** tiles.
+- Without "empty": each tile walks to its place, even if the squares are occupied. The cost is the sum of **Manhattan** distances.
+
+The relaxed problem has to be **easy** to solve. If it costs as much as the original, it is no use as a hint.
+
+## Which one is better
+
+<Explica concepto="heuristica-dominante">
+
+If two heuristics are admissible and $h_2(n) ≥ h_1(n)$ in **every** state, $h_2$ **dominates** $h_1$. It is closer to the real cost without overshooting. If both are also consistent, with it A* looks at the same nodes or fewer, ties aside.
+
+If neither dominates, the **larger** of the two can be used in each state:
+
+$$
+h(n) = \max(h_1(n), h_2(n))
+$$
+
+It is admissible too, and it dominates both.
+
+</Explica>
+
+The sum of Manhattan distances dominates the misplaced tiles: a misplaced tile adds $1$ to the second and at least $1$ to the first.
+
+**Adding** two admissible heuristics, on the other hand, is not safe: it may count the same work twice and overshoot.
+
+Let us measure it. This program solves the same puzzle with A* and three hints: none, misplaced and Manhattan. It prints the moves and how many boards it has expanded:
+
+```python
+from heapq import heappop, heappush
+
+target = "12345678 "
+
+def successors(t):
+    gap = t.index(" ")
+    for i in range(9):
+        rows = abs(i // 3 - gap // 3)
+        if rows + abs(i % 3 - gap % 3) == 1:
+            new = list(t)
+            new[gap], new[i] = new[i], " "
+            yield "".join(new)
+
+def nothing(t):
+    return 0
+
+def misplaced(t):
+    return sum(a != b for a, b in zip(t, target) if a != " ")
+
+def manhattan(t):
+    total = 0
+    for i, tile in enumerate(t):
+        if tile != " ":
+            j = target.index(tile)
+            total += abs(i // 3 - j // 3) + abs(i % 3 - j % 3)
+    return total
+
+def a_star(start, h):
+    frontier = [(h(start), 0, start)]
+    explored = set()
+    while frontier:
+        f, g, t = heappop(frontier)
+        if t == target:
+            return g, len(explored)
+        if t in explored:
+            continue
+        explored.add(t)
+        for new in successors(t):
+            if new not in explored:
+                heappush(frontier,
+                         (g + 1 + h(new), g + 1, new))
+
+for h in nothing, misplaced, manhattan:
+    print(a_star("13576482 ", h))
+```
+
+```text
+(14, 3238)
+(14, 246)
+(14, 55)
+```
+
+All three find the $14$ moves. The best hint expands almost sixty times fewer boards than searching blindly.
+
+<Explica concepto="factor-de-ramificacion-efectivo">
+
+The **effective branching factor**, $b^*$, sums up how good a heuristic is in a single number. If the search has looked at $N$ nodes and the solution is at level $d$, it is the number of children each node would have in a regular tree with $N + 1$ nodes and $d$ levels:
+
+$$
+N + 1 = 1 + b^* + (b^*)^2 + \cdots + (b^*)^d
+$$
+
+The closer to $1$, the better: the search goes almost straight to the goal.
+
+</Explica>
+
+In the puzzle above it is $1,67$ with no hint, $1,35$ with the misplaced tiles and $1,17$ with Manhattan. It is worked out by trying values with a program.
+
+## When memory or time is short
+
+A* stores every node it discovers. In large problems, the first thing to run out is memory.
+
+<Explica concepto="ida-estrella">
+
+**IDA\*** is A* with iterative deepening. It searches depth-first and cuts off when $f(n)$ goes over a **limit**:
+
+- the first limit is the $h$ of the start;
+- if it does not find the goal, the new limit is the **lowest** $f$ that went over the previous one.
+
+It uses very little memory and, with an admissible heuristic, it gives the optimal solution. In exchange, it repeats work.
+
+</Explica>
+
+In the museum, the first limit is $h(E) = 8$. With it, Tilo looks at `E`, with $f = 8$. `P` has $9$ and `T`, $11$: they go over. The next limit is $9$, and then $10$. There it finds the garden.
+
+<Explica concepto="a-estrella-con-peso">
+
+**Weighted A\*** multiplies the heuristic by a number $w > 1$:
+
+$$
+f(n) = g(n) + w · h(n)
+$$
+
+It trusts the hint more, so it usually gets there sooner. It no longer guarantees the optimum, but if $h$ is consistent, the path costs **at most** $w$ times the optimal one.
+
+</Explica>
+
+With $w = 1,5$, an optimal path of $20$ minutes could become one of $30$ at most. Video games and navigation apps often accept that deal: a slightly worse route, but straight away.
+
+## Tilo, with its plan again
+
+The $12$ in the clock room was not a hint: it was advice. It meant "avoid that room". But the heuristic is not the place for that. If going through it really is slower, what changes is the **cost** of its corridors. The hint has to stay optimistic.
+
+With the $5$ back in place, Tilo has a consistent heuristic, and with it A* does not go wrong.
+
+## To practise
+
+- Is a heuristic that is $0$ in every state admissible? And consistent?
+- Take $h$ in the seven rooms of the museum and check, corridor by corridor, that it is consistent.
+- If an admissible heuristic is divided by two, is it still admissible? Is it a good idea?
+- Look for a better heuristic than Manhattan for the puzzle. Hint: two tiles in their row, but in the opposite order, get in each other's way.
