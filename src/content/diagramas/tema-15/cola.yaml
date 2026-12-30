@@ -1,0 +1,76 @@
+tipo: conceptos
+columna: 120
+fila: 84
+nodos:
+  L:
+    en:
+    - 0
+    - 0
+    nombre: 'L: lluvia|L: rain'
+    forma: ovalo
+  G:
+    en:
+    - 2
+    - 0
+    nombre: 'G: grupo|G: group'
+    forma: ovalo
+  C:
+    en:
+    - 1
+    - 1
+    nombre: 'C: cola|C: queue'
+    forma: ovalo
+  Q:
+    en:
+    - 1
+    - 2
+    nombre: 'Q: quejas|Q: complaints'
+    forma: ovalo
+arcos:
+- L -> C
+- G -> C
+- C -> Q
+tablas:
+- en:
+  - -1.05
+  - 0
+  filas:
+  - - P(L)
+    - 0,3
+- en:
+  - 3.05
+  - 0
+  filas:
+  - - P(G)
+    - 0,2
+- en:
+  - 2.75
+  - 1
+  cabecera:
+  - L
+  - G
+  - P(C)
+  filas:
+  - - sí|yes
+    - sí|yes
+    - 0,95
+  - - sí|yes
+    - no|no
+    - 0,6
+  - - no|no
+    - sí|yes
+    - 0,8
+  - - no|no
+    - no|no
+    - 0,1
+- en:
+  - 2.55
+  - 2.15
+  cabecera:
+  - C
+  - P(Q)
+  filas:
+  - - sí|yes
+    - 0,5
+  - - no|no
+    - 0,05

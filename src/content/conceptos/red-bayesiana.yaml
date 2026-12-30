@@ -1,0 +1,7 @@
+nombre: { es: "Red bayesiana", en: "Bayesian network" }
+tipo: definicion
+definicion:
+  es: "Grafo dirigido sin ciclos: los nodos son variables, las flechas van de causa a efecto y cada nodo lleva una tabla según sus padres."
+  en: "Directed graph with no cycles: the nodes are variables, the arrows go from cause to effect and each node carries a table given its parents."
+alias: { es: ["Red de creencia"], en: ["Belief network"] }
+relacionados: [conjunta-de-una-red, inferencia-en-una-red, { id: grafos/grafo-dirigido, nombre: { es: "grafo dirigido", en: "directed graph" } }]

@@ -1,0 +1,9 @@
+nombre: { es: "Clasificador bayesiano ingenuo", en: "Naive Bayes classifier" }
+tipo: metodo
+definicion:
+  es: "Para cada posibilidad, multiplica su probabilidad a priori por la de cada pista. Gana la mayor. Supone que las pistas no dependen entre sí."
+  en: "For each possibility, it multiplies its prior probability by that of each clue. The largest wins. It assumes the clues do not depend on each other."
+relacionados: [regla-de-bayes, independencia-condicional]
+errores:
+  - es: "Olvidar la probabilidad a priori y mirar solo las pistas."
+    en: "Forgetting the prior probability and looking only at the clues."

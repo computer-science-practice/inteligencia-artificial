@@ -1,0 +1,7 @@
+nombre: { es: "Independencia condicional", en: "Conditional independence" }
+tipo: definicion
+definicion:
+  es: "Dos variables que dejan de influirse cuando ya se conoce una tercera."
+  en: "Two variables that stop influencing each other when a third is already known."
+formula: "P(A \\mid B, C) = P(A \\mid B)"
+relacionados: [red-bayesiana, causas-que-compiten, { id: estadistica/sucesos-independientes, nombre: { es: "sucesos independientes", en: "independent events" } }]

@@ -1,0 +1,7 @@
+nombre: { es: "Causas que compiten", en: "Competing causes" }
+tipo: definicion
+definicion:
+  es: "Dos causas de un efecto ya visto: saber que una ha ocurrido hace menos probable la otra."
+  en: "Two causes of an effect already seen: knowing that one has happened makes the other less likely."
+alias: { es: ["Efecto común"], en: ["Common effect", "explaining away"] }
+relacionados: [independencia-condicional, red-bayesiana]

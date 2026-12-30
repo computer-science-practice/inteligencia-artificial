@@ -1,0 +1,11 @@
+nombre: { es: "Regla de Bayes", en: "Bayes' rule" }
+tipo: regla
+definicion:
+  es: "Da la vuelta a una probabilidad condicionada: de la pista si hay causa, a la causa si hay pista."
+  en: "Turns a conditional probability round: from the clue given the cause, to the cause given the clue."
+formula: "P(H \\mid E) = \\dfrac{P(H) · P(E \\mid H)}{P(H) · P(E \\mid H) + P(¬H) · P(E \\mid ¬H)}"
+alias: { es: ["A priori", "a posteriori"], en: ["Prior", "posterior"] }
+relacionados: [bayes-ingenuo, inferencia-en-una-red, { id: estadistica/teorema-de-bayes, nombre: { es: "teorema de Bayes", en: "Bayes' theorem" } }]
+errores:
+  - es: "Confundir P(E | H) con P(H | E), u olvidar lo poco probable que era la hipótesis."
+    en: "Mixing up P(E | H) and P(H | E), or forgetting how unlikely the hypothesis was."

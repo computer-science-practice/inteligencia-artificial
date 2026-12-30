@@ -1,0 +1,213 @@
+---
+title: 'Tema 15. Probabilidad y redes bayesianas'
+description: 'Medir cuánto se cree en algo y cambiar de opinión con cada pista: la regla de Bayes, y las redes bayesianas, que dicen qué depende de qué.'
+sidebar:
+  label: '15. Probabilidad y redes bayesianas'
+  order: 15
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+Tilo está en la sala 3, sin ventanas. Por la cámara de la entrada ve una cola larguísima. ¿Estará lloviendo? Los días de lluvia viene más gente. Pero también hay cola cuando llega un grupo de un colegio.
+
+No lo puede saber seguro. Sí puede decir **cuánto lo cree**, y cambiarlo cuando se entere de algo más.
+
+## Cuánto se cree
+
+Una **probabilidad** es un número entre $0$ (imposible) y $1$ (seguro). Aquí mide **cuánto creemos** en algo con lo que sabemos. Por eso cambia al saber más, aunque fuera no haya cambiado nada. Si hace falta un repaso, está en [Estadística](https://computer-science-practice.github.io/estadistica/temario/tema-6/).
+
+Escribimos $P(L)$ para "la probabilidad de que llueva", $P(¬L)$ para "de que no llueva" y $P(L \mid C)$ para "de que llueva, **sabiendo** que hay cola". Siempre $P(¬L) = 1 - P(L)$.
+
+## Dar la vuelta a una pregunta
+
+En el almacén hay un detector de humo. Hay fuego un día de cada cien: $P(F) = 0{,}01$. Si hay fuego, suena casi siempre: $P(S \mid F) = 0{,}9$. Si no lo hay, a veces suena por el polvo: $P(S \mid ¬F) = 0{,}05$. Acaba de sonar. ¿Hay fuego?
+
+Sabemos la probabilidad de la **pista** si hay fuego. Queremos la del **fuego** si hay pista.
+
+<Explica concepto="regla-de-bayes">
+
+La **regla de Bayes** da la vuelta a una probabilidad condicionada. Con una hipótesis $H$ y una pista $E$:
+
+$$
+P(H \mid E) = \frac{P(H) · P(E \mid H)}{P(H) · P(E \mid H) + P(¬H) · P(E \mid ¬H)}
+$$
+
+- $P(H)$ es lo que se creía **antes** (probabilidad **a priori**);
+- $P(H \mid E)$, lo que se cree **después** de la pista (**a posteriori**).
+
+</Explica>
+
+$$
+P(F \mid S) = \frac{0{,}01 · 0{,}9}{0{,}01 · 0{,}9 + 0{,}99 · 0{,}05} = \frac{0{,}009}{0{,}0585} ≈ 0{,}154
+$$
+
+
+Solo un $15 \%$. Sorprende, pero tiene sentido: hay muchísimos más días sin fuego, y en ellos el polvo hace saltar bastantes alarmas. Aun así, ha pasado de $1 \%$ a $15 \%$: hay que ir a mirar.
+
+Si suena **otro** detector, independiente del primero, se repite la cuenta y lo de después pasa a ser lo de antes: con $0{,}154$ sale $0{,}766$. Cada pista mueve un poco la opinión.
+
+
+## Varias pistas a la vez
+
+<Explica concepto="bayes-ingenuo">
+
+El **clasificador bayesiano ingenuo** decide entre varias posibilidades con muchas pistas, y supone que, una vez se sabe cuál es la buena, las pistas **no dependen** unas de otras. Para cada posibilidad se multiplica su probabilidad a priori por la de cada pista. Gana la mayor.
+
+</Explica>
+
+¿Un mensaje es basura? De los que recibe el museo, el $40 \%$. La palabra "gratis" está en el $50 \%$ de la basura y en el $5 \%$ de los buenos; "entradas", en el $20 \%$ de la basura y en el $30 \%$ de los buenos. Llega uno con las dos:
+
+- basura: $0{,}4 · 0{,}5 · 0{,}2 = 0{,}04$;
+- bueno: $0{,}6 · 0{,}05 · 0{,}3 = 0{,}009$.
+
+Es basura, con probabilidad $\frac{0{,}04}{0{,}049} ≈ 0{,}816$. Se llama ingenuo porque las palabras de un texto sí dependen unas de otras. Aun así acierta mucho, y es rapidísimo.
+
+
+## Todo a la vez: una tabla enorme
+
+La cola tiene más de una causa, y además trae quejas. Hay cuatro cosas en juego: lluvia ($L$), grupo ($G$), cola ($C$) y quejas ($Q$).
+
+<Explica concepto="distribucion-conjunta">
+
+La **distribución conjunta** da la probabilidad de **cada combinación** de todas las variables. Con ella se contesta cualquier pregunta, sumando filas. Con $n$ variables de sí o no tiene $2^n$ filas.
+
+</Explica>
+
+Con cuatro, $16$ filas. Con $30$, más de mil millones. Nadie puede rellenarla, y casi todo sobra: que lleguen quejas no depende **directamente** de la lluvia, sino de la cola.
+
+## Una red de causas
+
+<Explica concepto="independencia-condicional">
+
+Dos variables son **independientes** si saber una no cambia lo que se cree de la otra. Son **condicionalmente independientes** si eso pasa **cuando ya se conoce** una tercera: $P(Q \mid C, L) = P(Q \mid C)$.
+
+</Explica>
+
+Si ya sabemos que hay cola, enterarnos de que llueve no cambia la probabilidad de que haya quejas.
+
+<Explica concepto="red-bayesiana">
+
+Una **red bayesiana** es un grafo dirigido **sin ciclos**. Cada nodo es una variable, y las flechas van de lo que influye a lo influido, casi siempre de **causa** a **efecto**. Cada nodo lleva una **tabla** con su probabilidad para cada combinación de sus padres (los nodos de los que le llega una flecha).
+
+</Explica>
+
+<Diagrama nombre="tema-15/cola" />
+
+La tabla de la cola se lee así: con lluvia y sin grupo, hay cola con probabilidad $0{,}6$, y no la hay con $0{,}4$. En total hacen falta $1 + 1 + 4 + 2 = 8$ números en lugar de $15$ (los de una tabla de $16$ filas, porque la última sale restando). Con más variables la diferencia es enorme.
+
+
+<Explica concepto="conjunta-de-una-red">
+
+En una red bayesiana, la probabilidad de una combinación completa es el **producto**, para cada nodo, de su probabilidad según el valor de sus padres.
+
+</Explica>
+
+Llueve, no hay grupo, hay cola y no hay quejas:
+
+$$
+P(L) · P(¬G) · P(C \mid L, ¬G) · P(¬Q \mid C) = 0{,}3 · 0{,}8 · 0{,}6 · 0{,}5 = 0{,}072
+$$
+
+
+## Preguntar a la red
+
+<Explica concepto="inferencia-en-una-red">
+
+**Inferir** es calcular la probabilidad de algo sabiendo otras cosas. Por **enumeración**:
+
+1. se fija lo que se sabe;
+2. para cada combinación de lo que **no** se sabe, se multiplica como antes;
+3. se suman las que cumplen lo que se pregunta y se divide entre la suma de todas.
+
+Las variables que no son ni la pregunta, ni lo que se sabe, ni antepasados suyos se pueden quitar: no cambian nada.
+
+</Explica>
+
+¿Llueve, si hay cola? Las quejas no se miran: no se sabe nada de ellas y no son causa de nada.
+
+<Recorrido nombre="tema-15/enumerar" />
+
+La probabilidad de lluvia ha pasado de $0{,}3$ a $0{,}545$.
+
+
+Fíjate en que razona **contra** las flechas: del efecto a la causa. La misma red sirve en los dos sentidos.
+
+## Una causa quita fuerza a la otra
+
+La cámara enseña ahora mochilas iguales: es un grupo. ¿Sigue Tilo pensando que llueve? La cola ya tiene explicación.
+
+$$
+P(L \mid C, G) = \frac{0{,}3 · 0{,}95}{0{,}3 · 0{,}95 + 0{,}7 · 0{,}8} = \frac{0{,}285}{0{,}845} ≈ 0{,}337
+$$
+
+
+<Explica concepto="causas-que-compiten">
+
+Cuando dos causas tienen un **efecto común** que ya se ha visto, **compiten**: por lo general, saber que una ha ocurrido hace menos probable la otra. Sin ver el efecto, no tienen nada que ver.
+
+</Explica>
+
+La lluvia no sabe nada de colegios. Solo cambia lo que **creemos** de ella. En general, según cómo estén unidas tres variables:
+
+| Forma | Ejemplo | Sin saber la del medio | Sabiéndola |
+|---|---|---|---|
+| Cadena $A → B → C$ | lluvia, cola, quejas | dependen | independientes |
+| Causa común $A ← B → C$ | lluvia: cola y paraguas | dependen | independientes |
+| Efecto común $A → B ← C$ | lluvia y grupo: cola | **independientes** | **dependen** |
+
+
+En Python, preguntando de cualquier manera:
+
+```python
+from itertools import product
+
+padres = {"L": "", "G": "", "C": "LG", "Q": "C"}
+tabla = {"L": {(): 0.3}, "G": {(): 0.2},
+         "C": {(1, 1): 0.95, (1, 0): 0.6,
+               (0, 1): 0.8, (0, 0): 0.1},
+         "Q": {(1,): 0.5, (0,): 0.05}}
+
+def conjunta(v):
+    p = 1
+    for n in padres:
+        si = tabla[n][tuple(v[q] for q in padres[n])]
+        p *= si if v[n] else 1 - si
+    return p
+
+def suma(v):
+    otras = [n for n in padres if n not in v]
+    return sum(conjunta({**v, **dict(zip(otras, x))})
+               for x in product([0, 1], repeat=len(otras)))
+
+def pregunta(q, sabiendo):
+    return suma({**sabiendo, **q}) / suma(sabiendo)
+
+print(round(pregunta({"L": 1}, {"C": 1}), 3))
+print(round(pregunta({"L": 1}, {"C": 1, "G": 1}), 3))
+print(round(pregunta({"L": 1}, {"Q": 1}), 3))
+```
+
+```text
+0.545
+0.337
+0.488
+```
+
+Enumerar funciona con pocas variables. Con muchas se guardan sumas parciales para no repetirlas, o se **simula**: se inventan miles de días siguiendo las tablas y se cuenta en cuántos pasa lo que se pregunta.
+
+## De dónde salen los números
+
+De datos, contando días; de quien conoce el tema, o de las dos cosas. Las flechas las suele poner una persona que sabe qué causa qué. Las redes bayesianas se usan para diagnosticar enfermedades y averías, en genética y para valorar riesgos. Frente a los factores de certeza del tema 12, no suponen nada a escondidas: lo que depende y lo que no está dibujado.
+
+## Tilo decide
+
+Con solo la cola, Tilo creía en la lluvia al $54 \%$ y ya iba a sacar los paragüeros. Con las mochilas, baja al $34 \%$, casi como un día cualquiera. Los deja donde están y avisa a Lucía de que llega un colegio. No sabe si llueve. Sabe cuánto creerlo, y eso basta para decidir.
+
+## Para practicar
+
+- El detector del almacén se cambia por otro que suena por el polvo solo un día de cada mil. ¿Cuánto vale ahora $P(F \mid S)$?
+- Añade a la red el nodo "la taquilla va lenta". ¿De quién es padre? ¿Cuántos números nuevos hacen falta?
+- Calcula $P(G \mid C)$ y $P(G \mid C, L)$. ¿Pasa lo mismo que con la lluvia?
+- Busca en tu día a día dos causas que compitan por el mismo efecto.

@@ -1,0 +1,205 @@
+---
+title: 'Topic 15. Probability and Bayesian networks'
+description: 'Measuring how much you believe something and changing your mind with each clue: Bayes'' rule, and Bayesian networks, which say what depends on what.'
+sidebar:
+  label: '15. Probability and Bayesian networks'
+  order: 15
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Recorrido from '@computer-science-practice/toolkit/ai/components/Recorrido.astro';
+
+Tilo is in room 3, which has no windows. On the camera at the entrance it sees a very long queue. Is it raining? More people come on rainy days. But there is also a queue when a school group arrives.
+
+It cannot know for certain. It can say **how much it believes it**, and change that on finding out something else.
+
+## How much you believe
+
+A **probability** is a number between $0$ (impossible) and $1$ (certain). Here it measures **how much we believe** something given what we know. That is why it changes when we learn more, even if nothing has changed outside. If you need a refresher, it is in [Statistics](https://computer-science-practice.github.io/estadistica/en/temario/tema-6/).
+
+We write $P(L)$ for "the probability that it is raining", $P(¬L)$ for "that it is not raining" and $P(L \mid C)$ for "that it is raining, **knowing** that there is a queue". Always $P(¬L) = 1 - P(L)$. The letters come from the Spanish words, as in the diagrams.
+
+## Turning a question round
+
+There is a smoke detector in the storeroom. There is a fire one day in a hundred: $P(F) = 0{,}01$. If there is a fire, it almost always goes off: $P(S \mid F) = 0{,}9$. If there is none, it sometimes goes off because of the dust: $P(S \mid ¬F) = 0{,}05$. It has just gone off. Is there a fire?
+
+We know the probability of the **clue** if there is a fire. We want that of the **fire** if there is a clue.
+
+<Explica concepto="regla-de-bayes">
+
+**Bayes' rule** turns a conditional probability round. With a hypothesis $H$ and a clue $E$:
+
+$$
+P(H \mid E) = \frac{P(H) · P(E \mid H)}{P(H) · P(E \mid H) + P(¬H) · P(E \mid ¬H)}
+$$
+
+- $P(H)$ is what was believed **before** (**prior** probability);
+- $P(H \mid E)$, what is believed **after** the clue (**posterior**).
+
+</Explica>
+
+$$
+P(F \mid S) = \frac{0{,}01 · 0{,}9}{0{,}01 · 0{,}9 + 0{,}99 · 0{,}05} = \frac{0{,}009}{0{,}0585} ≈ 0{,}154
+$$
+
+Only $15 \%$. It is surprising, but it makes sense: there are many, many more days without a fire, and on those the dust sets off quite a few alarms. Even so, it has gone from $1 \%$ to $15 \%$: someone has to go and look.
+
+If **another** detector goes off, independent of the first, the calculation is repeated and the after becomes the before: with $0{,}154$ the result is $0{,}766$. Each clue shifts the opinion a little.
+
+## Several clues at once
+
+<Explica concepto="bayes-ingenuo">
+
+The **naive Bayes classifier** decides between several possibilities with many clues, and assumes that, once you know which is the right one, the clues **do not depend** on each other. For each possibility, its prior probability is multiplied by that of each clue. The largest wins.
+
+</Explica>
+
+Is a message spam? Of those the museum receives, $40 \%$ are. The word "free" is in $50 \%$ of the spam and in $5 \%$ of the good ones; "tickets", in $20 \%$ of the spam and in $30 \%$ of the good ones. One arrives with both:
+
+- spam: $0{,}4 · 0{,}5 · 0{,}2 = 0{,}04$;
+- good: $0{,}6 · 0{,}05 · 0{,}3 = 0{,}009$.
+
+It is spam, with probability $\frac{0{,}04}{0{,}049} ≈ 0{,}816$. It is called naive because the words in a text do depend on each other. Even so it is right very often, and it is extremely fast.
+
+## Everything at once: a huge table
+
+The queue has more than one cause, and it also brings complaints. Four things are at play: rain ($L$), group ($G$), queue ($C$) and complaints ($Q$).
+
+<Explica concepto="distribucion-conjunta">
+
+The **joint distribution** gives the probability of **each combination** of all the variables. With it any question can be answered, by adding rows. With $n$ yes-or-no variables it has $2^n$ rows.
+
+</Explica>
+
+With four, $16$ rows. With $30$, over a billion. Nobody can fill it in, and almost all of it is superfluous: whether complaints come in does not depend **directly** on the rain, but on the queue.
+
+## A network of causes
+
+<Explica concepto="independencia-condicional">
+
+Two variables are **independent** if knowing one does not change what is believed about the other. They are **conditionally independent** if that happens **when a third is already known**: $P(Q \mid C, L) = P(Q \mid C)$.
+
+</Explica>
+
+If we already know there is a queue, finding out that it is raining does not change the probability of complaints.
+
+<Explica concepto="red-bayesiana">
+
+A **Bayesian network** is a directed graph **with no cycles**. Each node is a variable, and the arrows go from what influences to what is influenced, almost always from **cause** to **effect**. Each node carries a **table** with its probability for each combination of its parents (the nodes from which an arrow reaches it).
+
+</Explica>
+
+<Diagrama nombre="tema-15/cola" />
+
+The table for the queue is read like this: with rain and no group, there is a queue with probability $0{,}6$, and there is none with $0{,}4$. In all, $1 + 1 + 4 + 2 = 8$ numbers are needed instead of $15$ (those of a table with $16$ rows, because the last one comes from subtracting). With more variables the difference is enormous.
+
+<Explica concepto="conjunta-de-una-red">
+
+In a Bayesian network, the probability of a complete combination is the **product**, for each node, of its probability given the value of its parents.
+
+</Explica>
+
+It is raining, there is no group, there is a queue and there are no complaints:
+
+$$
+P(L) · P(¬G) · P(C \mid L, ¬G) · P(¬Q \mid C) = 0{,}3 · 0{,}8 · 0{,}6 · 0{,}5 = 0{,}072
+$$
+
+## Asking the network
+
+<Explica concepto="inferencia-en-una-red">
+
+**Inferring** is calculating the probability of something knowing other things. By **enumeration**:
+
+1. what is known is fixed;
+2. for each combination of what is **not** known, you multiply as before;
+3. you add those that satisfy the question and divide by the sum of all of them.
+
+Variables that are neither the question, nor known, nor ancestors of these can be removed: they change nothing.
+
+</Explica>
+
+Is it raining, if there is a queue? The complaints are not looked at: nothing is known about them and they cause nothing.
+
+<Recorrido nombre="tema-15/enumerar" />
+
+The probability of rain has gone from $0,3$ to $0,545$.
+
+Notice that it reasons **against** the arrows: from the effect to the cause. The same network works both ways.
+
+## One cause takes strength from the other
+
+The camera now shows matching backpacks: it is a group. Does Tilo still think it is raining? The queue already has an explanation.
+
+$$
+P(L \mid C, G) = \frac{0{,}3 · 0{,}95}{0{,}3 · 0{,}95 + 0{,}7 · 0{,}8} = \frac{0{,}285}{0{,}845} ≈ 0{,}337
+$$
+
+<Explica concepto="causas-que-compiten">
+
+When two causes have a **common effect** that has already been seen, they **compete**: as a rule, knowing that one has happened makes the other less likely. Without seeing the effect, they have nothing to do with each other.
+
+</Explica>
+
+The rain knows nothing about schools. Only what we **believe** about it changes. In general, depending on how three variables are joined:
+
+| Shape | Example | Not knowing the middle one | Knowing it |
+|---|---|---|---|
+| Chain $A → B → C$ | rain, queue, complaints | dependent | independent |
+| Common cause $A ← B → C$ | rain: queue and umbrellas | dependent | independent |
+| Common effect $A → B ← C$ | rain and group: queue | **independent** | **dependent** |
+
+In Python, asking in any way:
+
+```python
+from itertools import product
+
+parents = {"L": "", "G": "", "C": "LG", "Q": "C"}
+table = {"L": {(): 0.3}, "G": {(): 0.2},
+         "C": {(1, 1): 0.95, (1, 0): 0.6,
+               (0, 1): 0.8, (0, 0): 0.1},
+         "Q": {(1,): 0.5, (0,): 0.05}}
+
+def joint(v):
+    p = 1
+    for n in parents:
+        si = table[n][tuple(v[q] for q in parents[n])]
+        p *= si if v[n] else 1 - si
+    return p
+
+def total(v):
+    others = [n for n in parents if n not in v]
+    return sum(joint({**v, **dict(zip(others, x))})
+               for x in product([0, 1], repeat=len(others)))
+
+def question(q, given):
+    return total({**given, **q}) / total(given)
+
+print(round(question({"L": 1}, {"C": 1}), 3))
+print(round(question({"L": 1}, {"C": 1, "G": 1}), 3))
+print(round(question({"L": 1}, {"Q": 1}), 3))
+```
+
+```text
+0.545
+0.337
+0.488
+```
+
+Enumerating works with few variables. With many, partial sums are stored so as not to repeat them, or you **simulate**: thousands of days are made up following the tables and you count in how many of them what is asked happens.
+
+## Where the numbers come from
+
+From data, counting days; from someone who knows the subject, or from both. The arrows are usually drawn by a person who knows what causes what. Bayesian networks are used to diagnose diseases and faults, in genetics and to assess risks. Unlike the certainty factors in topic 12, they do not assume anything in secret: what depends and what does not is drawn.
+
+## Tilo decides
+
+With just the queue, Tilo believed in the rain at $54 \%$ and was about to take out the umbrella stands. With the backpacks, that drops to $34 \%$, almost like any other day. It leaves them where they are and tells Lucía that a school is coming. It does not know whether it is raining. It knows how much to believe it, and that is enough to decide.
+
+## To practise
+
+- The storeroom detector is replaced by another that goes off because of the dust only one day in a thousand. What is $P(F \mid S)$ now?
+- Add to the network the node "the ticket desk is slow". Whose parent is it? How many new numbers are needed?
+- Work out $P(G \mid C)$ and $P(G \mid C, L)$. Does the same thing happen as with the rain?
+- Look in your daily life for two causes that compete for the same effect.

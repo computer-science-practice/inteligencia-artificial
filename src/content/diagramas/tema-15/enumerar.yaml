@@ -1,0 +1,44 @@
+tipo: recorrido
+descripcion: Probabilidad de lluvia sabiendo que hay cola|Probability of rain knowing that there is a
+  queue
+columnas:
+- L
+- G
+- Producto|Product
+- Resultado|Result
+pasos:
+- fila:
+  - sí|yes
+  - sí|yes
+  - 0,3 · 0,2 · 0,95
+  - 0,057
+  texto: 'Se multiplican las probabilidades de la red: 0,3 · 0,2 · 0,95 = 0,057. Suma con L sí: 0,057.|Multiply
+    the probabilities in the network: 0,3 · 0,2 · 0,95 = 0,057. Total with L yes: 0,057.'
+- fila:
+  - sí|yes
+  - no|no
+  - 0,3 · 0,8 · 0,6
+  - 0,144
+  texto: 'Se multiplican las probabilidades de la red: 0,3 · 0,8 · 0,6 = 0,144. Suma con L sí: 0,201.|Multiply
+    the probabilities in the network: 0,3 · 0,8 · 0,6 = 0,144. Total with L yes: 0,201.'
+- fila:
+  - no|no
+  - sí|yes
+  - 0,7 · 0,2 · 0,8
+  - 0,112
+  texto: 'Se multiplican las probabilidades de la red: 0,7 · 0,2 · 0,8 = 0,112. Suma con L no: 0,112.|Multiply
+    the probabilities in the network: 0,7 · 0,2 · 0,8 = 0,112. Total with L no: 0,112.'
+- fila:
+  - no|no
+  - no|no
+  - 0,7 · 0,8 · 0,1
+  - 0,056
+  texto: 'Se multiplican las probabilidades de la red: 0,7 · 0,8 · 0,1 = 0,056. Suma con L no: 0,168.|Multiply
+    the probabilities in the network: 0,7 · 0,8 · 0,1 = 0,056. Total with L no: 0,168.'
+- fila:
+  - ''
+  - ''
+  - 0,201 / (0,201 + 0,168)
+  - 0,545
+  texto: 'Se divide lo que tiene L sí entre todo: 0,201 / 0,369 = 0,545.|Divide what has L yes by everything:
+    0,201 / 0,369 = 0,545.'

@@ -1,0 +1,6 @@
+nombre: { es: "Distribución conjunta", en: "Joint distribution" }
+tipo: definicion
+definicion:
+  es: "La probabilidad de cada combinación de todas las variables. Con n variables de sí o no tiene 2 elevado a n filas."
+  en: "The probability of each combination of all the variables. With n yes-or-no variables it has 2 to the power of n rows."
+relacionados: [conjunta-de-una-red, { id: estadistica/probabilidad-condicionada, nombre: { es: "probabilidad condicionada", en: "conditional probability" } }]

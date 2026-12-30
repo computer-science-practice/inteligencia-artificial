@@ -1,0 +1,10 @@
+nombre: { es: "Probabilidad de una combinación", en: "Probability of a combination" }
+tipo: regla
+definicion:
+  es: "El producto, para cada nodo, de su probabilidad según el valor de sus padres."
+  en: "The product, for each node, of its probability given the value of its parents."
+formula: "P(x_1, …, x_n) = \\prod P(x_i \\mid \\mathrm{padres}(x_i)) || P(x_1, …, x_n) = \\prod P(x_i \\mid \\mathrm{parents}(x_i))"
+relacionados: [red-bayesiana, distribucion-conjunta]
+errores:
+  - es: "Usar la probabilidad de \"sí\" cuando el nodo vale \"no\": hay que restarla de 1."
+    en: "Using the probability of \"yes\" when the node is \"no\": it has to be subtracted from 1."

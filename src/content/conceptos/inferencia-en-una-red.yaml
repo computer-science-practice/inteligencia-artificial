@@ -1,0 +1,9 @@
+nombre: { es: "Inferencia por enumeración", en: "Inference by enumeration" }
+tipo: metodo
+definicion:
+  es: "Fijar lo que se sabe, multiplicar en cada combinación del resto, sumar las que cumplen la pregunta y dividir entre la suma de todas."
+  en: "Fix what is known, multiply in each combination of the rest, add those that satisfy the question and divide by the sum of all of them."
+relacionados: [red-bayesiana, conjunta-de-una-red]
+errores:
+  - es: "Olvidar dividir al final."
+    en: "Forgetting to divide at the end."
