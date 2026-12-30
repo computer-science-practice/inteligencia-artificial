@@ -1,0 +1,76 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- metodo-del-codo
+enunciado:
+  es: Según la gráfica, ¿cuántos grupos sugiere el método del codo?
+  en: According to the graph, how many groups does the elbow method suggest?
+figura:
+  grafica:
+    descripcion:
+      es: 'La inercia según k: 95 con uno, 40 con dos, 34 con tres, 30 con cuatro y 27 con cinco.'
+      en: 'The inertia according to k: 95 with one, 40 with two, 34 with three, 30 with four and 27 with
+        five.'
+    x:
+    - 0
+    - 6
+    y:
+    - 0
+    - 100
+    paso:
+    - 1
+    - 10
+    ejes:
+    - k
+    - es: inercia
+      en: inertia
+    puntos:
+    - x: 1
+      y: 95
+      color: 0
+    - x: 2
+      y: 40
+      color: 0
+    - x: 3
+      y: 34
+      color: 0
+    - x: 4
+      y: 30
+      color: 0
+    - x: 5
+      y: 27
+      color: 0
+    segmentos:
+    - desde:
+      - 1
+      - 95
+      hasta:
+      - 2
+      - 40
+    - desde:
+      - 2
+      - 40
+      hasta:
+      - 3
+      - 34
+    - desde:
+      - 3
+      - 34
+      hasta:
+      - 4
+      - 30
+    - desde:
+      - 4
+      - 30
+      hasta:
+      - 5
+      - 27
+    alto: 260
+casillas:
+- respuesta: 2
+pistas:
+- es: ¿Dónde se dobla la línea?
+  en: Where does the line bend?
+explicacion:
+  es: De $1$ a $2$ baja $55$, y después, $6$ ([[metodo-del-codo|método del codo]]).
+  en: From $1$ to $2$ it drops $55$, and then, $6$ ([[metodo-del-codo|elbow method]]).

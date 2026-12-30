@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- inercia
+enunciado:
+  es: Un grupo es $\{0, 0, 0, 12, 12, 12\}$. ¿Cuánto **baja** la inercia al partirlo en sus dos mitades?
+  en: A group is $\{0, 0, 0, 12, 12, 12\}$. How much does the inertia **drop** when it is split into its
+    two halves?
+casillas:
+- respuesta: 216
+pistas:
+- es: El centro del grupo entero es $6$.
+  en: The centre of the whole group is $6$.
+explicacion:
+  es: Entero, $6 · 6^2 = 216$; partido, $0$. Una bajada así es la que hace un codo ([[inercia|inercia]]).
+  en: Whole, $6 · 6^2 = 216$; split, $0$. A drop like this is what makes an elbow ([[inercia|inertia]]).

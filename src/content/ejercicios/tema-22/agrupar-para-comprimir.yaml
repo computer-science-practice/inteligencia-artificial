@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- k-medias
+enunciado:
+  es: Una foto usa $16 \, 000 \, 000$ de colores posibles. Se agrupan sus colores con k-medias, $k = 16$,
+    y cada punto se pinta con el centro de su grupo. ¿Cuántos **bits** hacen falta para guardar el grupo
+    de cada punto?
+  en: A photo uses $16 \, 000 \, 000$ possible colours. Its colours are clustered with k-means, $k = 16$,
+    and each dot is painted with the centre of its group. How many **bits** are needed to store each dot's
+    group?
+casillas:
+- respuesta: 4
+pistas:
+- es: ¿Cuántos bits distinguen $16$ cosas?
+  en: How many bits tell $16$ things apart?
+explicacion:
+  es: $2^4 = 16$. Antes hacían falta $24$ por punto ([[k-medias|k-medias]]).
+  en: $2^4 = 16$. Before, $24$ per dot were needed ([[k-medias|k-means]]).

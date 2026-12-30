@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- k-medias
+enunciado:
+  es: ¿Qué dos pasos repite k-medias?
+  en: Which two steps does k-means repeat?
+opciones:
+- texto:
+    es: Preguntar por un atributo y partir los datos
+    en: Asking about an attribute and splitting the data
+  porque:
+    es: Eso es un árbol de decisión.
+    en: That is a decision tree.
+- texto:
+    es: Calcular el error y corregir los pesos
+    en: Working out the error and correcting the weights
+  porque:
+    es: Eso es una red.
+    en: That is a network.
+- texto:
+    es: Unir dos grupos y dibujar el árbol
+    en: Merging two groups and drawing the tree
+  porque:
+    es: Eso es el jerárquico.
+    en: That is hierarchical clustering.
+- texto:
+    es: Repartir los ejemplos y mover los centros
+    en: Sharing out the examples and moving the centres
+  correcta: true
+  porque:
+    es: Hasta que nadie cambia.
+    en: Until nobody changes.
+explicacion:
+  es: Primero se reparte todo, y después se mueven los centros ([[k-medias|k-medias]]).
+  en: First everything is shared out, and then the centres are moved ([[k-medias|k-means]]).

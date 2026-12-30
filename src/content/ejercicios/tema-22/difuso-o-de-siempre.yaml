@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- c-medias-difuso
+- k-medias
+enunciado:
+  es: Una tienda de música agrupa a su clientela por lo que escucha. Mucha gente mezcla estilos, y quiere
+    recomendar en proporción. ¿Qué método encaja?
+  en: A music shop groups its customers by what they listen to. Many people mix styles, and it wants to
+    recommend in proportion. Which method fits?
+opciones:
+- texto:
+    es: 'Por densidad: las personas que mezclan se quedan fuera'
+    en: 'Density-based: people who mix are left out'
+  porque:
+    es: Son justo las que interesan.
+    en: They are exactly the ones of interest.
+- texto:
+    es: Un árbol de decisión, con una pregunta por cada estilo
+    en: A decision tree, with one question per style
+  porque:
+    es: No hay etiquetas.
+    en: There are no labels.
+- texto:
+    es: 'c-medias difuso: da cuánto hay de cada grupo en cada persona'
+    en: 'Fuzzy c-means: it gives how much of each group there is in each person'
+  correcta: true
+  porque:
+    es: Por ejemplo, $0{,}7$ de rock y $0{,}3$ de jazz.
+    en: For example, $0{,}7$ rock and $0{,}3$ jazz.
+- texto:
+    es: 'k-medias: pone a cada persona en el grupo que más le pega'
+    en: 'k-means: it puts each person in the group that suits them best'
+  porque:
+    es: Se pierde la mezcla.
+    en: The mix is lost.
+pistas:
+- es: ¿Hace falta un grupo o un reparto?
+  en: Is a group needed, or a split?
+explicacion:
+  es: Las pertenencias dan justo esa proporción ([[c-medias-difuso|c-medias difuso]]).
+  en: Memberships give exactly that proportion ([[c-medias-difuso|fuzzy c-means]]).

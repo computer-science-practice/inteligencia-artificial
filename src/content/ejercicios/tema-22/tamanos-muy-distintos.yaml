@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- k-medias
+- agrupamiento-por-densidad
+enunciado:
+  es: Hay un grupo enorme y ancho, con $5000$ ejemplos, y otro pequeño y apretado, con $50$, no muy lejos.
+    ¿Qué suele hacer k-medias con $k = 2$?
+  en: There is a huge, wide group, with $5000$ examples, and a small, tight one, with $50$, not very far
+    away. What does k-means with $k = 2$ usually do?
+opciones:
+- texto:
+    es: Borrar el pequeño, porque tiene pocos ejemplos
+    en: Delete the small one, because it has few examples
+  porque:
+    es: No borra nada.
+    en: It deletes nothing.
+- texto:
+    es: No terminar nunca, porque los tamaños no se igualan
+    en: Never finish, because the sizes do not even out
+  porque:
+    es: Siempre termina.
+    en: It always finishes.
+- texto:
+    es: Encontrar los dos, porque hay exactamente dos grupos
+    en: Find both, because there are exactly two groups
+  porque:
+    es: Acertar $k$ no basta.
+    en: Getting $k$ right is not enough.
+- texto:
+    es: Partir el grande, y dar al pequeño una parte del otro
+    en: Split the large one, and give the small one a part of the other
+  correcta: true
+  porque:
+    es: Así baja más la inercia.
+    en: That lowers the inertia more.
+pistas:
+- es: ¿Qué pasa con un ejemplo del borde del grande, si el centro del pequeño le queda más cerca?
+  en: What happens to an example on the edge of the large one, if the centre of the small one is closer?
+explicacion:
+  es: La frontera va a mitad de camino entre los centros, sin mirar los tamaños ([[k-medias|k-medias]]).
+  en: The border goes halfway between the centres, regardless of the sizes ([[k-medias|k-means]]).

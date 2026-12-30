@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- k-medias
+enunciado:
+  es: Los grupos son $\{1, 2, 6\}$ y $\{8, 9, 10\}$. Se mueven los centros y se reparte otra vez. ¿Qué
+    número cambia de grupo?
+  en: The groups are $\{1, 2, 6\}$ and $\{8, 9, 10\}$. The centres are moved and everything is shared
+    out again. Which number changes group?
+opciones:
+- texto:
+    es: 'Ninguno: el $6$ está justo a la misma distancia'
+    en: 'None: $6$ is at exactly the same distance'
+  correcta: true
+  porque:
+    es: Está a $3$ de $3$, y a $3$ de $9$.
+    en: It is $3$ from $3$, and $3$ from $9$.
+- texto:
+    es: El $2$, que es el que está en medio de su grupo
+    en: $2$, which is the one in the middle of its group
+  porque:
+    es: Está muy lejos del $9$.
+    en: It is very far from $9$.
+- texto:
+    es: El $6$, que está más cerca del segundo centro
+    en: $6$, which is closer to the second centre
+  porque:
+    es: Está a la misma distancia de los dos.
+    en: It is at the same distance from both.
+- texto:
+    es: El $8$, que está más cerca del primer centro
+    en: $8$, which is closer to the first centre
+  porque:
+    es: Está a $5$ de uno y a $1$ del otro.
+    en: It is $5$ from one and $1$ from the other.
+pistas:
+- es: Los centros son $3$ y $9$. Si hay empate, un ejemplo se queda en su grupo.
+  en: The centres are $3$ and $9$. In a tie, an example stays in its group.
+explicacion:
+  es: Hay que decir qué se hace con los empates, para que el resultado sea siempre el mismo ([[k-medias|k-medias]]).
+  en: You have to say what is done with ties, so that the result is always the same ([[k-medias|k-means]]).

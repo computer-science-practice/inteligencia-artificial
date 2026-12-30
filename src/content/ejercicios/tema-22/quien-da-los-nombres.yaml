@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- agrupamiento
+enunciado:
+  es: Un agrupamiento da tres grupos de canciones. ¿Quién decide que uno son "las tranquilas"?
+  en: Clustering gives three groups of songs. Who decides that one is "the quiet ones"?
+opciones:
+- texto:
+    es: Una persona que mira qué tienen en común
+    en: A person who looks at what they have in common
+  correcta: true
+  porque:
+    es: El método solo da los grupos.
+    en: The method only gives the groups.
+- texto:
+    es: Las etiquetas de los ejemplos
+    en: The labels of the examples
+  porque:
+    es: No hay etiquetas.
+    en: There are no labels.
+- texto:
+    es: El método, al calcular los centros
+    en: The method, when it works out the centres
+  porque:
+    es: Un centro es una lista de números.
+    en: A centre is a list of numbers.
+- texto:
+    es: La inercia de cada grupo
+    en: The inertia of each group
+  porque:
+    es: Es un número, no un nombre.
+    en: It is a number, not a name.
+explicacion:
+  es: Y a veces un grupo no tiene un nombre claro ([[agrupamiento|agrupamiento]]).
+  en: And sometimes a group has no clear name ([[agrupamiento|clustering]]).

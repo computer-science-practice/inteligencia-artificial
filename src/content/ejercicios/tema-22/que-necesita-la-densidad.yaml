@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- agrupamiento-por-densidad
+enunciado:
+  es: ¿Qué **no** hay que decirle a un método por densidad?
+  en: What does a density-based method **not** need to be told?
+opciones:
+- texto:
+    es: Qué distancia es "cerca"
+    en: What distance is "nearby"
+  porque:
+    es: Hace falta.
+    en: It is needed.
+- texto:
+    es: Los datos que hay que agrupar
+    en: The data to be clustered
+  porque:
+    es: Sin datos no hay nada que hacer.
+    en: Without data there is nothing to do.
+- texto:
+    es: Cuántos grupos hay
+    en: How many groups there are
+  correcta: true
+  porque:
+    es: Salen solos.
+    en: They come out by themselves.
+- texto:
+    es: Cuántos vecinos hacen falta
+    en: How many neighbours are needed
+  porque:
+    es: Hace falta.
+    en: It is needed.
+explicacion:
+  es: A cambio, hay que ajustar los otros dos valores ([[agrupamiento-por-densidad|agrupamiento por densidad]]).
+  en: In exchange, the other two values have to be adjusted ([[agrupamiento-por-densidad|density-based
+    clustering]]).

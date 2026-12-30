@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- agrupamiento-por-densidad
+enunciado:
+  es: En el agrupamiento por densidad, ¿qué pasa con un ejemplo aislado, lejos de todos?
+  en: In density-based clustering, what happens to an isolated example, far from all the others?
+opciones:
+- texto:
+    es: Mueve el centro de un grupo
+    en: It moves the centre of a group
+  porque:
+    es: No hay centros.
+    en: There are no centres.
+- texto:
+    es: Va al grupo de centro más cercano
+    en: It goes to the group with the nearest centre
+  porque:
+    es: Eso hace k-medias.
+    en: That is what k-means does.
+- texto:
+    es: Se queda fuera, como ruido
+    en: It is left out, as noise
+  correcta: true
+  porque:
+    es: No tiene vecinos cerca.
+    en: It has no neighbours nearby.
+- texto:
+    es: Se borra de los datos
+    en: It is deleted from the data
+  porque:
+    es: Sigue ahí, sin grupo.
+    en: It is still there, without a group.
+explicacion:
+  es: k-medias, en cambio, lo mete siempre en alguno ([[agrupamiento-por-densidad|agrupamiento por densidad]]).
+  en: k-means, in contrast, always puts it in one ([[agrupamiento-por-densidad|density-based clustering]]).

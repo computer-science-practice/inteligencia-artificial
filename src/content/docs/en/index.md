@@ -66,7 +66,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 19. [Nearest neighbours and decision trees](temario/tema-19/) · [summary](resumen/tema-19/) · [exercises](ejercicios/tema-19/) · [exam](ejercicios/tema-19/examen/)
 20. [The perceptron and support vector machines](temario/tema-20/) · [summary](resumen/tema-20/) · [exercises](ejercicios/tema-20/) · [exam](ejercicios/tema-20/examen/)
 21. [Neural networks and deep learning](temario/tema-21/) · [summary](resumen/tema-21/) · [exercises](ejercicios/tema-21/) · [exam](ejercicios/tema-21/examen/)
-22. Clustering
+22. [Clustering](temario/tema-22/) · [summary](resumen/tema-22/) · [exercises](ejercicios/tema-22/) · [exam](ejercicios/tema-22/examen/)
 23. Reinforcement learning
 
 ### AI today

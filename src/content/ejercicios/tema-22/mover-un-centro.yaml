@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- k-medias
+- centroide
+enunciado:
+  es: Un grupo tiene $(2, 4)$, $(4, 4)$ y $(6, 7)$. En esta vuelta se le une $(8, 1)$. ¿Dónde queda su
+    centro?
+  en: A group has $(2, 4)$, $(4, 4)$ and $(6, 7)$. In this pass $(8, 1)$ joins it. Where does its centre
+    end up?
+casillas:
+- nombre:
+    es: x
+    en: x
+  respuesta: 5
+- nombre:
+    es: y
+    en: y
+  respuesta: 4
+pistas:
+- es: Vuelve a hacer la media con los cuatro.
+  en: Work out the mean again with all four.
+explicacion:
+  es: $\frac{20}{4} = 5$ y $\frac{16}{4} = 4$ ([[centroide|centroide]]).
+  en: $\frac{20}{4} = 5$ and $\frac{16}{4} = 4$ ([[centroide|centroid]]).

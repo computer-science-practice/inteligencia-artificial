@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- inercia
+- k-medias
+enunciado:
+  es: 'Un programa de k-medias escribe la inercia de cada vuelta: $90$, $64$, $71$, $58$. ¿Qué se puede
+    asegurar?'
+  en: 'A k-means program writes the inertia of each pass: $90$, $64$, $71$, $58$. What can be said for
+    sure?'
+opciones:
+- texto:
+    es: Que ha empezado en un mal sitio
+    en: That it started in a bad place
+  porque:
+    es: Tampoco entonces subiría.
+    en: It would not go up then either.
+- texto:
+    es: 'Que va bien: al final ha bajado'
+    en: 'That it is fine: in the end it went down'
+  porque:
+    es: Ninguna vuelta puede empeorarla.
+    en: No pass can make it worse.
+- texto:
+    es: Que $k$ es demasiado grande
+    en: That $k$ is too large
+  porque:
+    es: Con cualquier $k$ baja o se queda.
+    en: With any $k$ it goes down or stays.
+- texto:
+    es: 'Que tiene un error: nunca puede subir'
+    en: 'That it has a bug: it can never go up'
+  correcta: true
+  porque:
+    es: De $64$ a $71$ ha subido.
+    en: From $64$ to $71$ it went up.
+pistas:
+- es: 'Piensa en los dos pasos: ¿puede alguno alejar a los ejemplos de sus centros?'
+  en: 'Think of the two steps: can either move the examples away from their centres?'
+explicacion:
+  es: Repartir acerca cada ejemplo, y la media es el punto con menos suma de cuadrados ([[inercia|inercia]]).
+  en: Sharing out brings each example closer, and the mean is the point with the smallest sum of squares
+    ([[inercia|inertia]]).

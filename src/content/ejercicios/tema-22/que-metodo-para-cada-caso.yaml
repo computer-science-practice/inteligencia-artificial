@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- agrupamiento
+- agrupamiento-por-densidad
+- agrupamiento-jerarquico
+enunciado:
+  es: 'Hay tres encargos. A: encontrar zonas con muchos incendios en un mapa, de cualquier forma, sin
+    contar los sueltos. B: ordenar $40$ lenguas en familias y subfamilias. C: repartir un millón de compras
+    en $8$ tipos. ¿Qué método va con cada uno?'
+  en: 'There are three jobs. A: finding areas with many fires on a map, of any shape, not counting isolated
+    ones. B: arranging $40$ languages into families and subfamilies. C: sharing a million purchases out
+    into $8$ types. Which method goes with each?'
+opciones:
+- texto:
+    es: A, k-medias; B, por densidad; C, jerárquico
+    en: A, k-means; B, density-based; C, hierarchical
+  porque:
+    es: El jerárquico no puede con un millón.
+    en: Hierarchical cannot cope with a million.
+- texto:
+    es: A, por densidad; B, k-medias; C, jerárquico
+    en: A, density-based; B, k-means; C, hierarchical
+  porque:
+    es: Solo acierta con A.
+    en: It is only right about A.
+- texto:
+    es: A, por densidad; B, jerárquico; C, k-medias
+    en: A, density-based; B, hierarchical; C, k-means
+  correcta: true
+  porque:
+    es: Formas libres, grupos dentro de grupos, y muchos datos con $k$ fijo.
+    en: Free shapes, groups within groups, and a lot of data with a fixed $k$.
+- texto:
+    es: A, jerárquico; B, k-medias; C, por densidad
+    en: A, hierarchical; B, k-means; C, density-based
+  porque:
+    es: k-medias no da subfamilias.
+    en: k-means does not give subfamilies.
+pistas:
+- es: ¿Qué pide cada encargo que los otros no?
+  en: What does each job ask for that the others do not?
+explicacion:
+  es: No hay un método mejor para todo ([[agrupamiento|agrupamiento]]).
+  en: There is no best method for everything ([[agrupamiento|clustering]]).

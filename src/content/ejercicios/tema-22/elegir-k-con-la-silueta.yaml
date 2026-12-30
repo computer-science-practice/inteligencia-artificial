@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- silueta
+enunciado:
+  es: La silueta media es $0{,}41$ con $k = 2$, $0{,}63$ con $k = 3$, $0{,}58$ con $k = 4$ y $0{,}44$
+    con $k = 5$. ¿Qué $k$ se elige?
+  en: The average silhouette is $0{,}41$ with $k = 2$, $0{,}63$ with $k = 3$, $0{,}58$ with $k = 4$ and
+    $0{,}44$ with $k = 5$. Which $k$ is chosen?
+casillas:
+- respuesta: 3
+pistas:
+- es: Al revés que la inercia, aquí más es mejor.
+  en: Unlike inertia, here more is better.
+explicacion:
+  es: La más alta es la de $k = 3$ ([[silueta|silueta]]).
+  en: The highest is that of $k = 3$ ([[silueta|silhouette]]).

@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- agrupamiento-jerarquico
+enunciado:
+  es: Con $8$ ejemplos, ¿cuántas uniones hace el agrupamiento jerárquico hasta tener un solo grupo?
+  en: With $8$ examples, how many merges does hierarchical clustering make until there is a single group?
+casillas:
+- respuesta: 7
+explicacion:
+  es: Cada unión quita un grupo ([[agrupamiento-jerarquico|agrupamiento jerárquico]]).
+  en: Each merge removes one group ([[agrupamiento-jerarquico|hierarchical clustering]]).

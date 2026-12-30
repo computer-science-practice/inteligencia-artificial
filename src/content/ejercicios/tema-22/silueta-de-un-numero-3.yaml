@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- silueta
+enunciado:
+  es: Los grupos son $\{0, 4\}$ y $\{10, 12\}$. ¿Cuánto vale la silueta del $4$? Usa dos decimales si
+    hace falta.
+  en: The groups are $\{0, 4\}$ and $\{10, 12\}$. What is the silhouette of $4$? Use two decimals if needed.
+casillas:
+- respuesta: 0.42857143
+pistas:
+- es: $a$ es la media a los **otros** de su grupo, sin contarse a sí mismo.
+  en: $a$ is the average to the **others** in its group, not counting itself.
+explicacion:
+  es: '$a = 4$ y $b = 7$: $\frac{7 - 4}{7} ≈ 0{,}43$ ([[silueta|silueta]]).'
+  en: '$a = 4$ and $b = 7$: $\frac{7 - 4}{7} ≈ 0{,}43$ ([[silueta|silhouette]]).'

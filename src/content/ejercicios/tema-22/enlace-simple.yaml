@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- agrupamiento-jerarquico
+enunciado:
+  es: Con enlace **simple**, ¿a qué distancia están los grupos $\{2, 5\}$ y $\{9, 14\}$?
+  en: With **single** linkage, how far apart are the groups $\{2, 5\}$ and $\{9, 14\}$?
+casillas:
+- respuesta: 4
+explicacion:
+  es: Los más cercanos son $5$ y $9$ ([[agrupamiento-jerarquico|agrupamiento jerárquico]]).
+  en: The nearest are $5$ and $9$ ([[agrupamiento-jerarquico|hierarchical clustering]]).

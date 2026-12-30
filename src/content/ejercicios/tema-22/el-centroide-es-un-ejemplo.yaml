@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- centroide
+enunciado:
+  es: ¿Tiene que coincidir un centroide con alguno de los ejemplos?
+  en: Does a centroid have to be one of the examples?
+opciones:
+- texto:
+    es: 'Sí: es el ejemplo que está más al centro'
+    en: 'Yes: it is the most central example'
+  porque:
+    es: Eso sería otro método.
+    en: That would be another method.
+- texto:
+    es: 'Sí: es el primero que se eligió'
+    en: 'Yes: it is the first one chosen'
+  porque:
+    es: Se mueve en cada vuelta.
+    en: It moves in each pass.
+- texto:
+    es: 'No: es una media, y puede caer entre ellos'
+    en: 'No: it is a mean, and can fall between them'
+  correcta: true
+  porque:
+    es: Como $2{,}5$ hijos de media.
+    en: Like an average of $2{,}5$ children.
+- texto:
+    es: 'No: tiene que caer siempre fuera del grupo'
+    en: 'No: it must always fall outside the group'
+  porque:
+    es: Cae en medio.
+    en: It falls in the middle.
+explicacion:
+  es: Se calcula columna a columna ([[centroide|centroide]]).
+  en: It is worked out column by column ([[centroide|centroid]]).

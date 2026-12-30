@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- centroide
+enunciado:
+  es: ¿Cuál es el centroide de $(2; 1)$, $(4; 3)$, $(6; 1)$, $(8; 7)$?
+  en: What is the centroid of $(2; 1)$, $(4; 3)$, $(6; 1)$, $(8; 7)$?
+casillas:
+- nombre:
+    es: x
+    en: x
+  respuesta: 5
+- nombre:
+    es: y
+    en: y
+  respuesta: 3
+explicacion:
+  es: 'La media de cada columna: $20 / 4$ y $12 / 4$ ([[centroide|centroide]]).'
+  en: 'The mean of each column: $20 / 4$ and $12 / 4$ ([[centroide|centroid]]).'

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- silueta
+enunciado:
+  es: La silueta de un ejemplo es $0{,}92$. ¿Qué quiere decir?
+  en: The silhouette of an example is $0{,}92$. What does it mean?
+opciones:
+- texto:
+    es: Que está en la frontera entre dos grupos
+    en: That it is on the border between two groups
+  porque:
+    es: Eso, cerca de $0$.
+    en: That is close to $0$.
+- texto:
+    es: Que debería estar en otro grupo
+    en: That it should be in another group
+  porque:
+    es: Eso, si es negativa.
+    en: That is if it is negative.
+- texto:
+    es: Que está muy bien colocado en su grupo
+    en: That it is very well placed in its group
+  correcta: true
+  porque:
+    es: Cerca de los suyos y lejos del resto.
+    en: Close to its own and far from the rest.
+- texto:
+    es: Que su grupo tiene el $92 \%$ de los ejemplos
+    en: That its group has $92 \%$ of the examples
+  porque:
+    es: No cuenta ejemplos.
+    en: It does not count examples.
+explicacion:
+  es: Va de $-1$ a $1$ ([[silueta|silueta]]).
+  en: It goes from $-1$ to $1$ ([[silueta|silhouette]]).

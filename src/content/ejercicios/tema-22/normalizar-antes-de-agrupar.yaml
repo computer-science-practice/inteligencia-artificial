@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- normalizar
+- agrupamiento
+enunciado:
+  es: Se agrupan pisos por superficie (de $30$ a $200$ m²) y precio (de $50 \, 000$ a $900 \, 000$ euros),
+    sin tocar los datos. ¿Qué grupos salen?
+  en: Flats are clustered by area (from $30$ to $200$ m²) and price (from $50 \, 000$ to $900 \, 000$
+    euros), without touching the data. What groups come out?
+opciones:
+- texto:
+    es: Grupos solo por superficie, que tiene números pequeños
+    en: Groups by area only, which has small numbers
+  porque:
+    es: Es al revés.
+    en: It is the opposite.
+- texto:
+    es: Grupos por las dos cosas, a partes iguales
+    en: Groups by both things, equally
+  porque:
+    es: Eso, si se normaliza.
+    en: That is if you normalise.
+- texto:
+    es: 'Grupos solo por precio: la superficie apenas cuenta'
+    en: 'Groups by price only: area hardly counts'
+  correcta: true
+  porque:
+    es: Las diferencias de precio son miles de veces mayores.
+    en: The price differences are thousands of times larger.
+- texto:
+    es: 'Ninguno: k-medias necesita valores de $0$ a $1$'
+    en: 'None: k-means needs values from $0$ to $1$'
+  porque:
+    es: Funciona, pero engaña.
+    en: It works, but it is misleading.
+pistas:
+- es: Compara cuánto suma cada columna a la distancia.
+  en: Compare how much each column adds to the distance.
+explicacion:
+  es: Primero se normaliza ([[normalizar|normalizar]]).
+  en: Normalise first ([[normalizar|normalise]]).

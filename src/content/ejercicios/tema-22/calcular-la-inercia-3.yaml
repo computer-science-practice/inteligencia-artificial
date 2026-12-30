@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- inercia
+- centroide
+enunciado:
+  es: Un agrupamiento ha dado los grupos $\{0, 3, 6\}$ y $\{20, 24\}$. ¿Cuánto vale la inercia?
+  en: Clustering has given the groups $\{0, 3, 6\}$ and $\{20, 24\}$. What is the inertia?
+casillas:
+- respuesta: 26
+pistas:
+- es: Primero, el centro de cada grupo.
+  en: First, the centre of each group.
+explicacion:
+  es: Los centros son $3$ y $22$. Los cuadrados de las distancias suman $18$ en el primero y $8$ en el
+    segundo ([[inercia|inercia]]).
+  en: The centres are $3$ and $22$. The squared distances add up to $18$ in the first and $8$ in the second
+    ([[inercia|inertia]]).

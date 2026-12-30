@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- silueta
+enunciado:
+  es: Los grupos son $\{2, 4, 6\}$ y $\{12, 14\}$. ¿Cuánto vale la silueta del $6$? Usa dos decimales
+    si hace falta.
+  en: The groups are $\{2, 4, 6\}$ and $\{12, 14\}$. What is the silhouette of $6$? Use two decimals if
+    needed.
+casillas:
+- respuesta: 0.57142857
+pistas:
+- es: $a$ es la media a los **otros** de su grupo, sin contarse a sí mismo.
+  en: $a$ is the average to the **others** in its group, not counting itself.
+explicacion:
+  es: '$a = 3$ y $b = 7$: $\frac{7 - 3}{7} ≈ 0{,}57$ ([[silueta|silueta]]).'
+  en: '$a = 3$ and $b = 7$: $\frac{7 - 3}{7} ≈ 0{,}57$ ([[silueta|silhouette]]).'

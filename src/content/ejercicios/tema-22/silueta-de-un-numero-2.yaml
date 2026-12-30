@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- silueta
+enunciado:
+  es: Los grupos son $\{1, 2\}$ y $\{7, 9, 11\}$. ¿Cuánto vale la silueta del $2$? Usa dos decimales si
+    hace falta.
+  en: The groups are $\{1, 2\}$ and $\{7, 9, 11\}$. What is the silhouette of $2$? Use two decimals if
+    needed.
+casillas:
+- respuesta: 0.85714286
+pistas:
+- es: $a$ es la media a los **otros** de su grupo, sin contarse a sí mismo.
+  en: $a$ is the average to the **others** in its group, not counting itself.
+explicacion:
+  es: '$a = 1$ y $b = 7$: $\frac{7 - 1}{7} ≈ 0{,}86$ ([[silueta|silueta]]).'
+  en: '$a = 1$ and $b = 7$: $\frac{7 - 1}{7} ≈ 0{,}86$ ([[silueta|silhouette]]).'

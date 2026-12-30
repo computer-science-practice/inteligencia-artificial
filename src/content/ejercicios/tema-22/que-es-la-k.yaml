@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- k-medias
+enunciado:
+  es: En k-medias, ¿qué es $k$?
+  en: In k-means, what is $k$?
+opciones:
+- texto:
+    es: El número de columnas de los datos
+    en: The number of columns in the data
+  porque:
+    es: Puede ser cualquiera.
+    en: It can be any.
+- texto:
+    es: El número de vecinos que votan
+    en: The number of neighbours that vote
+  porque:
+    es: Esa es la $k$ del tema 19.
+    en: That is the $k$ of topic 19.
+- texto:
+    es: El número de vueltas que se dan
+    en: The number of passes made
+  porque:
+    es: Depende de los datos.
+    en: It depends on the data.
+- texto:
+    es: El número de grupos, que se decide antes
+    en: The number of groups, decided beforehand
+  correcta: true
+  porque:
+    es: El método no lo averigua solo.
+    en: The method does not find it out by itself.
+explicacion:
+  es: La misma letra, para otra cosa ([[k-medias|k-medias]]).
+  en: The same letter, for something else ([[k-medias|k-means]]).

@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- centroide
+- k-medias
+enunciado:
+  es: Un grupo tiene $1$, $2$ y $3$. Por un error de tecleo entra también un $94$. ¿Cuál era el centro?
+    ¿Y ahora?
+  en: A group has $1$, $2$ and $3$. Because of a typing mistake $94$ also gets in. What was the centre?
+    And now?
+casillas:
+- nombre:
+    es: antes
+    en: before
+  respuesta: 2
+- nombre:
+    es: ahora
+    en: now
+  respuesta: 25
+pistas:
+- es: La suma pasa de $6$ a $100$.
+  en: The sum goes from $6$ to $100$.
+explicacion:
+  es: Un solo ejemplo raro arrastra el centro lejos de todos los demás ([[centroide|centroide]]).
+  en: A single odd example drags the centre far from all the others ([[centroide|centroid]]).

@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- inercia
+- centroide
+enunciado:
+  es: Un agrupamiento ha dado los grupos $\{2, 4\}$ y $\{9, 10, 14\}$. ¿Cuánto vale la inercia?
+  en: Clustering has given the groups $\{2, 4\}$ and $\{9, 10, 14\}$. What is the inertia?
+casillas:
+- respuesta: 16
+pistas:
+- es: Primero, el centro de cada grupo.
+  en: First, the centre of each group.
+explicacion:
+  es: Los centros son $3$ y $11$. Los cuadrados de las distancias suman $2$ en el primero y $14$ en el
+    segundo ([[inercia|inercia]]).
+  en: The centres are $3$ and $11$. The squared distances add up to $2$ in the first and $14$ in the second
+    ([[inercia|inertia]]).

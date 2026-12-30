@@ -1,0 +1,57 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- silueta
+enunciado:
+  es: ¿Qué punto tiene la silueta **más baja**, si los grupos son $\{a, b, c\}$ y $\{d, e, f\}$?
+  en: Which point has the **lowest** silhouette, if the groups are $\{a, b, c\}$ and $\{d, e, f\}$?
+figura:
+  grafica:
+    descripcion:
+      es: Los puntos a (1; 2), b (2; 3), c (5; 4), d (8; 6), e (9; 7), f (9; 5).
+      en: The points a (1; 2), b (2; 3), c (5; 4), d (8; 6), e (9; 7), f (9; 5).
+    x:
+    - 0
+    - 11
+    y:
+    - 0
+    - 10
+    puntos:
+    - x: 1.0
+      y: 2.0
+      color: 1
+      etiqueta: a
+    - x: 2.0
+      y: 3.0
+      color: 1
+      etiqueta: b
+    - x: 5.0
+      y: 4.0
+      color: 1
+      etiqueta: c
+    - x: 8.0
+      y: 6.0
+      color: 1
+      etiqueta: d
+    - x: 9.0
+      y: 7.0
+      color: 1
+      etiqueta: e
+    - x: 9.0
+      y: 5.0
+      color: 1
+      etiqueta: f
+    ejes:
+    - x
+    - y
+respuestas:
+  es:
+  - c
+  en:
+  - c
+pistas:
+- es: Busca el que está lejos de los suyos y cerca de los otros.
+  en: Look for the one that is far from its own and close to the others.
+explicacion:
+  es: '$c$ está a medio camino: su silueta es $0{,}1$ ([[silueta|silueta]]).'
+  en: '$c$ is halfway: its silhouette is $0{,}1$ ([[silueta|silhouette]]).'

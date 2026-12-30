@@ -43,7 +43,7 @@ Versión condensada de cada tema, pensada para repasar.
 19. [Vecinos más cercanos y árboles de decisión](tema-19/)
 20. [Perceptrón y máquinas de vectores de soporte](tema-20/)
 21. [Redes neuronales y aprendizaje profundo](tema-21/)
-22. Agrupamiento
+22. [Agrupamiento](tema-22/)
 23. Aprendizaje por refuerzo
 
 ## La IA hoy

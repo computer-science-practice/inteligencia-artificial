@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- agrupamiento-por-densidad
+enunciado:
+  es: Un método por densidad junta números que estén a $2$ o menos y deja como ruido a los que no tienen
+    a nadie a esa distancia. Con $1$, $2$, $4$, $10$, $15$, $16$, ¿cuántos **grupos** salen?
+  en: A density-based method joins numbers that are $2$ or less apart and leaves as noise those with nobody
+    at that distance. With $1$, $2$, $4$, $10$, $15$, $16$, how many **groups** come out?
+casillas:
+- respuesta: 2
+pistas:
+- es: Del $1$ se llega al $4$ pasando por el $2$.
+  en: From $1$ you get to $4$ through $2$.
+explicacion:
+  es: $\{1, 2, 4\}$ y $\{15, 16\}$; el $10$ es ruido ([[agrupamiento-por-densidad|agrupamiento por densidad]]).
+  en: $\{1, 2, 4\}$ and $\{15, 16\}$; $10$ is noise ([[agrupamiento-por-densidad|density-based clustering]]).

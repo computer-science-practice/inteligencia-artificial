@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- c-medias-difuso
+- agrupamiento-por-densidad
+enunciado:
+  es: Con c-medias difuso y dos grupos, un ejemplo mal medido está a $1000$ de un centro y a $1001$ del
+    otro. ¿Qué pertenencias salen, y qué problema tienen?
+  en: With fuzzy c-means and two groups, a badly measured example is $1000$ from one centre and $1001$
+    from the other. What memberships come out, and what is the problem with them?
+opciones:
+- texto:
+    es: 'Casi $1$ y $1$: cuenta dos veces, una en cada grupo'
+    en: 'Almost $1$ and $1$: it counts twice, once in each group'
+  porque:
+    es: Tampoco sumarían $1$.
+    en: They would not add up to $1$ either.
+- texto:
+    es: '$1$ y $0$: va entero al más cercano, como en k-medias'
+    en: '$1$ and $0$: it goes entirely to the nearest, as in k-means'
+  porque:
+    es: Las distancias son casi iguales.
+    en: The distances are almost equal.
+- texto:
+    es: 'Casi $0{,}5$ y $0{,}5$: parece de los dos, y no es de ninguno'
+    en: 'Almost $0{,}5$ and $0{,}5$: it seems to belong to both, and belongs to neither'
+  correcta: true
+  porque:
+    es: Tienen que sumar $1$.
+    en: They have to add up to $1$.
+- texto:
+    es: 'Casi $0$ y $0$: se queda sin grupo, y no cuenta para nada'
+    en: 'Almost $0$ and $0$: it is left without a group, and counts for nothing'
+  porque:
+    es: No sumarían $1$.
+    en: They would not add up to $1$.
+pistas:
+- es: Solo importa el cociente entre las dos distancias.
+  en: Only the ratio between the two distances matters.
+explicacion:
+  es: Por densidad, ese ejemplo se quedaría fuera, como ruido ([[c-medias-difuso|c-medias difuso]]).
+  en: With a density-based method, that example would be left out, as noise ([[c-medias-difuso|fuzzy c-means]]).

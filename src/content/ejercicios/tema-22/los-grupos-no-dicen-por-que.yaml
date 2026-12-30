@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- agrupamiento
+enunciado:
+  es: Un banco agrupa a su clientela y ve que un grupo devuelve peor los préstamos. Propone negar préstamos
+    a quien caiga en ese grupo. ¿Cuál es el fallo?
+  en: A bank clusters its customers and sees that one group pays back loans worse. It proposes to deny
+    loans to anyone who falls in that group. What is the flaw?
+opciones:
+- texto:
+    es: Juzga a cada persona por parecerse a otras, sin mirar lo que ha hecho
+    en: It judges each person for being like others, without looking at what they have done
+  correcta: true
+  porque:
+    es: El grupo puede reflejar el barrio o la edad.
+    en: The group may reflect the neighbourhood or age.
+- texto:
+    es: Que tendría que haber usado el método del codo antes de decidir a quién se niega
+    en: It should have used the elbow method before deciding who is refused
+  porque:
+    es: El problema no es $k$.
+    en: The problem is not $k$.
+- texto:
+    es: Que los grupos de k-medias cambian en cada vuelta y no se pueden usar
+    en: The groups of k-means change in each pass and cannot be used
+  porque:
+    es: Al terminar ya no cambian.
+    en: At the end they no longer change.
+- texto:
+    es: 'Ninguno: si el grupo devuelve peor, todas las personas del grupo devolverán peor'
+    en: 'None: if the group pays back worse, everyone in the group will pay back worse'
+  porque:
+    es: Una media no describe a cada persona.
+    en: An average does not describe each person.
+pistas:
+- es: ¿Qué sabe el grupo de una persona concreta?
+  en: What does the group know about a particular person?
+explicacion:
+  es: Agrupar sirve para explorar, no para decidir sobre cada persona ([[agrupamiento|agrupamiento]]).
+  en: Clustering is for exploring, not for deciding about each person ([[agrupamiento|clustering]]).

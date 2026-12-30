@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- c-medias-difuso
+enunciado:
+  es: Con $m = 2$ y dos grupos, un ejemplo está a distancia $3$ del primer centro y $6$ del segundo. ¿Cuánto
+    pertenece a cada uno?
+  en: With $m = 2$ and two groups, an example is at distance $3$ from the first centre and $6$ from the
+    second. How much does it belong to each?
+casillas:
+- nombre:
+    es: primero
+    en: first
+  respuesta: 0.8
+- nombre:
+    es: segundo
+    en: second
+  respuesta: 0.2
+pistas:
+- es: Usa los inversos de las distancias al cuadrado, $\frac{1}{d^2}$, y divide cada uno por la suma.
+  en: Use the inverses of the squared distances, $\frac{1}{d^2}$, and divide each by the sum.
+explicacion:
+  es: 'Los inversos son $\frac{1}{9}$ y $\frac{1}{36}$: el primero es $4$ veces mayor, y la pertenencia
+    también ([[c-medias-difuso|c-medias difuso]]).'
+  en: 'The inverses are $\frac{1}{9}$ and $\frac{1}{36}$: the first is $4$ times larger, and so is the
+    membership ([[c-medias-difuso|fuzzy c-means]]).'

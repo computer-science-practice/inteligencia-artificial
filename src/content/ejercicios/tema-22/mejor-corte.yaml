@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- inercia
+enunciado:
+  es: Los números $1$, $2$, $6$ y $11$ se reparten en dos grupos de vecinos seguidos. ¿Qué reparto tiene
+    menos inercia?
+  en: The numbers $1$, $2$, $6$ and $11$ are split into two groups of consecutive neighbours. Which split
+    has the lowest inertia?
+opciones:
+- texto:
+    es: 'Tres y uno: $\{1, 2, 6\}$ y $\{11\}$'
+    en: 'Three and one: $\{1, 2, 6\}$ and $\{11\}$'
+  porque:
+    es: $4 + 1 + 9 + 0 = 14$.
+    en: $4 + 1 + 9 + 0 = 14$.
+- texto:
+    es: 'Dos y dos: $\{1, 2\}$ y $\{6, 11\}$'
+    en: 'Two and two: $\{1, 2\}$ and $\{6, 11\}$'
+  correcta: true
+  porque:
+    es: $0{,}5 + 12{,}5 = 13$.
+    en: $0{,}5 + 12{,}5 = 13$.
+- texto:
+    es: 'Uno y tres: $\{1\}$ y $\{2, 6, 11\}$'
+    en: 'One and three: $\{1\}$ and $\{2, 6, 11\}$'
+  porque:
+    es: Da $40{,}67$.
+    en: It gives $40{,}67$.
+- texto:
+    es: Dan todos lo mismo
+    en: They all give the same
+  porque:
+    es: Las cuentas son distintas.
+    en: The figures are different.
+pistas:
+- es: 'Calcula la inercia de cada uno: son solo tres.'
+  en: 'Work out the inertia of each: there are only three.'
+explicacion:
+  es: 'Está muy igualado: con pocos datos, un ejemplo cambia la solución ([[inercia|inercia]]).'
+  en: 'It is very close: with little data, one example changes the solution ([[inercia|inertia]]).'

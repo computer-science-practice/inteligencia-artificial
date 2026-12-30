@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- centroide
+- inercia
+enunciado:
+  es: El grupo $P$ tiene $6$ números con centro $2$, y $Q$, $3$ números con centro $11$. Si se unen, ¿cuál
+    es el centro nuevo?
+  en: Group $P$ has $6$ numbers with centre $2$, and $Q$, $3$ numbers with centre $11$. If they are joined,
+    what is the new centre?
+casillas:
+- respuesta: 5
+pistas:
+- es: 'No vale la media de los dos centros: los grupos no son iguales de grandes.'
+  en: 'The average of the two centres is no good: the groups are not the same size.'
+explicacion:
+  es: $\frac{6 · 2 + 3 · 11}{9} = \frac{45}{9} = 5$, más cerca del grupo grande ([[centroide|centroide]]).
+  en: $\frac{6 · 2 + 3 · 11}{9} = \frac{45}{9} = 5$, closer to the large group ([[centroide|centroid]]).

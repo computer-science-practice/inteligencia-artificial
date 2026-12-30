@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- k-medias
+enunciado:
+  es: Se agrupan los números $1$, $3$, $4$, $10$, $12$ con $k = 2$ y centros de partida $1$ y $3$. ¿Cuáles
+    son los centros al terminar?
+  en: The numbers $1$, $3$, $4$, $10$, $12$ are clustered with $k = 2$ and starting centres $1$ and $3$.
+    What are the centres at the end?
+casillas:
+- nombre:
+    es: el menor
+    en: the smaller
+  respuesta: 2.66666667
+- nombre:
+    es: el mayor
+    en: the larger
+  respuesta: 11
+pistas:
+- es: Reparte, calcula las medias y vuelve a repartir, hasta que nadie cambie.
+  en: Share out, work out the means and share out again, until nobody changes.
+explicacion:
+  es: Los grupos van siendo $\{1\}$ y $\{3, 4, 10, 12\}$; $\{1, 3, 4\}$ y $\{10, 12\}$; $\{1, 3, 4\}$
+    y $\{10, 12\}$, y en la última vuelta nadie cambia ([[k-medias|k-medias]]).
+  en: The groups are, in turn, $\{1\}$ and $\{3, 4, 10, 12\}$; $\{1, 3, 4\}$ and $\{10, 12\}$; $\{1, 3,
+    4\}$ and $\{10, 12\}$, and in the last pass nobody changes ([[k-medias|k-means]]).

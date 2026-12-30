@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- k-medias
+- vecinos-mas-cercanos
+enunciado:
+  es: Una biblioteca tiene $5000$ libros con su género ya puesto y quiere poner género a los nuevos. Alguien
+    propone k-medias con un grupo por género. ¿Qué conviene?
+  en: A library has $5000$ books with their genre already set and wants to give a genre to the new ones.
+    Somebody suggests k-means with one group per genre. What is best?
+opciones:
+- texto:
+    es: Los vecinos más cercanos, que usan los géneros ya puestos
+    en: The nearest neighbours, which use the genres already set
+  correcta: true
+  porque:
+    es: 'Hay etiquetas: es clasificación.'
+    en: 'There are labels: it is classification.'
+- texto:
+    es: 'Ninguno: el género no se puede aprender de ejemplos'
+    en: 'Neither: genre cannot be learnt from examples'
+  porque:
+    es: Sí, si los atributos ayudan.
+    en: It can, if the attributes help.
+- texto:
+    es: k-medias, que encontrará exactamente esos mismos géneros
+    en: k-means, which will find exactly those same genres
+  porque:
+    es: Podría agrupar por grosor o por año.
+    en: It might group by thickness or by year.
+- texto:
+    es: k-medias, porque hay demasiados libros para los vecinos
+    en: k-means, because there are too many books for the neighbours
+  porque:
+    es: $5000$ no son demasiados.
+    en: $5000$ is not too many.
+pistas:
+- es: ¿Hay respuesta buena en los datos?
+  en: Is there a right answer in the data?
+explicacion:
+  es: Tirar las etiquetas es perder información ([[vecinos-mas-cercanos|vecinos más cercanos]]).
+  en: Throwing away the labels is losing information ([[vecinos-mas-cercanos|nearest neighbours]]).

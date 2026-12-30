@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- agrupamiento-por-densidad
+enunciado:
+  es: Un agrupamiento por densidad considera "cerca" a menos de $1$, y ha dejado **todos** los ejemplos
+    como ruido. ¿Qué se prueba?
+  en: Density-based clustering takes "nearby" as less than $1$, and has left **all** the examples as noise.
+    What should be tried?
+opciones:
+- texto:
+    es: Pedir más vecinos para formar un grupo
+    en: Requiring more neighbours to form a group
+  porque:
+    es: Sería todavía más difícil.
+    en: It would be even harder.
+- texto:
+    es: Reducir la distancia que cuenta como cerca
+    en: Reducing the distance that counts as nearby
+  porque:
+    es: Habría aún menos vecinos.
+    en: There would be even fewer neighbours.
+- texto:
+    es: Aumentar la distancia que cuenta como cerca
+    en: Increasing the distance that counts as nearby
+  correcta: true
+  porque:
+    es: Nadie tenía vecinos suficientes.
+    en: Nobody had enough neighbours.
+- texto:
+    es: Aumentar el número de grupos, $k$
+    en: Increasing the number of groups, $k$
+  porque:
+    es: Este método no usa $k$.
+    en: This method does not use $k$.
+pistas:
+- es: ¿Cuándo es ruido un ejemplo?
+  en: When is an example noise?
+explicacion:
+  es: Si la distancia fuera enorme, saldría un único grupo con todos ([[agrupamiento-por-densidad|agrupamiento
+    por densidad]]).
+  en: If the distance were huge, a single group with everyone would come out ([[agrupamiento-por-densidad|density-based
+    clustering]]).

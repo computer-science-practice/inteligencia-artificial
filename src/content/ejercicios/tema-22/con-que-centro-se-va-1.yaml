@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- k-medias
+enunciado:
+  es: Los centros son $C_1 = (1; 1)$, $C_2 = (6; 2)$ y $C_3 = (4; 9)$. ¿A qué grupo va $(4; 3)$? Escribe
+    su número.
+  en: The centres are $C_1 = (1; 1)$, $C_2 = (6; 2)$ and $C_3 = (4; 9)$. Which group does $(4; 3)$ go
+    to? Write its number.
+casillas:
+- respuesta: 2
+explicacion:
+  es: 'Las distancias al cuadrado son $13$, $5$, $36$: gana la menor ([[k-medias|k-medias]]).'
+  en: 'The squared distances are $13$, $5$, $36$: the smallest wins ([[k-medias|k-means]]).'

@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- k-medias
+enunciado:
+  es: Los centros son $C_1 = (5; 5)$, $C_2 = (0; 3)$ y $C_3 = (3; 9)$. ¿A qué grupo va $(2; 7)$? Escribe
+    su número.
+  en: The centres are $C_1 = (5; 5)$, $C_2 = (0; 3)$ and $C_3 = (3; 9)$. Which group does $(2; 7)$ go
+    to? Write its number.
+casillas:
+- respuesta: 3
+explicacion:
+  es: 'Las distancias al cuadrado son $13$, $20$, $5$: gana la menor ([[k-medias|k-medias]]).'
+  en: 'The squared distances are $13$, $20$, $5$: the smallest wins ([[k-medias|k-means]]).'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- agrupamiento-jerarquico
+enunciado:
+  es: Con los números $2$, $4$, $9$, $10$ y $17$ y enlace **simple**, ¿qué se une en el **tercer** paso?
+  en: With the numbers $2$, $4$, $9$, $10$ and $17$ and **single** linkage, what is merged in the **third**
+    step?
+opciones:
+- texto:
+    es: El $17$ con $\{9, 10\}$
+    en: $17$ with $\{9, 10\}$
+  porque:
+    es: De $10$ a $17$ hay $7$.
+    en: From $10$ to $17$ there are $7$.
+- texto:
+    es: Las parejas $\{2, 4\}$ y $\{9, 10\}$
+    en: The pairs $\{2, 4\}$ and $\{9, 10\}$
+  correcta: true
+  porque:
+    es: De $4$ a $9$ hay $5$.
+    en: From $4$ to $9$ there are $5$.
+- texto:
+    es: El $2$ con el $4$
+    en: $2$ with $4$
+  porque:
+    es: Es el segundo paso.
+    en: That is the second step.
+- texto:
+    es: El $9$ con el $10$
+    en: $9$ with $10$
+  porque:
+    es: Es el primero.
+    en: That is the first.
+pistas:
+- es: Escribe los grupos que quedan después de cada unión.
+  en: Write the groups left after each merge.
+explicacion:
+  es: 'El orden es: distancia $1$, $2$, $5$ y $7$ ([[agrupamiento-jerarquico|agrupamiento jerárquico]]).'
+  en: 'The order is: distance $1$, $2$, $5$ and $7$ ([[agrupamiento-jerarquico|hierarchical clustering]]).'

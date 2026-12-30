@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- centroide
+enunciado:
+  es: 'Un grupo tiene solo dos ejemplos: $(1, 6)$ y $(5, 10)$. ¿Qué punto es su centroide?'
+  en: 'A group has only two examples: $(1, 6)$ and $(5, 10)$. Which point is its centroid?'
+opciones:
+- texto:
+    es: El punto $(3{,}5; 7{,}5)$
+    en: The point $(3{,}5; 7{,}5)$
+  porque:
+    es: Mezcla las dos columnas.
+    en: It mixes the two columns.
+- texto:
+    es: El punto $(3, 8)$
+    en: The point $(3, 8)$
+  correcta: true
+  porque:
+    es: Justo en medio.
+    en: Exactly in the middle.
+- texto:
+    es: El punto $(6, 16)$
+    en: The point $(6, 16)$
+  porque:
+    es: Es la suma, sin dividir.
+    en: That is the sum, without dividing.
+- texto:
+    es: El punto $(4, 4)$
+    en: The point $(4, 4)$
+  porque:
+    es: Es la diferencia.
+    en: That is the difference.
+explicacion:
+  es: $\frac{1 + 5}{2} = 3$ y $\frac{6 + 10}{2} = 8$ ([[centroide|centroide]]).
+  en: $\frac{1 + 5}{2} = 3$ and $\frac{6 + 10}{2} = 8$ ([[centroide|centroid]]).

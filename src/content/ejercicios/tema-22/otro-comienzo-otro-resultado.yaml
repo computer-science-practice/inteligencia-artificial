@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- k-medias
+- inercia
+enunciado:
+  es: Se lanza k-medias tres veces con los mismos datos y el mismo $k$, y salen inercias de $52$, $31$
+    y $52$. ¿Qué se hace?
+  en: k-means is run three times with the same data and the same $k$, and gives inertias of $52$, $31$
+    and $52$. What is done?
+opciones:
+- texto:
+    es: Hacer la media de los tres repartos
+    en: Average the three groupings
+  porque:
+    es: No se puede hacer la media de grupos.
+    en: Groups cannot be averaged.
+- texto:
+    es: Quedarse con el reparto de $31$
+    en: Keep the grouping with $31$
+  correcta: true
+  porque:
+    es: Los otros son mínimos locales peores.
+    en: The others are worse local minima.
+- texto:
+    es: Quedarse con el de $52$, que sale más
+    en: Keep the one with $52$, which comes up more
+  porque:
+    es: No se vota.
+    en: There is no vote.
+- texto:
+    es: 'Desconfiar: siempre debería salir igual'
+    en: 'Be suspicious: it should always be the same'
+  porque:
+    es: Depende del comienzo.
+    en: It depends on the start.
+pistas:
+- es: ¿Qué mide la inercia?
+  en: What does inertia measure?
+explicacion:
+  es: Repetir es barato y evita malos comienzos ([[inercia|inercia]]).
+  en: Repeating is cheap and avoids bad starts ([[inercia|inertia]]).

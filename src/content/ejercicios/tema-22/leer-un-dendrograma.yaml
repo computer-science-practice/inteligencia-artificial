@@ -1,0 +1,43 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- agrupamiento-jerarquico
+enunciado:
+  es: En las uniones está escrita la distancia. Si solo se aceptan uniones de hasta $5$, ¿cuántos grupos
+    quedan?
+  en: The distance is written on the merges. If only merges of up to $5$ are accepted, how many groups
+    are left?
+figura:
+  diagrama:
+    tipo: arbol
+    forma: caja
+    raiz:
+      n: '8'
+      h:
+      - n: '3'
+        h:
+        - n: '1'
+          marca: true
+        - n: '4'
+          marca: true
+      - n: '7'
+        h:
+        - n: '20'
+          marca: true
+        - n: '1'
+          h:
+          - n: '12'
+            marca: true
+          - n: '13'
+            marca: true
+    descripcion: 'Dendrograma: 12 y 13 se unen a distancia 1; 1 y 4, a 3; el 20 se une a 12 y 13 a distancia
+      7, y todo, a 8|Dendrogram: 12 and 13 merge at distance 1; 1 and 4, at 3; 20 joins 12 and 13 at distance
+      7, and everything, at 8'
+casillas:
+- respuesta: 3
+pistas:
+- es: Quita del dibujo las uniones de más de $5$ y cuenta los trozos.
+  en: Remove from the drawing the merges above $5$ and count the pieces.
+explicacion:
+  es: Quedan $\{1, 4\}$, $\{12, 13\}$ y $\{20\}$ ([[agrupamiento-jerarquico|agrupamiento jerárquico]]).
+  en: $\{1, 4\}$, $\{12, 13\}$ and $\{20\}$ are left ([[agrupamiento-jerarquico|hierarchical clustering]]).

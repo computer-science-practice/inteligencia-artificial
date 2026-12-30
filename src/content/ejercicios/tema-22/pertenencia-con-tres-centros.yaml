@@ -1,0 +1,30 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- c-medias-difuso
+enunciado:
+  es: Con $m = 2$, un ejemplo está a distancias $1$, $2$ y $2$ de tres centros. ¿Cuánto pertenece a cada
+    grupo? Usa tres decimales.
+  en: With $m = 2$, an example is at distances $1$, $2$ and $2$ from three centres. How much does it belong
+    to each group? Use three decimals.
+casillas:
+- nombre:
+    es: primero
+    en: first
+  respuesta: 0.66666667
+- nombre:
+    es: segundo
+    en: second
+  respuesta: 0.16666667
+- nombre:
+    es: tercero
+    en: third
+  respuesta: 0.16666667
+pistas:
+- es: Los inversos de los cuadrados son $1$, $0{,}25$ y $0{,}25$.
+  en: The inverses of the squares are $1$, $0{,}25$ and $0{,}25$.
+explicacion:
+  es: 'Suman $1{,}5$: $\frac{1}{1{,}5}$, $\frac{0{,}25}{1{,}5}$ y $\frac{0{,}25}{1{,}5}$ ([[c-medias-difuso|c-medias
+    difuso]]).'
+  en: 'They add up to $1{,}5$: $\frac{1}{1{,}5}$, $\frac{0{,}25}{1{,}5}$ and $\frac{0{,}25}{1{,}5}$ ([[c-medias-difuso|fuzzy
+    c-means]]).'

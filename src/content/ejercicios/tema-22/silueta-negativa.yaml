@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- silueta
+enunciado:
+  es: Un ejemplo tiene $a = 5$ y $b = 4$. ¿Cuánto vale su silueta?
+  en: An example has $a = 5$ and $b = 4$. What is its silhouette?
+casillas:
+- respuesta: -0.2
+pistas:
+- es: Se divide por el mayor de los dos.
+  en: Divide by the larger of the two.
+explicacion:
+  es: '$\frac{4 - 5}{5} = -0{,}2$: está más cerca del otro grupo que del suyo ([[silueta|silueta]]).'
+  en: '$\frac{4 - 5}{5} = -0{,}2$: it is closer to the other group than to its own ([[silueta|silhouette]]).'

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- silueta
+enunciado:
+  es: Los grupos son $\{0, 2\}$ y $\{8, 10\}$. ¿Cuánto vale la silueta **media** de los cuatro? Usa dos
+    decimales.
+  en: The groups are $\{0, 2\}$ and $\{8, 10\}$. What is the **average** silhouette of the four? Use two
+    decimals.
+casillas:
+- respuesta: 0.75
+pistas:
+- es: Por simetría, basta calcular la del $0$ y la del $2$.
+  en: By symmetry, it is enough to work out those of $0$ and $2$.
+explicacion:
+  es: Para el $0$, $\frac{9 - 2}{9} ≈ 0{,}778$; para el $2$, $\frac{7 - 2}{7} ≈ 0{,}714$. La media es
+    $0{,}746 ≈ 0{,}75$ ([[silueta|silueta]]).
+  en: For $0$, $\frac{9 - 2}{9} ≈ 0{,}778$; for $2$, $\frac{7 - 2}{7} ≈ 0{,}714$. The average is $0{,}746
+    ≈ 0{,}75$ ([[silueta|silhouette]]).

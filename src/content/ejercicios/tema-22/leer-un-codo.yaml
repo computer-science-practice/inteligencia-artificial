@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- metodo-del-codo
+enunciado:
+  es: Las inercias con $k = 1, 2, 3, 4, 5$ son $300$, $180$, $40$, $35$ y $31$. ¿Qué $k$ sugiere el codo?
+  en: The inertias with $k = 1, 2, 3, 4, 5$ are $300$, $180$, $40$, $35$ and $31$. Which $k$ does the
+    elbow suggest?
+casillas:
+- respuesta: 3
+explicacion:
+  es: Hasta $3$ baja mucho, y después casi nada ([[metodo-del-codo|método del codo]]).
+  en: Up to $3$ it drops a lot, and then hardly at all ([[metodo-del-codo|elbow method]]).

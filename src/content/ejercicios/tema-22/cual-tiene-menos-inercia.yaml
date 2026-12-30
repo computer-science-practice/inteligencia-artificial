@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inercia
+enunciado:
+  es: Con los mismos datos y el mismo $k$, un reparto tiene inercia $40$ y otro, $25$. ¿Cuál es mejor?
+  en: With the same data and the same $k$, one grouping has inertia $40$ and another, $25$. Which is better?
+opciones:
+- texto:
+    es: No se pueden comparar dos inercias
+    en: Two inertias cannot be compared
+  porque:
+    es: Con los mismos datos y $k$, sí.
+    en: With the same data and $k$, they can.
+- texto:
+    es: 'Los dos igual: tienen el mismo número de grupos'
+    en: 'Both the same: they have the same number of groups'
+  porque:
+    es: Se han repartido de otra manera.
+    en: They were shared out differently.
+- texto:
+    es: 'El de $40$: sus grupos están más separados'
+    en: 'The one with $40$: its groups are farther apart'
+  porque:
+    es: La inercia no mide eso.
+    en: Inertia does not measure that.
+- texto:
+    es: 'El de $25$: sus grupos están más apretados'
+    en: 'The one with $25$: its groups are tighter'
+  correcta: true
+  porque:
+    es: Menos distancia a los centros.
+    en: Less distance to the centres.
+explicacion:
+  es: Así se elige entre varios comienzos ([[inercia|inercia]]).
+  en: That is how you choose between several starts ([[inercia|inertia]]).

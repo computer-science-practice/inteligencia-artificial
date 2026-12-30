@@ -1,0 +1,13 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- inercia
+enunciado:
+  es: Un ejemplo está en $(3, 1)$ y el centro de su grupo, en $(5, 4)$. ¿Cuánto aporta a la inercia?
+  en: An example is at $(3, 1)$ and the centre of its group, at $(5, 4)$. How much does it add to the
+    inertia?
+casillas:
+- respuesta: 13
+explicacion:
+  es: '$2^2 + 3^2 = 13$: la distancia al cuadrado, sin raíz ([[inercia|inercia]]).'
+  en: '$2^2 + 3^2 = 13$: the squared distance, without the root ([[inercia|inertia]]).'

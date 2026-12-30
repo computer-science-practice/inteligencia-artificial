@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- agrupamiento-jerarquico
+enunciado:
+  es: Con enlace **completo**, ¿a qué distancia están los grupos $\{1, 4\}$ y $\{6, 13\}$?
+  en: With **complete** linkage, how far apart are the groups $\{1, 4\}$ and $\{6, 13\}$?
+casillas:
+- respuesta: 12
+explicacion:
+  es: Los más lejanos son $1$ y $13$ ([[agrupamiento-jerarquico|agrupamiento jerárquico]]).
+  en: The farthest are $1$ and $13$ ([[agrupamiento-jerarquico|hierarchical clustering]]).

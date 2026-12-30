@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- silueta
+enunciado:
+  es: Un ejemplo tiene $a = 2$ (media a los de su grupo) y $b = 8$ (media a los del otro). ¿Cuánto vale
+    su silueta?
+  en: An example has $a = 2$ (average to those in its group) and $b = 8$ (average to those in the other).
+    What is its silhouette?
+casillas:
+- respuesta: 0.75
+explicacion:
+  es: $\frac{8 - 2}{8} = 0{,}75$ ([[silueta|silueta]]).
+  en: $\frac{8 - 2}{8} = 0{,}75$ ([[silueta|silhouette]]).

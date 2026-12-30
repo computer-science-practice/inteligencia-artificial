@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- agrupamiento-jerarquico
+enunciado:
+  es: Con enlace **medio**, ¿a qué distancia están $\{1, 3\}$ y $\{8, 12\}$?
+  en: With **average** linkage, how far apart are $\{1, 3\}$ and $\{8, 12\}$?
+casillas:
+- respuesta: 8
+pistas:
+- es: Hay cuatro parejas.
+  en: There are four pairs.
+explicacion:
+  es: $\frac{7 + 11 + 5 + 9}{4} = 8$ ([[agrupamiento-jerarquico|agrupamiento jerárquico]]).
+  en: $\frac{7 + 11 + 5 + 9}{4} = 8$ ([[agrupamiento-jerarquico|hierarchical clustering]]).

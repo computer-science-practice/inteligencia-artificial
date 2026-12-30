@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- k-medias
+enunciado:
+  es: En una vuelta de k-medias, un centro se queda sin ningún ejemplo. ¿Qué se suele hacer?
+  en: In a pass of k-means, a centre is left without any example. What is usually done?
+opciones:
+- texto:
+    es: Dividir por $0$ para sacar la media
+    en: Dividing by $0$ to get the mean
+  porque:
+    es: El programa fallaría.
+    en: The program would fail.
+- texto:
+    es: Llevarlo a un ejemplo que esté lejos de su centro
+    en: Moving it to an example that is far from its centre
+  correcta: true
+  porque:
+    es: Así vuelve a tener un grupo.
+    en: That way it has a group again.
+- texto:
+    es: Dar por bueno el resultado y parar en ese momento
+    en: Accepting the result and stopping at that moment
+  porque:
+    es: Quedarían menos de $k$ grupos.
+    en: There would be fewer than $k$ groups.
+- texto:
+    es: Dejarlo quieto en $(0, 0)$ hasta el final
+    en: Leaving it still at $(0, 0)$ until the end
+  porque:
+    es: No representaría nada.
+    en: It would represent nothing.
+pistas:
+- es: Sin ejemplos no hay media.
+  en: Without examples there is no mean.
+explicacion:
+  es: Pasa con comienzos malos o con $k$ demasiado grande ([[k-medias|k-medias]]).
+  en: It happens with bad starts or with $k$ too large ([[k-medias|k-means]]).

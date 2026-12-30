@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- centroide
+enunciado:
+  es: ¿Cuál es el centroide de $(1; 2)$, $(3; 4)$, $(5; 9)$?
+  en: What is the centroid of $(1; 2)$, $(3; 4)$, $(5; 9)$?
+casillas:
+- nombre:
+    es: x
+    en: x
+  respuesta: 3
+- nombre:
+    es: y
+    en: y
+  respuesta: 5
+explicacion:
+  es: 'La media de cada columna: $9 / 3$ y $15 / 3$ ([[centroide|centroide]]).'
+  en: 'The mean of each column: $9 / 3$ and $15 / 3$ ([[centroide|centroid]]).'

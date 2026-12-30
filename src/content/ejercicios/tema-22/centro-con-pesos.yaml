@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- c-medias-difuso
+- centroide
+enunciado:
+  es: En c-medias difuso con $m = 2$, los números $1$, $4$ y $10$ pertenecen a un grupo $1$, $0{,}5$ y
+    $0$. ¿Dónde está su centro?
+  en: In fuzzy c-means with $m = 2$, the numbers $1$, $4$ and $10$ belong to a group $1$, $0{,}5$ and
+    $0$. Where is its centre?
+casillas:
+- respuesta: 1.6
+pistas:
+- es: Cada número pesa el **cuadrado** de su pertenencia.
+  en: Each number weighs the **square** of its membership.
+explicacion:
+  es: $\frac{1 · 1 + 0{,}25 · 4 + 0 · 10}{1 + 0{,}25 + 0} = \frac{2}{1{,}25} = 1{,}6$ ([[c-medias-difuso|c-medias
+    difuso]]).
+  en: $\frac{1 · 1 + 0{,}25 · 4 + 0 · 10}{1 + 0{,}25 + 0} = \frac{2}{1{,}25} = 1{,}6$ ([[c-medias-difuso|fuzzy
+    c-means]]).

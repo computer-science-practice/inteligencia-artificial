@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- c-medias-difuso
+enunciado:
+  es: En c-medias difuso, un ejemplo pertenece $0{,}6$ al grupo 1 y $0{,}25$ al 2. Solo hay tres grupos.
+    ¿Cuánto pertenece al 3?
+  en: In fuzzy c-means, an example belongs $0{,}6$ to group 1 and $0{,}25$ to group 2. There are only
+    three groups. How much does it belong to group 3?
+casillas:
+- respuesta: 0.15
+explicacion:
+  es: Las pertenencias de un ejemplo suman $1$ ([[c-medias-difuso|c-medias difuso]]).
+  en: An example's memberships add up to $1$ ([[c-medias-difuso|fuzzy c-means]]).

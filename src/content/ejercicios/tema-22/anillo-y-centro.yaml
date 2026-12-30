@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- agrupamiento-por-densidad
+- k-medias
+enunciado:
+  es: Los datos forman un disco y, a su alrededor, un anillo separado. ¿Qué método encuentra las dos figuras?
+  en: The data forms a disc and, around it, a separate ring. Which method finds the two shapes?
+opciones:
+- texto:
+    es: El agrupamiento por densidad
+    en: Density-based clustering
+  correcta: true
+  porque:
+    es: Sigue los puntos apretados, sea cual sea la forma.
+    en: It follows the packed points, whatever the shape.
+- texto:
+    es: k-medias con más vueltas
+    en: k-means with more passes
+  porque:
+    es: El problema no son las vueltas.
+    en: The passes are not the problem.
+- texto:
+    es: k-medias con $k = 2$
+    en: k-means with $k = 2$
+  porque:
+    es: Parte las dos figuras por la mitad.
+    en: It cuts both shapes in half.
+- texto:
+    es: c-medias difuso con $m = 2$
+    en: Fuzzy c-means with $m = 2$
+  porque:
+    es: También usa centros.
+    en: It uses centres too.
+pistas:
+- es: ¿Dónde estaría el centro del anillo?
+  en: Where would the centre of the ring be?
+explicacion:
+  es: Los dos centros caerían en el mismo sitio ([[agrupamiento-por-densidad|agrupamiento por densidad]]).
+  en: Both centres would fall in the same place ([[agrupamiento-por-densidad|density-based clustering]]).

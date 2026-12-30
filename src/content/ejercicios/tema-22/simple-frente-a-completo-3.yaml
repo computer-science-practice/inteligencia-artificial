@@ -1,0 +1,39 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- agrupamiento-jerarquico
+enunciado:
+  es: Con los números $0$, $4$, $5$, $12$, $22$, ¿a qué distancia se hace cada una de las cuatro uniones,
+    en orden?
+  en: With the numbers $0$, $4$, $5$, $12$, $22$, at what distance is each of the four merges made, in
+    order?
+columnas:
+- es: unión
+  en: merge
+- es: enlace simple
+  en: single linkage
+- es: enlace completo
+  en: complete linkage
+filas:
+- - '1'
+  - ?1
+  - ?1
+- - '2'
+  - ?4
+  - ?5
+- - '3'
+  - ?7
+  - ?10
+- - '4'
+  - ?10
+  - ?22
+casillas: num
+pistas:
+- es: En el simple cuenta la pareja más cercana de los dos grupos; en el completo, la más lejana.
+  en: In single linkage the nearest pair of the two groups counts; in complete linkage, the farthest.
+explicacion:
+  es: La primera es igual, porque cada grupo tiene un solo número. La última del completo es siempre la
+    distancia entre los dos extremos, $22 - 0 = 22$ ([[agrupamiento-jerarquico|agrupamiento jerárquico]]).
+  en: The first is the same, because each group has a single number. The last one in complete linkage
+    is always the distance between the two ends, $22 - 0 = 22$ ([[agrupamiento-jerarquico|hierarchical
+    clustering]]).

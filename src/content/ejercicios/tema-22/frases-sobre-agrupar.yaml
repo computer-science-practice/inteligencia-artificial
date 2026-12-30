@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- agrupamiento
+- metodo-del-codo
+- k-medias
+enunciado:
+  es: ¿Qué frases son verdad?
+  en: Which statements are true?
+opciones:
+- texto:
+    es: F Agrupar es clasificar con menos ejemplos
+    en: Clustering is classifying with fewer examples
+  correcta: true
+  porque:
+    es: Es trabajar sin etiquetas.
+    en: It is working without labels.
+- texto:
+    es: F Con más grupos, la inercia óptima sube
+    en: With more groups, the optimal inertia goes up
+  correcta: true
+  porque:
+    es: Baja o se queda igual.
+    en: It goes down or stays the same.
+- texto:
+    es: V k-medias da $k$ grupos aunque los datos no tengan ninguno claro
+    en: k-means gives $k$ groups even if the data has no clear ones
+  correcta: true
+  porque:
+    es: Reparte siempre.
+    en: It always shares out.
+- texto:
+    es: V El codo no siempre se ve claro
+    en: The elbow is not always clear
+  correcta: true
+  porque:
+    es: Entonces se mira también la silueta.
+    en: Then the silhouette is looked at too.
+pistas:
+- es: Piensa en qué se le da a cada método y qué devuelve.
+  en: Think about what each method is given and what it returns.
+explicacion:
+  es: Los grupos hay que mirarlos, no solo calcularlos ([[agrupamiento|agrupamiento]]).
+  en: Groups have to be looked at, not just computed ([[agrupamiento|clustering]]).

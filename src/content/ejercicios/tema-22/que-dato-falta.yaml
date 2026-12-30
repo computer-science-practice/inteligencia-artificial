@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- agrupamiento
+enunciado:
+  es: ¿Qué **no** hay en los datos de un problema de agrupamiento?
+  en: What is **missing** from the data of a clustering problem?
+opciones:
+- texto:
+    es: Los ejemplos que se quieren agrupar
+    en: The examples to be grouped
+  porque:
+    es: Son justo lo que hay.
+    en: They are exactly what there is.
+- texto:
+    es: Las columnas con los atributos
+    en: The columns with the attributes
+  porque:
+    es: Sin ellas no hay parecido que medir.
+    en: Without them there is no similarity to measure.
+- texto:
+    es: La respuesta buena de cada ejemplo
+    en: The right answer for each example
+  correcta: true
+  porque:
+    es: Es aprendizaje no supervisado.
+    en: It is unsupervised learning.
+- texto:
+    es: Los números para medir distancias
+    en: The numbers for measuring distances
+  porque:
+    es: Salen de los atributos.
+    en: They come from the attributes.
+explicacion:
+  es: Los grupos los propone el método ([[agrupamiento|agrupamiento]]).
+  en: The method proposes the groups ([[agrupamiento|clustering]]).

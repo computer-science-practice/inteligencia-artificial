@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- inercia
+enunciado:
+  es: ¿Con cuántos grupos es **seguro** que $12$ ejemplos distintos pueden tener inercia $0$?
+  en: With how many groups is it **certain** that $12$ different examples can have inertia $0$?
+casillas:
+- respuesta: 12
+explicacion:
+  es: 'Uno por ejemplo: cada uno es su propio centro. Por eso la inercia sola no sirve para elegir $k$
+    ([[inercia|inercia]]).'
+  en: 'One per example: each is its own centre. That is why inertia alone is no good for choosing $k$
+    ([[inercia|inertia]]).'

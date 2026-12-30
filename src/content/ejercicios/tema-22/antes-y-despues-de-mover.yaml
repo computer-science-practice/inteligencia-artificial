@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- k-medias
+- inercia
+enunciado:
+  es: El grupo es $\{2, 4, 9\}$ y su centro estaba en $3$. ¿Cuánto aporta a la inercia con el centro en
+    $3$? ¿Y al moverlo a la media?
+  en: The group is $\{2, 4, 9\}$ and its centre was at $3$. How much does it add to the inertia with the
+    centre at $3$? And after moving it to the mean?
+casillas:
+- nombre:
+    es: antes
+    en: before
+  respuesta: 38
+- nombre:
+    es: después
+    en: after
+  respuesta: 26
+pistas:
+- es: La media es $5$.
+  en: The mean is $5$.
+explicacion:
+  es: '$1 + 1 + 36 = 38$ y $9 + 1 + 16 = 26$: mover el centro a la media nunca la sube ([[inercia|inercia]]).'
+  en: '$1 + 1 + 36 = 38$ and $9 + 1 + 16 = 26$: moving the centre to the mean never raises it ([[inercia|inertia]]).'

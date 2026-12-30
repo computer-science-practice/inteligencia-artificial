@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- k-medias
+enunciado:
+  es: ¿Cuándo termina k-medias?
+  en: When does k-means finish?
+opciones:
+- texto:
+    es: Cuando ningún ejemplo cambia de grupo
+    en: When no example changes group
+  correcta: true
+  porque:
+    es: Los centros ya no se moverían.
+    en: The centres would no longer move.
+- texto:
+    es: Cuando la inercia llega a $0$
+    en: When the inertia reaches $0$
+  porque:
+    es: Casi nunca llega.
+    en: It almost never does.
+- texto:
+    es: Cuando ha dado $k$ vueltas
+    en: When it has made $k$ passes
+  porque:
+    es: $k$ es el número de grupos.
+    en: $k$ is the number of groups.
+- texto:
+    es: Cuando todos los grupos son iguales de grandes
+    en: When all the groups are the same size
+  porque:
+    es: No tiene por qué pasar.
+    en: It does not have to happen.
+explicacion:
+  es: También se le puede poner un límite de vueltas ([[k-medias|k-medias]]).
+  en: A limit on the passes can also be set ([[k-medias|k-means]]).

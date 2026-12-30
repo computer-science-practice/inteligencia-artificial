@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- c-medias-difuso
+enunciado:
+  es: Los números $0$ y $3$ tienen, en el grupo 1, pertenencias $0{,}9$ y $0{,}3$. Con $m = 2$, ¿dónde
+    queda el centro del grupo 1?
+  en: The numbers $0$ and $3$ have, in group 1, memberships $0{,}9$ and $0{,}3$. With $m = 2$, where does
+    the centre of group 1 end up?
+casillas:
+- respuesta: 0.3
+pistas:
+- es: Los pesos son $0{,}81$ y $0{,}09$.
+  en: The weights are $0{,}81$ and $0{,}09$.
+explicacion:
+  es: $\frac{0{,}81 · 0 + 0{,}09 · 3}{0{,}81 + 0{,}09} = \frac{0{,}27}{0{,}9} = 0{,}3$. Sin elevar al
+    cuadrado saldría $0{,}75$ ([[c-medias-difuso|c-medias difuso]]).
+  en: $\frac{0{,}81 · 0 + 0{,}09 · 3}{0{,}81 + 0{,}09} = \frac{0{,}27}{0{,}9} = 0{,}3$. Without squaring
+    it would be $0{,}75$ ([[c-medias-difuso|fuzzy c-means]]).

@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- k-medias
+- inercia
+enunciado:
+  es: Los números son $0$, $2$, $10$, $12$, $20$ y $22$, con $k = 3$. Empezando en $0$, $2$ y $10$, k-medias
+    acaba en $\{0\}$, $\{2\}$ y $\{10, 12, 20, 22\}$. ¿Qué inercia tiene? ¿Y el reparto en tres parejas?
+  en: The numbers are $0$, $2$, $10$, $12$, $20$ and $22$, with $k = 3$. Starting at $0$, $2$ and $10$,
+    k-means ends at $\{0\}$, $\{2\}$ and $\{10, 12, 20, 22\}$. What is its inertia? And that of the grouping
+    in three pairs?
+casillas:
+- nombre:
+    es: ese
+    en: that one
+  respuesta: 104
+- nombre:
+    es: en parejas
+    en: in pairs
+  respuesta: 6
+pistas:
+- es: El centro del grupo de cuatro es $16$.
+  en: The centre of the group of four is $16$.
+explicacion:
+  es: '$36 + 16 + 16 + 36 = 104$ frente a $3 · 2 = 6$: es un mínimo local muy malo ([[inercia|inercia]]).'
+  en: '$36 + 16 + 16 + 36 = 104$ against $3 · 2 = 6$: it is a very bad local minimum ([[inercia|inertia]]).'

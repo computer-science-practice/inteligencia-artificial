@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- agrupamiento-jerarquico
+enunciado:
+  es: El agrupamiento jerárquico que va uniendo grupos, ¿con cuántos **empieza** si hay $30$ ejemplos?
+  en: 'Hierarchical clustering that merges groups: how many does it **start** with if there are $30$ examples?'
+casillas:
+- respuesta: 30
+explicacion:
+  es: Uno por ejemplo ([[agrupamiento-jerarquico|agrupamiento jerárquico]]).
+  en: One per example ([[agrupamiento-jerarquico|hierarchical clustering]]).

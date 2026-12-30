@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- metodo-del-codo
+- silueta
+enunciado:
+  es: Una empresa de reparto agrupa sus $900$ clientes por su posición. La silueta es mejor con $k = 4$,
+    pero solo tiene $3$ furgonetas, una por grupo. ¿Qué $k$ usa?
+  en: A delivery company clusters its $900$ customers by location. The silhouette is best with $k = 4$,
+    but it only has $3$ vans, one per group. Which $k$ does it use?
+casillas:
+- respuesta: 3
+pistas:
+- es: ¿Para qué quiere los grupos?
+  en: What does it want the groups for?
+explicacion:
+  es: Con $4$ grupos, uno se quedaría sin furgoneta. La medida orienta, pero manda el uso ([[silueta|silueta]]).
+  en: With $4$ groups, one would have no van. The measure guides, but the use decides ([[silueta|silhouette]]).

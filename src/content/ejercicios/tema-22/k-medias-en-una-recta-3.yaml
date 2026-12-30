@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- k-medias
+enunciado:
+  es: Se agrupan los números $0$, $1$, $5$, $14$, $15$ con $k = 2$ y centros de partida $0$ y $1$. ¿Cuáles
+    son los centros al terminar?
+  en: The numbers $0$, $1$, $5$, $14$, $15$ are clustered with $k = 2$ and starting centres $0$ and $1$.
+    What are the centres at the end?
+casillas:
+- nombre:
+    es: el menor
+    en: the smaller
+  respuesta: 2
+- nombre:
+    es: el mayor
+    en: the larger
+  respuesta: 14.5
+pistas:
+- es: Reparte, calcula las medias y vuelve a repartir, hasta que nadie cambie.
+  en: Share out, work out the means and share out again, until nobody changes.
+explicacion:
+  es: Los grupos van siendo $\{0\}$ y $\{1, 5, 14, 15\}$; $\{0, 1\}$ y $\{5, 14, 15\}$; $\{0, 1, 5\}$
+    y $\{14, 15\}$; $\{0, 1, 5\}$ y $\{14, 15\}$, y en la última vuelta nadie cambia ([[k-medias|k-medias]]).
+  en: The groups are, in turn, $\{0\}$ and $\{1, 5, 14, 15\}$; $\{0, 1\}$ and $\{5, 14, 15\}$; $\{0, 1,
+    5\}$ and $\{14, 15\}$; $\{0, 1, 5\}$ and $\{14, 15\}$, and in the last pass nobody changes ([[k-medias|k-means]]).

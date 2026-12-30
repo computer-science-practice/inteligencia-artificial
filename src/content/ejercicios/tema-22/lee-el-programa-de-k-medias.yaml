@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- k-medias
+enunciado:
+  es: Este programa da a veces una inercia que **sube**. ¿Qué está mal?
+  en: This program sometimes gives an inertia that goes **up**. What is wrong?
+figura:
+  codigo:
+    es: "for vuelta in range(20):\n    grupos = [[] for _ in centros]\n    for p in puntos:\n        ds\
+      \ = [abs(p - c) for c in centros]\n        grupos[ds.index(max(ds))].append(p)\n    centros = [sum(g)\
+      \ / len(g) if g else c\n               for g, c in zip(grupos, centros)]"
+    en: "for pass_ in range(20):\n    groups = [[] for _ in centres]\n    for p in points:\n        ds\
+      \ = [abs(p - c) for c in centres]\n        groups[ds.index(max(ds))].append(p)\n    centres = [sum(g)\
+      \ / len(g) if g else c\n               for g, c in zip(groups, centres)]"
+opciones:
+- texto:
+    es: Le falta elevar las distancias al cuadrado
+    en: It does not square the distances
+  porque:
+    es: El más cercano es el mismo.
+    en: The nearest is the same.
+- texto:
+    es: Manda cada punto al centro más **lejano**
+    en: It sends each point to the **farthest** centre
+  correcta: true
+  porque:
+    es: Tiene que ser `min`.
+    en: It should be `min`.
+- texto:
+    es: Vacía los grupos en cada vuelta
+    en: It empties the groups in each pass
+  porque:
+    es: Hay que hacerlo.
+    en: That has to be done.
+- texto:
+    es: Guarda el centro antiguo si un grupo se vacía
+    en: It keeps the old centre if a group is empty
+  porque:
+    es: Es una solución aceptable.
+    en: That is an acceptable solution.
+pistas:
+- es: 'Sigue un punto: ¿en qué grupo acaba?'
+  en: 'Follow one point: which group does it end up in?'
+explicacion:
+  es: Cambiando `max` por `min` ya es k-medias ([[k-medias|k-medias]]).
+  en: Changing `max` to `min` makes it k-means ([[k-medias|k-means]]).

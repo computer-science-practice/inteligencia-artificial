@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- centroide
+enunciado:
+  es: Se agrupan paseos por la **hora** a la que empiezan, de $0$ a $24$. Un grupo tiene las $23$, las
+    $1$ y las $0$. ¿Qué problema da su centroide?
+  en: Walks are clustered by the **time** at which they start, from $0$ to $24$. One group has $23$, $1$
+    and $0$. What is the problem with its centroid?
+opciones:
+- texto:
+    es: Sale $24$, que se sale de la escala
+    en: It comes out as $24$, which is off the scale
+  porque:
+    es: $24$ es la suma.
+    en: $24$ is the sum.
+- texto:
+    es: Sale $8$, la mañana, aunque todos son de medianoche
+    en: It comes out as $8$, the morning, although they are all around midnight
+  correcta: true
+  porque:
+    es: $\frac{23 + 1 + 0}{3} = 8$.
+    en: $\frac{23 + 1 + 0}{3} = 8$.
+- texto:
+    es: 'Ninguno: la media de unas horas siempre es una hora'
+    en: 'None: the mean of some times is always a time'
+  porque:
+    es: Es una hora, pero no la que hace falta.
+    en: It is a time, but not the right one.
+- texto:
+    es: Sale $0$, y un centro no puede valer $0$
+    en: It comes out as $0$, and a centre cannot be $0$
+  porque:
+    es: No sale $0$, y sí podría.
+    en: It does not come out as $0$, and it could.
+pistas:
+- es: ¿A qué distancia están de verdad las $23$ y la $1$?
+  en: How far apart are $23$ and $1$ really?
+explicacion:
+  es: Antes hay que cambiar los datos, por ejemplo por la posición de la aguja en el reloj, con dos columnas
+    ([[centroide|centroide]]).
+  en: The data has to be changed first, for example to the position of the hand on the clock, with two
+    columns ([[centroide|centroid]]).

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- agrupamiento-jerarquico
+- k-medias
+enunciado:
+  es: ¿Qué ventaja tiene el agrupamiento jerárquico sobre k-medias?
+  en: What advantage does hierarchical clustering have over k-means?
+opciones:
+- texto:
+    es: Que no necesita medir distancias
+    en: That it does not need to measure distances
+  porque:
+    es: También las usa.
+    en: It uses them too.
+- texto:
+    es: Que es más rápido con millones de ejemplos
+    en: That it is faster with millions of examples
+  porque:
+    es: 'Es más lento: compara todas las parejas.'
+    en: 'It is slower: it compares all the pairs.'
+- texto:
+    es: Que se puede elegir el número de grupos después
+    en: That the number of groups can be chosen afterwards
+  correcta: true
+  porque:
+    es: Se corta el dendrograma donde interese.
+    en: The dendrogram is cut wherever is of interest.
+- texto:
+    es: Que corrige las uniones equivocadas
+    en: That it corrects wrong merges
+  porque:
+    es: Lo unido ya no se separa.
+    en: What is merged is not split again.
+pistas:
+- es: Piensa en qué hay que decidir antes de empezar.
+  en: Think about what has to be decided before starting.
+explicacion:
+  es: Y enseña grupos dentro de grupos ([[agrupamiento-jerarquico|agrupamiento jerárquico]]).
+  en: And it shows groups within groups ([[agrupamiento-jerarquico|hierarchical clustering]]).

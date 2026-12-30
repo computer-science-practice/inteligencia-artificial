@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- agrupamiento
+- k-medias
+enunciado:
+  es: Ya se han agrupado las ventas del año pasado. Llega una venta nueva. ¿Cómo se sabe su grupo sin
+    repetirlo todo?
+  en: Last year's sales have already been clustered. A new sale arrives. How is its group found without
+    repeating everything?
+opciones:
+- texto:
+    es: Mirando qué centro tiene más cerca
+    en: By looking at which centre is nearest
+  correcta: true
+  porque:
+    es: Es el paso de repartir, para uno solo.
+    en: It is the sharing-out step, for just one.
+- texto:
+    es: 'No se puede: hay que volver a empezar'
+    en: 'It cannot be done: you have to start again'
+  porque:
+    es: Los centros ya están calculados.
+    en: The centres are already worked out.
+- texto:
+    es: Creando siempre un grupo nuevo para ella
+    en: By always creating a new group for it
+  porque:
+    es: Habría un grupo por venta.
+    en: There would be one group per sale.
+- texto:
+    es: Preguntando a los $k$ vecinos más cercanos cuál es su $k$
+    en: By asking the $k$ nearest neighbours what their $k$ is
+  porque:
+    es: $k$ no es un dato de los ejemplos.
+    en: $k$ is not data of the examples.
+pistas:
+- es: ¿Qué guarda k-medias al terminar?
+  en: What does k-means keep at the end?
+explicacion:
+  es: De vez en cuando sí conviene repetirlo, porque los datos cambian ([[k-medias|k-medias]]).
+  en: Now and then it is worth repeating it, because data changes ([[k-medias|k-means]]).

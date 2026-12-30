@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-del-codo
+enunciado:
+  es: 'La inercia baja con $k$ poco a poco y sin ningún codo: $100$, $85$, $72$, $61$, $52$… ¿Qué sugiere?'
+  en: 'Inertia drops with $k$ little by little and without any elbow: $100$, $85$, $72$, $61$, $52$… What
+    does it suggest?'
+opciones:
+- texto:
+    es: Que $k$ tiene que ser $1$ por fuerza
+    en: That $k$ must necessarily be $1$
+  porque:
+    es: Podría servir otro reparto.
+    en: Another grouping could be useful.
+- texto:
+    es: Que hay que elegir el $k$ más grande posible
+    en: That the largest possible $k$ should be chosen
+  porque:
+    es: Bajaría hasta $0$ sin decir nada.
+    en: It would drop to $0$ without saying anything.
+- texto:
+    es: Que quizá los datos no forman grupos claros
+    en: That perhaps the data does not form clear groups
+  correcta: true
+  porque:
+    es: Ningún $k$ destaca.
+    en: No $k$ stands out.
+- texto:
+    es: Que la distancia está mal calculada
+    en: That the distance is wrongly computed
+  porque:
+    es: Con datos repartidos por igual pasa esto.
+    en: This happens with evenly spread data.
+pistas:
+- es: ¿Qué gráfica darían unos puntos repartidos al azar?
+  en: What graph would randomly scattered points give?
+explicacion:
+  es: También se puede mirar la silueta ([[metodo-del-codo|método del codo]]).
+  en: The silhouette can also be looked at ([[metodo-del-codo|elbow method]]).

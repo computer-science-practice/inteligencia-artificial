@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- c-medias-difuso
+enunciado:
+  es: Un ejemplo está a distancias $1$ y $3$ de dos centros. Con $m = 2$ pertenece $0{,}9$ y $0{,}1$.
+    ¿Qué pasa al subir $m$ a $4$?
+  en: An example is at distances $1$ and $3$ from two centres. With $m = 2$ it belongs $0{,}9$ and $0{,}1$.
+    What happens when $m$ is raised to $4$?
+opciones:
+- texto:
+    es: 'Las pertenencias se separan: casi $1$ y $0$'
+    en: 'The memberships move apart: almost $1$ and $0$'
+  porque:
+    es: Eso, con $m$ cerca de $1$.
+    en: That is with $m$ close to $1$.
+- texto:
+    es: No cambian, porque las distancias son iguales
+    en: They do not change, because the distances are the same
+  porque:
+    es: El exponente sí cambia.
+    en: The exponent does change.
+- texto:
+    es: Pasan a sumar $4$ en vez de $1$
+    en: They add up to $4$ instead of $1$
+  porque:
+    es: Siguen sumando $1$.
+    en: They still add up to $1$.
+- texto:
+    es: 'Las pertenencias se acercan: unas $0{,}68$ y $0{,}32$'
+    en: 'The memberships get closer: about $0{,}68$ and $0{,}32$'
+  correcta: true
+  porque:
+    es: Con más $m$, grupos más borrosos.
+    en: With a larger $m$, fuzzier groups.
+pistas:
+- es: $m$ es el parámetro de borrosidad.
+  en: $m$ is the fuzziness parameter.
+explicacion:
+  es: Con $m$ enorme, todos pertenecerían $0{,}5$ a cada grupo ([[c-medias-difuso|c-medias difuso]]).
+  en: With a huge $m$, everyone would belong $0{,}5$ to each group ([[c-medias-difuso|fuzzy c-means]]).

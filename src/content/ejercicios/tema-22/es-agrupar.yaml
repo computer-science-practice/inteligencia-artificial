@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- agrupamiento
+enunciado:
+  es: ¿Cuál de estas tareas es de **agrupamiento**?
+  en: Which of these tasks is a **clustering** one?
+opciones:
+- texto:
+    es: Decir si un correo es basura, con ejemplos marcados
+    en: Saying whether an email is spam, with marked examples
+  porque:
+    es: Es clasificación.
+    en: It is classification.
+- texto:
+    es: Calcular el precio de un piso a partir de otros
+    en: Working out the price of a flat from others
+  porque:
+    es: Es regresión.
+    en: It is regression.
+- texto:
+    es: Ordenar una lista de nombres por su inicial
+    en: Sorting a list of names by their initial
+  porque:
+    es: No hace falta aprender.
+    en: No learning is needed.
+- texto:
+    es: Descubrir tipos de clientes que nadie ha definido
+    en: Discovering types of customers nobody has defined
+  correcta: true
+  porque:
+    es: No hay etiquetas.
+    en: There are no labels.
+explicacion:
+  es: Si los tipos ya estuvieran definidos, sería clasificar ([[agrupamiento|agrupamiento]]).
+  en: If the types were already defined, it would be classification ([[agrupamiento|clustering]]).

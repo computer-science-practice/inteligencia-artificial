@@ -1,0 +1,12 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- agrupamiento-jerarquico
+enunciado:
+  es: Con los números $1$, $6$, $8$ y $15$, ¿a qué distancia se hace la primera unión?
+  en: With the numbers $1$, $6$, $8$ and $15$, at what distance is the first merge made?
+casillas:
+- respuesta: 2
+explicacion:
+  es: Se unen $6$ y $8$, los más cercanos ([[agrupamiento-jerarquico|agrupamiento jerárquico]]).
+  en: $6$ and $8$ merge, the nearest ones ([[agrupamiento-jerarquico|hierarchical clustering]]).

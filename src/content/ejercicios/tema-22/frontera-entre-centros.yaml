@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- k-medias
+enunciado:
+  es: Dos centros están en $(2, 3)$ y $(8, 3)$. ¿A partir de qué valor de $x$ los ejemplos van al segundo?
+  en: Two centres are at $(2, 3)$ and $(8, 3)$. From which value of $x$ on do the examples go to the second?
+casillas:
+- respuesta: 5
+pistas:
+- es: Busca los puntos que están a la misma distancia de los dos.
+  en: Look for the points at the same distance from both.
+explicacion:
+  es: La frontera va por la mitad, y es una recta ([[k-medias|k-medias]]).
+  en: The border goes through the middle, and it is a line ([[k-medias|k-means]]).

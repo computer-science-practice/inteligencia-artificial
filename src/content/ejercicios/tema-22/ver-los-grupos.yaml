@@ -1,0 +1,72 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- agrupamiento
+enunciado:
+  es: Mira los puntos. ¿Cuántos grupos claros hay?
+  en: Look at the points. How many clear groups are there?
+figura:
+  grafica:
+    descripcion:
+      es: Los puntos a (1; 8), b (2; 9), c (2; 7), d (8; 8), e (9; 9), f (9; 7), g (1; 1), h (2; 2), i
+        (8; 1), j (9; 2).
+      en: The points a (1; 8), b (2; 9), c (2; 7), d (8; 8), e (9; 9), f (9; 7), g (1; 1), h (2; 2), i
+        (8; 1), j (9; 2).
+    x:
+    - 0
+    - 11
+    y:
+    - 0
+    - 10
+    puntos:
+    - x: 1.0
+      y: 8.0
+      color: 1
+      etiqueta: a
+    - x: 2.0
+      y: 9.0
+      color: 1
+      etiqueta: b
+    - x: 2.0
+      y: 7.0
+      color: 1
+      etiqueta: c
+    - x: 8.0
+      y: 8.0
+      color: 1
+      etiqueta: d
+    - x: 9.0
+      y: 9.0
+      color: 1
+      etiqueta: e
+    - x: 9.0
+      y: 7.0
+      color: 1
+      etiqueta: f
+    - x: 1.0
+      y: 1.0
+      color: 1
+      etiqueta: g
+    - x: 2.0
+      y: 2.0
+      color: 1
+      etiqueta: h
+    - x: 8.0
+      y: 1.0
+      color: 1
+      etiqueta: i
+    - x: 9.0
+      y: 2.0
+      color: 1
+      etiqueta: j
+    ejes:
+    - x
+    - y
+casillas:
+- respuesta: 4
+pistas:
+- es: Con dos columnas se puede mirar; con veinte, no, y por eso hacen falta métodos.
+  en: With two columns you can look; with twenty, you cannot, and that is why methods are needed.
+explicacion:
+  es: Uno en cada esquina ([[agrupamiento|agrupamiento]]).
+  en: One in each corner ([[agrupamiento|clustering]]).

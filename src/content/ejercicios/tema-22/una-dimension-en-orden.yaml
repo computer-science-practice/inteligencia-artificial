@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- k-medias
+enunciado:
+  es: En k-medias con **números** en una recta, los grupos finales son $\{1, 2, 9\}$ y $\{4, 5\}$, según
+    un informe. ¿Es posible?
+  en: In k-means with **numbers** on a line, the final groups are $\{1, 2, 9\}$ and $\{4, 5\}$, according
+    to a report. Is it possible?
+opciones:
+- texto:
+    es: 'Sí: depende de los centros con los que se empezó'
+    en: 'Yes: it depends on the starting centres'
+  porque:
+    es: Al terminar, cada uno está con su centro más cercano.
+    en: At the end, each is with its nearest centre.
+- texto:
+    es: 'Sí: es un mínimo local de la inercia'
+    en: 'Yes: it is a local minimum of the inertia'
+  porque:
+    es: 'No lo es: el $9$ se cambiaría.'
+    en: 'It is not: $9$ would change.'
+- texto:
+    es: 'No: los grupos tienen que ser del mismo tamaño'
+    en: 'No: the groups have to be the same size'
+  porque:
+    es: No es necesario.
+    en: It is not necessary.
+- texto:
+    es: 'No: con centros $4$ y $4{,}5$, el $1$ y el $9$ no pueden ir al mismo'
+    en: 'No: with centres $4$ and $4{,}5$, $1$ and $9$ cannot go to the same one'
+  correcta: true
+  porque:
+    es: El $9$ está más cerca de $4{,}5$.
+    en: $9$ is closer to $4{,}5$.
+pistas:
+- es: Calcula los centros de esos grupos y vuelve a repartir.
+  en: Work out the centres of those groups and share out again.
+explicacion:
+  es: En una recta, los grupos de k-medias son siempre trozos seguidos ([[k-medias|k-medias]]).
+  en: On a line, k-means groups are always consecutive stretches ([[k-medias|k-means]]).

@@ -1,0 +1,14 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- c-medias-difuso
+enunciado:
+  es: Con dos grupos, un ejemplo está a la misma distancia de los dos centros. ¿Cuánto pertenece a cada
+    uno?
+  en: With two groups, an example is at the same distance from both centres. How much does it belong to
+    each?
+casillas:
+- respuesta: 0.5
+explicacion:
+  es: Se reparte a partes iguales ([[c-medias-difuso|c-medias difuso]]).
+  en: It is shared equally ([[c-medias-difuso|fuzzy c-means]]).

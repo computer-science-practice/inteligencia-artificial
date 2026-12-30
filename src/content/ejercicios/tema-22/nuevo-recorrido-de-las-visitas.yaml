@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- k-medias
+- silueta
+enunciado:
+  es: 'Hay tres centros: rápidas $(9, 2)$, tranquilas $(2, 8)$ y de paso $(3, 2)$. Llega una visita de
+    $6{,}1$ salas a $2$ minutos. ¿A qué grupo va, y con qué seguridad?'
+  en: 'There are three centres: quick $(9, 2)$, calm $(2, 8)$ and passing $(3, 2)$. A visit of $6{,}1$
+    rooms at $2$ minutes arrives. Which group does it go to, and how surely?'
+opciones:
+- texto:
+    es: 'A las rápidas, con total seguridad: k-medias no da dudas'
+    en: 'To the quick ones, with total certainty: k-means gives no doubts'
+  porque:
+    es: No las dice, pero las hay.
+    en: It does not state them, but they are there.
+- texto:
+    es: 'A las rápidas, por muy poco: casi podría ser de paso'
+    en: 'To the quick ones, only just: it could almost be passing'
+  correcta: true
+  porque:
+    es: Distancias $2{,}9$ y $3{,}1$.
+    en: Distances $2{,}9$ and $3{,}1$.
+- texto:
+    es: A las de paso, porque sus minutos son exactamente iguales
+    en: To the passing ones, because their minutes are exactly the same
+  porque:
+    es: También lo son los de las rápidas.
+    en: So are those of the quick ones.
+- texto:
+    es: A las tranquilas, porque es el único centro que no está empatado
+    en: To the calm ones, because it is the only centre that is not tied
+  porque:
+    es: Es el más lejano.
+    en: It is the farthest.
+pistas:
+- es: Calcula las tres distancias.
+  en: Work out the three distances.
+explicacion:
+  es: 'Un grado difuso lo habría dicho: $0{,}53$ frente a $0{,}47$, sin contar las tranquilas ([[k-medias|k-medias]]).'
+  en: 'A fuzzy degree would have said so: $0{,}53$ against $0{,}47$, not counting the calm ones ([[k-medias|k-means]]).'

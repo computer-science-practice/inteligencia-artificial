@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- k-medias
+- agrupamiento-jerarquico
+enunciado:
+  es: Hay $20 \, 000$ ejemplos. Una vuelta de k-medias con $k = 5$ calcula una distancia por ejemplo y
+    centro. El jerárquico empieza calculando la de cada **pareja** de ejemplos. ¿Cuántas distancias son
+    en cada caso?
+  en: There are $20 \, 000$ examples. One pass of k-means with $k = 5$ works out one distance per example
+    and centre. Hierarchical clustering starts by working out that of each **pair** of examples. How many
+    distances is that in each case?
+casillas:
+- nombre:
+    es: k-medias
+    en: k-means
+  respuesta: 100000
+- nombre:
+    es: jerárquico
+    en: hierarchical
+  respuesta: 199990000
+pistas:
+- es: Las parejas de $n$ ejemplos son $\frac{n(n - 1)}{2}$.
+  en: The pairs of $n$ examples are $\frac{n(n - 1)}{2}$.
+explicacion:
+  es: Casi $2000$ veces más. Por eso, con muchos datos, se usa k-medias ([[agrupamiento-jerarquico|agrupamiento
+    jerárquico]]).
+  en: Almost $2000$ times more. That is why, with a lot of data, k-means is used ([[agrupamiento-jerarquico|hierarchical
+    clustering]]).

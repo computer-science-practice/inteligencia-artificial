@@ -1,0 +1,39 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- agrupamiento-jerarquico
+enunciado:
+  es: Con los números $1$, $3$, $7$, $12$, $20$, ¿a qué distancia se hace cada una de las cuatro uniones,
+    en orden?
+  en: With the numbers $1$, $3$, $7$, $12$, $20$, at what distance is each of the four merges made, in
+    order?
+columnas:
+- es: unión
+  en: merge
+- es: enlace simple
+  en: single linkage
+- es: enlace completo
+  en: complete linkage
+filas:
+- - '1'
+  - ?2
+  - ?2
+- - '2'
+  - ?4
+  - ?5
+- - '3'
+  - ?5
+  - ?11
+- - '4'
+  - ?8
+  - ?19
+casillas: num
+pistas:
+- es: En el simple cuenta la pareja más cercana de los dos grupos; en el completo, la más lejana.
+  en: In single linkage the nearest pair of the two groups counts; in complete linkage, the farthest.
+explicacion:
+  es: La primera es igual, porque cada grupo tiene un solo número. La última del completo es siempre la
+    distancia entre los dos extremos, $20 - 1 = 19$ ([[agrupamiento-jerarquico|agrupamiento jerárquico]]).
+  en: The first is the same, because each group has a single number. The last one in complete linkage
+    is always the distance between the two ends, $20 - 1 = 19$ ([[agrupamiento-jerarquico|hierarchical
+    clustering]]).

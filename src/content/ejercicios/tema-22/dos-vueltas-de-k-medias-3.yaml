@@ -1,0 +1,42 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- k-medias
+enunciado:
+  es: Los puntos son $a = (2; 8)$, $b = (3; 6)$, $c = (7; 1)$, $d = (9; 2)$, $e = (3; 1)$. Con $k = 2$
+    y los centros en $(2; 8)$ y $(9; 2)$, ¿a qué grupo va cada uno en la primera vuelta y en la última?
+  en: The points are $a = (2; 8)$, $b = (3; 6)$, $c = (7; 1)$, $d = (9; 2)$, $e = (3; 1)$. With $k = 2$
+    and the centres at $(2; 8)$ and $(9; 2)$, which group does each go to in the first pass and in the
+    last?
+columnas:
+- es: punto
+  en: point
+- es: primera
+  en: first
+- es: última
+  en: last
+filas:
+- - a
+  - ?1
+  - ?1
+- - b
+  - ?1
+  - ?1
+- - c
+  - ?2
+  - ?2
+- - d
+  - ?2
+  - ?2
+- - e
+  - ?2
+  - ?2
+casillas: num
+pistas:
+- es: Tras la primera vuelta, mueve los dos centros a la media de su grupo y reparte otra vez.
+  en: After the first pass, move both centres to the mean of their group and share out again.
+explicacion:
+  es: Tras la primera vuelta los centros pasan a $(2{,}5; 7)$ y $(6{,}33; 1{,}33)$. Al final quedan $\{a,
+    b\}$ y $\{c, d, e\}$ ([[k-medias|k-medias]]).
+  en: After the first pass the centres become $(2{,}5; 7)$ and $(6{,}33; 1{,}33)$. In the end $\{a, b\}$
+    and $\{c, d, e\}$ are left ([[k-medias|k-means]]).

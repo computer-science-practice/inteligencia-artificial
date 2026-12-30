@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- agrupamiento
+- arbol-de-decision
+enunciado:
+  es: Hay $100 \, 000$ fotos sin etiquetar y dinero para que una persona etiquete $200$. ¿Qué plan aprovecha
+    mejor ese trabajo?
+  en: There are $100 \, 000$ unlabelled photos and money for one person to label $200$. Which plan makes
+    the best use of that work?
+opciones:
+- texto:
+    es: Pedir a k-medias que ponga las etiquetas
+    en: Asking k-means to set the labels
+  porque:
+    es: No sabe qué quieren decir los grupos.
+    en: It does not know what the groups mean.
+- texto:
+    es: Agruparlas en $200$ grupos y etiquetar $200$ fotos del más grande
+    en: Clustering them into $200$ groups and labelling $200$ photos from the largest
+  porque:
+    es: Serían casi iguales.
+    en: They would be almost the same.
+- texto:
+    es: Etiquetar las $200$ primeras de la carpeta, sin mirar nada más
+    en: Labelling the first $200$ in the folder, without looking at anything else
+  porque:
+    es: Podrían ser todas del mismo día.
+    en: They could all be from the same day.
+- texto:
+    es: Agruparlas en $200$ grupos y etiquetar una foto típica de cada uno
+    en: Clustering them into $200$ groups and labelling a typical photo from each
+  correcta: true
+  porque:
+    es: Las $200$ son lo más variadas posible.
+    en: The $200$ are as varied as possible.
+pistas:
+- es: '¿Qué enseña más: $200$ fotos parecidas o $200$ distintas?'
+  en: 'What teaches more: $200$ similar photos or $200$ different ones?'
+explicacion:
+  es: Después se entrena un clasificador con ellas ([[agrupamiento|agrupamiento]]).
+  en: Then a classifier is trained with them ([[agrupamiento|clustering]]).

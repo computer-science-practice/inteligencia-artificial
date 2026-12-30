@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- centroide
+enunciado:
+  es: Un grupo de $4$ números tiene de centro $10$. Se añade el $20$. ¿Cuál es el centro nuevo?
+  en: A group of $4$ numbers has centre $10$. $20$ is added. What is the new centre?
+casillas:
+- respuesta: 12
+pistas:
+- es: Los cuatro suman $40$.
+  en: The four add up to $40$.
+explicacion:
+  es: '$\frac{40 + 20}{5} = 12$: no hace falta saber cuáles eran ([[centroide|centroide]]).'
+  en: '$\frac{40 + 20}{5} = 12$: there is no need to know which they were ([[centroide|centroid]]).'

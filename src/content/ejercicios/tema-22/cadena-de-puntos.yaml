@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- agrupamiento-jerarquico
+enunciado:
+  es: Hay dos nubes de puntos bien separadas, unidas por una fila de puntos sueltos muy juntos. ¿Qué hace
+    el enlace **simple**?
+  en: There are two well-separated clouds of points, joined by a row of loose points very close together.
+    What does **single** linkage do?
+opciones:
+- texto:
+    es: Deja la fila de puntos fuera, como ruido
+    en: It leaves the row of points out, as noise
+  porque:
+    es: En el jerárquico nadie se queda fuera.
+    en: In hierarchical clustering nobody is left out.
+- texto:
+    es: Parte cada nube en dos mitades iguales
+    en: It splits each cloud into two equal halves
+  porque:
+    es: 'No parte: une.'
+    en: 'It does not split: it merges.'
+- texto:
+    es: Las separa mejor que el enlace completo
+    en: It separates them better than complete linkage
+  porque:
+    es: Aquí le va peor.
+    en: Here it does worse.
+- texto:
+    es: Junta las dos nubes por la fila, paso a paso
+    en: It joins the two clouds along the row, step by step
+  correcta: true
+  porque:
+    es: Siempre hay un vecino muy cerca.
+    en: There is always a neighbour very close.
+pistas:
+- es: ¿A qué distancia está cada punto de la fila del siguiente?
+  en: How far is each point of the row from the next?
+explicacion:
+  es: Se llama efecto **cadena**; con el enlace completo pasa mucho menos ([[agrupamiento-jerarquico|agrupamiento
+    jerárquico]]).
+  en: It is called the **chaining** effect; with complete linkage it happens much less ([[agrupamiento-jerarquico|hierarchical
+    clustering]]).

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- k-medias
+enunciado:
+  es: Para k-means++ ya se ha elegido el centro $5$. Los demás números son $4$, $7$ y $11$, y cada uno
+    se elige con probabilidad proporcional al **cuadrado** de su distancia. ¿Qué probabilidad tiene el
+    $11$? Usa dos decimales.
+  en: For k-means++ the centre $5$ has already been chosen. The other numbers are $4$, $7$ and $11$, and
+    each is chosen with probability proportional to the **square** of its distance. What is the probability
+    of $11$? Use two decimals.
+casillas:
+- respuesta: 0.87804878
+pistas:
+- es: Los cuadrados son $1$, $4$ y $36$.
+  en: The squares are $1$, $4$ and $36$.
+explicacion:
+  es: '$\frac{36}{41} ≈ 0{,}88$: es muy probable que el segundo centro quede lejos del primero ([[k-medias|k-medias]]).'
+  en: '$\frac{36}{41} ≈ 0{,}88$: it is very likely that the second centre is far from the first ([[k-medias|k-means]]).'

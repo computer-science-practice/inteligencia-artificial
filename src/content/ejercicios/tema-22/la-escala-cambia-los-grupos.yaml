@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- normalizar
+- k-medias
+enunciado:
+  es: Los puntos son $a = (0, 0)$, $b = (0, 3)$, $c = (2, 0)$ y $d = (2, 3)$, y se quieren dos grupos.
+    Con los datos así, el mejor reparto junta $\{a, c\}$ y $\{b, d\}$. Si la primera columna se multiplica
+    por $10$, ¿cuál es el mejor?
+  en: The points are $a = (0, 0)$, $b = (0, 3)$, $c = (2, 0)$ and $d = (2, 3)$, and two groups are wanted.
+    With the data as it is, the best grouping joins $\{a, c\}$ and $\{b, d\}$. If the first column is
+    multiplied by $10$, which is the best?
+opciones:
+- texto:
+    es: Las diagonales, $\{a, d\}$ y $\{b, c\}$
+    en: The diagonals, $\{a, d\}$ and $\{b, c\}$
+  porque:
+    es: Son las parejas más lejanas.
+    en: They are the farthest pairs.
+- texto:
+    es: Uno solo, $\{a\}$ y $\{b, c, d\}$
+    en: One alone, $\{a\}$ and $\{b, c, d\}$
+  porque:
+    es: El grupo de tres queda muy ancho.
+    en: The group of three is very wide.
+- texto:
+    es: Igual que antes, $\{a, c\}$ y $\{b, d\}$
+    en: As before, $\{a, c\}$ and $\{b, d\}$
+  porque:
+    es: Esas parejas están ahora a $20$.
+    en: Those pairs are now $20$ apart.
+- texto:
+    es: Ahora, $\{a, b\}$ y $\{c, d\}$
+    en: Now, $\{a, b\}$ and $\{c, d\}$
+  correcta: true
+  porque:
+    es: Ahora lo que separa es la primera columna.
+    en: Now the first column is what separates.
+pistas:
+- es: Compara la distancia de $a$ a $b$ con la de $a$ a $c$, antes y después.
+  en: Compare the distance from $a$ to $b$ with that from $a$ to $c$, before and after.
+explicacion:
+  es: 'Cambiar de unidades cambia los grupos: por eso se normaliza ([[normalizar|normalizar]]).'
+  en: 'Changing units changes the groups: that is why you normalise ([[normalizar|normalise]]).'
