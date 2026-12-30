@@ -1,0 +1,10 @@
+nombre: { es: "Aprendizaje automático", en: "Machine learning" }
+tipo: definicion
+definicion:
+  es: "Un programa que ajusta un modelo a unos datos en lugar de seguir reglas escritas a mano."
+  en: "A program that fits a model to some data instead of following hand-written rules."
+alias: { es: ["Aprendizaje computacional", "modelo"], en: ["Computational learning", "model"] }
+relacionados: [tipos-de-aprendizaje, entrenamiento-y-prueba]
+errores:
+  - es: "Usarlo cuando la regla ya se conoce."
+    en: "Using it when the rule is already known."

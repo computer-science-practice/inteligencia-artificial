@@ -1,0 +1,7 @@
+nombre: { es: "Errores de una regresión", en: "Regression errors" }
+tipo: regla
+definicion:
+  es: "El error absoluto medio y el error cuadrático medio, que castiga más los fallos grandes."
+  en: "The mean absolute error and the mean squared error, which punishes large errors more."
+formula: "\\dfrac{\\sum |y - \\hat y|}{n} \\qquad \\dfrac{\\sum (y - \\hat y)^2}{n}"
+relacionados: [clasificacion-y-regresion]

@@ -1,0 +1,6 @@
+nombre: { es: "Validación cruzada", en: "Cross-validation" }
+tipo: metodo
+definicion:
+  es: "Se hacen k grupos y se entrena k veces, dejando cada vez uno distinto para validar; el resultado es la media."
+  en: "You make k groups and train k times, each time leaving a different one for validation; the result is the average."
+relacionados: [entrenamiento-y-prueba, sobreajuste]

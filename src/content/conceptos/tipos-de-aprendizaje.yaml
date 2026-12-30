@@ -1,0 +1,7 @@
+nombre: { es: "Tipos de aprendizaje", en: "Types of learning" }
+tipo: definicion
+definicion:
+  es: "Supervisado, con etiquetas; no supervisado, sin ellas, y por refuerzo, con premios por actuar."
+  en: "Supervised, with labels; unsupervised, without them, and reinforcement, with rewards for acting."
+alias: { es: ["Supervisado", "no supervisado", "por refuerzo"], en: ["Supervised", "unsupervised", "reinforcement"] }
+relacionados: [clasificacion-y-regresion, aprendizaje-automatico]

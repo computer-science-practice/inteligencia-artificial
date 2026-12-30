@@ -1,0 +1,10 @@
+nombre: { es: "Entrenamiento, validación y prueba", en: "Training, validation and test" }
+tipo: metodo
+definicion:
+  es: "El reparto de los datos: unos para ajustar, otros para elegir y otros para medir al final una sola vez."
+  en: "The split of the data: some to fit, others to choose and others to measure at the end only once."
+alias: { es: ["Conjunto de prueba", "conjunto de validación"], en: ["Test set", "validation set"] }
+relacionados: [sobreajuste, validacion-cruzada]
+errores:
+  - es: "Elegir el modelo con los datos de prueba."
+    en: "Choosing the model with the test data."

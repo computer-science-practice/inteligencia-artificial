@@ -1,0 +1,11 @@
+nombre: { es: "Precisión, sensibilidad y F1", en: "Precision, recall and F1" }
+tipo: regla
+definicion:
+  es: "Precisión: de los que dijo que sí, cuántos lo eran. Sensibilidad: de los que eran sí, cuántos encontró."
+  en: "Precision: of those it said were yes, how many were. Recall: of those that were yes, how many it found."
+formula: "\\dfrac{VP}{VP + FP} \\qquad \\dfrac{VP}{VP + FN} || \\dfrac{TP}{TP + FP} \\qquad \\dfrac{TP}{TP + FN}"
+alias: { es: ["Exhaustividad", "F1"], en: ["Sensitivity", "F1"] }
+relacionados: [matriz-de-confusion, exactitud]
+errores:
+  - es: "Cambiarlas: el denominador de la precisión es lo que dijo el modelo."
+    en: "Swapping them: the denominator of precision is what the model said."

@@ -1,0 +1,254 @@
+---
+title: 'Topic 18. Types of learning and how to evaluate them'
+description: 'A program can learn from examples instead of following hand-written rules. The three types of learning and, above all, how to tell whether it has really learnt.'
+sidebar:
+  label: '18. Types of learning and how to evaluate them'
+  order: 18
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The museum keeps a thousand works and each year it examines a hundred thoroughly. About ten need restoring. Which ones? Nobody can write the rule: age, material, room, light all have an influence… But there is something better than a rule: the results of **all the checks from previous years**.
+
+Can a program get the rule out of there? And how will we know whether it has found it or it only looks that way?
+
+## Learning from examples
+
+<Explica concepto="aprendizaje-automatico">
+
+In **machine learning**, the person does not write the rule: they give **data** and a method, and the program fits a **model** to that data. It has learnt if, with more experience, it does its task better, and above all if it gets right cases it **had not seen**.
+
+</Explica>
+
+It is worth it when the rule is hard to write, changes often or is different in each place. If the rule is known, you write it and that is that: working out the price of the ticket needs no learning.
+
+<Explica concepto="ejemplos-atributos-y-etiqueta">
+
+The data is a table. Each row is an **example**, and each column, an **attribute** (what is known about it). The column to be guessed is the **label**.
+
+</Explica>
+
+| work | age | material | light | restore? |
+|---|---|---|---|---|
+| 1 | $120$ | oil | a lot | yes |
+| 2 | $15$ | bronze | little | no |
+| 3 | $80$ | paper | a lot | yes |
+
+The age, the material and the light are attributes; "restore?" is the label. The number of the work is no use for learning: it is just a name.
+
+## Three ways of learning
+
+<Explica concepto="tipos-de-aprendizaje">
+
+- **Supervised**: each example comes with its **label**, and you learn to give it to new cases.
+- **Unsupervised**: there are no labels, and you look for the **structure** of the data, for example which examples are alike.
+- **Reinforcement**: there is no table. The program **acts**, receives rewards or punishments and learns what to do in each situation.
+
+</Explica>
+
+In the museum: warning which works to restore, with the checks from other years, is supervised. Finding out what kinds of visitors there are, without knowing them beforehand, is unsupervised. Tilo learning to move around a new room by trying and seeing how it goes is reinforcement.
+
+<Explica concepto="clasificacion-y-regresion">
+
+In supervised learning, if the label is a **class** (yes or no; oil, paper or bronze), it is a **classification** problem. If it is a **number** (how many people will come tomorrow), it is **regression**.
+
+</Explica>
+
+It is not enough for the label to be written with figures: "room $1$, $2$ or $3$" is a class, because room $3$ is not more than room $1$.
+
+We will see supervised methods in topics 19, 20 and 21; unsupervised ones, in 22, and reinforcement, in 23. First, what they have in common: checking whether they work.
+
+## Do not ask what has already been seen
+
+Someone studies with a solved exam and is then given **that very same** exam. They get full marks. Do they know the subject? There is no way of telling.
+
+<Explica concepto="entrenamiento-y-prueba">
+
+The data is split before starting:
+
+- **training**: used to fit the model;
+- **validation**: used to choose between several models or options;
+- **test**: used to measure the final result, **only once**.
+
+An example is in a single group. A common split is $60 \%$, $20 \%$ and $20 \%$.
+
+</Explica>
+
+Two very common mistakes:
+
+- **Choosing with the test set.** If twenty models are tried and we keep the one that does best on the test, that mark can no longer be trusted: in part, it was lucky. That is what validation is for.
+- **Letting the answer leak in.** If one of the attributes is "number of restoration invoices", the model will always be right… with the works that have already been restored. With a new one, it is useless. Each attribute has to be known **before** the answer.
+
+When splitting, it is best to shuffle the data and for each group to have roughly the same proportion of each class. There is one exception: if the aim is to guess the future, you train with the old data and test with the recent data.
+
+## Learning by heart
+
+<Explica concepto="sobreajuste">
+
+There is **overfitting** when the model learns the examples with their coincidences: it gets a lot right in training and quite a bit less with new data. There is **underfitting** when it is too simple and fails in both.
+
+</Explica>
+
+If a model is allowed to become more and more complicated, the training error always goes down. The validation error goes down at first and then **up**:
+
+<Grafica
+  descripcion={"Two error curves depending on how complicated the model is. The training one always goes down. The validation one goes down until 4 and then up."}
+  x={[0, 10]}
+  y={[0, 45]}
+  curvas={[{"f": "45 / x", "desde": 1.05, "color": 0, "etiqueta": "training"}, {"f": "45 / x + 0.35 * x^2", "desde": 1.05, "color": 3, "etiqueta": "validation"}]}
+  verticales={[4]}
+  paso={[1, 10]}
+  marcas={[1, 1]}
+  alto={190}
+  ejes={["complexity", "error (%)"]}
+/>
+
+The best is where validation is lowest, here at $4$. To the left there is too little model; to the right, too much.
+
+Against overfitting: more data, a simpler model or stopping earlier.
+
+## Making the most of little data
+
+With a hundred examples, setting twenty aside for validation hurts, and the result depends on which ones they are.
+
+<Explica concepto="validacion-cruzada">
+
+In **cross-validation** you make $k$ equal groups. You train $k$ times: each time, a different group is kept for validation and the model learns with the others. The result is the **average** of the $k$ measurements.
+
+</Explica>
+
+With a hundred examples and $k = 5$, each model learns with $80$ and is validated with $20$:
+
+| round | validated with | right out of $20$ |
+|---|---|---|
+| 1 | group 1 | $17$ |
+| 2 | group 2 | $15$ |
+| 3 | group 3 | $18$ |
+| 4 | group 4 | $14$ |
+| 5 | group 5 | $16$ |
+
+The average is $\frac{17 + 15 + 18 + 14 + 16}{5} = 16$ out of $20$, $80 \%$. Each example has been used for validation **once** and for learning, four times. And you also see how much it changes from one group to another: from $70 \%$ to $90 \%$. With a single split, either of them could have come out.
+
+The price is training $k$ times. At the extreme, $k$ is the number of examples and only one is left out each time.
+
+## Counting the errors, one by one
+
+The museum's model is tested with this year's hundred works. Ten needed restoring.
+
+<Explica concepto="matriz-de-confusion">
+
+The **confusion matrix** counts the examples by what they **were** and what the model **said**. If you are looking for one class, the positive one:
+
+| | said yes | said no |
+|---|---|---|
+| **was yes** | true positive (TP) | false negative (FN) |
+| **was no** | false positive (FP) | true negative (TN) |
+
+</Explica>
+
+| | said yes | said no |
+|---|---|---|
+| **needed restoring** | $8$ | $2$ |
+| **was fine** | $12$ | $78$ |
+
+"Positive" is what you are looking for, even if it is bad news. "False" means that the model was wrong.
+
+<Explica concepto="exactitud">
+
+**Accuracy** is the share of right answers over the total: $\dfrac{TP + TN}{\text{total}}$.
+
+</Explica>
+
+Here, $\frac{8 + 78}{100} = 0{,}86$. It looks good. But a program that **always says "no"** is right with the $90$ that were fine: $0{,}9$. It beats ours and is no use at all.
+
+When one class is much more frequent than the other, accuracy is misleading. Before being happy with a model, you have to compare it with that silly answer: always saying the most frequent class.
+
+<Explica concepto="precision-y-sensibilidad">
+
+- **Precision**: of those the model **said** were yes, how many were: $\dfrac{TP}{TP + FP}$.
+- **Recall** (or sensitivity): of those that **were** yes, how many it found: $\dfrac{TP}{TP + FN}$.
+- **F1**, which joins them and is only high if both are: $\dfrac{2 · \text{precision} · \text{recall}}{\text{precision} + \text{recall}}$.
+
+</Explica>
+
+- precision: $\frac{8}{8 + 12} = 0{,}4$: out of every ten warnings, four are good;
+- recall: $\frac{8}{8 + 2} = 0{,}8$: eight out of every ten damaged works are found;
+- F1: $\frac{2 · 0{,}4 · 0{,}8}{0{,}4 + 0{,}8} ≈ 0{,}533$.
+
+The program that always says "no" has recall $0$. It no longer fools anyone.
+
+Which matters more? It depends on what each error **costs**. If a damaged work slips through, it is lost: here recall comes first. In an email filter, throwing away an important message is worse than letting an advert through: precision comes first. Many models give a number and you choose the **threshold** for saying "yes": when it is lowered, more cases are found (recall goes up or stays the same), but there are usually more false alarms.
+
+## If the answer is a number
+
+<Explica concepto="errores-de-regresion">
+
+In regression you are not right or wrong: you are wrong by **more or less**.
+
+- **Mean absolute error**: the average of the distances between what was said and the real value.
+- **Mean squared error**: the average of those distances **squared**. It punishes large errors more.
+
+</Explica>
+
+$100$, $200$ and $150$ visitors were expected, and $110$, $190$ and $180$ came. The errors are $10$, $10$ and $30$: the mean absolute error is $\frac{50}{3} ≈ 16{,}7$ people, and the mean squared error, $\frac{100 + 100 + 900}{3} ≈ 366{,}7$. The third day alone weighs more than the other two together.
+
+## In Python
+
+```python
+actual = ["yes"] * 3 + ["no"] * 7
+predicted = ["yes", "yes", "no", "yes"] + ["no"] * 6
+
+pairs = list(zip(actual, predicted))
+tp = pairs.count(("yes", "yes"))
+fn = pairs.count(("yes", "no"))
+fp = pairs.count(("no", "yes"))
+tn = pairs.count(("no", "no"))
+
+print(tp, fn, fp, tn)
+print("accuracy", (tp + tn) / len(pairs))
+print("precision", round(tp / (tp + fp), 3))
+print("recall", round(tp / (tp + fn), 3))
+```
+
+```text
+2 1 1 6
+accuracy 0.8
+precision 0.667
+recall 0.667
+```
+
+And the groups of a cross-validation, with ten examples and $k = 5$:
+
+```python
+data = list(range(10))
+for fold in range(5):
+    test = data[fold::5]
+    train = [d for d in data if d not in test]
+    print(test, train)
+```
+
+```text
+[0, 5] [1, 2, 3, 4, 6, 7, 8, 9]
+[1, 6] [0, 2, 3, 4, 5, 7, 8, 9]
+[2, 7] [0, 1, 3, 4, 5, 6, 8, 9]
+[3, 8] [0, 1, 2, 4, 5, 6, 7, 9]
+[4, 9] [0, 1, 2, 3, 5, 6, 7, 8]
+```
+
+In a real case, the data is shuffled before being split.
+
+## Which works are checked?
+
+The model has flagged $20$ works, and among them are $8$ of the $10$ damaged ones. To find $8$ by looking at random, the restoration team would have had to check about $80$.
+
+It is not a perfect model: there are $12$ unnecessary warnings, and two works have slipped through. But now we know **how much** it is wrong and **in what way**. That lets us decide: the $20$ are checked first and, since failing to warn is the expensive error, the threshold is lowered a little.
+
+What is left is to open the box: how does a model learn? The simplest thing is to be like your neighbours, and that is the next topic.
+
+## To practise
+
+- Find three things done by the programs you use and say whether they are classification, regression, grouping or reinforcement.
+- Work out the confusion matrix of "always saying yes" with the hundred works. What is its recall? And its precision?
+- A medical test finds everyone who is ill. What is left to ask?
+- Change the cross-validation program so that there are $3$ groups. Are they equal?

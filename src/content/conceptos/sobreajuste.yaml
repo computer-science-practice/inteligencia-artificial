@@ -1,0 +1,7 @@
+nombre: { es: "Sobreajuste", en: "Overfitting" }
+tipo: definicion
+definicion:
+  es: "El modelo se aprende los ejemplos de memoria y falla más con datos nuevos. Lo contrario es el subajuste."
+  en: "The model learns the examples by heart and fails more with new data. The opposite is underfitting."
+alias: { es: ["Subajuste"], en: ["Underfitting"] }
+relacionados: [entrenamiento-y-prueba, validacion-cruzada]

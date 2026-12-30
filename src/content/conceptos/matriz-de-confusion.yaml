@@ -1,0 +1,10 @@
+nombre: { es: "Matriz de confusión", en: "Confusion matrix" }
+tipo: definicion
+definicion:
+  es: "Cuenta los ejemplos según lo que eran y lo que dijo el modelo."
+  en: "Counts the examples by what they were and what the model said."
+alias: { es: ["Verdadero positivo", "falso positivo", "falso negativo"], en: ["True positive", "false positive", "false negative"] }
+relacionados: [exactitud, precision-y-sensibilidad]
+errores:
+  - es: "Leer \"positivo\" como \"bueno\": es lo que se busca."
+    en: "Reading \"positive\" as \"good\": it is what you are looking for."

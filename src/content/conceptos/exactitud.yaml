@@ -1,0 +1,10 @@
+nombre: { es: "Exactitud", en: "Accuracy" }
+tipo: regla
+definicion:
+  es: "La parte de aciertos sobre el total. Engaña si una clase es mucho más frecuente."
+  en: "The share of right answers over the total. It is misleading if one class is much more frequent."
+formula: "\\dfrac{VP + VN}{\\text{total}} || \\dfrac{TP + TN}{\\text{total}}"
+relacionados: [matriz-de-confusion, precision-y-sensibilidad]
+errores:
+  - es: "No compararla con decir siempre la clase más frecuente."
+    en: "Not comparing it with always saying the most frequent class."

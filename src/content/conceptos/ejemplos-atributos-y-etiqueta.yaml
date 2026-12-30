@@ -1,0 +1,7 @@
+nombre: { es: "Ejemplos, atributos y etiqueta", en: "Examples, attributes and label" }
+tipo: definicion
+definicion:
+  es: "Cada fila de los datos es un ejemplo; cada columna, un atributo, y lo que se quiere adivinar, la etiqueta."
+  en: "Each row of the data is an example; each column, an attribute, and what is to be guessed, the label."
+alias: { es: ["Característica", "variable objetivo"], en: ["Feature", "target"] }
+relacionados: [aprendizaje-automatico, clasificacion-y-regresion]

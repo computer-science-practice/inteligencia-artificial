@@ -1,0 +1,259 @@
+---
+title: 'Tema 18. Tipos de aprendizaje y cómo se evalúan'
+description: 'Un programa puede aprender de ejemplos en lugar de seguir reglas escritas a mano. Los tres tipos de aprendizaje y, sobre todo, cómo saber si ha aprendido de verdad.'
+sidebar:
+  label: '18. Tipos de aprendizaje y cómo se evalúan'
+  order: 18
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+El museo guarda mil obras y cada año revisa cien a fondo. Unas diez necesitan restauración. ¿Cuáles? Nadie sabe escribir la regla: influyen la edad, el material, la sala, la luz… Pero hay algo mejor que una regla: el resultado de **todas las revisiones de años anteriores**.
+
+¿Puede un programa sacar la regla de ahí? ¿Y cómo sabremos si la ha encontrado o si solo lo parece?
+
+## Aprender de ejemplos
+
+<Explica concepto="aprendizaje-automatico">
+
+En el **aprendizaje automático**, la persona no escribe la regla: da **datos** y un método, y el programa ajusta un **modelo** a esos datos. Ha aprendido si, con más experiencia, hace mejor su tarea, y sobre todo si acierta con casos que **no había visto**.
+
+</Explica>
+
+Merece la pena cuando la regla es difícil de escribir, cambia a menudo o es distinta en cada sitio. Si la regla se conoce, se escribe y ya está: calcular el precio de la entrada no necesita ningún aprendizaje.
+
+<Explica concepto="ejemplos-atributos-y-etiqueta">
+
+Los datos son una tabla. Cada fila es un **ejemplo**, y cada columna, un **atributo** (lo que se sabe de él). La columna que se quiere adivinar es la **etiqueta**.
+
+</Explica>
+
+| obra | edad | material | luz | ¿restaurar? |
+|---|---|---|---|---|
+| 1 | $120$ | óleo | mucha | sí |
+| 2 | $15$ | bronce | poca | no |
+| 3 | $80$ | papel | mucha | sí |
+
+La edad, el material y la luz son atributos; "¿restaurar?" es la etiqueta. El número de la obra no sirve para aprender: es solo un nombre.
+
+## Tres maneras de aprender
+
+<Explica concepto="tipos-de-aprendizaje">
+
+- **Supervisado**: cada ejemplo lleva su **etiqueta**, y se aprende a ponerla en casos nuevos.
+- **No supervisado**: no hay etiquetas, y se busca qué **estructura** tienen los datos, por ejemplo qué ejemplos se parecen.
+- **Por refuerzo**: no hay una tabla. El programa **actúa**, recibe premios o castigos y aprende qué hacer en cada situación.
+
+</Explica>
+
+En el museo: avisar de qué obras restaurar, con las revisiones de otros años, es supervisado. Descubrir qué tipos de visitantes hay, sin saberlos de antemano, es no supervisado. Que Tilo aprenda a moverse por una sala nueva probando y viendo cómo le va es por refuerzo.
+
+<Explica concepto="clasificacion-y-regresion">
+
+En el supervisado, si la etiqueta es una **clase** (sí o no; óleo, papel o bronce), el problema es de **clasificación**. Si es un **número** (cuánta gente vendrá mañana), es de **regresión**.
+
+</Explica>
+
+Que la etiqueta esté escrita con cifras no basta: "sala $1$, $2$ o $3$" es una clase, porque la sala $3$ no es más que la $1$.
+
+Veremos los supervisados en los temas 19, 20 y 21; los no supervisados, en el 22, y el refuerzo, en el 23. Antes, lo que tienen en común: comprobar si funcionan.
+
+## No preguntar lo que ya se ha visto
+
+Alguien estudia con un examen resuelto y luego le ponen **ese mismo** examen. Saca un diez. ¿Sabe la materia? No hay manera de decirlo.
+
+<Explica concepto="entrenamiento-y-prueba">
+
+Los datos se reparten antes de empezar:
+
+- **entrenamiento**: con ellos se ajusta el modelo;
+- **validación**: con ellos se elige entre varios modelos u opciones;
+- **prueba**: con ellos se mide el resultado final, **una sola vez**.
+
+Un ejemplo está en un solo grupo. Un reparto habitual es $60 \%$, $20 \%$ y $20 \%$.
+
+</Explica>
+
+Dos errores muy comunes:
+
+- **Elegir con la prueba.** Si se prueban veinte modelos y nos quedamos con el que mejor sale en la prueba, esa nota ya no es de fiar: en parte, ha tenido suerte. Para eso está la validación.
+- **Dejar que se cuele la respuesta.** Si uno de los atributos es "número de facturas de restauración", el modelo acertará siempre… con las obras que ya se han restaurado. Con una nueva, no sirve. Cada atributo tiene que conocerse **antes** de la respuesta.
+
+Al repartir, conviene mezclar los datos y que cada grupo tenga más o menos la misma proporción de cada clase. Hay una excepción: si lo que se quiere es adivinar el futuro, se entrena con lo antiguo y se prueba con lo reciente.
+
+## Aprender de memoria
+
+<Explica concepto="sobreajuste">
+
+Hay **sobreajuste** cuando el modelo se aprende los ejemplos con sus casualidades: acierta mucho en entrenamiento y bastante menos con datos nuevos. Hay **subajuste** cuando es demasiado simple y falla en los dos.
+
+</Explica>
+
+Si se deja que un modelo sea cada vez más complicado, el error de entrenamiento baja siempre. El de validación baja al principio y después **sube**:
+
+<Grafica
+  descripcion={"Dos curvas de error según lo complicado que es el modelo. La de entrenamiento baja siempre. La de validación baja hasta 4 y después sube."}
+  x={[0, 10]}
+  y={[0, 45]}
+  curvas={[{"f": "45 / x", "desde": 1.05, "color": 0, "etiqueta": "entrenamiento"}, {"f": "45 / x + 0.35 * x^2", "desde": 1.05, "color": 3, "etiqueta": "validación"}]}
+  verticales={[4]}
+  paso={[1, 10]}
+  marcas={[1, 1]}
+  alto={190}
+  ejes={["complicación", "error (%)"]}
+/>
+
+Lo mejor está donde la validación es más baja, aquí en $4$. A la izquierda falta modelo; a la derecha, sobra.
+
+Contra el sobreajuste: más datos, un modelo más simple o parar antes.
+
+
+## Aprovechar pocos datos
+
+Con cien ejemplos, separar veinte para validar duele, y el resultado depende de cuáles toquen.
+
+<Explica concepto="validacion-cruzada">
+
+En la **validación cruzada** se hacen $k$ grupos iguales. Se entrena $k$ veces: cada vez, un grupo distinto se queda para validar y el modelo aprende con los demás. El resultado es la **media** de las $k$ medidas.
+
+</Explica>
+
+Con cien ejemplos y $k = 5$, cada modelo aprende con $80$ y se valida con $20$:
+
+| vuelta | se valida con | aciertos de $20$ |
+|---|---|---|
+| 1 | grupo 1 | $17$ |
+| 2 | grupo 2 | $15$ |
+| 3 | grupo 3 | $18$ |
+| 4 | grupo 4 | $14$ |
+| 5 | grupo 5 | $16$ |
+
+La media es $\frac{17 + 15 + 18 + 14 + 16}{5} = 16$ de $20$, un $80 \%$. Cada ejemplo ha servido para validar **una vez** y para aprender, cuatro. Y además se ve cuánto cambia de un grupo a otro: de un $70 \%$ a un $90 \%$. Con una sola división, podría haber salido cualquiera de los dos.
+
+
+El precio es entrenar $k$ veces. En el extremo, $k$ es el número de ejemplos y cada vez se deja fuera uno solo.
+
+## Contar los errores, uno por uno
+
+El modelo del museo se prueba con las cien obras de este año. Diez necesitaban restauración.
+
+<Explica concepto="matriz-de-confusion">
+
+La **matriz de confusión** cuenta los ejemplos según lo que **eran** y lo que el modelo **dijo**. Si se busca una clase, la positiva:
+
+| | dijo sí | dijo no |
+|---|---|---|
+| **era sí** | verdadero positivo (VP) | falso negativo (FN) |
+| **era no** | falso positivo (FP) | verdadero negativo (VN) |
+
+</Explica>
+
+| | dijo sí | dijo no |
+|---|---|---|
+| **había que restaurarla** | $8$ | $2$ |
+| **estaba bien** | $12$ | $78$ |
+
+"Positivo" es lo que se busca, aunque sea una mala noticia. "Falso" quiere decir que el modelo se ha equivocado.
+
+<Explica concepto="exactitud">
+
+La **exactitud** es la parte de aciertos sobre el total: $\dfrac{VP + VN}{\text{total}}$.
+
+</Explica>
+
+Aquí, $\frac{8 + 78}{100} = 0{,}86$. Parece buena. Pero un programa que diga **siempre "no"** acierta con las $90$ que estaban bien: $0{,}9$. Le gana al nuestro y no sirve para nada.
+
+
+Cuando una clase es mucho más frecuente que la otra, la exactitud engaña. Antes de estar contentos con un modelo, hay que compararlo con esa respuesta tonta: decir siempre la clase más frecuente.
+
+<Explica concepto="precision-y-sensibilidad">
+
+- **Precisión**: de los que el modelo **dijo** que sí, cuántos lo eran: $\dfrac{VP}{VP + FP}$.
+- **Sensibilidad** (o exhaustividad): de los que **eran** sí, cuántos encontró: $\dfrac{VP}{VP + FN}$.
+- **F1**, que las junta y solo es alta si lo son las dos: $\dfrac{2 · \text{precisión} · \text{sensibilidad}}{\text{precisión} + \text{sensibilidad}}$.
+
+</Explica>
+
+- precisión: $\frac{8}{8 + 12} = 0{,}4$: de cada diez avisos, cuatro son buenos;
+- sensibilidad: $\frac{8}{8 + 2} = 0{,}8$: se encuentran ocho de cada diez obras dañadas;
+- F1: $\frac{2 · 0{,}4 · 0{,}8}{0{,}4 + 0{,}8} ≈ 0{,}533$.
+
+
+El programa que siempre dice "no" tiene sensibilidad $0$. Ya no engaña a nadie.
+
+¿Cuál importa más? Depende de lo que **cueste** cada error. Si se escapa una obra dañada, se pierde: aquí manda la sensibilidad. En un filtro de correo, tirar un mensaje importante es peor que dejar pasar un anuncio: manda la precisión. Muchos modelos dan un número y se elige el **umbral** para decir "sí": al bajarlo, se encuentran más casos (la sensibilidad sube o se queda igual), pero suele haber más falsas alarmas.
+
+## Si la respuesta es un número
+
+<Explica concepto="errores-de-regresion">
+
+En una regresión no se acierta o se falla: se falla por **más o menos**.
+
+- **Error absoluto medio**: la media de las distancias entre lo dicho y lo real.
+- **Error cuadrático medio**: la media de esas distancias **al cuadrado**. Castiga más los fallos grandes.
+
+</Explica>
+
+Se esperaban $100$, $200$ y $150$ visitantes, y vinieron $110$, $190$ y $180$. Los fallos son $10$, $10$ y $30$: el error absoluto medio es $\frac{50}{3} ≈ 16{,}7$ personas, y el cuadrático medio, $\frac{100 + 100 + 900}{3} ≈ 366{,}7$. El tercer día pesa él solo más que los otros dos juntos.
+
+
+## En Python
+
+```python
+reales = ["sí"] * 3 + ["no"] * 7
+dichos = ["sí", "sí", "no", "sí"] + ["no"] * 6
+
+parejas = list(zip(reales, dichos))
+vp = parejas.count(("sí", "sí"))
+fn = parejas.count(("sí", "no"))
+fp = parejas.count(("no", "sí"))
+vn = parejas.count(("no", "no"))
+
+print(vp, fn, fp, vn)
+print("exactitud", (vp + vn) / len(parejas))
+print("precision", round(vp / (vp + fp), 3))
+print("sensibilidad", round(vp / (vp + fn), 3))
+```
+
+```text
+2 1 1 6
+exactitud 0.8
+precision 0.667
+sensibilidad 0.667
+```
+
+Y los grupos de una validación cruzada, con diez ejemplos y $k = 5$:
+
+```python
+datos = list(range(10))
+for grupo in range(5):
+    prueba = datos[grupo::5]
+    entrena = [d for d in datos if d not in prueba]
+    print(prueba, entrena)
+```
+
+```text
+[0, 5] [1, 2, 3, 4, 6, 7, 8, 9]
+[1, 6] [0, 2, 3, 4, 5, 7, 8, 9]
+[2, 7] [0, 1, 3, 4, 5, 6, 8, 9]
+[3, 8] [0, 1, 2, 4, 5, 6, 7, 9]
+[4, 9] [0, 1, 2, 3, 5, 6, 7, 8]
+```
+
+En un caso real, los datos se mezclan antes de repartirlos.
+
+## ¿Qué obras se revisan?
+
+El modelo ha avisado de $20$ obras, y dentro están $8$ de las $10$ dañadas. Para encontrar $8$ mirando al azar, el equipo de restauración habría tenido que revisar unas $80$.
+
+No es un modelo perfecto: hay $12$ avisos de más, y dos obras se han escapado. Pero ahora sabemos **cuánto** se equivoca y **en qué**. Eso permite decidir: se revisan primero las $20$ y, como fallar por no avisar es lo caro, se baja un poco el umbral.
+
+Queda abrir la caja: ¿cómo aprende un modelo? Lo más sencillo es parecerse a los vecinos, y es el tema siguiente.
+
+## Para practicar
+
+- Busca tres cosas que hagan los programas que usas y di si son clasificación, regresión, agrupar o refuerzo.
+- Calcula la matriz de confusión de "decir siempre que sí" con las cien obras. ¿Qué sensibilidad tiene? ¿Y qué precisión?
+- Una prueba médica encuentra a todas las personas enfermas. ¿Qué falta por preguntar?
+- Cambia el programa de la validación cruzada para que haya $3$ grupos. ¿Son iguales?

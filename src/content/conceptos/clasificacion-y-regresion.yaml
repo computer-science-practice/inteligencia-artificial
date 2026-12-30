@@ -1,0 +1,9 @@
+nombre: { es: "Clasificación y regresión", en: "Classification and regression" }
+tipo: definicion
+definicion:
+  es: "Aprendizaje supervisado que adivina una clase o un número."
+  en: "Supervised learning that guesses a class or a number."
+relacionados: [tipos-de-aprendizaje, errores-de-regresion, matriz-de-confusion]
+errores:
+  - es: "Llamar regresión a adivinar un código postal: es una clase escrita con cifras."
+    en: "Calling guessing a postcode regression: it is a class written with figures."
